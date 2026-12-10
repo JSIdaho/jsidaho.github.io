@@ -81,6 +81,7 @@ function render() {
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(doc.file);
     if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
+    const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
 }
