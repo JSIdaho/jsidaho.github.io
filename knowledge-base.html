@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Knowledge base for the J.S. portfolio.">
+<title>Knowledge Base (RAG) | Portfolio</title>
+<style>
+:root{color-scheme:light;--bg:#fafaf8;--ink:#263142;--muted:#596373;--line:#dcdfe2;--accent:#856d50}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:36px 0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--muted);margin-bottom:24px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}header{text-align:center;border-bottom:1px solid var(--line);padding:4px 0 22px;margin-bottom:24px}header .symbol{width:36px;height:36px;color:var(--accent)}h1{font:400 28px Georgia,serif;margin:8px 0}header p{margin:0;font-size:13px;color:var(--muted)}section{border:1px solid var(--line);border-radius:6px;background:#fff;padding:20px}label{font-size:15px;font-weight:550}textarea{display:block;width:100%;margin:8px 0 14px;min-height:100px;padding:12px;border:1px solid var(--line);border-radius:4px;font:inherit;resize:vertical;background:#fafaf8}button{font:inherit;border:1px solid var(--line);border-radius:4px;padding:8px 18px;color:var(--muted);background:#f1f1ee}button:disabled{cursor:not-allowed}p{font-size:14px}.status{color:var(--muted);margin-bottom:0}h2{font-size:16px;font-weight:600;margin:24px 0 10px}ul{font-size:14px;padding-left:20px}li{margin:5px 0}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Page navigation"><a href="index.html">← Back to Home</a><span>&copy; J.S.</span></nav>
+<header><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="25" cy="13" rx="16" ry="7"/><path d="M9 13v14c0 4 7 7 16 7s16-3 16-7V13M9 27v14c0 4 7 7 16 7h4"/><circle cx="44" cy="42" r="10"/><path d="m51 49 9 9"/></svg><h1>Knowledge Base (RAG)</h1><p>Portfolio</p></header>
+<section aria-label="Knowledge base interface">
+<label for="question">Ask a question about the portfolio documents</label>
+<textarea id="question" placeholder="Enter a question…" disabled></textarea>
+<button type="button" disabled>Ask</button>
+<p class="status" role="status">The RAG service is not connected yet. Question answering will be available after the documents and retrieval service are configured.</p>
+</section>
+<h2>Browse documents by subject</h2>
+<ul>
+<li><a href="category-1.html">Business Law</a></li>
+<li><a href="category-2.html">ITIL</a></li>
+<li><a href="category-3.html">Governance</a></li>
+<li><a href="category-4.html">Cybersecurity Audit</a></li>
+<li><a href="category-5.html">Culture</a></li>
+<li><a href="category-6.html">Miscellaneous</a></li>
+</ul>
+</main>
+</body>
+</html>
