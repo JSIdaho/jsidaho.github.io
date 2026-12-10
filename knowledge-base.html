@@ -9,6 +9,7 @@
 :root{color-scheme:light;--bg:#fafaf8;--ink:#263142;--muted:#596373;--line:#dcdfe2;--accent:#856d50}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:36px 0 24px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--muted);margin-bottom:24px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}header{text-align:center;border-bottom:1px solid var(--line);padding:4px 0 22px;margin-bottom:24px}header .symbol{width:36px;height:36px;color:var(--accent)}h1{font:400 28px Georgia,serif;margin:8px 0}header p{margin:0;font-size:13px;color:var(--muted)}section{border:1px solid var(--line);border-radius:6px;background:#fff;padding:20px}label{font-size:15px;font-weight:550}textarea{display:block;width:100%;margin:8px 0 14px;min-height:100px;padding:12px;border:1px solid var(--line);border-radius:4px;font:inherit;resize:vertical;background:#fafaf8}button{font:inherit;border:1px solid var(--line);border-radius:4px;padding:8px 18px;color:var(--muted);background:#f1f1ee}button:disabled{cursor:not-allowed}p{font-size:14px}.status{color:var(--muted);margin-bottom:0}h2{font-size:16px;font-weight:600;margin:24px 0 10px}ul{font-size:14px;padding-left:20px}li{margin:5px 0}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.document-library{margin-top:18px}.document-group{border-top:1px solid var(--line);padding:14px 0}.document-group h3{font-size:15px;margin:0 0 6px;font-weight:600}.document-group ul{margin:0;padding-left:20px}.document-group li{margin:8px 0;overflow-wrap:anywhere}.format{font-size:10px;color:var(--muted);white-space:nowrap;margin-left:5px}
 </style>
 </head>
 <body>
@@ -21,15 +22,32 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-
 <button type="button" disabled>Ask</button>
 <p class="status" role="status">The RAG service is not connected yet. Question answering will be available after the documents and retrieval service are configured.</p>
 </section>
-<h2>Browse documents by subject</h2>
-<ul>
-<li><a href="category-1.html">Business Law</a></li>
-<li><a href="category-2.html">ITIL</a></li>
-<li><a href="category-3.html">Governance</a></li>
-<li><a href="category-4.html">Cybersecurity Audit</a></li>
-<li><a href="category-5.html">Culture</a></li>
-<li><a href="category-6.html">Miscellaneous</a></li>
-</ul>
+<h2>Portfolio documents (21)</h2>
+<p class="status">The document links are registered. PDF access requires the corresponding files to be uploaded to this repository.</p>
+<div class="document-library">
+<div class="document-group"><h3><a href="category-1.html">Business Law</a></h3><ul><li><a href="category-1/file1-category-1.pdf" target="_blank" rel="noopener noreferrer">Global Supply Chain and Privacy</a> <span class="format">PDF</span></li></ul></div>
+<div class="document-group"><h3><a href="category-2.html">ITIL</a></h3><ul><li><a href="category-2/file2-category-2.pdf" target="_blank" rel="noopener noreferrer">ITIL v3 Process Mapping</a> <span class="format">PDF</span></li>
+<li><a href="category-2/file3-category-2.pdf" target="_blank" rel="noopener noreferrer">Service Management System Audit Notes</a> <span class="format">PDF</span></li>
+<li><a href="category-2/file4-category-2.pdf" target="_blank" rel="noopener noreferrer">ISO/IEC 20000 and PCI DSS Mapping</a> <span class="format">PDF</span></li>
+<li><a href="category-2/file5-category-2.pdf" target="_blank" rel="noopener noreferrer">ITIL v3 2011: 47 Case Studies</a> <span class="format">PDF</span></li>
+<li><a href="category-2/file6-category-2.pdf" target="_blank" rel="noopener noreferrer">Another ITIL® 4 Story of a Japanese Business Hotel</a> <span class="format">PDF</span></li>
+<li><a href="category-2/file7-category-2.pdf" target="_blank" rel="noopener noreferrer">ITIL 2011 and Business Strategy</a> <span class="format">PDF</span></li></ul></div>
+<div class="document-group"><h3><a href="category-3.html">Governance</a></h3><ul><li><a href="category-3/file8-category-3.pdf" target="_blank" rel="noopener noreferrer">Business Continuity Planning and Risk Management</a> <span class="format">PDF</span></li>
+<li><a href="category-3/file9-category-3.pdf" target="_blank" rel="noopener noreferrer">BCMS and PCI DSS Mapping</a> <span class="format">PDF</span></li>
+<li><a href="category-3/file10-category-3.pdf" target="_blank" rel="noopener noreferrer">BCMS Audit Report</a> <span class="format">PDF</span></li>
+<li><a href="category-3/file11-category-3.pdf" target="_blank" rel="noopener noreferrer">CISM Governance and Risk Integration</a> <span class="format">PDF</span></li>
+<li><a href="category-3/file12-category-3.pdf" target="_blank" rel="noopener noreferrer">PRINCE2 Project Methodology</a> <span class="format">PDF</span></li>
+<li><a href="category-3/file13-category-3.pdf" target="_blank" rel="noopener noreferrer">Six Sigma DMADV</a> <span class="format">PDF</span></li>
+<li><a href="category-3/file14-category-3.pdf" target="_blank" rel="noopener noreferrer">A Study of Integrated Quality Management in Global IT Enterprises</a> <span class="format">PDF</span></li></ul></div>
+<div class="document-group"><h3><a href="category-4.html">Cybersecurity Audit</a></h3><ul><li><a href="category-4/file15-category-4.pdf" target="_blank" rel="noopener noreferrer">JIS Q 27002:2024 vs. 2014</a> <span class="format">PDF</span></li>
+<li><a href="category-4/file16-category-4.pdf" target="_blank" rel="noopener noreferrer">NIST SP 800-171 Rev. 3</a> <span class="format">PDF</span></li>
+<li><a href="category-4/file17-category-4.pdf" target="_blank" rel="noopener noreferrer">ISO/IEC 27001:2022 vs. 2013</a> <span class="format">PDF</span></li>
+<li><a href="category-4/file18-category-4.pdf" target="_blank" rel="noopener noreferrer">FISC and PCI DSS Mapping</a> <span class="format">PDF</span></li>
+<li><a href="category-4/file19-category-4.pdf" target="_blank" rel="noopener noreferrer">ISMS, Cloud, PIMS and PCI DSS Mapping</a> <span class="format">PDF</span></li>
+<li><a href="category-4/file20-category-4.pdf" target="_blank" rel="noopener noreferrer">PCI DSS Security Policy Study</a> <span class="format">PDF</span></li></ul></div>
+<div class="document-group"><h3><a href="category-5.html">Culture</a></h3><ul><li><a href="category-5/file21-category-5.pdf" target="_blank" rel="noopener noreferrer">A Cultural Comparison of Europe and America Through Henry James’s Artist Literature: Against the Background of the Commercialisation of Art and Copyright Law</a> <span class="format">PDF</span></li></ul></div>
+<div class="document-group"><h3><a href="category-6.html">Miscellaneous</a></h3><p class="status">No files available.</p></div>
+</div>
 </main>
 </body>
 </html>
