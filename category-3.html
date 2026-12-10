@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Governance documents and presentations.">
+<title>Governance | Portfolio</title>
+<style>
+:root{color-scheme:light;--bg:#fafaf8;--surface:#fff;--ink:#263142;--muted:#596373;--line:#dcdfe2;--accent:#526579;--tint:#fff}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:36px 0 24px}
+a{color:inherit}
+.crumb{font-size:13px;display:flex;gap:9px;align-items:center;margin:0 0 24px;color:var(--muted)}
+.crumb a, .actions a{color:var(--accent);text-decoration:none}
+.crumb a:hover,.actions a:hover{text-decoration:underline;text-underline-offset:3px}
+header{text-align:center;padding:4px 0 22px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.icon{width:36px;height:36px;margin:0 auto 12px;color:var(--accent);display:block}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,4vw,30px);font-weight:400;line-height:1.3;margin:0 0 10px;color:var(--ink)}
+header p{margin:0;color:var(--muted);font-size:13px}
+.section-label{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px;gap:10px}
+.section-label h2{font-size:17px;font-weight:600;margin:0}.section-label span{font-size:12px;color:var(--muted)}
+#status{font-size:14px;color:var(--muted);text-align:center;margin:0;padding:30px 0;line-height:1.7}
+#status:empty{display:none}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.item{min-width:0;border:1px solid var(--line);border-radius:6px;padding:16px;background:var(--tint);display:flex;flex-direction:column;gap:12px}
+.item-top{display:flex;align-items:center;gap:10px;min-height:28px}
+.type{font-size:11px;font-weight:650;letter-spacing:.06em;color:var(--accent);border:1px solid var(--line);border-radius:3px;padding:4px 7px;flex:none}
+.item h3{font-size:15px;font-weight:550;line-height:1.5;overflow-wrap:anywhere;margin:0;min-height:3em}
+.actions{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;margin-top:auto;padding-top:2px}
+.actions a{text-decoration:underline;text-underline-offset:3px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;text-align:center;font-size:12px;color:var(--muted)}
+footer a{color:var(--accent);text-decoration:none}
+body[data-theme="lime"]{--accent:#657a38} body[data-theme="orange"]{--accent:#98613b} body[data-theme="coffee"]{--accent:#506477} body[data-theme="almond"]{--accent:#856d50} body[data-theme="lemon"]{--accent:#81702f} body[data-theme="night"]{--accent:#405678}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.list{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-theme="night">
+<main>
+  <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">← Home</a><span aria-hidden="true">/</span><span>Governance</span></nav>
+  <header>
+    <svg class="icon" viewBox="0 0 64.0 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="23" y="5" width="18" height="15" rx="3"/><path d="M32 20v12M12 43V32h40v11M32 32v11"/><rect x="3" y="43" width="18" height="15" rx="3"/><rect x="23" y="43" width="18" height="15" rx="3"/><rect x="43" y="43" width="18" height="15" rx="3"/></svg>
+    <h1>Governance</h1>
+    <p>Portfolio</p>
+  </header>
+  <section aria-label="Documents">
+    <div class="section-label"><h2>Documents</h2><span id="count"></span></div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="document-list" class="list"></div>
+  </section>
+  <footer><a href="index.html">← Back to Home</a><div style="margin-top:10px">&copy; J.S.</div></footer>
+</main>
+<script>
+// EDIT HERE: file name and display title. For PowerPoint, change .pdf to .ppt or .pptx.
+// The links below point to files to be uploaded; no dummy PDFs are included.
+const folder = "category-3";
+const documents = [
+  {"file": "file8.pdf", "title": "Business Continuity Planning and Risk Management"},
+  {"file": "file9.pdf", "title": "BCMS and PCI DSS Mapping"},
+  {"file": "file10.pdf", "title": "BCMS Audit Report"},
+  {"file": "file11.pdf", "title": "CISM Governance and Risk Integration"},
+  {"file": "file12.pdf", "title": "PRINCE2 Project Methodology"},
+  {"file": "file13.pdf", "title": "Six Sigma DMADV"},
+  {"file": "file14.pdf", "title": "A Study of Integrated Quality Management in Global IT Enterprises"}
+];
+
+const list = document.getElementById('document-list');
+const status = document.getElementById('status');
+const count = document.getElementById('count');
+function addAction(parent, label, url, download=false) {
+  const a=document.createElement('a'); a.href=url; a.textContent=label;
+  if(download) a.download=''; else {a.target='_blank'; a.rel='noopener noreferrer';}
+  parent.append(a);
+}
+function render() {
+  list.replaceChildren();
+  count.textContent = `${documents.length} document${documents.length===1?'':'s'}`;
+  status.textContent = documents.length ? '' : 'No files available.';
+  for (const doc of documents) {
+    if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx)$/i.test(doc.file)) continue;
+    const card=document.createElement('article');card.className='item';
+    const top=document.createElement('div');top.className='item-top';
+    const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
+    const heading=document.createElement('h3');heading.textContent=doc.title;
+    const actions=document.createElement('div');actions.className='actions';
+    const url=folder+'/'+encodeURIComponent(doc.file);
+    addAction(actions,'Open',url);addAction(actions,'Download',url,true);
+    card.append(top,heading,actions);list.append(card);
+  }
+}
+render();
+</script>
+</body>
+</html>
