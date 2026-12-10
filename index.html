@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Research and professional portfolio by J.S. (Tokyo).">
-<title>Research &amp; Professional Portfolio | J.S. (Tokyo)</title>
+<meta name="description" content="Portfolio by J.S.">
+<title>Portfolio | J.S.</title>
 <style>
 :root{color-scheme:dark;--bg:#101c31;--surface:#17263e;--ink:#f4f1eb;--muted:#b1bdcf;--line:#35445b;--accent:#d8c49d;--tint:#17263e}
 *{box-sizing:border-box}
@@ -12,7 +12,7 @@
 body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:52px 0 24px}
 header{text-align:center;padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(22px,3vw,29px);font-weight:400;line-height:1.3;margin:0 0 10px;color:var(--ink)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:22px;font-weight:400;line-height:1.3;margin:0 0 10px;color:var(--ink)}
 header p{margin:0;color:var(--muted);font-size:14px}
 .categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .category{min-width:0;min-height:118px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;padding:16px 10px;background:var(--surface);border:1px solid var(--line);border-radius:6px;text-align:center;text-decoration:none;color:var(--ink);font-size:15px;font-weight:450;transition:background .15s,border-color .15s}
@@ -51,188 +51,70 @@ body[data-theme="night"]{--accent:#405678}
 @media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{min-height:108px;font-size:14px}.category svg.symbol{width:36px;height:36px}}
 @media(max-width:480px){.publication-list{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.category{transition:none}}
+
+.contact{margin:24px auto 0;max-width:520px;color:var(--muted);font-size:13px}
+.contact summary{width:max-content;margin:auto;cursor:pointer;color:var(--accent);font-size:14px;list-style:none;text-decoration:underline;text-underline-offset:4px}
+.contact summary::-webkit-details-marker{display:none}
+.contact summary::before{content:'✉';margin-right:8px;text-decoration:none;display:inline-block}
+.contact form{margin-top:18px;padding:18px;border:1px solid var(--line);border-radius:6px;background:var(--surface);display:grid;gap:12px}
+.contact label{display:grid;gap:5px;color:var(--ink);font-size:13px}
+.contact input,.contact textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:4px;color:var(--ink);font:inherit;padding:10px}
+.contact textarea{resize:vertical;min-height:100px}
+.contact button{justify-self:start;background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:8px 20px;font:inherit;cursor:pointer}
+.contact button:disabled{opacity:.55;cursor:not-allowed}
+.contact p{margin:0;line-height:1.6;font-size:12px}
+.contact a{color:var(--accent)}
+.contact :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style>
 </head>
 <body>
 
 <main id="home-view">
   <header>
-    <h1>Research &amp; Professional Portfolio</h1>
-    <p>J.S. (Tokyo)</p>
+    <h1>Portfolio</h1>
   </header>
-  <!-- Edit the category name and href here. Business Laws uses the previously created Data-Privacy-Laws repository. Service Management links to the existing ITIL repository. Create or verify the remaining repositories before publishing. Icons are inline SVG; no external image files are needed. -->
+  <!-- Edit the category labels here. Keep the category page filenames unchanged. -->
   <nav class="categories" aria-label="Portfolio categories">
-    <a class="category" href="#/business-laws" data-category="business-laws"><svg class="symbol" viewBox="2 3 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 9v45M19 55h26M9 18h46M15 18 5 38h20L15 18Zm34 0L39 38h20L49 18Z"/><path d="M5 38q10 13 20 0M39 38q10 13 20 0"/><circle cx="32" cy="10" r="3" fill="currentColor" stroke="none"/></svg><span>Business Laws</span></a>
-    <a class="category" href="#/service-management" data-category="service-management"><svg class="symbol" viewBox="2 2 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="10"/><path d="M28 7h8l2 7 6 3 7-2 6 6-3 7v7l3 7-6 6-7-2-6 3-2 8h-8l-2-8-6-3-7 2-6-6 3-7v-7l-3-7 6-6 7 2 6-3 2-7Z"/></svg><span>Service Management</span></a>
-    <a class="category" href="#/governance" data-category="governance"><svg class="symbol" viewBox="0 0 64.0 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="23" y="5" width="18" height="15" rx="3"/><path d="M32 20v12M12 43V32h40v11M32 32v11"/><rect x="3" y="43" width="18" height="15" rx="3"/><rect x="23" y="43" width="18" height="15" rx="3"/><rect x="43" y="43" width="18" height="15" rx="3"/></svg><span>Governance</span></a>
-    <a class="category" href="#/security-audit" data-category="security-audit"><svg class="symbol" viewBox="3 2 56 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 5 8 14v15c0 14 9 24 23 30 14-6 23-16 23-30V14L31 5Z"/><path d="m20 31 8 8 15-17"/></svg><span>Security Audit</span></a>
-    <a class="category" href="#/cultural-studies" data-category="cultural-studies"><svg class="symbol" viewBox="1 2 62 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 15C22 8 13 8 5 11v39c11-4 20-2 27 5 7-7 16-9 27-5V11c-8-3-17-3-27 4Zm0 0v40M12 22q8-2 13 2M12 32q8-2 13 2M39 24q5-4 13-2M39 34q5-4 13-2"/></svg><span>Cultural Studies</span></a>
-    <a class="category" href="#/others" data-category="others"><svg class="symbol" viewBox="4 4 56 56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="19" height="19" rx="3"/><rect x="37" y="8" width="19" height="19" rx="3"/><rect x="8" y="37" width="19" height="19" rx="3"/><rect x="37" y="37" width="19" height="19" rx="3"/></svg><span>Others</span></a>
+    <a class="category" href="category-1.html" data-category="business-laws"><svg class="symbol" viewBox="2 3 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 9v45M19 55h26M9 18h46M15 18 5 38h20L15 18Zm34 0L39 38h20L49 18Z"/><path d="M5 38q10 13 20 0M39 38q10 13 20 0"/><circle cx="32" cy="10" r="3" fill="currentColor" stroke="none"/></svg><span>Business Law</span></a>
+    <a class="category" href="category-2.html" data-category="service-management"><svg class="symbol" viewBox="2 2 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="10"/><path d="M28 7h8l2 7 6 3 7-2 6 6-3 7v7l3 7-6 6-7-2-6 3-2 8h-8l-2-8-6-3-7 2-6-6 3-7v-7l-3-7 6-6 7 2 6-3 2-7Z"/></svg><span>ITIL</span></a>
+    <a class="category" href="category-3.html" data-category="governance"><svg class="symbol" viewBox="0 0 64.0 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="23" y="5" width="18" height="15" rx="3"/><path d="M32 20v12M12 43V32h40v11M32 32v11"/><rect x="3" y="43" width="18" height="15" rx="3"/><rect x="23" y="43" width="18" height="15" rx="3"/><rect x="43" y="43" width="18" height="15" rx="3"/></svg><span>Governance</span></a>
+    <a class="category" href="category-4.html" data-category="security-audit"><svg class="symbol" viewBox="3 2 56 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 5 8 14v15c0 14 9 24 23 30 14-6 23-16 23-30V14L31 5Z"/><path d="m20 31 8 8 15-17"/></svg><span>Cybersecurity Audit</span></a>
+    <a class="category" href="category-5.html" data-category="cultural-studies"><svg class="symbol" viewBox="1 2 62 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 15C22 8 13 8 5 11v39c11-4 20-2 27 5 7-7 16-9 27-5V11c-8-3-17-3-27 4Zm0 0v40M12 22q8-2 13 2M12 32q8-2 13 2M39 24q5-4 13-2M39 34q5-4 13-2"/></svg><span>Culture</span></a>
+    <a class="category" href="category-6.html" data-category="others"><svg class="symbol" viewBox="4 4 56 56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="19" height="19" rx="3"/><rect x="37" y="8" width="19" height="19" rx="3"/><rect x="8" y="37" width="19" height="19" rx="3"/><rect x="37" y="37" width="19" height="19" rx="3"/></svg><span>Miscellaneous</span></a>
   </nav>
-  <footer>&copy; J.S. (Tokyo)</footer>
-</main>
-<main id="category-view" hidden>
-  <nav class="crumb" aria-label="Breadcrumb"><a href="#/">← Home</a><span aria-hidden="true"> / </span><span id="crumb-title"></span></nav>
-  <header class="section-header"><div id="section-icon"></div><h1 id="section-title"></h1><p id="section-subtitle">Research &amp; Professional Portfolio</p></header>
-  <section aria-label="Publications" class="publication-section">
-    <div class="section-label"><h2>Publications</h2><span id="publication-count"></span></div>
-    <p id="publication-status" role="status" aria-live="polite"></p>
-    <div id="publication-list" class="publication-list"></div>
-  </section>
-  <footer>&copy; J.S. (Tokyo) · <a href="#/">Back to portfolio</a></footer>
+  <details class="contact">
+    <summary>Contact</summary>
+    <form id="contact-form" method="POST">
+      <label>Name <span><input name="name" autocomplete="name" maxlength="100" required></span></label>
+      <label>Email <span><input type="email" name="email" autocomplete="email" maxlength="254" required></span></label>
+      <label>Subject <span><input name="subject" maxlength="150" required></span></label>
+      <label>Message <textarea name="message" maxlength="5000" required></textarea></label>
+      <p>Messages are processed by <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree</a> to respond to your inquiry. Please do not include sensitive information.</p>
+      <button type="submit" id="contact-send" disabled>Send</button>
+      <p id="contact-status" role="status">Contact form is not yet available.</p>
+    </form>
+  </details>
+  <footer>&copy; J.S.</footer>
 </main>
 <script>
-// ===== EDIT HERE: titles, themes, repository names, optional manual file entries =====
-// Changing title does not change the icon or link ID. Keep id unchanged.
-// themes: lime, orange, night, coffee, almond, lemon
-// files: optional manual entries, e.g. { "title": "My research", "url": "https://.../paper.pdf", "cover": "https://.../cover.png" }
-// titles: override automatic PDF titles by exact repository path, e.g. {"papers/a.pdf":"New display title"}
-// covers: optional image URLs by exact repository path; no need to upload a cover until ready.
-const categories = [
-  {
-    "id": "business-laws",
-    "title": "Business Laws",
-    "repository": "Data-Privacy-Laws",
-    "theme": "lime",
-    "emptyMessage": "Publications will be available here soon.",
-    "files": [],
-    "titles": {},
-    "covers": {}
-  },
-  {
-    "id": "service-management",
-    "title": "Service Management",
-    "repository": "ITIL",
-    "theme": "orange",
-    "emptyMessage": "Publications will be available here soon.",
-    "files": [],
-    "titles": {},
-    "covers": {}
-  },
-  {
-    "id": "governance",
-    "title": "Governance",
-    "repository": "Governance",
-    "theme": "night",
-    "emptyMessage": "Publications will be available here soon.",
-    "files": [],
-    "titles": {},
-    "covers": {}
-  },
-  {
-    "id": "security-audit",
-    "title": "Security Audit",
-    "repository": "Security-Audit",
-    "theme": "coffee",
-    "emptyMessage": "Publications will be available here soon.",
-    "files": [],
-    "titles": {},
-    "covers": {}
-  },
-  {
-    "id": "cultural-studies",
-    "title": "Cultural Studies",
-    "repository": "Cultural-Studies",
-    "theme": "almond",
-    "emptyMessage": "Publications will be available here soon.",
-    "files": [],
-    "titles": {},
-    "covers": {}
-  },
-  {
-    "id": "others",
-    "title": "Others",
-    "repository": "",
-    "theme": "lemon",
-    "emptyMessage": "No publications available yet.",
-    "files": [],
-    "titles": {},
-    "covers": {}
-  }
-];
-// ===== END EDITABLE SETTINGS =====
-const owner = 'JSIdaho';
-const home = document.getElementById('home-view');
-const detail = document.getElementById('category-view');
-const statusEl = document.getElementById('publication-status');
-const list = document.getElementById('publication-list');
-const count = document.getElementById('publication-count');
-const cache = new Map();
-let routeVersion = 0;
-for (const c of categories) {
-  const card = document.querySelector(`[data-category="${c.id}"]`);
-  if (card) card.querySelector('span').textContent = c.title;
-}
-function validURL(value) {
-  try { const url = new URL(value, location.href); return ['http:','https:'].includes(url.protocol) ? url.href : null; } catch { return null; }
-}
-function displayTitle(path) {
-  return path.split('/').pop().replace(/\.pdf$/i,'').replace(/[_-]+/g,' ').trim();
-}
-const encodePath = path => path.split('/').map(encodeURIComponent).join('/');
-async function fetchJSON(url) {
-  const r = await fetch(url,{headers:{Accept:'application/vnd.github+json'}});
-  if (!r.ok) { const e = new Error('GitHub API returned '+r.status); e.status=r.status; throw e; }
-  return r.json();
-}
-async function autoFiles(c) {
-  if (!c.repository) return [];
-  if (cache.has(c.repository)) return cache.get(c.repository);
-  const base = `https://api.github.com/repos/${owner}/${encodeURIComponent(c.repository)}`;
-  const repo = await fetchJSON(base);
-  let tree;
-  try { tree = await fetchJSON(`${base}/git/trees/${encodeURIComponent(repo.default_branch)}?recursive=1`); }
-  catch (e) { if (e.status === 409 && repo.size === 0) return []; throw e; }
-  if (tree.truncated) throw new Error('The repository file list is incomplete.');
-  const results = tree.tree.filter(x => x.type === 'blob' && /\.pdf$/i.test(x.path)).sort((a,b)=>a.path.localeCompare(b.path)).map(x=>({
-    title:c.titles[x.path] || displayTitle(x.path),
-    url:`https://github.com/${owner}/${encodeURIComponent(c.repository)}/blob/${encodeURIComponent(repo.default_branch)}/${encodePath(x.path)}`,
-    download:`https://raw.githubusercontent.com/${owner}/${encodeURIComponent(c.repository)}/${encodeURIComponent(repo.default_branch)}/${encodePath(x.path)}`,
-    cover:c.covers[x.path] || '', path:x.path
-  }));
-  cache.set(c.repository,results);
-  return results;
-}
-function makeLink(label,url) {
-  const safe = validURL(url); if (!safe) return null;
-  const a=document.createElement('a'); a.textContent=label; a.href=safe; a.target='_blank'; a.rel='noopener noreferrer'; return a;
-}
-function renderFiles(files) {
-  list.replaceChildren();
-  count.textContent = `${files.length} publication${files.length===1?'':'s'}`;
-  for (const file of files) {
-    const card=document.createElement('article'); card.className='publication';
-    const visual=document.createElement('div'); visual.className='publication-art';
-    const cover=validURL(file.cover || '');
-    if (file.cover && cover) { const img=document.createElement('img'); img.src=cover; img.alt=''; img.loading='lazy'; img.addEventListener('error',()=>{visual.replaceChildren(document.createTextNode('PDF'));}); visual.append(img); }
-    else {const pdf=document.createElement('span'); pdf.className='pdf-symbol'; pdf.textContent='PDF'; visual.append(pdf);}
-    const name=document.createElement('h3'); name.textContent=file.title || 'Publication';
-    const actions=document.createElement('div'); actions.className='file-actions';
-    const view=makeLink('View PDF',file.url); if(view)actions.append(view);
-    const download=makeLink('Download / Open',file.download || file.url); if(download)actions.append(download);
-    card.append(visual,name,actions); list.append(card);
-  }
-}
-async function route() {
-  const version=++routeVersion;
-  const id=location.hash.replace(/^#\/?/,'');
-  const c=categories.find(x=>x.id===id);
-  if(!c){document.body.removeAttribute('data-theme'); home.hidden=false; detail.hidden=true; document.title='Research & Professional Portfolio | J.S. (Tokyo)'; window.scrollTo(0,0); return;}
-  home.hidden=true; detail.hidden=false; document.body.dataset.theme=c.theme;
-  document.getElementById('section-title').textContent=c.title;
-  document.getElementById('crumb-title').textContent=c.title;
-  const original=document.querySelector(`[data-category="${c.id}"] svg`);
-  const icon=document.getElementById('section-icon'); icon.replaceChildren(); if(original)icon.append(original.cloneNode(true));
-  document.title=c.title+' | J.S. (Tokyo)'; window.scrollTo(0,0);
-  renderFiles(c.files); statusEl.textContent=c.repository?'Loading publications…':(c.files.length?'':c.emptyMessage);
-  if(!c.repository)return;
+// EDIT HERE: Paste your Formspree endpoint. Never put your email address here.
+const CONTACT_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const contactForm = document.getElementById('contact-form');
+const send = document.getElementById('contact-send');
+const contactStatus = document.getElementById('contact-status');
+const configured = /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(CONTACT_ENDPOINT) && !CONTACT_ENDPOINT.includes('YOUR_FORM_ID');
+if (configured) { contactForm.action = CONTACT_ENDPOINT; send.disabled = false; contactStatus.textContent = ''; }
+contactForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (!configured) return;
+  send.disabled = true; contactStatus.textContent = 'Sending…';
   try {
-    const results=await autoFiles(c); if(version!==routeVersion)return;
-    const manualURLs=new Set(c.files.map(x=>x.url)); const files=[...c.files,...results.filter(x=>!manualURLs.has(x.url))];
-    renderFiles(files); statusEl.textContent=files.length?'':c.emptyMessage;
-  }catch(e){if(version!==routeVersion)return; statusEl.textContent=c.files.length?'Some additional publications could not be loaded.':(e.status===404?'Publications are not available from this repository yet.': 'The publication list could not be loaded. Please try again later.'); count.textContent=c.files.length?`${c.files.length} listed`:'';}
-}
-window.addEventListener('hashchange',route); route();
+    const response = await fetch(CONTACT_ENDPOINT, {method:'POST', body:new FormData(contactForm), headers:{Accept:'application/json'}});
+    if (!response.ok) throw new Error('Submission failed');
+    contactForm.reset(); contactStatus.textContent = 'Thank you. Your message has been submitted.';
+  } catch (error) { contactStatus.textContent = 'Your message could not be submitted. Please try again.'; }
+  finally { send.disabled = false; }
+});
 </script>
 </body>
 </html>
