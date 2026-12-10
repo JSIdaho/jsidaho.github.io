@@ -57,6 +57,7 @@ const documents = [
   {"file": "BL_Global_Supply_Chain_Privacy_JS.pdf", "title": "Global Supply Chain and Privacy"}
 ];
 
+const availableFiles = new Set(["BL_Global_Supply_Chain_Privacy_JS.pdf"]);
 const list = document.getElementById('document-list');
 const status = document.getElementById('status');
 const count = document.getElementById('count');
@@ -67,7 +68,7 @@ function addAction(parent, label, url, download=false) {
 }
 function render() {
   list.replaceChildren();
-  count.textContent = `${documents.length} document${documents.length===1?'':'s'}`;
+  count.textContent = `${documents.filter(d=>availableFiles.has(d.file)).length} available / ${documents.length} listed`;
   status.textContent = documents.length ? '' : 'No files available.';
   for (const doc of documents) {
     if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx)$/i.test(doc.file)) continue;
@@ -77,7 +78,7 @@ function render() {
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(doc.file);
-    addAction(actions,'Open',url);addAction(actions,'Download',url,true);
+    if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
     card.append(top,heading,actions);list.append(card);
   }
 }
