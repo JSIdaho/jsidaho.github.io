@@ -33,14 +33,16 @@ header p{margin:0;color:var(--muted);font-size:13px}
 body[data-theme="lime"]{--accent:#657a38} body[data-theme="orange"]{--accent:#98613b} body[data-theme="coffee"]{--accent:#506477} body[data-theme="almond"]{--accent:#856d50} body[data-theme="lemon"]{--accent:#81702f} body[data-theme="night"]{--accent:#405678}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.list{grid-template-columns:1fr}}
+.home-return{margin:0 0 12px;text-align:center}.home-return a{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:5px 12px;color:var(--accent);font-size:13px;text-decoration:none}.home-return a:hover{text-decoration:underline;text-underline-offset:3px}nav[aria-label="Page navigation"]{justify-content:flex-end}
 </style>
 </head>
 <body data-theme="orange">
 <main>
-  <nav class="crumb" aria-label="Page navigation"><a href="index.html">← Back to Home</a><span class="copyright">&copy; J.S.</span></nav>
+  <nav class="crumb" aria-label="Page navigation"><span class="copyright">&copy; J.S.</span></nav>
   <header>
     <svg class="icon" viewBox="2 2 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="10"/><path d="M28 7h8l2 7 6 3 7-2 6 6-3 7v7l3 7-6 6-7-2-6 3-2 8h-8l-2-8-6-3-7 2-6-6 3-7v-7l-3-7 6-6 7 2 6-3 2-7Z"/></svg>
     <h1>ITIL</h1>
+    <div class="home-return"><a href="index.html">← Back to Home</a></div>
     <p>Portfolio</p>
   </header>
   <section aria-label="Documents">
