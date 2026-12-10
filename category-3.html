@@ -11,7 +11,7 @@
 body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:36px 0 24px}
 a{color:inherit}
-.crumb{font-size:13px;display:flex;gap:9px;align-items:center;margin:0 0 24px;color:var(--muted)}
+.crumb{font-size:13px;display:flex;justify-content:space-between;gap:12px;align-items:center;margin:0 0 24px;color:var(--muted)}
 .crumb a, .actions a{color:var(--accent);text-decoration:none}
 .crumb a:hover,.actions a:hover{text-decoration:underline;text-underline-offset:3px}
 header{text-align:center;padding:4px 0 22px;margin-bottom:24px;border-bottom:1px solid var(--line)}
@@ -29,8 +29,7 @@ header p{margin:0;color:var(--muted);font-size:13px}
 .item h3{font-size:15px;font-weight:550;line-height:1.5;overflow-wrap:anywhere;margin:0;min-height:3em}
 .actions{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;margin-top:auto;padding-top:2px}
 .actions a{text-decoration:underline;text-underline-offset:3px}
-footer{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;text-align:center;font-size:12px;color:var(--muted)}
-footer a{color:var(--accent);text-decoration:none}
+.copyright{font-size:12px;color:var(--muted);white-space:nowrap}
 body[data-theme="lime"]{--accent:#657a38} body[data-theme="orange"]{--accent:#98613b} body[data-theme="coffee"]{--accent:#506477} body[data-theme="almond"]{--accent:#856d50} body[data-theme="lemon"]{--accent:#81702f} body[data-theme="night"]{--accent:#405678}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.list{grid-template-columns:1fr}}
@@ -38,7 +37,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </head>
 <body data-theme="night">
 <main>
-  <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">← Home</a><span aria-hidden="true">/</span><span>Governance</span></nav>
+  <nav class="crumb" aria-label="Page navigation"><a href="index.html">← Back to Home</a><span class="copyright">&copy; J.S.</span></nav>
   <header>
     <svg class="icon" viewBox="0 0 64.0 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="23" y="5" width="18" height="15" rx="3"/><path d="M32 20v12M12 43V32h40v11M32 32v11"/><rect x="3" y="43" width="18" height="15" rx="3"/><rect x="23" y="43" width="18" height="15" rx="3"/><rect x="43" y="43" width="18" height="15" rx="3"/></svg>
     <h1>Governance</h1>
@@ -49,20 +48,19 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <p id="status" role="status" aria-live="polite"></p>
     <div id="document-list" class="list"></div>
   </section>
-  <footer><a href="index.html">← Back to Home</a><div style="margin-top:10px">&copy; J.S.</div></footer>
 </main>
 <script>
 // EDIT HERE: file name and display title. For PowerPoint, change .pdf to .ppt or .pptx.
-// The links below point to files to be uploaded; no dummy PDFs are included.
+// The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-3";
 const documents = [
-  {"file": "file8.pdf", "title": "Business Continuity Planning and Risk Management"},
-  {"file": "file9.pdf", "title": "BCMS and PCI DSS Mapping"},
-  {"file": "file10.pdf", "title": "BCMS Audit Report"},
-  {"file": "file11.pdf", "title": "CISM Governance and Risk Integration"},
-  {"file": "file12.pdf", "title": "PRINCE2 Project Methodology"},
-  {"file": "file13.pdf", "title": "Six Sigma DMADV"},
-  {"file": "file14.pdf", "title": "A Study of Integrated Quality Management in Global IT Enterprises"}
+  {"file": "file8-category-3.pdf", "title": "Business Continuity Planning and Risk Management"},
+  {"file": "file9-category-3.pdf", "title": "BCMS and PCI DSS Mapping"},
+  {"file": "file10-category-3.pdf", "title": "BCMS Audit Report"},
+  {"file": "file11-category-3.pdf", "title": "CISM Governance and Risk Integration"},
+  {"file": "file12-category-3.pdf", "title": "PRINCE2 Project Methodology"},
+  {"file": "file13-category-3.pdf", "title": "Six Sigma DMADV"},
+  {"file": "file14-category-3.pdf", "title": "A Study of Integrated Quality Management in Global IT Enterprises"}
 ];
 
 const list = document.getElementById('document-list');

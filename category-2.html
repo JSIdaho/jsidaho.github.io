@@ -11,7 +11,7 @@
 body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:36px 0 24px}
 a{color:inherit}
-.crumb{font-size:13px;display:flex;gap:9px;align-items:center;margin:0 0 24px;color:var(--muted)}
+.crumb{font-size:13px;display:flex;justify-content:space-between;gap:12px;align-items:center;margin:0 0 24px;color:var(--muted)}
 .crumb a, .actions a{color:var(--accent);text-decoration:none}
 .crumb a:hover,.actions a:hover{text-decoration:underline;text-underline-offset:3px}
 header{text-align:center;padding:4px 0 22px;margin-bottom:24px;border-bottom:1px solid var(--line)}
@@ -29,8 +29,7 @@ header p{margin:0;color:var(--muted);font-size:13px}
 .item h3{font-size:15px;font-weight:550;line-height:1.5;overflow-wrap:anywhere;margin:0;min-height:3em}
 .actions{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;margin-top:auto;padding-top:2px}
 .actions a{text-decoration:underline;text-underline-offset:3px}
-footer{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;text-align:center;font-size:12px;color:var(--muted)}
-footer a{color:var(--accent);text-decoration:none}
+.copyright{font-size:12px;color:var(--muted);white-space:nowrap}
 body[data-theme="lime"]{--accent:#657a38} body[data-theme="orange"]{--accent:#98613b} body[data-theme="coffee"]{--accent:#506477} body[data-theme="almond"]{--accent:#856d50} body[data-theme="lemon"]{--accent:#81702f} body[data-theme="night"]{--accent:#405678}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.list{grid-template-columns:1fr}}
@@ -38,7 +37,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </head>
 <body data-theme="orange">
 <main>
-  <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">← Home</a><span aria-hidden="true">/</span><span>ITIL</span></nav>
+  <nav class="crumb" aria-label="Page navigation"><a href="index.html">← Back to Home</a><span class="copyright">&copy; J.S.</span></nav>
   <header>
     <svg class="icon" viewBox="2 2 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="10"/><path d="M28 7h8l2 7 6 3 7-2 6 6-3 7v7l3 7-6 6-7-2-6 3-2 8h-8l-2-8-6-3-7 2-6-6 3-7v-7l-3-7 6-6 7 2 6-3 2-7Z"/></svg>
     <h1>ITIL</h1>
@@ -49,19 +48,18 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <p id="status" role="status" aria-live="polite"></p>
     <div id="document-list" class="list"></div>
   </section>
-  <footer><a href="index.html">← Back to Home</a><div style="margin-top:10px">&copy; J.S.</div></footer>
 </main>
 <script>
 // EDIT HERE: file name and display title. For PowerPoint, change .pdf to .ppt or .pptx.
-// The links below point to files to be uploaded; no dummy PDFs are included.
+// The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-2";
 const documents = [
-  {"file": "file2.pdf", "title": "ITIL v3 Process Mapping"},
-  {"file": "file3.pdf", "title": "Service Management System Audit Notes"},
-  {"file": "file4.pdf", "title": "ISO/IEC 20000 and PCI DSS Mapping"},
-  {"file": "file5.pdf", "title": "ITIL v3 2011: 47 Case Studies"},
-  {"file": "file6.pdf", "title": "Another ITIL® 4 Story of a Japanese Business Hotel"},
-  {"file": "file7.pdf", "title": "ITIL 2011 and Business Strategy"}
+  {"file": "file2-category-2.pdf", "title": "ITIL v3 Process Mapping"},
+  {"file": "file3-category-2.pdf", "title": "Service Management System Audit Notes"},
+  {"file": "file4-category-2.pdf", "title": "ISO/IEC 20000 and PCI DSS Mapping"},
+  {"file": "file5-category-2.pdf", "title": "ITIL v3 2011: 47 Case Studies"},
+  {"file": "file6-category-2.pdf", "title": "Another ITIL® 4 Story of a Japanese Business Hotel"},
+  {"file": "file7-category-2.pdf", "title": "ITIL 2011 and Business Strategy"}
 ];
 
 const list = document.getElementById('document-list');
