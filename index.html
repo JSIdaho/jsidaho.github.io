@@ -6,58 +6,233 @@
 <meta name="description" content="Research and professional portfolio by J.S. (Tokyo).">
 <title>Research &amp; Professional Portfolio | J.S. (Tokyo)</title>
 <style>
-:root{color-scheme:dark;--ink:#f5e9ce;--muted:#b4bed7;--line:#a68b5d65;--accent:#f1d398}
+:root{color-scheme:dark;--bg:#101c31;--surface:#17263e;--ink:#f4f1eb;--muted:#b1bdcf;--line:#35445b;--accent:#d8c49d;--tint:#17263e}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#22365c 0%,#101d38 40%,#080f22 100%);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-main{position:relative;z-index:1;width:min(820px,calc(100% - 36px));margin:0 auto;padding:24px 0 18px}
-header{text-align:center;padding:0 0 14px;margin-bottom:14px;border-bottom:1px solid var(--line)}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.15rem,2.3vw,1.65rem);letter-spacing:.045em;font-weight:400;line-height:1.25;margin:0 0 7px;color:#f6dfad;text-shadow:0 0 24px #e5c37a55}
-header p{margin:0;color:var(--muted);font-size:.72rem;letter-spacing:.15em}
-.categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.category{isolation:isolate;overflow:hidden;min-width:0;display:flex;flex-direction:column;gap:7px;align-items:center;justify-content:center;position:relative;padding:12px 8px 15px;min-height:0;height:clamp(144px,27vh,202px);background:radial-gradient(ellipse at 50% 42%,#34466c55 0%,#14233fbb 60%,#0b142bd9 100%);border:1px solid var(--line);border-radius:9px;text-align:center;text-decoration:none;color:var(--ink);font-size:.75rem;font-weight:400;letter-spacing:.065em;transition:background .25s,border-color .25s,box-shadow .25s}
-.category::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 12% 15%,#f9dda9 0 1px,transparent 2px),radial-gradient(circle at 89% 18%,#d8eaff 0 1.3px,transparent 2.5px),radial-gradient(circle at 16% 74%,#e7c584 0 1px,transparent 2px),radial-gradient(circle at 85% 80%,#f9dda9 0 1px,transparent 2px),radial-gradient(circle at 76% 10%,#a8c3ff 0 .7px,transparent 1.8px);opacity:.85}
-.category svg.symbol{display:block;width:min(76%,145px);height:calc(100% - 26px);max-height:145px;flex-shrink:1;overflow:visible;color:var(--accent);filter:drop-shadow(0 0 5px #eac77c66) drop-shadow(0 0 19px #d8b36a38)}
-.category span{position:relative;line-height:1.4;z-index:1}
-.category::after{content:"→";position:absolute;bottom:12px;right:15px;font-size:.85rem;color:#d7bb85}
-.category:hover{background:radial-gradient(ellipse at 50% 42%,#405b85 0%,#1d3151 60%,#111d35 100%);border-color:#f1d398;box-shadow:0 0 28px #d7b66d35,inset 0 0 30px #7294df10}
-.category:focus-visible{outline:2px solid #f1d398;outline-offset:3px}
-footer{border-top:1px solid var(--line);margin-top:14px;padding-top:11px;text-align:center;font-size:.7rem;color:var(--muted);letter-spacing:.08em}
-@media(max-width:700px){main{width:calc(100% - 24px);padding-top:20px}.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{height:clamp(128px,23vh,174px);padding:8px 6px 12px;font-size:.73rem;letter-spacing:.02em}.category svg.symbol{width:min(76%,128px);max-height:128px}.category::after{display:none}}
-@media(max-height:600px) and (min-width:701px){main{padding-top:12px}header{padding-bottom:9px;margin-bottom:10px}.category{height:clamp(112px,29vh,165px)}.category svg.symbol{max-height:115px}footer{margin-top:10px;padding-top:8px}}
-@media(max-width:340px){.category{font-size:.67rem}}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(760px,calc(100% - 40px));margin:0 auto;padding:52px 0 24px}
+header{text-align:center;padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(22px,3vw,29px);font-weight:400;line-height:1.3;margin:0 0 10px;color:var(--ink)}
+header p{margin:0;color:var(--muted);font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.category{min-width:0;min-height:118px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;padding:16px 10px;background:var(--surface);border:1px solid var(--line);border-radius:6px;text-align:center;text-decoration:none;color:var(--ink);font-size:15px;font-weight:450;transition:background .15s,border-color .15s}
+.category svg.symbol{display:block;width:40px;height:40px;flex:none;color:var(--accent)}
+.category span{line-height:1.4}
+.category:hover{background:#21324e;border-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;text-align:center;font-size:12px;color:var(--muted)}
+/* Subtle category accents; neutral backgrounds and no decorative effects. */
+body[data-theme]{color-scheme:light;--bg:#fafaf8;--surface:#fff;--ink:#263142;--muted:#596373;--line:#dcdfe2;--accent:#526579;--tint:#fff}
+body[data-theme="lime"]{--accent:#657a38}
+body[data-theme="orange"]{--accent:#98613b}
+body[data-theme="coffee"]{--accent:#506477}
+body[data-theme="almond"]{--accent:#856d50}
+body[data-theme="lemon"]{--accent:#81702f}
+body[data-theme="night"]{--accent:#405678}
+#category-view{padding-top:36px}
+.crumb{font-size:13px;display:flex;gap:9px;align-items:center;margin:0 0 24px;color:var(--muted)}
+.crumb a,#category-view footer a{color:var(--accent);text-decoration:none}
+.crumb a:hover,#category-view footer a:hover{text-decoration:underline}
+.section-header{padding:4px 0 22px;margin-bottom:24px}
+.section-header h1{font-size:clamp(24px,4vw,30px)}
+.section-header p{font-size:13px}
+#section-icon svg{display:block;width:36px;height:36px;color:var(--accent);margin:0 auto 12px}
+.section-label{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px;gap:10px}
+.section-label h2{font-size:17px;font-weight:600;margin:0}.section-label span{font-size:12px;color:var(--muted)}
+#publication-status{font-size:14px;color:var(--muted);text-align:center;margin:0;padding:30px 0;line-height:1.7}
+#publication-status:empty{display:none}
+.publication-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.publication{min-width:0;border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--tint);display:flex;flex-direction:column;gap:12px}
+.publication-art{height:132px;display:grid;place-items:center;background:#f1f2f3;border-radius:3px;color:var(--accent);overflow:hidden}
+.publication-art img{width:100%;height:100%;object-fit:contain;display:block}
+.pdf-symbol{font-size:13px;font-weight:600;letter-spacing:.06em;border:1.5px solid currentColor;border-radius:3px;padding:10px 7px}
+.publication h3{font-size:15px;font-weight:550;line-height:1.5;overflow-wrap:anywhere;margin:0;flex:1}
+.file-actions{display:flex;flex-wrap:wrap;gap:12px;font-size:13px}.file-actions a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{min-height:108px;font-size:14px}.category svg.symbol{width:36px;height:36px}}
+@media(max-width:480px){.publication-list{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.category{transition:none}}
-/* Compact layout and readable labels */
-main { width: min(760px, calc(100% - 32px)); }
-h1 { font-size: clamp(21px, 3vw, 26px); }
-header p { font-size: 14px; }
-.categories { gap: 12px; }
-.category { height: 158px; padding: 12px; gap: 12px; font-size: 16px; letter-spacing: .02em; }
-.category svg.symbol { width: 96px; height: 96px; max-width: 80%; max-height: 96px; flex: 0 0 auto; }
-footer { font-size: 12px; }
-@media (max-width: 700px) {
-  .category { height: 144px; font-size: 14px; }
-  .category svg.symbol { width: 80px; height: 80px; }
-}
 </style>
 </head>
 <body>
-<svg class="sky" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle cx="933.8" cy="701.4" r="1" fill="#f9d99c" opacity="0.26"/><circle cx="366.3" cy="539.6" r="1" fill="#f5e8c9" opacity="0.69"/><circle cx="580.2" cy="247.8" r="0.7" fill="#f5e8c9" opacity="0.68"/><circle cx="1050.8" cy="637.6" r="0.55" fill="#adc7fa" opacity="0.69"/><circle cx="1115.7" cy="740.2" r="1.3" fill="#f5e8c9" opacity="0.23"/><circle cx="1403.2" cy="642.7" r="1" fill="#f9d99c" opacity="0.56"/><circle cx="486.5" cy="650.3" r="1.7" fill="#f9d99c" opacity="0.28"/><circle cx="564.4" cy="302.0" r="0.55" fill="#adc7fa" opacity="0.52"/><circle cx="245.1" cy="707.5" r="1" fill="#adc7fa" opacity="0.78"/><circle cx="249.0" cy="968.2" r="0.55" fill="#f5e8c9" opacity="0.66"/><circle cx="498.8" cy="574.1" r="1.3" fill="#f9d99c" opacity="0.39"/><circle cx="630.3" cy="815.8" r="1" fill="#f9d99c" opacity="0.42"/><circle cx="1125.3" cy="177.7" r="1" fill="#adc7fa" opacity="0.25"/><circle cx="358.9" cy="208.0" r="1.3" fill="#adc7fa" opacity="0.27"/><circle cx="487.2" cy="57.2" r="1" fill="#adc7fa" opacity="0.28"/><circle cx="366.3" cy="555.9" r="0.55" fill="#f5e8c9" opacity="0.48"/><circle cx="410.1" cy="117.4" r="0.55" fill="#f5e8c9" opacity="0.34"/><circle cx="1113.7" cy="554.3" r="0.55" fill="#f9d99c" opacity="0.55"/><circle cx="537.0" cy="189.6" r="1.7" fill="#f9d99c" opacity="0.24"/><circle cx="609.0" cy="746.0" r="0.55" fill="#f9d99c" opacity="0.72"/><circle cx="1215.3" cy="742.1" r="1.7" fill="#f9d99c" opacity="0.35"/><circle cx="276.2" cy="837.9" r="1" fill="#f5e8c9" opacity="0.68"/><circle cx="90.4" cy="985.1" r="0.55" fill="#f9d99c" opacity="0.26"/><circle cx="112.8" cy="232.7" r="1.3" fill="#adc7fa" opacity="0.68"/><circle cx="147.6" cy="594.9" r="1" fill="#f9d99c" opacity="0.59"/><circle cx="232.3" cy="535.0" r="0.7" fill="#f5e8c9" opacity="0.67"/><circle cx="965.2" cy="509.4" r="0.7" fill="#adc7fa" opacity="0.62"/><circle cx="1433.7" cy="691.8" r="0.7" fill="#f9d99c" opacity="0.48"/><circle cx="886.4" cy="699.2" r="0.7" fill="#f5e8c9" opacity="0.40"/><circle cx="62.9" cy="103.5" r="0.55" fill="#f5e8c9" opacity="0.74"/><circle cx="238.9" cy="545.8" r="0.55" fill="#f9d99c" opacity="0.75"/><circle cx="1324.3" cy="580.3" r="1.7" fill="#f5e8c9" opacity="0.56"/><circle cx="319.5" cy="930.0" r="0.7" fill="#f9d99c" opacity="0.53"/><circle cx="786.6" cy="766.2" r="1" fill="#f5e8c9" opacity="0.58"/><circle cx="300.2" cy="695.9" r="0.7" fill="#f9d99c" opacity="0.42"/><circle cx="750.4" cy="726.4" r="1.3" fill="#f5e8c9" opacity="0.41"/><circle cx="352.4" cy="73.5" r="0.55" fill="#adc7fa" opacity="0.67"/><circle cx="187.4" cy="831.9" r="1.3" fill="#adc7fa" opacity="0.27"/><circle cx="149.2" cy="748.3" r="1" fill="#adc7fa" opacity="0.54"/><circle cx="699.9" cy="976.7" r="1" fill="#adc7fa" opacity="0.52"/><circle cx="778.1" cy="832.4" r="1.7" fill="#f9d99c" opacity="0.50"/><circle cx="520.8" cy="482.2" r="1" fill="#f5e8c9" opacity="0.33"/><circle cx="1149.0" cy="221.3" r="1.7" fill="#adc7fa" opacity="0.56"/><circle cx="1416.6" cy="222.9" r="1" fill="#f9d99c" opacity="0.39"/><circle cx="425.2" cy="164.9" r="1.3" fill="#f5e8c9" opacity="0.37"/><circle cx="377.1" cy="833.0" r="0.55" fill="#adc7fa" opacity="0.48"/><circle cx="59.3" cy="56.8" r="0.7" fill="#f5e8c9" opacity="0.74"/><circle cx="159.6" cy="777.1" r="1" fill="#adc7fa" opacity="0.66"/><circle cx="815.6" cy="433.1" r="1.7" fill="#f5e8c9" opacity="0.37"/><circle cx="58.7" cy="174.0" r="0.55" fill="#f5e8c9" opacity="0.76"/><circle cx="178.1" cy="774.1" r="1.7" fill="#f5e8c9" opacity="0.60"/><circle cx="216.2" cy="721.6" r="0.55" fill="#adc7fa" opacity="0.35"/><circle cx="1176.6" cy="256.4" r="1" fill="#adc7fa" opacity="0.22"/><circle cx="908.0" cy="534.0" r="1" fill="#f5e8c9" opacity="0.60"/><circle cx="178.7" cy="833.7" r="0.7" fill="#f9d99c" opacity="0.23"/><circle cx="410.9" cy="830.1" r="0.55" fill="#f5e8c9" opacity="0.61"/><circle cx="177.8" cy="646.0" r="1" fill="#f5e8c9" opacity="0.41"/><circle cx="404.2" cy="738.5" r="1.7" fill="#f5e8c9" opacity="0.36"/><circle cx="1116.0" cy="502.0" r="1.7" fill="#f9d99c" opacity="0.26"/><circle cx="936.3" cy="435.0" r="1.7" fill="#f5e8c9" opacity="0.77"/><circle cx="626.3" cy="865.2" r="0.55" fill="#f9d99c" opacity="0.30"/><circle cx="989.2" cy="780.6" r="0.7" fill="#f5e8c9" opacity="0.49"/><circle cx="733.2" cy="935.6" r="1" fill="#adc7fa" opacity="0.32"/><circle cx="481.5" cy="101.3" r="0.55" fill="#f5e8c9" opacity="0.31"/><circle cx="40.7" cy="520.0" r="0.55" fill="#f9d99c" opacity="0.58"/><circle cx="264.9" cy="505.5" r="1.3" fill="#f9d99c" opacity="0.39"/><circle cx="1148.5" cy="793.0" r="0.55" fill="#f5e8c9" opacity="0.53"/><circle cx="586.4" cy="392.4" r="1.3" fill="#f5e8c9" opacity="0.71"/><circle cx="799.0" cy="1.7" r="1" fill="#f9d99c" opacity="0.60"/><circle cx="1176.2" cy="847.9" r="0.55" fill="#f5e8c9" opacity="0.31"/><circle cx="976.1" cy="376.7" r="0.7" fill="#adc7fa" opacity="0.59"/><circle cx="771.6" cy="420.9" r="1.7" fill="#f9d99c" opacity="0.50"/><circle cx="396.1" cy="621.7" r="0.7" fill="#f9d99c" opacity="0.50"/><circle cx="1287.9" cy="193.0" r="1.3" fill="#adc7fa" opacity="0.47"/><circle cx="706.6" cy="81.4" r="1.3" fill="#f9d99c" opacity="0.34"/><circle cx="697.5" cy="842.6" r="0.7" fill="#f5e8c9" opacity="0.74"/><circle cx="899.2" cy="417.7" r="1.3" fill="#f5e8c9" opacity="0.47"/><circle cx="951.4" cy="987.0" r="0.55" fill="#f5e8c9" opacity="0.38"/><circle cx="765.0" cy="623.9" r="0.55" fill="#f9d99c" opacity="0.69"/><circle cx="527.4" cy="409.3" r="1.7" fill="#f5e8c9" opacity="0.74"/><circle cx="317.0" cy="145.3" r="1" fill="#f9d99c" opacity="0.62"/><circle cx="915.3" cy="436.9" r="1.3" fill="#adc7fa" opacity="0.60"/><circle cx="1232.2" cy="35.9" r="1.7" fill="#f9d99c" opacity="0.53"/><circle cx="1000.7" cy="946.6" r="0.55" fill="#f5e8c9" opacity="0.26"/><circle cx="966.8" cy="182.5" r="1" fill="#adc7fa" opacity="0.63"/><circle cx="1385.8" cy="840.7" r="1.7" fill="#adc7fa" opacity="0.47"/><circle cx="710.3" cy="381.6" r="1.7" fill="#adc7fa" opacity="0.71"/><circle cx="954.4" cy="456.5" r="0.7" fill="#f5e8c9" opacity="0.70"/><circle cx="1373.1" cy="418.8" r="1.7" fill="#f9d99c" opacity="0.55"/><circle cx="1054.2" cy="533.9" r="0.55" fill="#adc7fa" opacity="0.37"/><circle cx="1025.7" cy="781.2" r="1.7" fill="#f5e8c9" opacity="0.75"/><circle cx="1325.8" cy="243.0" r="1.3" fill="#adc7fa" opacity="0.72"/><circle cx="1231.7" cy="209.5" r="0.7" fill="#f5e8c9" opacity="0.31"/><circle cx="1424.4" cy="51.6" r="0.55" fill="#adc7fa" opacity="0.41"/><circle cx="1132.2" cy="56.3" r="0.7" fill="#f9d99c" opacity="0.49"/><circle cx="47.7" cy="110.6" r="1.3" fill="#f5e8c9" opacity="0.43"/><circle cx="682.4" cy="668.9" r="1.7" fill="#adc7fa" opacity="0.22"/><circle cx="1014.8" cy="396.6" r="0.55" fill="#f5e8c9" opacity="0.60"/><circle cx="1034.3" cy="753.0" r="1.7" fill="#f5e8c9" opacity="0.23"/><circle cx="413.6" cy="757.5" r="0.7" fill="#adc7fa" opacity="0.35"/><circle cx="165.3" cy="491.6" r="0.55" fill="#f5e8c9" opacity="0.26"/><circle cx="605.5" cy="463.3" r="0.7" fill="#f9d99c" opacity="0.30"/><circle cx="964.5" cy="796.0" r="1.7" fill="#adc7fa" opacity="0.63"/><circle cx="324.6" cy="137.1" r="0.7" fill="#f5e8c9" opacity="0.71"/><circle cx="900.8" cy="648.5" r="0.7" fill="#f9d99c" opacity="0.41"/><circle cx="139.9" cy="255.5" r="0.55" fill="#f9d99c" opacity="0.32"/><circle cx="953.3" cy="185.6" r="0.7" fill="#f5e8c9" opacity="0.54"/><circle cx="489.5" cy="161.6" r="0.55" fill="#f9d99c" opacity="0.72"/><circle cx="776.9" cy="187.3" r="0.7" fill="#f9d99c" opacity="0.38"/><circle cx="1356.4" cy="775.5" r="1" fill="#adc7fa" opacity="0.38"/><circle cx="1152.4" cy="383.0" r="1.3" fill="#f5e8c9" opacity="0.45"/><circle cx="385.8" cy="404.2" r="1.3" fill="#f9d99c" opacity="0.45"/><circle cx="1426.4" cy="711.9" r="0.55" fill="#f5e8c9" opacity="0.37"/><circle cx="863.8" cy="844.0" r="0.7" fill="#adc7fa" opacity="0.28"/><circle cx="1005.3" cy="658.1" r="0.7" fill="#adc7fa" opacity="0.63"/><circle cx="1361.4" cy="763.8" r="1" fill="#f9d99c" opacity="0.66"/><circle cx="1384.0" cy="827.8" r="1.7" fill="#f5e8c9" opacity="0.34"/><circle cx="725.0" cy="239.9" r="1.7" fill="#adc7fa" opacity="0.39"/><circle cx="1375.1" cy="248.8" r="1.7" fill="#f9d99c" opacity="0.75"/><circle cx="724.0" cy="136.8" r="0.7" fill="#f5e8c9" opacity="0.31"/><circle cx="189.1" cy="120.0" r="1.3" fill="#adc7fa" opacity="0.66"/><circle cx="1316.8" cy="158.8" r="1.3" fill="#adc7fa" opacity="0.72"/><circle cx="211.7" cy="12.6" r="1.7" fill="#f5e8c9" opacity="0.26"/><circle cx="700.7" cy="720.9" r="1" fill="#adc7fa" opacity="0.33"/><circle cx="1286.6" cy="303.1" r="0.55" fill="#f5e8c9" opacity="0.40"/><circle cx="1285.4" cy="982.4" r="1.7" fill="#adc7fa" opacity="0.33"/><circle cx="665.1" cy="454.1" r="0.55" fill="#adc7fa" opacity="0.66"/><circle cx="236.8" cy="236.8" r="1.3" fill="#f9d99c" opacity="0.52"/><circle cx="236.3" cy="793.6" r="1.7" fill="#adc7fa" opacity="0.51"/><circle cx="1427.5" cy="5.3" r="0.55" fill="#adc7fa" opacity="0.52"/><circle cx="627.2" cy="203.6" r="0.7" fill="#adc7fa" opacity="0.34"/><circle cx="891.3" cy="177.1" r="0.7" fill="#adc7fa" opacity="0.26"/><circle cx="1164.7" cy="32.1" r="1.3" fill="#adc7fa" opacity="0.29"/><circle cx="664.3" cy="896.3" r="1.7" fill="#f5e8c9" opacity="0.70"/><circle cx="868.6" cy="240.8" r="0.7" fill="#adc7fa" opacity="0.68"/><circle cx="1112.3" cy="46.7" r="1.7" fill="#adc7fa" opacity="0.74"/><circle cx="591.0" cy="746.9" r="1.7" fill="#f5e8c9" opacity="0.34"/><circle cx="1090.4" cy="247.6" r="0.7" fill="#adc7fa" opacity="0.54"/><path d="M42 74 Q43 81 50 82 Q43 83 42 90 Q41 83 34 82 Q41 81 42 74Z" fill="#f5d99a" opacity=".85"/><path d="M1320 99 Q1321 104 1326 105 Q1321 106 1320 111 Q1319 106 1314 105 Q1319 104 1320 99Z" fill="#f5d99a" opacity=".85"/><path d="M210 33 Q211 37 215 38 Q211 39 210 43 Q209 39 205 38 Q209 37 210 33Z" fill="#f5d99a" opacity=".85"/><path d="M1150 38 Q1151 44 1157 45 Q1151 46 1150 52 Q1149 46 1143 45 Q1149 44 1150 38Z" fill="#f5d99a" opacity=".85"/><path d="M1390 372 Q1391 379 1398 380 Q1391 381 1390 388 Q1389 381 1382 380 Q1389 379 1390 372Z" fill="#f5d99a" opacity=".85"/><path d="M50 585 Q51 589 55 590 Q51 591 50 595 Q49 591 45 590 Q49 589 50 585Z" fill="#f5d99a" opacity=".85"/><path d="M1350 784 Q1351 789 1356 790 Q1351 791 1350 796 Q1349 791 1344 790 Q1349 789 1350 784Z" fill="#f5d99a" opacity=".85"/><path d="M380 955 Q381 959 385 960 Q381 961 380 965 Q379 961 375 960 Q379 959 380 955Z" fill="#f5d99a" opacity=".85"/><path d="M1000 913 Q1001 919 1007 920 Q1001 921 1000 927 Q999 921 993 920 Q999 919 1000 913Z" fill="#f5d99a" opacity=".85"/><path d="M700 34 Q701 37 704 38 Q701 39 700 42 Q699 39 696 38 Q699 37 700 34Z" fill="#f5d99a" opacity=".85"/></svg>
-<main>
+
+<main id="home-view">
   <header>
     <h1>Research &amp; Professional Portfolio</h1>
     <p>J.S. (Tokyo)</p>
   </header>
   <!-- Edit the category name and href here. Business Laws uses the previously created Data-Privacy-Laws repository. Service Management links to the existing ITIL repository. Create or verify the remaining repositories before publishing. Icons are inline SVG; no external image files are needed. -->
   <nav class="categories" aria-label="Portfolio categories">
-    <a class="category" href="https://github.com/JSIdaho/Data-Privacy-Laws"><svg class="symbol" viewBox="2 3 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 9v45M19 55h26M9 18h46M15 18 5 38h20L15 18Zm34 0L39 38h20L49 18Z"/><path d="M5 38q10 13 20 0M39 38q10 13 20 0"/><circle cx="32" cy="10" r="3" fill="currentColor" stroke="none"/></svg><span>Business Laws</span></a>
-    <a class="category" href="https://github.com/JSIdaho/ITIL"><svg class="symbol" viewBox="2 2 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="10"/><path d="M28 7h8l2 7 6 3 7-2 6 6-3 7v7l3 7-6 6-7-2-6 3-2 8h-8l-2-8-6-3-7 2-6-6 3-7v-7l-3-7 6-6 7 2 6-3 2-7Z"/></svg><span>Service Management</span></a>
-    <a class="category" href="https://github.com/JSIdaho/Governance"><svg class="symbol" viewBox="0 0 64.0 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="23" y="5" width="18" height="15" rx="3"/><path d="M32 20v12M12 43V32h40v11M32 32v11"/><rect x="3" y="43" width="18" height="15" rx="3"/><rect x="23" y="43" width="18" height="15" rx="3"/><rect x="43" y="43" width="18" height="15" rx="3"/></svg><span>Governance</span></a>
-    <a class="category" href="https://github.com/JSIdaho/Security-Audit"><svg class="symbol" viewBox="3 2 56 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 5 8 14v15c0 14 9 24 23 30 14-6 23-16 23-30V14L31 5Z"/><path d="m20 31 8 8 15-17"/></svg><span>Security Audit</span></a>
-    <a class="category" href="https://github.com/JSIdaho/Cultural-Studies"><svg class="symbol" viewBox="1 2 62 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 15C22 8 13 8 5 11v39c11-4 20-2 27 5 7-7 16-9 27-5V11c-8-3-17-3-27 4Zm0 0v40M12 22q8-2 13 2M12 32q8-2 13 2M39 24q5-4 13-2M39 34q5-4 13-2"/></svg><span>Cultural Studies</span></a>
-    <a class="category" href="https://github.com/JSIdaho/Others"><svg class="symbol" viewBox="4 4 56 56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="19" height="19" rx="3"/><rect x="37" y="8" width="19" height="19" rx="3"/><rect x="8" y="37" width="19" height="19" rx="3"/><rect x="37" y="37" width="19" height="19" rx="3"/></svg><span>Others</span></a>
+    <a class="category" href="#/business-laws" data-category="business-laws"><svg class="symbol" viewBox="2 3 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 9v45M19 55h26M9 18h46M15 18 5 38h20L15 18Zm34 0L39 38h20L49 18Z"/><path d="M5 38q10 13 20 0M39 38q10 13 20 0"/><circle cx="32" cy="10" r="3" fill="currentColor" stroke="none"/></svg><span>Business Laws</span></a>
+    <a class="category" href="#/service-management" data-category="service-management"><svg class="symbol" viewBox="2 2 60 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="10"/><path d="M28 7h8l2 7 6 3 7-2 6 6-3 7v7l3 7-6 6-7-2-6 3-2 8h-8l-2-8-6-3-7 2-6-6 3-7v-7l-3-7 6-6 7 2 6-3 2-7Z"/></svg><span>Service Management</span></a>
+    <a class="category" href="#/governance" data-category="governance"><svg class="symbol" viewBox="0 0 64.0 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="23" y="5" width="18" height="15" rx="3"/><path d="M32 20v12M12 43V32h40v11M32 32v11"/><rect x="3" y="43" width="18" height="15" rx="3"/><rect x="23" y="43" width="18" height="15" rx="3"/><rect x="43" y="43" width="18" height="15" rx="3"/></svg><span>Governance</span></a>
+    <a class="category" href="#/security-audit" data-category="security-audit"><svg class="symbol" viewBox="3 2 56 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 5 8 14v15c0 14 9 24 23 30 14-6 23-16 23-30V14L31 5Z"/><path d="m20 31 8 8 15-17"/></svg><span>Security Audit</span></a>
+    <a class="category" href="#/cultural-studies" data-category="cultural-studies"><svg class="symbol" viewBox="1 2 62 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 15C22 8 13 8 5 11v39c11-4 20-2 27 5 7-7 16-9 27-5V11c-8-3-17-3-27 4Zm0 0v40M12 22q8-2 13 2M12 32q8-2 13 2M39 24q5-4 13-2M39 34q5-4 13-2"/></svg><span>Cultural Studies</span></a>
+    <a class="category" href="#/others" data-category="others"><svg class="symbol" viewBox="4 4 56 56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="19" height="19" rx="3"/><rect x="37" y="8" width="19" height="19" rx="3"/><rect x="8" y="37" width="19" height="19" rx="3"/><rect x="37" y="37" width="19" height="19" rx="3"/></svg><span>Others</span></a>
   </nav>
   <footer>&copy; J.S. (Tokyo)</footer>
 </main>
+<main id="category-view" hidden>
+  <nav class="crumb" aria-label="Breadcrumb"><a href="#/">← Home</a><span aria-hidden="true"> / </span><span id="crumb-title"></span></nav>
+  <header class="section-header"><div id="section-icon"></div><h1 id="section-title"></h1><p id="section-subtitle">Research &amp; Professional Portfolio</p></header>
+  <section aria-label="Publications" class="publication-section">
+    <div class="section-label"><h2>Publications</h2><span id="publication-count"></span></div>
+    <p id="publication-status" role="status" aria-live="polite"></p>
+    <div id="publication-list" class="publication-list"></div>
+  </section>
+  <footer>&copy; J.S. (Tokyo) · <a href="#/">Back to portfolio</a></footer>
+</main>
+<script>
+// ===== EDIT HERE: titles, themes, repository names, optional manual file entries =====
+// Changing title does not change the icon or link ID. Keep id unchanged.
+// themes: lime, orange, night, coffee, almond, lemon
+// files: optional manual entries, e.g. { "title": "My research", "url": "https://.../paper.pdf", "cover": "https://.../cover.png" }
+// titles: override automatic PDF titles by exact repository path, e.g. {"papers/a.pdf":"New display title"}
+// covers: optional image URLs by exact repository path; no need to upload a cover until ready.
+const categories = [
+  {
+    "id": "business-laws",
+    "title": "Business Laws",
+    "repository": "Data-Privacy-Laws",
+    "theme": "lime",
+    "emptyMessage": "Publications will be available here soon.",
+    "files": [],
+    "titles": {},
+    "covers": {}
+  },
+  {
+    "id": "service-management",
+    "title": "Service Management",
+    "repository": "ITIL",
+    "theme": "orange",
+    "emptyMessage": "Publications will be available here soon.",
+    "files": [],
+    "titles": {},
+    "covers": {}
+  },
+  {
+    "id": "governance",
+    "title": "Governance",
+    "repository": "Governance",
+    "theme": "night",
+    "emptyMessage": "Publications will be available here soon.",
+    "files": [],
+    "titles": {},
+    "covers": {}
+  },
+  {
+    "id": "security-audit",
+    "title": "Security Audit",
+    "repository": "Security-Audit",
+    "theme": "coffee",
+    "emptyMessage": "Publications will be available here soon.",
+    "files": [],
+    "titles": {},
+    "covers": {}
+  },
+  {
+    "id": "cultural-studies",
+    "title": "Cultural Studies",
+    "repository": "Cultural-Studies",
+    "theme": "almond",
+    "emptyMessage": "Publications will be available here soon.",
+    "files": [],
+    "titles": {},
+    "covers": {}
+  },
+  {
+    "id": "others",
+    "title": "Others",
+    "repository": "",
+    "theme": "lemon",
+    "emptyMessage": "No publications available yet.",
+    "files": [],
+    "titles": {},
+    "covers": {}
+  }
+];
+// ===== END EDITABLE SETTINGS =====
+const owner = 'JSIdaho';
+const home = document.getElementById('home-view');
+const detail = document.getElementById('category-view');
+const statusEl = document.getElementById('publication-status');
+const list = document.getElementById('publication-list');
+const count = document.getElementById('publication-count');
+const cache = new Map();
+let routeVersion = 0;
+for (const c of categories) {
+  const card = document.querySelector(`[data-category="${c.id}"]`);
+  if (card) card.querySelector('span').textContent = c.title;
+}
+function validURL(value) {
+  try { const url = new URL(value, location.href); return ['http:','https:'].includes(url.protocol) ? url.href : null; } catch { return null; }
+}
+function displayTitle(path) {
+  return path.split('/').pop().replace(/\.pdf$/i,'').replace(/[_-]+/g,' ').trim();
+}
+const encodePath = path => path.split('/').map(encodeURIComponent).join('/');
+async function fetchJSON(url) {
+  const r = await fetch(url,{headers:{Accept:'application/vnd.github+json'}});
+  if (!r.ok) { const e = new Error('GitHub API returned '+r.status); e.status=r.status; throw e; }
+  return r.json();
+}
+async function autoFiles(c) {
+  if (!c.repository) return [];
+  if (cache.has(c.repository)) return cache.get(c.repository);
+  const base = `https://api.github.com/repos/${owner}/${encodeURIComponent(c.repository)}`;
+  const repo = await fetchJSON(base);
+  let tree;
+  try { tree = await fetchJSON(`${base}/git/trees/${encodeURIComponent(repo.default_branch)}?recursive=1`); }
+  catch (e) { if (e.status === 409 && repo.size === 0) return []; throw e; }
+  if (tree.truncated) throw new Error('The repository file list is incomplete.');
+  const results = tree.tree.filter(x => x.type === 'blob' && /\.pdf$/i.test(x.path)).sort((a,b)=>a.path.localeCompare(b.path)).map(x=>({
+    title:c.titles[x.path] || displayTitle(x.path),
+    url:`https://github.com/${owner}/${encodeURIComponent(c.repository)}/blob/${encodeURIComponent(repo.default_branch)}/${encodePath(x.path)}`,
+    download:`https://raw.githubusercontent.com/${owner}/${encodeURIComponent(c.repository)}/${encodeURIComponent(repo.default_branch)}/${encodePath(x.path)}`,
+    cover:c.covers[x.path] || '', path:x.path
+  }));
+  cache.set(c.repository,results);
+  return results;
+}
+function makeLink(label,url) {
+  const safe = validURL(url); if (!safe) return null;
+  const a=document.createElement('a'); a.textContent=label; a.href=safe; a.target='_blank'; a.rel='noopener noreferrer'; return a;
+}
+function renderFiles(files) {
+  list.replaceChildren();
+  count.textContent = `${files.length} publication${files.length===1?'':'s'}`;
+  for (const file of files) {
+    const card=document.createElement('article'); card.className='publication';
+    const visual=document.createElement('div'); visual.className='publication-art';
+    const cover=validURL(file.cover || '');
+    if (file.cover && cover) { const img=document.createElement('img'); img.src=cover; img.alt=''; img.loading='lazy'; img.addEventListener('error',()=>{visual.replaceChildren(document.createTextNode('PDF'));}); visual.append(img); }
+    else {const pdf=document.createElement('span'); pdf.className='pdf-symbol'; pdf.textContent='PDF'; visual.append(pdf);}
+    const name=document.createElement('h3'); name.textContent=file.title || 'Publication';
+    const actions=document.createElement('div'); actions.className='file-actions';
+    const view=makeLink('View PDF',file.url); if(view)actions.append(view);
+    const download=makeLink('Download / Open',file.download || file.url); if(download)actions.append(download);
+    card.append(visual,name,actions); list.append(card);
+  }
+}
+async function route() {
+  const version=++routeVersion;
+  const id=location.hash.replace(/^#\/?/,'');
+  const c=categories.find(x=>x.id===id);
+  if(!c){document.body.removeAttribute('data-theme'); home.hidden=false; detail.hidden=true; document.title='Research & Professional Portfolio | J.S. (Tokyo)'; window.scrollTo(0,0); return;}
+  home.hidden=true; detail.hidden=false; document.body.dataset.theme=c.theme;
+  document.getElementById('section-title').textContent=c.title;
+  document.getElementById('crumb-title').textContent=c.title;
+  const original=document.querySelector(`[data-category="${c.id}"] svg`);
+  const icon=document.getElementById('section-icon'); icon.replaceChildren(); if(original)icon.append(original.cloneNode(true));
+  document.title=c.title+' | J.S. (Tokyo)'; window.scrollTo(0,0);
+  renderFiles(c.files); statusEl.textContent=c.repository?'Loading publications…':(c.files.length?'':c.emptyMessage);
+  if(!c.repository)return;
+  try {
+    const results=await autoFiles(c); if(version!==routeVersion)return;
+    const manualURLs=new Set(c.files.map(x=>x.url)); const files=[...c.files,...results.filter(x=>!manualURLs.has(x.url))];
+    renderFiles(files); statusEl.textContent=files.length?'':c.emptyMessage;
+  }catch(e){if(version!==routeVersion)return; statusEl.textContent=c.files.length?'Some additional publications could not be loaded.':(e.status===404?'Publications are not available from this repository yet.': 'The publication list could not be loaded. Please try again later.'); count.textContent=c.files.length?`${c.files.length} listed`:'';}
+}
+window.addEventListener('hashchange',route); route();
+</script>
 </body>
 </html>
