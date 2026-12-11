@@ -12,20 +12,45 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-
 .document-library{margin-top:18px}.document-group{border-top:1px solid var(--line);padding:14px 0}.document-group h3{font-size:15px;margin:0 0 6px;font-weight:600}.document-group ul{margin:0;padding-left:20px}.document-group li{margin:8px 0;overflow-wrap:anywhere}.format{font-size:10px;color:var(--muted);white-space:nowrap;margin-left:5px}
 .home-return{margin:0 0 12px;text-align:center}.home-return a{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:5px 12px;color:var(--accent);font-size:13px;text-decoration:none}.home-return a:hover{text-decoration:underline;text-underline-offset:3px}nav[aria-label="Page navigation"]{justify-content:flex-end}
 .home-button{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 13px;text-decoration:none;color:var(--accent);font-size:13px}
+
+:root{--accent:#25354d;--gold:#b9a578}main{width:min(850px,calc(100% - 36px))}header{border-bottom:2px solid var(--gold)}.assistant{padding:24px;border-radius:8px}.assistant h2{margin:0 0 12px;font-size:18px}.modes{border:0;padding:0;margin:0 0 18px}.modes legend{font-size:14px;font-weight:600;margin-bottom:8px}.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mode{position:relative;cursor:pointer}.mode input{position:absolute;opacity:0}.mode span{display:block;height:100%;border:1px solid var(--line);border-radius:5px;padding:11px;font-size:13px;font-weight:600}.mode small{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:5px}.mode input:checked+span{border:2px solid var(--accent);padding:10px;background:#f3f5f8}.mode input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}.primary{background:var(--accent);color:white;cursor:pointer;border-color:var(--accent)}button:not(:disabled){cursor:pointer}.notice{border-left:3px solid var(--gold);padding:8px 12px;background:#f8f7f3;font-size:13px}.login{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.login label{display:block;font-size:13px;margin:9px 0 4px}.login input{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.demo{color:var(--muted);font-size:12px}.source{margin:12px 0;padding:14px;border:1px solid var(--line);border-radius:4px}.source p{margin:6px 0}mark{background:#ffec95;color:#182133}.plan-link{display:inline-block;border:1px solid var(--gold);border-radius:4px;padding:7px 12px;font-size:13px;margin:12px 0}details{margin-top:16px}summary{cursor:pointer;font-size:14px;font-weight:600}textarea:focus,input:focus{outline:2px solid var(--gold);outline-offset:2px}[hidden]{display:none!important}@media(max-width:560px){.mode-grid{grid-template-columns:1fr}.assistant{padding:16px}}
 </style>
 </head>
 <body>
 <main>
 <nav aria-label="Page navigation"><a class="home-button" href="index.html">← Back to Home</a><span>&copy; J.S.</span></nav>
 <header><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="25" cy="13" rx="16" ry="7"/><path d="M9 13v14c0 4 7 7 16 7s16-3 16-7V13M9 27v14c0 4 7 7 16 7h4"/><circle cx="44" cy="42" r="10"/><path d="m51 49 9 9"/></svg><h1>Portfolio AI Assistant (RAG)</h1><p>Ask questions about the portfolio’s research papers, case studies and professional resources. The assistant is designed to retrieve relevant passages and generate answers grounded in these documents using Retrieval-Augmented Generation (RAG).</p><p>Under development.</p></header>
-<section aria-label="Knowledge base interface">
-<label for="question">Ask a question about the portfolio documents</label>
-<textarea id="question" placeholder="Enter a question…" disabled></textarea>
-<button type="button" disabled>Ask</button>
-<p style="font-size:13px">Please read our <a href="privacy-policy.html">Privacy Policy</a> before submitting personal information. Do not include confidential or sensitive information.</p>
-<p class="status" role="status">The RAG service is not connected yet. Question answering will be available after the documents and retrieval service are configured.</p>
+<section class="assistant" aria-label="Portfolio AI Assistant">
+<p class="demo">Interface preview — question submission, authentication and AI services are not connected. No questions or credentials are transmitted.</p>
+<form id="question-form">
+<fieldset class="modes"><legend>Search mode</legend><div class="mode-grid">
+<label class="mode"><input type="radio" name="mode" value="Portfolio Only" checked><span>Portfolio Only<small>Search the published portfolio documents.</small></span></label>
+<label class="mode"><input type="radio" name="mode" value="Web Only"><span>Web Only<small>Search external online sources.</small></span></label>
+<label class="mode"><input type="radio" name="mode" value="Portfolio + Web"><span>Portfolio + Web<small>Combine portfolio and web evidence.</small></span></label>
+</div></fieldset>
+<label for="question">Ask a question</label><textarea id="question" required maxlength="2000" placeholder="e.g. What are the passing criteria for AI training?"></textarea>
+<p class="notice">To obtain an answer, you must have a user ID and password issued by the administrator. Do not include personal, confidential or sensitive information. <a href="privacy-policy.html">Privacy Policy</a></p>
+<button class="primary" type="submit">Submit Question</button>
+</form>
+<div id="login-panel" class="login" hidden>
+<h2>Authorized access</h2><p id="question-status" role="status"></p>
+<p>To obtain an answer, enter the user ID and password issued by the administrator.</p>
+<label for="uid">User ID</label><input id="uid" placeholder="Not available in preview" disabled autocomplete="off">
+<label for="pwd">Password</label><input id="pwd" type="password" placeholder="Not available in preview" disabled autocomplete="off">
+<div class="actions"><button type="button" disabled>Sign in</button><button id="back-question" type="button">Back to question</button></div>
+<p class="demo">Authentication is not yet configured. No credentials are accepted.</p></div>
+<details><summary>View an example answer and source evidence</summary>
+<p class="demo">Illustrative answer from an existing portfolio document; not generated from your question.</p>
+<h2>Answer</h2><p>For the sample training policy, a knowledge test requires at least 80% correct answers and all critical questions must be answered correctly. Practical exercises require all mandatory actions.</p>
+<div class="source"><p><strong>Portfolio source</strong> · Sample Training and Awareness Policy · p. 6, clause 6S1</p><p><mark>The knowledge test requires at least 80% correct answers and all critical questions, such as external information transmission, privileges and incident reporting, must be answered correctly.</mark></p><a href="category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf#page=6" target="_blank" rel="noopener noreferrer">Open source PDF — page 6</a><p class="demo">The excerpt is highlighted here. In-PDF highlighting will require a dedicated PDF viewer.</p></div>
+<details><summary>Show more</summary><p>Personnel who fail must review the explanations, repeat the training and examination, and demonstrate competence before new access or expanded privileges are granted (clause 6S2).</p><div class="source"><strong>Portfolio source · p. 6, clause 6S2</strong><p><mark>Persons who fail shall review the explanations and repeat the training and examination.</mark></p><a href="category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf#page=6" target="_blank" rel="noopener noreferrer">Open source PDF</a></div></details>
+</details>
 </section>
-<h2>Portfolio documents (22 available / 23 listed)</h2>
+<script>
+document.getElementById('question-form').addEventListener('submit',function(e){e.preventDefault();if(!document.getElementById('question').value.trim())return;document.getElementById('question-status').textContent='Preview: question entered. No submission has been saved or sent. Search mode: '+document.querySelector('input[name="mode"]:checked').value+'.';document.getElementById('login-panel').hidden=false;this.hidden=true;document.getElementById('login-panel').scrollIntoView({behavior:'smooth',block:'nearest'});});
+document.getElementById('back-question').addEventListener('click',function(){document.getElementById('login-panel').hidden=true;document.getElementById('question-form').hidden=false;document.getElementById('question').focus();});
+</script>
+<h2>Portfolio documents (21 available / 23 listed)</h2>
 <p class="status">Available documents can be opened below. Forthcoming documents are marked Coming soon.</p>
 <div class="document-library">
 <div class="document-group"><h3><a href="category-1.html">Business Law</a></h3><ul><li><a href="category-1-business-law/BL_03_Global_Supply_Chain_Privacy_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">Global Supply Chain and Privacy</a> <span class="format">PDF</span></li></ul></div>
@@ -34,7 +59,7 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-
 <li><a href="category-2-itil/ITIL_02_ITIL4_Business_Hotel_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">Another ITIL® 4 Story of a Japanese Business Hotel</a> <span class="format">PDF</span></li>
 <li><a href="category-2-itil/ITIL_04_ITIL_2011_Business_Strategy_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">ITIL 2011 and Business Strategy</a> <span class="format">PDF</span></li></ul></div>
 <div class="document-group"><h3><a href="category-3.html">Governance</a></h3><ul><li><a href="category-3-governance/GOV_01_BCP_and_Risk_Management.pdf#page=1" target="_blank" rel="noopener noreferrer">Business Continuity Planning and Risk Management</a> <span class="format">PDF</span></li>
-<li><a href="category-3-governance/GOV_06_CISM_Integrated_Governance_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">CISM Governance and Risk Integration</a> <span class="format">PDF</span></li>
+<li><span>CISM Governance and Risk Integration</span> <span class="format">Coming soon</span></li>
 <li><a href="category-3-governance/GOV_13_PRINCE2_Project_Methodology.pdf#page=1" target="_blank" rel="noopener noreferrer">PRINCE2 Project Methodology</a> <span class="format">PDF</span></li>
 <li><a href="category-3-governance/GOV_05_Six_Sigma_DMADV.pdf#page=1" target="_blank" rel="noopener noreferrer">Six Sigma DMADV</a> <span class="format">PDF</span></li>
 <li><a href="category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf#page=1" target="_blank" rel="noopener noreferrer">Sample AI Acceptable Use Policy (AI AUP)</a> <span class="format">PDF</span></li>
