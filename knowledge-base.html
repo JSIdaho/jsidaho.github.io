@@ -14,36 +14,26 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-
 .home-button{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 13px;text-decoration:none;color:var(--accent);font-size:13px}
 
 :root{--accent:#25354d;--gold:#b9a578}main{width:min(850px,calc(100% - 36px))}header{border-bottom:2px solid var(--gold)}.assistant{padding:24px;border-radius:8px}.assistant h2{margin:0 0 12px;font-size:18px}.modes{border:0;padding:0;margin:0 0 18px}.modes legend{font-size:14px;font-weight:600;margin-bottom:8px}.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mode{position:relative;cursor:pointer}.mode input{position:absolute;opacity:0}.mode span{display:block;height:100%;border:1px solid var(--line);border-radius:5px;padding:11px;font-size:13px;font-weight:600}.mode small{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:5px}.mode input:checked+span{border:2px solid var(--accent);padding:10px;background:#f3f5f8}.mode input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}.primary{background:var(--accent);color:white;cursor:pointer;border-color:var(--accent)}button:not(:disabled){cursor:pointer}.notice{border-left:3px solid var(--gold);padding:8px 12px;background:#f8f7f3;font-size:13px}.login{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.login label{display:block;font-size:13px;margin:9px 0 4px}.login input{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.demo{color:var(--muted);font-size:12px}.source{margin:12px 0;padding:14px;border:1px solid var(--line);border-radius:4px}.source p{margin:6px 0}mark{background:#ffec95;color:#182133}.plan-link{display:inline-block;border:1px solid var(--gold);border-radius:4px;padding:7px 12px;font-size:13px;margin:12px 0}details{margin-top:16px}summary{cursor:pointer;font-size:14px;font-weight:600}textarea:focus,input:focus{outline:2px solid var(--gold);outline-offset:2px}[hidden]{display:none!important}@media(max-width:560px){.mode-grid{grid-template-columns:1fr}.assistant{padding:16px}}
-.project-plan{margin-top:18px;padding:16px 22px}.project-plan h2{margin:0 0 4px}.project-plan p{margin:0;color:var(--muted);font-size:13px}.project-plan .plan-link{margin-bottom:0}</style>
+.project-plan{margin-top:18px;padding:16px 22px}.project-plan h2{margin:0 0 4px}.project-plan p{margin:0;color:var(--muted);font-size:13px}.project-plan .plan-link{margin-bottom:0}.assistant{max-width:540px;margin:0 auto}.assistant .login{margin:0;padding:0;border:0}.text-button{border:0;background:transparent;color:var(--accent);text-decoration:underline;text-underline-offset:3px;padding:8px 4px}.project-plan{max-width:540px;margin:18px auto 0}.login input:disabled{background:#f6f7f8;color:var(--muted)}.login h2{font-size:21px}</style>
 </head>
 <body>
 <main>
 <nav aria-label="Page navigation"><a class="home-button" href="index.html">← Back to Home</a><span>&copy; J.S.</span></nav>
 <header><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="25" cy="13" rx="16" ry="7"/><path d="M9 13v14c0 4 7 7 16 7s16-3 16-7V13M9 27v14c0 4 7 7 16 7h4"/><circle cx="44" cy="42" r="10"/><path d="m51 49 9 9"/></svg><h1>Portfolio AI Assistant (RAG)</h1><p>Ask questions grounded in portfolio documents and external sources.</p><p>Under development.</p></header>
-<section class="assistant" aria-label="Portfolio AI Assistant">
-<p class="demo">Interface preview — question submission, authentication and AI services are not connected. No questions or credentials are transmitted.</p>
-<form id="question-form">
-<fieldset class="modes"><legend>Search mode</legend><div class="mode-grid">
-<label class="mode"><input type="radio" name="mode" value="Portfolio Only" checked><span>Portfolio Only<small>Search the published portfolio documents.</small></span></label>
-<label class="mode"><input type="radio" name="mode" value="Web Only"><span>Web Only<small>Search external online sources.</small></span></label>
-<label class="mode"><input type="radio" name="mode" value="Portfolio + Web"><span>Portfolio + Web<small>Combine portfolio and web evidence.</small></span></label>
-</div></fieldset>
-<label for="question">Ask a question</label><textarea id="question" required maxlength="2000" placeholder="e.g. What are the passing criteria for AI training?"></textarea>
-<p class="notice">To obtain an answer, you must have a user ID and password issued by the administrator. Do not include personal, confidential or sensitive information. <span>Privacy Policy (temporarily unavailable)</span></p>
-<button class="primary" type="submit">Submit Question</button>
-</form>
-<div id="login-panel" class="login" hidden>
-<h2>Authorized access</h2><p id="question-status" role="status"></p>
-<p>To obtain an answer, enter the user ID and password issued by the administrator.</p>
-<label for="uid">User ID</label><input id="uid" placeholder="Not available in preview" disabled autocomplete="off">
-<label for="pwd">Password</label><input id="pwd" type="password" placeholder="Not available in preview" disabled autocomplete="off">
-<div class="actions"><button type="button" disabled>Sign in</button><button id="back-question" type="button">Back to question</button></div>
-<p class="demo">Authentication is not yet configured. No credentials are accepted.</p></div>
-
-</section>
+<section class="assistant" aria-label="Restricted access to Portfolio AI Assistant">
+<div id="login-panel" class="login"><h2>Sign in</h2><p class="notice">To ask questions or obtain answers, you must have a user ID and password issued by the administrator.</p>
+<label for="uid">User ID</label><input id="uid" type="text" disabled autocomplete="off" placeholder="User ID">
+<label for="pwd">Password</label><input id="pwd" type="password" disabled autocomplete="off" placeholder="Password">
+<div class="actions"><button type="button" disabled>Sign in</button><button id="forgot-password" class="text-button" type="button">Forgot password?</button></div>
+<p class="demo" role="status">Authentication is under development. Do not enter credentials. Question submission is unavailable.</p></div>
+<div id="reset-panel" class="login" hidden><h2>Reset Password</h2><p>Request a password reset using your registered email address. When the service is enabled, a time-limited reset link will be sent to the registered address.</p>
+<label for="reset-email">Registered email address</label><input type="email" id="reset-email" disabled autocomplete="off" placeholder="Email address">
+<div class="actions"><button type="button" disabled>Send Reset Link</button><button class="text-button" id="back-login" type="button">Back to Sign in</button></div>
+<p class="demo" role="status">Password reset is not connected. No email is sent or collected.</p></div></section>
 <script>
-document.getElementById('question-form').addEventListener('submit',function(e){e.preventDefault();if(!document.getElementById('question').value.trim())return;document.getElementById('question-status').textContent='Preview: question entered. No submission has been saved or sent. Search mode: '+document.querySelector('input[name="mode"]:checked').value+'.';document.getElementById('login-panel').hidden=false;this.hidden=true;document.getElementById('login-panel').scrollIntoView({behavior:'smooth',block:'nearest'});});
-document.getElementById('back-question').addEventListener('click',function(){document.getElementById('login-panel').hidden=true;document.getElementById('question-form').hidden=false;document.getElementById('question').focus();});
+const login=document.getElementById('login-panel'),reset=document.getElementById('reset-panel');
+document.getElementById('forgot-password').addEventListener('click',()=>{login.hidden=true;reset.hidden=false;document.getElementById('back-login').focus();});
+document.getElementById('back-login').addEventListener('click',()=>{reset.hidden=true;login.hidden=false;document.getElementById('forgot-password').focus();});
 </script>
 <section class="project-plan" aria-label="Application development plan"><h2>Application Development Plan</h2><p>Architecture, data flow, security controls and implementation roadmap.</p><a class="plan-link" href="rag-development-plan.html">View Development Plan</a></section>
 <footer style="text-align:center;margin-top:24px;font-size:13px"><span>Privacy Policy (temporarily unavailable)</span> &nbsp;·&nbsp; &copy; J.S.</footer>
