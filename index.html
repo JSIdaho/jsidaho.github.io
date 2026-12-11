@@ -67,6 +67,8 @@ body[data-theme="night"]{--accent:#405678}
 .contact :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .category.knowledge-base{grid-column:1/-1;min-height:80px;flex-direction:row;gap:13px}.category.knowledge-base svg.symbol{width:30px;height:30px}
 .contact form{text-align:left}
+.contact .contact-back-home{justify-self:center;padding:5px 12px;border-color:var(--line);border-radius:4px;font-size:13px}
+.contact .contact-back-home:hover{border-color:var(--accent)}
 #home-view h1{font-size:clamp(32px,5vw,42px);font-weight:400;letter-spacing:.035em;line-height:1.2;margin:0 0 16px}
 </style>
 </head>
@@ -78,6 +80,7 @@ body[data-theme="night"]{--accent:#405678}
   <details class="contact">
     <summary>Contact</summary>
     <form id="contact-form" method="POST">
+      <button type="button" id="contact-back-home" class="contact-back-home">← Back to Home</button>
       <label>Name <span><input name="name" autocomplete="name" maxlength="100" required></span></label>
       <label>Email <span><input type="email" name="email" autocomplete="email" maxlength="254" required></span></label>
       <label>Subject <span><input name="subject" maxlength="150" required></span></label>
@@ -104,6 +107,12 @@ body[data-theme="night"]{--accent:#405678}
 // EDIT HERE: Paste your Formspree endpoint. Never put your email address here.
 const CONTACT_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
 const contactForm = document.getElementById('contact-form');
+document.getElementById('contact-back-home').addEventListener('click', () => {
+  const panel = contactForm.closest('details');
+  panel.open = false;
+  panel.querySelector('summary').focus({preventScroll:true});
+  window.scrollTo({top:0,behavior:'auto'});
+});
 const send = document.getElementById('contact-send');
 const contactStatus = document.getElementById('contact-status');
 const configured = /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(CONTACT_ENDPOINT) && !CONTACT_ENDPOINT.includes('YOUR_FORM_ID');
