@@ -85,6 +85,7 @@ const documents = [
 const fallbackFiles = {};
 const resolvedFiles = new Map([["CA_02_JIS_Q_27002_2024_vs_2014.pdf","CA_02_JIS_Q_27002_2024_vs_2014.pdf"],["CA_03_NIST_SP_800-171_Rev3.pdf","CA_03_NIST_SP_800-171_Rev3.pdf"],["CA_06_ISO27001_2022_vs_2013.pdf","CA_06_ISO27001_2022_vs_2013.pdf"],["CA_10_FISC_PCI_DSS_Mapping.pdf","CA_10_FISC_PCI_DSS_Mapping.pdf"],["CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf","CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf"],["CA_05_PCI_DSS_Security_Policy_Study_JS.pdf","CA_05_PCI_DSS_Security_Policy_Study_JS.pdf"]]);
 const availableFiles = new Set(resolvedFiles.keys());
+const englishFiles = {};
 const list = document.getElementById('document-list');
 const status = document.getElementById('status');
 const count = document.getElementById('count');
@@ -105,7 +106,7 @@ function render() {
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
-    if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
+    if(availableFiles.has(doc.file)){addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
@@ -113,6 +114,13 @@ function render() {
 async function refreshAvailability() {
   await Promise.all(documents.map(async doc => {
     const candidates = [doc.file, fallbackFiles[doc.file]].filter(Boolean);
+    const enFile = doc.file.replace(/\.pdf$/i, '_EN.pdf');
+    if (enFile !== doc.file && !englishFiles[doc.file]) {
+      try {
+        const enResponse = await fetch(folder+'/'+encodeURIComponent(enFile), {method:'HEAD',cache:'no-store'});
+        if(enResponse.ok && /application\/(pdf|octet-stream)/i.test(enResponse.headers.get('content-type') || '')) englishFiles[doc.file] = enFile;
+      } catch (_) {}
+    }
     let uncertain = false;
     for (const file of candidates) {
       try {
