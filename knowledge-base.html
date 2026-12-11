@@ -14,12 +14,12 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-
 .home-button{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 13px;text-decoration:none;color:var(--accent);font-size:13px}
 
 :root{--accent:#25354d;--gold:#b9a578}main{width:min(850px,calc(100% - 36px))}header{border-bottom:2px solid var(--gold)}.assistant{padding:24px;border-radius:8px}.assistant h2{margin:0 0 12px;font-size:18px}.modes{border:0;padding:0;margin:0 0 18px}.modes legend{font-size:14px;font-weight:600;margin-bottom:8px}.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mode{position:relative;cursor:pointer}.mode input{position:absolute;opacity:0}.mode span{display:block;height:100%;border:1px solid var(--line);border-radius:5px;padding:11px;font-size:13px;font-weight:600}.mode small{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:5px}.mode input:checked+span{border:2px solid var(--accent);padding:10px;background:#f3f5f8}.mode input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}.primary{background:var(--accent);color:white;cursor:pointer;border-color:var(--accent)}button:not(:disabled){cursor:pointer}.notice{border-left:3px solid var(--gold);padding:8px 12px;background:#f8f7f3;font-size:13px}.login{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.login label{display:block;font-size:13px;margin:9px 0 4px}.login input{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.demo{color:var(--muted);font-size:12px}.source{margin:12px 0;padding:14px;border:1px solid var(--line);border-radius:4px}.source p{margin:6px 0}mark{background:#ffec95;color:#182133}.plan-link{display:inline-block;border:1px solid var(--gold);border-radius:4px;padding:7px 12px;font-size:13px;margin:12px 0}details{margin-top:16px}summary{cursor:pointer;font-size:14px;font-weight:600}textarea:focus,input:focus{outline:2px solid var(--gold);outline-offset:2px}[hidden]{display:none!important}@media(max-width:560px){.mode-grid{grid-template-columns:1fr}.assistant{padding:16px}}
-</style>
+.project-plan{margin-top:18px;padding:16px 22px}.project-plan h2{margin:0 0 4px}.project-plan p{margin:0;color:var(--muted);font-size:13px}.project-plan .plan-link{margin-bottom:0}</style>
 </head>
 <body>
 <main>
 <nav aria-label="Page navigation"><a class="home-button" href="index.html">← Back to Home</a><span>&copy; J.S.</span></nav>
-<header><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="25" cy="13" rx="16" ry="7"/><path d="M9 13v14c0 4 7 7 16 7s16-3 16-7V13M9 27v14c0 4 7 7 16 7h4"/><circle cx="44" cy="42" r="10"/><path d="m51 49 9 9"/></svg><h1>Portfolio AI Assistant (RAG)</h1><p>Ask questions about the portfolio’s research papers, case studies and professional resources. The assistant is designed to retrieve relevant passages and generate answers grounded in these documents using Retrieval-Augmented Generation (RAG).</p><p>Under development.</p></header>
+<header><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="25" cy="13" rx="16" ry="7"/><path d="M9 13v14c0 4 7 7 16 7s16-3 16-7V13M9 27v14c0 4 7 7 16 7h4"/><circle cx="44" cy="42" r="10"/><path d="m51 49 9 9"/></svg><h1>Portfolio AI Assistant (RAG)</h1><p>Ask questions grounded in portfolio documents and external sources.</p><p>Under development.</p></header>
 <section class="assistant" aria-label="Portfolio AI Assistant">
 <p class="demo">Interface preview — question submission, authentication and AI services are not connected. No questions or credentials are transmitted.</p>
 <form id="question-form">
@@ -39,45 +39,13 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-
 <label for="pwd">Password</label><input id="pwd" type="password" placeholder="Not available in preview" disabled autocomplete="off">
 <div class="actions"><button type="button" disabled>Sign in</button><button id="back-question" type="button">Back to question</button></div>
 <p class="demo">Authentication is not yet configured. No credentials are accepted.</p></div>
-<details><summary>View an example answer and source evidence</summary>
-<p class="demo">Illustrative answer from an existing portfolio document; not generated from your question.</p>
-<h2>Answer</h2><p>For the sample training policy, a knowledge test requires at least 80% correct answers and all critical questions must be answered correctly. Practical exercises require all mandatory actions.</p>
-<div class="source"><p><strong>Portfolio source</strong> · Sample Training and Awareness Policy · p. 6, clause 6S1</p><p><mark>The knowledge test requires at least 80% correct answers and all critical questions, such as external information transmission, privileges and incident reporting, must be answered correctly.</mark></p><a href="category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf#page=6" target="_blank" rel="noopener noreferrer">Open source PDF — page 6</a><p class="demo">The excerpt is highlighted here. In-PDF highlighting will require a dedicated PDF viewer.</p></div>
-<details><summary>Show more</summary><p>Personnel who fail must review the explanations, repeat the training and examination, and demonstrate competence before new access or expanded privileges are granted (clause 6S2).</p><div class="source"><strong>Portfolio source · p. 6, clause 6S2</strong><p><mark>Persons who fail shall review the explanations and repeat the training and examination.</mark></p><a href="category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf#page=6" target="_blank" rel="noopener noreferrer">Open source PDF</a></div></details>
-</details>
+
 </section>
 <script>
 document.getElementById('question-form').addEventListener('submit',function(e){e.preventDefault();if(!document.getElementById('question').value.trim())return;document.getElementById('question-status').textContent='Preview: question entered. No submission has been saved or sent. Search mode: '+document.querySelector('input[name="mode"]:checked').value+'.';document.getElementById('login-panel').hidden=false;this.hidden=true;document.getElementById('login-panel').scrollIntoView({behavior:'smooth',block:'nearest'});});
 document.getElementById('back-question').addEventListener('click',function(){document.getElementById('login-panel').hidden=true;document.getElementById('question-form').hidden=false;document.getElementById('question').focus();});
 </script>
-<h2>Portfolio documents (21 available / 23 listed)</h2>
-<p class="status">Available documents can be opened below. Forthcoming documents are marked Coming soon.</p>
-<div class="document-library">
-<div class="document-group"><h3><a href="category-1.html">Business Law</a></h3><ul><li><a href="category-1-business-law/BL_03_Global_Supply_Chain_Privacy_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">Global Supply Chain and Privacy</a> <span class="format">PDF</span></li></ul></div>
-<div class="document-group"><h3><a href="category-2.html">ITIL</a></h3><ul><li><a href="category-2-itil/ITIL_04_ITIL_v3_Process_Mapping.pdf#page=1" target="_blank" rel="noopener noreferrer">ITIL v3 Process Mapping</a> <span class="format">PDF</span></li>
-<li><a href="category-2-itil/ITIL_14_ITIL_2011_47_Case_Studies.pdf#page=1" target="_blank" rel="noopener noreferrer">ITIL v3 2011: 47 Case Studies</a> <span class="format">PDF</span></li>
-<li><a href="category-2-itil/ITIL_02_ITIL4_Business_Hotel_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">Another ITIL® 4 Story of a Japanese Business Hotel</a> <span class="format">PDF</span></li>
-<li><a href="category-2-itil/ITIL_04_ITIL_2011_Business_Strategy_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">ITIL 2011 and Business Strategy</a> <span class="format">PDF</span></li></ul></div>
-<div class="document-group"><h3><a href="category-3.html">Governance</a></h3><ul><li><a href="category-3-governance/GOV_01_BCP_and_Risk_Management.pdf#page=1" target="_blank" rel="noopener noreferrer">Business Continuity Planning and Risk Management</a> <span class="format">PDF</span></li>
-<li><span>CISM Governance and Risk Integration</span> <span class="format">Coming soon</span></li>
-<li><a href="category-3-governance/GOV_13_PRINCE2_Project_Methodology.pdf#page=1" target="_blank" rel="noopener noreferrer">PRINCE2 Project Methodology</a> <span class="format">PDF</span></li>
-<li><a href="category-3-governance/GOV_05_Six_Sigma_DMADV.pdf#page=1" target="_blank" rel="noopener noreferrer">Six Sigma DMADV</a> <span class="format">PDF</span></li>
-<li><a href="category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf#page=1" target="_blank" rel="noopener noreferrer">Sample AI Acceptable Use Policy (AI AUP)</a> <span class="format">PDF</span></li>
-<li><a href="category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf#page=1" target="_blank" rel="noopener noreferrer">Sample Training and Awareness Policy</a> <span class="format">PDF</span></li></ul></div>
-<div class="document-group"><h3><a href="category-4.html">Cybersecurity Audit</a></h3><ul><li><a href="category-4-cybersecurity-audit/CA_02_JIS_Q_27002_2024_vs_2014.pdf#page=1" target="_blank" rel="noopener noreferrer">JIS Q 27002:2024 vs. 2014</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/CA_03_NIST_SP_800-171_Rev3.pdf#page=1" target="_blank" rel="noopener noreferrer">NIST SP 800-171 Rev. 3</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/CA_06_ISO27001_2022_vs_2013.pdf#page=1" target="_blank" rel="noopener noreferrer">ISO/IEC 27001:2022 vs. 2013</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/CA_10_FISC_PCI_DSS_Mapping.pdf#page=1" target="_blank" rel="noopener noreferrer">FISC and PCI DSS Mapping</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf#page=1" target="_blank" rel="noopener noreferrer">ISMS, Cloud, PIMS and PCI DSS Mapping</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/CA_05_PCI_DSS_Security_Policy_Study_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">PCI DSS Security Policy Study</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/ITIL_07_SMS_Audit_Notes.pdf#page=1" target="_blank" rel="noopener noreferrer">Service Management System Audit Notes</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/ITIL_09_ISO20000_PCI_DSS_Mapping.pdf#page=1" target="_blank" rel="noopener noreferrer">ISO/IEC 20000 and PCI DSS Mapping</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/GOV_01_BCMS_Audit_Report_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">BCMS Audit Report</a> <span class="format">PDF</span></li>
-<li><a href="category-4-cybersecurity-audit/GOV_11_BCMS_PCI_DSS_Mapping.pdf#page=1" target="_blank" rel="noopener noreferrer">BCMS and PCI DSS Mapping</a> <span class="format">PDF</span></li>
-<li><span>Phishing Exercise</span> <span class="format">Coming soon</span></li></ul></div>
-<div class="document-group"><h3><a href="category-5.html">Culture</a></h3><ul><li><a href="category-5-culture/CUL_Henry_James_Cultural_Comparison_JS.pdf#page=1" target="_blank" rel="noopener noreferrer">A Cultural Comparison of Europe and America Through Henry James’s Artist Literature: Against the Background of the Commercialisation of Art and Copyright Law</a> <span class="format">PDF</span></li></ul></div>
-<div class="document-group"><h3><a href="category-6.html">Miscellaneous</a></h3><p class="status">Under construction.</p></div>
-</div>
+<section class="project-plan" aria-label="Application development plan"><h2>Application Development Plan</h2><p>Architecture, data flow, security controls and implementation roadmap.</p><a class="plan-link" href="rag-development-plan.html">View Development Plan</a></section>
 <footer style="text-align:center;margin-top:24px;font-size:13px"><span>Privacy Policy (temporarily unavailable)</span> &nbsp;·&nbsp; &copy; J.S.</footer>
 </main>
 </body>
