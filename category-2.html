@@ -56,15 +56,35 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 // The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-2-itil";
 const documents = [
-  {"file": "ITIL_04_ITIL_v3_Process_Mapping.pdf", "title": "ITIL v3 Process Mapping"},
-  {"file": "ITIL_07_SMS_Audit_Notes.pdf", "title": "Service Management System Audit Notes"},
-  {"file": "ITIL_09_ISO20000_PCI_DSS_Mapping.pdf", "title": "ISO/IEC 20000 and PCI DSS Mapping"},
-  {"file": "ITIL_14_ITIL_2011_47_Case_Studies.pdf", "title": "ITIL v3 2011: 47 Case Studies"},
-  {"file": "ITIL_02_ITIL4_Business_Hotel_JS.pdf", "title": "Another ITIL® 4 Story of a Japanese Business Hotel"},
-  {"file": "ITIL_2011_Business_Strategy_JS.pdf", "title": "ITIL 2011 and Business Strategy"}
+  {
+    "file": "ITIL_04_ITIL_v3_Process_Mapping.pdf",
+    "title": "ITIL v3 Process Mapping"
+  },
+  {
+    "file": "ITIL_07_SMS_Audit_Notes.pdf",
+    "title": "Service Management System Audit Notes"
+  },
+  {
+    "file": "ITIL_09_ISO20000_PCI_DSS_Mapping.pdf",
+    "title": "ISO/IEC 20000 and PCI DSS Mapping"
+  },
+  {
+    "file": "ITIL_14_ITIL_2011_47_Case_Studies.pdf",
+    "title": "ITIL v3 2011: 47 Case Studies"
+  },
+  {
+    "file": "ITIL_02_ITIL4_Business_Hotel_JS.pdf",
+    "title": "Another ITIL® 4 Story of a Japanese Business Hotel"
+  },
+  {
+    "file": "ITIL_04_ITIL_2011_Business_Strategy_JS.pdf",
+    "title": "ITIL 2011 and Business Strategy"
+  }
 ];
 
-const availableFiles = new Set(["ITIL_2011_Business_Strategy_JS.pdf"]);
+const fallbackFiles = {"ITIL_04_ITIL_2011_Business_Strategy_JS.pdf":"ITIL_2011_Business_Strategy_JS.pdf"};
+const resolvedFiles = new Map([["ITIL_04_ITIL_2011_Business_Strategy_JS.pdf","ITIL_2011_Business_Strategy_JS.pdf"]]);
+const availableFiles = new Set(resolvedFiles.keys());
 const list = document.getElementById('document-list');
 const status = document.getElementById('status');
 const count = document.getElementById('count');
@@ -84,13 +104,34 @@ function render() {
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
-    const url=folder+'/'+encodeURIComponent(doc.file);
+    const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
     if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
 }
+async function refreshAvailability() {
+  await Promise.all(documents.map(async doc => {
+    const candidates = [doc.file, fallbackFiles[doc.file]].filter(Boolean);
+    let uncertain = false;
+    for (const file of candidates) {
+      try {
+        const response = await fetch(folder + '/' + encodeURIComponent(file), {method:'HEAD', cache:'no-store'});
+        const type = response.headers.get('content-type') || '';
+        if (response.ok && /application\/(pdf|octet-stream)/i.test(type)) {
+          resolvedFiles.set(doc.file,file);
+          availableFiles.add(doc.file);
+          return;
+        }
+        if (response.status !== 404 && response.status !== 410) uncertain = true;
+      } catch (_) { uncertain = true; }
+    }
+    if (!uncertain) { availableFiles.delete(doc.file); resolvedFiles.delete(doc.file); }
+  }));
+  render();
+}
 render();
+refreshAvailability();
 </script>
 </body>
 </html>

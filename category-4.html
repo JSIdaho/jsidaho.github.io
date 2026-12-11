@@ -56,15 +56,35 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 // The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-4-cybersecurity-audit";
 const documents = [
-  {"file": "CA_02_JIS_Q_27002_2024_vs_2014.pdf", "title": "JIS Q 27002:2024 vs. 2014"},
-  {"file": "CA_03_NIST_SP_800-171_Rev3.pdf", "title": "NIST SP 800-171 Rev. 3"},
-  {"file": "CA_06_ISO27001_2022_vs_2013.pdf", "title": "ISO/IEC 27001:2022 vs. 2013"},
-  {"file": "CA_10_FISC_PCI_DSS_Mapping.pdf", "title": "FISC and PCI DSS Mapping"},
-  {"file": "CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf", "title": "ISMS, Cloud, PIMS and PCI DSS Mapping"},
-  {"file": "CA_05_PCI_DSS_Security_Policy_Study_JS.pdf", "title": "PCI DSS Security Policy Study"}
+  {
+    "file": "CA_02_JIS_Q_27002_2024_vs_2014.pdf",
+    "title": "JIS Q 27002:2024 vs. 2014"
+  },
+  {
+    "file": "CA_03_NIST_SP_800-171_Rev3.pdf",
+    "title": "NIST SP 800-171 Rev. 3"
+  },
+  {
+    "file": "CA_06_ISO27001_2022_vs_2013.pdf",
+    "title": "ISO/IEC 27001:2022 vs. 2013"
+  },
+  {
+    "file": "CA_10_FISC_PCI_DSS_Mapping.pdf",
+    "title": "FISC and PCI DSS Mapping"
+  },
+  {
+    "file": "CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf",
+    "title": "ISMS, Cloud, PIMS and PCI DSS Mapping"
+  },
+  {
+    "file": "CA_05_PCI_DSS_Security_Policy_Study_JS.pdf",
+    "title": "PCI DSS Security Policy Study"
+  }
 ];
 
-const availableFiles = new Set(["CA_02_JIS_Q_27002_2024_vs_2014.pdf","CA_03_NIST_SP_800-171_Rev3.pdf","CA_05_PCI_DSS_Security_Policy_Study_JS.pdf"]);
+const fallbackFiles = {};
+const resolvedFiles = new Map([["CA_02_JIS_Q_27002_2024_vs_2014.pdf","CA_02_JIS_Q_27002_2024_vs_2014.pdf"],["CA_03_NIST_SP_800-171_Rev3.pdf","CA_03_NIST_SP_800-171_Rev3.pdf"],["CA_05_PCI_DSS_Security_Policy_Study_JS.pdf","CA_05_PCI_DSS_Security_Policy_Study_JS.pdf"]]);
+const availableFiles = new Set(resolvedFiles.keys());
 const list = document.getElementById('document-list');
 const status = document.getElementById('status');
 const count = document.getElementById('count');
@@ -84,13 +104,34 @@ function render() {
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
-    const url=folder+'/'+encodeURIComponent(doc.file);
+    const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
     if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
 }
+async function refreshAvailability() {
+  await Promise.all(documents.map(async doc => {
+    const candidates = [doc.file, fallbackFiles[doc.file]].filter(Boolean);
+    let uncertain = false;
+    for (const file of candidates) {
+      try {
+        const response = await fetch(folder + '/' + encodeURIComponent(file), {method:'HEAD', cache:'no-store'});
+        const type = response.headers.get('content-type') || '';
+        if (response.ok && /application\/(pdf|octet-stream)/i.test(type)) {
+          resolvedFiles.set(doc.file,file);
+          availableFiles.add(doc.file);
+          return;
+        }
+        if (response.status !== 404 && response.status !== 410) uncertain = true;
+      } catch (_) { uncertain = true; }
+    }
+    if (!uncertain) { availableFiles.delete(doc.file); resolvedFiles.delete(doc.file); }
+  }));
+  render();
+}
 render();
+refreshAvailability();
 </script>
 </body>
 </html>

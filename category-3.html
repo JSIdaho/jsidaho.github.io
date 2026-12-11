@@ -56,16 +56,43 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 // The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-3-governance";
 const documents = [
-  {"file": "GOV_01_BCP_and_Risk_Management.pdf", "title": "Business Continuity Planning and Risk Management"},
-  {"file": "GOV_11_BCMS_PCI_DSS_Mapping.pdf", "title": "BCMS and PCI DSS Mapping"},
-  {"file": "GOV_BCMS_Audit_Report_JS.pdf", "title": "BCMS Audit Report"},
-  {"file": "GOV_06_CISM_Integrated_Governance_JS.pdf", "title": "CISM Governance and Risk Integration"},
-  {"file": "GOV_13_PRINCE2_Project_Methodology.pdf", "title": "PRINCE2 Project Methodology"},
-  {"file": "GOV_05_Six_Sigma_DMADV.pdf", "title": "Six Sigma DMADV"},
-  {"file": "GOV_07_Integrated_Quality_Management_JS.pdf", "title": "A Study of Integrated Quality Management in Global IT Enterprises"}
+  {
+    "file": "GOV_01_BCP_and_Risk_Management.pdf",
+    "title": "Business Continuity Planning and Risk Management"
+  },
+  {
+    "file": "GOV_11_BCMS_PCI_DSS_Mapping.pdf",
+    "title": "BCMS and PCI DSS Mapping"
+  },
+  {
+    "file": "GOV_01_BCMS_Audit_Report_JS.pdf",
+    "title": "BCMS Audit Report"
+  },
+  {
+    "file": "GOV_06_CISM_Integrated_Governance_JS.pdf",
+    "title": "CISM Governance and Risk Integration"
+  },
+  {
+    "file": "GOV_13_PRINCE2_Project_Methodology.pdf",
+    "title": "PRINCE2 Project Methodology"
+  },
+  {
+    "file": "GOV_05_Six_Sigma_DMADV.pdf",
+    "title": "Six Sigma DMADV"
+  },
+  {
+    "file": "GOV_07_Integrated_Quality_Management_JS.pdf",
+    "title": "A Study of Integrated Quality Management in Global IT Enterprises"
+  },
+  {
+    "file": "Governance_and_Business_Continuity_Diagrams_JS.pdf",
+    "title": "Governance and Business Continuity Diagrams"
+  }
 ];
 
-const availableFiles = new Set(["GOV_BCMS_Audit_Report_JS.pdf"]);
+const fallbackFiles = {"GOV_01_BCMS_Audit_Report_JS.pdf":"GOV_BCMS_Audit_Report_JS.pdf"};
+const resolvedFiles = new Map([["GOV_01_BCMS_Audit_Report_JS.pdf","GOV_BCMS_Audit_Report_JS.pdf"]]);
+const availableFiles = new Set(resolvedFiles.keys());
 const list = document.getElementById('document-list');
 const status = document.getElementById('status');
 const count = document.getElementById('count');
@@ -85,13 +112,34 @@ function render() {
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
-    const url=folder+'/'+encodeURIComponent(doc.file);
+    const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
     if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
 }
+async function refreshAvailability() {
+  await Promise.all(documents.map(async doc => {
+    const candidates = [doc.file, fallbackFiles[doc.file]].filter(Boolean);
+    let uncertain = false;
+    for (const file of candidates) {
+      try {
+        const response = await fetch(folder + '/' + encodeURIComponent(file), {method:'HEAD', cache:'no-store'});
+        const type = response.headers.get('content-type') || '';
+        if (response.ok && /application\/(pdf|octet-stream)/i.test(type)) {
+          resolvedFiles.set(doc.file,file);
+          availableFiles.add(doc.file);
+          return;
+        }
+        if (response.status !== 404 && response.status !== 410) uncertain = true;
+      } catch (_) { uncertain = true; }
+    }
+    if (!uncertain) { availableFiles.delete(doc.file); resolvedFiles.delete(doc.file); }
+  }));
+  render();
+}
 render();
+refreshAvailability();
 </script>
 </body>
 </html>
