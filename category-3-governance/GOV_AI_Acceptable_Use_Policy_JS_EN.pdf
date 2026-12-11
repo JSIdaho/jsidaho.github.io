@@ -63,7 +63,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 78 0 R /Annots [79 0 R 80 0 R 81 0 R] >>
 endobj
 22 0 obj
-<< /Length 5829 >>
+<< /Length 5830 >>
 stream
 BT /F3 8.5 Tf 0.24 0.36 0.13 rg 1 0 0 1 78.00 756.00 Tm (GOVERNANCE / AI AUP) Tj ET
 0.94 0.96 0.88 rg 0.61 0.73 0.30 RG .5 w 274 749 64 20 re B
@@ -74,7 +74,7 @@ BT /F3 8.1 Tf 0.24 0.36 0.13 rg 1 0 0 1 358.44 756.00 Tm (Japanese) Tj ET
 BT /F3 8.1 Tf 0.24 0.36 0.13 rg 1 0 0 1 431.01 756.00 Tm (Back to Category Home) Tj ET
 0.61 0.73 0.30 RG 1.4 w 78 739 m 455 739 l S
 0.94 0.84 0.27 RG 1.4 w 455 739 m 534 739 l S
-BT /F2 16 Tf 0.24 0.36 0.13 rg 1 0 0 1 107.36 711.00 Tm (Sample AI Acceptable Use Policy \(AI AUP\) \227 Version 1.0) Tj ET
+BT /F2 16 Tf 0.24 0.36 0.13 rg 1 0 0 1 107.36 711.00 Tm (Sample AI Acceptable Use Policy \(AI AUP\) \227 Version 1.11) Tj ET
 BT /F2 14 Tf 0.24 0.36 0.13 rg 1 0 0 1 78.00 607.00 Tm (Chapter 1. Purpose and Scope) Tj ET
 BT /F2 10.5 Tf 0 0 0 rg 1 0 0 1 78.00 581.00 Tm ([Policy]) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 78.00 564.00 Tm (\225) Tj ET
@@ -1101,7 +1101,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [414 749 534 769] /Border [0 0 0] /A << /S /URI /URI (https://jsidaho.github.io/category-3.html) >> >>
 endobj
 74 0 obj
-<< /Length 8132 >>
+<< /Length 4875 >>
 stream
 BT /F3 8.5 Tf 0.24 0.36 0.13 rg 1 0 0 1 78.00 756.00 Tm (GOVERNANCE / AI AUP) Tj ET
 0.94 0.96 0.88 rg 0.61 0.73 0.30 RG .5 w 274 749 64 20 re B
@@ -1135,60 +1135,24 @@ BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 88.00 486.40 Tm (19. Q&A on entry into force of 
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 88.00 472.00 Tm (acquisition of special care-required personal information. Effective 30 May 2017; page publication date) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 88.00 457.60 Tm (unknown. PPC; accessed 19 November 2026. https://www.ppc.go.jp/all_faq_index/faq1-q4-6_/) Tj ET
 BT /F2 14 Tf 0.24 0.36 0.13 rg 1 0 0 1 78.00 426.60 Tm (Proposed revision history) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 78.00 403.60 Tm (The history below is a proposal based on major legal changes between 2016 and 2026. Dates are legal) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 78.00 403.60 Tm (The history below is a proposal based on major legal changes from 2017 to 2026. Dates are legal) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 78.00 389.20 Tm (promulgation, effective or other dates, not verified historical internal revision dates. Historical entries) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 78.00 374.80 Tm (indicate hypothetical responses, to be confirmed against actual revision and approval records.) Tj ET
-0.92 0.94 0.91 rg 0.65 0.67 0.64 RG .5 w 78 331.4000000000003 83 24.2 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 340.10 Tm (Proposed date) Tj ET
-0.92 0.94 0.91 rg 0.65 0.67 0.64 RG .5 w 161 331.4000000000003 133 24.2 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 340.10 Tm (Date basis) Tj ET
-0.92 0.94 0.91 rg 0.65 0.67 0.64 RG .5 w 294 331.4000000000003 240 24.2 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 340.10 Tm (Principal proposed revisions) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 282.8000000000003 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 315.90 Tm (2016-05-04) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 282.8000000000003 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 315.90 Tm (GDPR Official Journal) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 303.70 Tm (publication [17]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 282.8000000000003 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 315.90 Tm (Establish procedures to confirm lawful EU data processing,) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 303.70 Tm (individual rights and cross-border transfers in preparation) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 291.50 Tm (for 2018 application.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 234.2000000000003 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 267.30 Tm (2016-10-05) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 234.2000000000003 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 267.30 Tm (Enforcement Rules) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 255.10 Tm (promulgation, PPC Rule No. 3) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 242.90 Tm ([6]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 234.2000000000003 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 267.30 Tm (Review security management, third-party provision) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 255.10 Tm (verification and records, and anonymized information) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 242.90 Tm (procedures in preparation for effectiveness.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 185.6000000000003 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 218.70 Tm (2017-05-30) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 185.6000000000003 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 218.70 Tm (2015 APPI amendment fully) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 206.50 Tm (effective [19]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 185.6000000000003 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 218.70 Tm (Review input and provision conditions for acquisition of) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 206.50 Tm (special care-required information, personal identification) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 194.30 Tm (codes, anonymized information and third-party provision.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 149.2000000000003 83 36.4 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 170.10 Tm (2018-05-25) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 149.2000000000003 133 36.4 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 170.10 Tm (GDPR applies [17]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 149.2000000000003 240 36.4 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 170.10 Tm (Reflect lawful grounds, data subject requests, overseas) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 157.90 Tm (transfers and leakage response checks in usage procedures.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 88.4000000000003 83 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 133.70 Tm (2020-06-12) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 88.4000000000003 133 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 133.70 Tm (2020 APPI amendment) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 121.50 Tm (promulgated, Act No. 44 [15]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 88.4000000000003 240 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 133.70 Tm (Prepare applications and response procedures for changes) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 121.50 Tm (to data subject requests, leakage reports and notification,) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 109.30 Tm (personally referable and pseudonymously processed) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 97.10 Tm (information.) Tj ET
+.92 .94 .91 rg .65 .67 .64 RG .5 w 78 333.60 83 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 84.00 342.60 Tm (Date / version) Tj ET
+.92 .94 .91 rg .65 .67 .64 RG .5 w 161 333.60 133 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 167.00 342.60 Tm (Related date / basis) Tj ET
+.92 .94 .91 rg .65 .67 .64 RG .5 w 294 333.60 240 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 300.00 342.60 Tm (Principal changes) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 303.60 83 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 320.60 Tm (30 May 2017 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 309.60 Tm (1.0) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 303.60 133 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 320.60 Tm (Initial issue; 2015 APPI) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 309.60 Tm (amendment) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 303.60 240 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 320.60 Tm (Established baseline rules for personal information and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 309.60 Tm (information system use.) Tj ET
 BT /F1 8 Tf 0.35 0.38 0.32 rg 1 0 0 1 78.00 28.00 Tm (\251 J.S. All rights reserved.) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 300.75 28.00 Tm (15) Tj ET
 endstream
@@ -1203,7 +1167,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [414 749 534 769] /Border [0 0 0] /A << /S /URI /URI (https://jsidaho.github.io/category-3.html) >> >>
 endobj
 78 0 obj
-<< /Length 6428 >>
+<< /Length 8924 >>
 stream
 BT /F3 8.5 Tf 0.24 0.36 0.13 rg 1 0 0 1 78.00 756.00 Tm (GOVERNANCE / AI AUP) Tj ET
 0.94 0.96 0.88 rg 0.61 0.73 0.30 RG .5 w 274 749 64 20 re B
@@ -1214,76 +1178,119 @@ BT /F3 8.1 Tf 0.24 0.36 0.13 rg 1 0 0 1 358.44 756.00 Tm (Japanese) Tj ET
 BT /F3 8.1 Tf 0.24 0.36 0.13 rg 1 0 0 1 431.01 756.00 Tm (Back to Category Home) Tj ET
 0.61 0.73 0.30 RG 1.4 w 78 739 m 455 739 l S
 0.94 0.84 0.27 RG 1.4 w 455 739 m 534 739 l S
-0.92 0.94 0.91 rg 0.65 0.67 0.64 RG .5 w 78 686.8 83 24.2 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 695.50 Tm (Proposed date) Tj ET
-0.92 0.94 0.91 rg 0.65 0.67 0.64 RG .5 w 161 686.8 133 24.2 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 695.50 Tm (Date basis) Tj ET
-0.92 0.94 0.91 rg 0.65 0.67 0.64 RG .5 w 294 686.8 240 24.2 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 695.50 Tm (Principal proposed revisions) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 638.1999999999999 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 671.30 Tm (2021-05-19) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 638.1999999999999 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 671.30 Tm (Digital Society Development) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 659.10 Tm (Act promulgated, Act No. 37) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 646.90 Tm ([16]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 638.1999999999999 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 671.30 Tm (Review procedures for applicable legislation and contracts) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 659.10 Tm (for information entrusted by public bodies as public/private) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 646.90 Tm (privacy regimes are unified.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 577.4 83 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 622.70 Tm (2022-04-01) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 577.4 133 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 622.70 Tm (2020 amendment etc. effective) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 610.50 Tm ([15,16]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 577.4 240 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 622.70 Tm (Apply new procedures for reporting and notification,) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 610.50 Tm (suspension-of-use requests, provision of personally) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 598.30 Tm (referable information and foreign transfers in affected) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 586.10 Tm (operations.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 528.8 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 561.90 Tm (2023-04-01) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 528.8 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 561.90 Tm (2021 amendment effective for) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 549.70 Tm (local public bodies etc. [16]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 528.8 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 561.90 Tm (Review contractual processing conditions and incident) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 549.70 Tm (reporting routes for outsourced operations from local public) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 537.50 Tm (bodies.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 480.19999999999993 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 513.30 Tm (2025-06-04) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 480.19999999999993 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 513.30 Tm (AI Act promulgated and partly) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 501.10 Tm (effective [18]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 480.19999999999993 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 513.30 Tm (Confirm principles for appropriate AI use, roles and) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 501.10 Tm (cooperation with government measures; organize internal) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 488.90 Tm (responsibilities.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 443.79999999999995 83 36.4 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 464.70 Tm (2025-09-01) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 443.79999999999995 133 36.4 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 464.70 Tm (AI Act fully effective [18]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 443.79999999999995 240 36.4 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 464.70 Tm (Reconfirm purposes, risks, approvals, training and) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 452.50 Tm (problem-reporting procedures for AI.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 382.99999999999994 83 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 428.30 Tm (2026-07-17) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 382.99999999999994 133 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 428.30 Tm (APPI amendment promulgated,) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 416.10 Tm (Act No. 56 [1\2263]) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 382.99999999999994 240 60.8 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 428.30 Tm (Reflect statistical compilation consent exceptions, under-16) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 416.10 Tm (rules, requests, biometrics, outsourcing and leakage) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 403.90 Tm (response; distinguish effective-date conditions from) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 391.70 Tm (advance internal rules.) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 78 334.4 83 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 84.00 367.50 Tm (2026-11-19) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 161 334.4 133 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 367.50 Tm (Preparation/editing of this) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 167.00 355.30 Tm (proposed revision) Tj ET
-1 1 1 rg 0.65 0.67 0.64 RG .5 w 294 334.4 240 48.599999999999994 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 367.50 Tm (Organize Chapters 1\2268, dotted amendment markings,) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 355.30 Tm (contacts, disciplinary provisions, references and proposed) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 300.00 343.10 Tm (history. Internal approval not confirmed.) Tj ET
+.92 .94 .91 rg .65 .67 .64 RG .5 w 78 689.00 83 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 84.00 698.00 Tm (Date / version) Tj ET
+.92 .94 .91 rg .65 .67 .64 RG .5 w 161 689.00 133 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 167.00 698.00 Tm (Related date / basis) Tj ET
+.92 .94 .91 rg .65 .67 .64 RG .5 w 294 689.00 240 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 300.00 698.00 Tm (Principal changes) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 648.00 83 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 676.00 Tm (2018-05-25 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 665.00 Tm (1.1) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 648.00 133 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 676.00 Tm (GDPR applies [17]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 648.00 240 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 676.00 Tm (Reflect lawful grounds, data subject requests,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 665.00 Tm (overseas transfers and leakage response checks in) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 654.00 Tm (usage procedures.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 596.00 83 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 635.00 Tm (2020-06-12 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 624.00 Tm (1.2) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 596.00 133 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 635.00 Tm (2020 APPI amendment) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 624.00 Tm (promulgated, Act No. 44) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 613.00 Tm ([15]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 596.00 240 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 635.00 Tm (Prepare applications and response procedures for) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 624.00 Tm (changes to data subject requests, leakage reports and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 613.00 Tm (notification, personally referable and pseudonymously) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 602.00 Tm (processed information.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 555.00 83 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 583.00 Tm (2021-05-19 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 572.00 Tm (1.3) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 555.00 133 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 583.00 Tm (Digital Society Development) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 572.00 Tm (Act promulgated, Act No. 37) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 561.00 Tm ([16]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 555.00 240 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 583.00 Tm (Review procedures for applicable legislation and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 572.00 Tm (contracts for information entrusted by public bodies) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 561.00 Tm (as public/private privacy regimes are unified.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 503.00 83 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 542.00 Tm (2022-04-01 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 531.00 Tm (1.4) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 503.00 133 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 542.00 Tm (2020 amendment etc.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 531.00 Tm (effective [15,16]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 503.00 240 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 542.00 Tm (Apply new procedures for reporting and notification,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 531.00 Tm (suspension-of-use requests, provision of personally) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 520.00 Tm (referable information and foreign transfers in) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 509.00 Tm (affected operations.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 473.00 83 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 490.00 Tm (26 Jan 2023 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 479.00 Tm (1.5) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 473.00 133 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 490.00 Tm (NIST AI RMF 1.0) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 473.00 240 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 490.00 Tm (Added AI risk assessment and human oversight.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 432.00 83 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 460.00 Tm (2023-04-01 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 449.00 Tm (1.6) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 432.00 133 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 460.00 Tm (2021 amendment effective) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 449.00 Tm (for local public bodies etc.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 438.00 Tm ([16]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 432.00 240 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 460.00 Tm (Review contractual processing conditions and incident) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 449.00 Tm (reporting routes for outsourced operations from local) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 438.00 Tm (public bodies.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 410.00 83 22.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 419.00 Tm (Dec 2023 / 1.7) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 410.00 133 22.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 419.00 Tm (ISO/IEC 42001:2023) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 410.00 240 22.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 419.00 Tm (Aligned AI roles, risk controls and training.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 380.00 83 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 397.00 Tm (26 Jul 2024 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 386.00 Tm (1.8) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 380.00 133 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 397.00 Tm (NIST AI 600-1) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 380.00 240 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 397.00 Tm (Added generative AI risk controls and output) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 386.00 Tm (verification.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 339.00 83 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 367.00 Tm (2025-06-04 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 356.00 Tm (1.9) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 339.00 133 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 367.00 Tm (AI Act promulgated and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 356.00 Tm (partly effective [18]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 339.00 240 41.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 367.00 Tm (Confirm principles for appropriate AI use, roles and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 356.00 Tm (cooperation with government measures; organize) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 345.00 Tm (internal responsibilities.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 309.00 83 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 326.00 Tm (2025-09-01 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 315.00 Tm (1.10) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 309.00 133 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 326.00 Tm (AI Act fully effective [18]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 309.00 240 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 326.00 Tm (Reconfirm purposes, risks, approvals, training and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 315.00 Tm (problem-reporting procedures for AI.) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 78 257.00 83 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 296.00 Tm (2026-07-17 /) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 84.00 285.00 Tm (1.11) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 161 257.00 133 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 296.00 Tm (APPI amendment) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 285.00 Tm (promulgated, Act No. 56) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 167.00 274.00 Tm ([1\2263]) Tj ET
+1 1 1 rg .65 .67 .64 RG .5 w 294 257.00 240 52.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 296.00 Tm (Reflect statistical compilation consent exceptions,) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 285.00 Tm (under-16 rules, requests, biometrics, outsourcing and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 274.00 Tm (leakage response; distinguish effective-date conditions) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 300.00 263.00 Tm (from advance internal rules.) Tj ET
+BT /F1 8.5 Tf 0 0 0 rg 1 0 0 1 78.00 244.00 Tm (Sample history; effective date: 30 May 2017. Later entries illustrate substantive changes.) Tj ET
+BT /F1 8.5 Tf 0 0 0 rg 1 0 0 1 78.00 233.00 Tm (Dates are model dates, not actual historical approval records.) Tj ET
 BT /F1 8 Tf 0.35 0.38 0.32 rg 1 0 0 1 78.00 28.00 Tm (\251 J.S. All rights reserved.) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 300.75 28.00 Tm (16) Tj ET
 endstream
@@ -1337,7 +1344,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [78 228 534 251] /Border [0 0 0] /Dest [20 0 R /XYZ null 461.6 null] >>
 endobj
 95 0 obj
-<< /Length 3035 >>
+<< /Length 3063 >>
 stream
 BT /F3 8.5 Tf 0.24 0.36 0.13 rg 1 0 0 1 78.00 756.00 Tm (GOVERNANCE / AI AUP) Tj ET
 0.94 0.96 0.88 rg 0.61 0.73 0.30 RG .5 w 274 749 64 20 re B
@@ -1349,7 +1356,7 @@ BT /F3 8.1 Tf 0.24 0.36 0.13 rg 1 0 0 1 431.01 756.00 Tm (Back to Category Home)
 0.61 0.73 0.30 RG 1.4 w 78 739 m 455 739 l S
 0.94 0.84 0.27 RG 1.4 w 455 739 m 534 739 l S
 BT /F2 22 Tf 0.24 0.36 0.13 rg 1 0 0 1 113 687 Tm (Sample AI Acceptable Use Policy) Tj ET
-BT /F1 12 Tf 0.24 0.36 0.13 rg 1 0 0 1 268 662 Tm (Version 1.0) Tj ET
+BT /F1 12 Tf 0.24 0.36 0.13 rg 1 0 0 1 190 662 Tm (Version 1.11 | Established: 30 May 2017) Tj ET
 BT /F2 17 Tf 0.24 0.36 0.13 rg 1 0 0 1 78 619 Tm (Table of Contents) Tj ET
 0.24 0.36 0.13 RG .65 w 78 603 m 534 603 l S
 BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 78 574 Tm (Chapter 1. Purpose and Scope) Tj ET
@@ -1461,99 +1468,99 @@ xref
 0000003028 00000 n 
 0000003207 00000 n 
 0000003386 00000 n 
-0000009267 00000 n 
-0000009377 00000 n 
-0000009564 00000 n 
-0000009720 00000 n 
-0000016209 00000 n 
-0000016319 00000 n 
-0000016506 00000 n 
-0000016662 00000 n 
-0000023341 00000 n 
-0000023451 00000 n 
-0000023638 00000 n 
-0000023794 00000 n 
-0000031936 00000 n 
-0000032046 00000 n 
-0000032233 00000 n 
-0000032389 00000 n 
-0000039052 00000 n 
-0000039162 00000 n 
-0000039349 00000 n 
-0000039505 00000 n 
-0000046712 00000 n 
-0000046822 00000 n 
-0000047009 00000 n 
-0000047165 00000 n 
-0000053909 00000 n 
-0000054019 00000 n 
-0000054206 00000 n 
-0000054362 00000 n 
-0000062008 00000 n 
-0000062118 00000 n 
-0000062305 00000 n 
-0000062461 00000 n 
-0000068647 00000 n 
-0000068757 00000 n 
-0000068944 00000 n 
-0000069100 00000 n 
-0000075525 00000 n 
-0000075635 00000 n 
-0000075822 00000 n 
-0000075978 00000 n 
-0000082409 00000 n 
-0000082519 00000 n 
-0000082706 00000 n 
-0000082862 00000 n 
-0000089905 00000 n 
-0000090015 00000 n 
-0000090202 00000 n 
-0000090358 00000 n 
-0000097681 00000 n 
-0000097791 00000 n 
-0000097978 00000 n 
-0000098134 00000 n 
-0000106318 00000 n 
-0000106428 00000 n 
-0000106615 00000 n 
-0000106771 00000 n 
-0000113251 00000 n 
-0000113361 00000 n 
-0000113548 00000 n 
-0000113704 00000 n 
-0000113826 00000 n 
-0000113950 00000 n 
-0000114074 00000 n 
-0000114199 00000 n 
-0000114322 00000 n 
-0000114445 00000 n 
-0000114570 00000 n 
-0000114695 00000 n 
-0000114820 00000 n 
-0000114945 00000 n 
-0000115068 00000 n 
-0000115193 00000 n 
-0000115318 00000 n 
-0000118405 00000 n 
-0000118675 00000 n 
-0000118785 00000 n 
-0000118972 00000 n 
-0000119128 00000 n 
-0000119206 00000 n 
-0000119331 00000 n 
-0000119488 00000 n 
-0000119667 00000 n 
-0000119842 00000 n 
-0000119998 00000 n 
-0000120166 00000 n 
-0000120327 00000 n 
-0000120471 00000 n 
-0000120611 00000 n 
-0000120778 00000 n 
-0000120939 00000 n 
-0000121078 00000 n 
+0000009268 00000 n 
+0000009378 00000 n 
+0000009565 00000 n 
+0000009721 00000 n 
+0000016210 00000 n 
+0000016320 00000 n 
+0000016507 00000 n 
+0000016663 00000 n 
+0000023342 00000 n 
+0000023452 00000 n 
+0000023639 00000 n 
+0000023795 00000 n 
+0000031937 00000 n 
+0000032047 00000 n 
+0000032234 00000 n 
+0000032390 00000 n 
+0000039053 00000 n 
+0000039163 00000 n 
+0000039350 00000 n 
+0000039506 00000 n 
+0000046713 00000 n 
+0000046823 00000 n 
+0000047010 00000 n 
+0000047166 00000 n 
+0000053910 00000 n 
+0000054020 00000 n 
+0000054207 00000 n 
+0000054363 00000 n 
+0000062009 00000 n 
+0000062119 00000 n 
+0000062306 00000 n 
+0000062462 00000 n 
+0000068648 00000 n 
+0000068758 00000 n 
+0000068945 00000 n 
+0000069101 00000 n 
+0000075526 00000 n 
+0000075636 00000 n 
+0000075823 00000 n 
+0000075979 00000 n 
+0000082410 00000 n 
+0000082520 00000 n 
+0000082707 00000 n 
+0000082863 00000 n 
+0000089906 00000 n 
+0000090016 00000 n 
+0000090203 00000 n 
+0000090359 00000 n 
+0000097682 00000 n 
+0000097792 00000 n 
+0000097979 00000 n 
+0000098135 00000 n 
+0000103062 00000 n 
+0000103172 00000 n 
+0000103359 00000 n 
+0000103515 00000 n 
+0000112491 00000 n 
+0000112601 00000 n 
+0000112788 00000 n 
+0000112944 00000 n 
+0000113066 00000 n 
+0000113190 00000 n 
+0000113314 00000 n 
+0000113439 00000 n 
+0000113562 00000 n 
+0000113685 00000 n 
+0000113810 00000 n 
+0000113935 00000 n 
+0000114060 00000 n 
+0000114185 00000 n 
+0000114308 00000 n 
+0000114433 00000 n 
+0000114558 00000 n 
+0000117673 00000 n 
+0000117943 00000 n 
+0000118053 00000 n 
+0000118240 00000 n 
+0000118396 00000 n 
+0000118474 00000 n 
+0000118599 00000 n 
+0000118756 00000 n 
+0000118935 00000 n 
+0000119110 00000 n 
+0000119266 00000 n 
+0000119434 00000 n 
+0000119595 00000 n 
+0000119739 00000 n 
+0000119879 00000 n 
+0000120046 00000 n 
+0000120207 00000 n 
+0000120346 00000 n 
 trailer
 << /Size 114 /Root 1 0 R /Info 6 0 R >>
 startxref
-121203
+120471
 %%EOF

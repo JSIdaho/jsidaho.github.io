@@ -1,0 +1,1518 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 93 0 R /OpenAction [7 0 R /Fit] >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 14 /Kids [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (Sample Business Continuity and Incident Response Procedure) /Author (J.S.) /Subject (Sample internal procedure) >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R /Annots [22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R] >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 33 0 R /Annots [34 0 R 35 0 R 36 0 R 37 0 R] >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 38 0 R /Annots [39 0 R 40 0 R 41 0 R] >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 42 0 R /Annots [43 0 R 44 0 R 45 0 R 46 0 R] >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 47 0 R /Annots [48 0 R 49 0 R 50 0 R 51 0 R] >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 52 0 R /Annots [53 0 R 54 0 R 55 0 R] >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 56 0 R /Annots [57 0 R 58 0 R 59 0 R] >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 60 0 R /Annots [61 0 R 62 0 R 63 0 R 64 0 R] >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 65 0 R /Annots [66 0 R 67 0 R 68 0 R 69 0 R] >>
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 70 0 R /Annots [71 0 R 72 0 R 73 0 R 74 0 R] >>
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 75 0 R /Annots [76 0 R 77 0 R 78 0 R] >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 79 0 R /Annots [80 0 R 81 0 R 82 0 R 83 0 R] >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 84 0 R /Annots [85 0 R 86 0 R 87 0 R 88 0 R] >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 89 0 R /Annots [90 0 R 91 0 R 92 0 R] >>
+endobj
+21 0 obj
+<< /Length 2529 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 22 Tf .32 .32 .27 rg 1 0 0 1 142.00 695.00 Tm (Sample Business Continuity and) Tj ET
+BT /F2 22 Tf .32 .32 .27 rg 1 0 0 1 160.00 669.00 Tm (Incident Response Procedure) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 638.00 Tm (Document No. BCP-01  |  Version 1.2  |  Established: 30 May 2017) Tj ET
+BT /F2 16 Tf .32 .32 .27 rg 1 0 0 1 48.00 598.00 Tm (Table of Contents) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 565.00 Tm (Chapter 1. Purpose, Scope and Response Structure) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 565.00 Tm (2) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 535.00 Tm (Chapter 2. Business Impact Analysis and Preparedness) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 535.00 Tm (4) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 505.00 Tm (Chapter 3. Detection, Reporting and Initial Response) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 505.00 Tm (5) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 475.00 Tm (Chapter 4. Activation, Command and Information Sharing) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 475.00 Tm (8) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 445.00 Tm (Chapter 5. Containment, Investigation and External Response) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 445.00 Tm (9) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 415.00 Tm (Chapter 6. Alternate Operations, Disaster Recovery and Return to Normal) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 415.00 Tm (10) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 385.00 Tm (Chapter 7. Training, Exercises, Records and Improvement) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 385.00 Tm (12) Tj ET
+BT /F1 11.5 Tf 0 0 0 rg 1 0 0 1 48.00 355.00 Tm (Chapter 8. Related Documents, References and Revision History) Tj ET
+BT /F2 11 Tf .32 .32 .27 rg 1 0 0 1 544.00 355.00 Tm (13) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (1) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+23 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+24 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+25 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 557 564 577] /Border [0 0 0] /Dest [8 0 R /XYZ null 725 null] >>
+endobj
+26 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 527 564 547] /Border [0 0 0] /Dest [10 0 R /XYZ null 725 null] >>
+endobj
+27 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 497 564 517] /Border [0 0 0] /Dest [11 0 R /XYZ null 335 null] >>
+endobj
+28 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 467 564 487] /Border [0 0 0] /Dest [14 0 R /XYZ null 725 null] >>
+endobj
+29 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 437 564 457] /Border [0 0 0] /Dest [15 0 R /XYZ null 675 null] >>
+endobj
+30 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 407 564 427] /Border [0 0 0] /Dest [16 0 R /XYZ null 249 null] >>
+endobj
+31 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 377 564 397] /Border [0 0 0] /Dest [18 0 R /XYZ null 725 null] >>
+endobj
+32 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 347 564 367] /Border [0 0 0] /Dest [19 0 R /XYZ null 333 null] >>
+endobj
+33 0 obj
+<< /Length 6522 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 701.00 Tm (Chapter 1. Purpose, Scope and Response Structure) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 696 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 702.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 673.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 653.00 Tm (\(1P1\) The Company shall prioritize human life and safety, prevent escalation of damage from) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 639.00 Tm (accidents, disasters and cyberattacks, maintain critical operations at acceptable levels and recover) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 625.00 Tm (in a planned manner.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 603.00 Tm (\(1P2\) This procedure establishes common rules for the Incident Response Plan \(IRP\), Disaster) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 589.00 Tm (Recovery Plan \(DRP\) and Business Continuity Plan \(BCP\).) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 567.00 Tm ([Standards]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 547.00 Tm (\(1S1\) Apply to all persons holding a Company-issued laptop or Company-granted account, including) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 533.00 Tm (executives, permanent employees, dispatched personnel and contractor personnel.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 511.00 Tm (\(1S2\) Cover internal operations, outsourcing, entrusted operations, sites and facilities,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 497.00 Tm (information systems, cloud services and AI services.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 475.00 Tm (Figure 1. Response structure) Tj ET
+.32 .32 .27 RG .65 w 306 410 m 306 398 l S
+.32 .32 .27 RG .65 w 306 398 m 308.397127693021 402.38791280945185 l S
+.32 .32 .27 RG .65 w 306 398 m 303.602872306979 402.38791280945185 l S
+.32 .32 .27 RG .65 w 306 358 m 126 346 l S
+.32 .32 .27 RG .65 w 126 346 m 130.53764883747886 343.9000611847659 l S
+.32 .32 .27 RG .65 w 126 346 m 130.21873971300107 348.68369805193277 l S
+.32 .32 .27 RG .65 w 306 358 m 306 346 l S
+.32 .32 .27 RG .65 w 306 346 m 308.397127693021 350.38791280945185 l S
+.32 .32 .27 RG .65 w 306 346 m 303.602872306979 350.38791280945185 l S
+.32 .32 .27 RG .65 w 306 358 m 486 346 l S
+.32 .32 .27 RG .65 w 486 346 m 481.78126028699893 348.68369805193277 l S
+.32 .32 .27 RG .65 w 486 346 m 481.46235116252114 343.9000611847659 l S
+.32 .32 .27 RG .65 w 306 270 m 306 258 l S
+.32 .32 .27 RG .65 w 306 258 m 308.397127693021 262.38791280945185 l S
+.32 .32 .27 RG .65 w 306 258 m 303.602872306979 262.38791280945185 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 410 254 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 443.00 Tm (President / delegate) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 432.00 Tm (Activation and termination; priorities and resource) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 422.00 Tm (allocation) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 358 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 386.00 Tm (Emergency headquarters / response coordinator) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 375.00 Tm (Severity assessment, command and decision records) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 270 156 76 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 334.00 Tm (Business continuity / HR and) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 323.00 Tm (general affairs) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 312.00 Tm (BIA, safety checks, alternate) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 302.00 Tm (operations, business verification) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 292.00 Tm (and acceptance) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 270 156 76 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 334.00 Tm (IT recovery / CSIRT) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 323.00 Tm (Containment, evidence) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 313.00 Tm (preservation, investigation, safe) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 303.00 Tm (recovery and technical) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 293.00 Tm (verification) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 270 156 76 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 334.00 Tm (Legal / privacy / public) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 323.00 Tm (relations) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 312.00 Tm (Reporting deadlines, notification) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 302.00 Tm (decisions, communications with) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 292.00 Tm (authorities, individuals and) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 282.00 Tm (customers) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 213 254 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 246.00 Tm (Service Desk) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 235.00 Tm (Intake, records, referrals, approval requests and) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 225.00 Tm (communication coordination) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 145 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 189.00 Tm (Governance Committee \(all) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 178.00 Tm (levels\)) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 167.00 Tm (Normal-time plans, resources and) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 157.00 Tm (improvement progress) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 145 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 189.00 Tm (Internal audit \(independent of) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 178.00 Tm (implementation\)) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 167.00 Tm (Evaluate plans, exercises and) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 157.00 Tm (records; verify corrections) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 123.00 Tm ([Procedures]) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (2) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+35 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+36 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+37 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 696 564 714] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+38 0 obj
+<< /Length 8798 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (\(1O1\) Centralize inquiries, applications, reports and approval requests through the Service Desk.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (The Service Desk shall receive requests, refer them to necessary departments, seek authorized) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 683.00 Tm (approval and report to the Committee and emergency headquarters. Line-manager approval is not a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 669.00 Tm (prerequisite for reporting.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 647.00 Tm (\(1O2\) If the Service Desk is unavailable, use the emergency telephone and alternate contacts in the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 633.00 Tm (register. Where human life is endangered, prioritize evacuation and contacting emergency medical) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 619.00 Tm (or fire services, then report internally.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 597.00 Tm (Table 1. Service Desk and emergency contacts) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 542 125 37 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 565.00 Tm (Contact / purpose) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 173 542 195 37 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 565.00 Tm (Telephone / channel) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 368 542 196 37 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 565.00 Tm (Internal responsibility / after-hours) Tj ET
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 553.00 Tm (response) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 481 125 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 528.00 Tm (Police / urgent crimes) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 516.00 Tm (and accidents) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 481 195 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 528.00 Tm (110 \(emergency\); #9110) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 516.00 Tm (\(non-emergency consultation\);) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 504.00 Tm (https://www.npa.go.jp/bureau/cyber/) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 492.00 Tm (soudan.html) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 481 196 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 528.00 Tm (Discoverer may report immediately in) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 516.00 Tm (an emergency. Ordinarily response) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 504.00 Tm (coordinator and Legal contact police.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 432 125 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 467.00 Tm (PPC / personal data) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 455.00 Tm (leakage, etc.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 432 195 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 467.00 Tm (Official leakage reporting channel:) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 455.00 Tm (https://www.ppc.go.jp/personalinfo/l) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 443.00 Tm (egal/leakAction/) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 432 196 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 467.00 Tm (Privacy officer / delegate. Manage) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 455.00 Tm (deadlines and follow official) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 443.00 Tm (procedures outside reception hours.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 371 125 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 418.00 Tm (ISMS certification body) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 406.00 Tm (A /) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 394.00 Tm (certification-related) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 382.00 Tm (communications) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 371 195 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 418.00 Tm (Record contractual contact,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 406.00 Tm (emergency telephone and notification) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 394.00 Tm (email in contact register.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 371 196 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 418.00 Tm (ISMS management officer / delegate.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 406.00 Tm (Follow certification contract) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 394.00 Tm (notification conditions and deadlines.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 334 125 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 357.00 Tm (Fire / ambulance / fire) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 345.00 Tm (or injury) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 334 195 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 357.00 Tm (119) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 334 196 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 357.00 Tm (Discoverer calls. Prioritize evacuation) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 345.00 Tm (and safety.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 285 125 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 320.00 Tm (Suppliers / cloud /) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 308.00 Tm (outage or compromise) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 285 195 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 320.00 Tm (Record contractual 24-hour contact) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 308.00 Tm (and support URL in contact register.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 285 196 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 320.00 Tm (IT recovery and supplier management.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 308.00 Tm (Maintain alternate contact and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 296.00 Tm (contract number.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 224 125 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 271.00 Tm (Cyber insurance /) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 259.00 Tm (investigation support) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 224 195 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 271.00 Tm (Record insurance incident reception) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 259.00 Tm (and after-hours specialist contact.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 224 196 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 271.00 Tm (Legal, insurance personnel and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 259.00 Tm (response coordinator. Verify) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 247.00 Tm (contractual notification and expense) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 235.00 Tm (approval conditions.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 175 125 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 210.00 Tm (Service Desk / unified) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 198.00 Tm (internal channel) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 175 195 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 210.00 Tm (Record Company-designated Teams,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 198.00 Tm (telephone, email and ticket channels.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 175 196 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 210.00 Tm (Assign primary and alternate contacts;) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 198.00 Tm (maintain alternate telephone for) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 186.00 Tm (major cloud outage.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 114 125 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 161.00 Tm (Service Desk / primary) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 149.00 Tm (contact for inquiries,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 137.00 Tm (applications and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 125.00 Tm (reports) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 173 114 195 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 161.00 Tm (Refer to approved emergency contact) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 149.00 Tm (register for actual Teams, telephone,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 179.00 137.00 Tm (email and ticket details.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 368 114 196 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 161.00 Tm (Intake, referral, approval requests and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 149.00 Tm (reporting to headquarters. Use) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 137.00 Tm (registered alternate contact during) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 374.00 125.00 Tm (outages.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (3) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+40 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+41 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+42 0 obj
+<< /Length 5693 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 701.00 Tm (Chapter 2. Business Impact Analysis and Preparedness) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 696 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 702.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 673.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 653.00 Tm (\(2P1\) The business owner shall identify critical operations from management objectives and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 639.00 Tm (obligations to customers and determine continuity and recovery requirements based on Business) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 625.00 Tm (Impact Analysis \(BIA\).) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 603.00 Tm ([Standards]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 583.00 Tm (\(2S1\) Perform BIA at least annually and upon significant changes to operations, systems or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 569.00 Tm (suppliers. Assess changes to existing functions as well; record reasons for conclusions of no) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 555.00 Tm (impact.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 533.00 Tm (\(2S2\) Evaluate time-dependent impacts on finance, legal and contractual obligations, customers,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 519.00 Tm (safety and reputation, minimum business volume, peak periods and backlog limits.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 497.00 Tm (\(2S3\) Business owners propose recovery requirements; IT evaluates feasibility, dependencies and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 483.00 Tm (costs. The President approves priorities and budget. System recovery alone does not constitute) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 469.00 Tm (completed business recovery.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 447.00 Tm (Table 2. Recovery metrics) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 404 140 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 415.00 Tm (Metric) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 188 404 376 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 415.00 Tm (Definition and evaluation) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 367 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 390.00 Tm (Maximum tolerable) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 378.00 Tm (downtime \(MTD, etc.\)) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 367 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 390.00 Tm (Time until the impact of interruption becomes intolerable. Set for each) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 378.00 Tm (business activity.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 330 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 353.00 Tm (Recovery Time Objective) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 341.00 Tm (\(RTO\)) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 330 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 353.00 Tm (Target time to restore required service level. Set below maximum tolerable) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 341.00 Tm (downtime, allowing time for business reconciliation and similar tasks.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 293 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 316.00 Tm (Recovery Point Objective) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 304.00 Tm (\(RPO\)) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 293 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 316.00 Tm (Data point to be restored; express acceptable data loss in time and verify) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 304.00 Tm (through backup frequency and restoration tests.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 256 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 279.00 Tm (MTTR and interval) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 267.00 Tm (between incidents) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 256 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 279.00 Tm (Monitor trends using historical averages. Do not substitute these for) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 267.00 Tm (recovery guarantees for individual incidents or RTO.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 239.00 Tm ([Procedures]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 219.00 Tm (\(2O1\) Record dependencies among activities, systems, data, personnel, sites, power,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 205.00 Tm (communications, authentication, DNS, keys and suppliers in registers and diagrams. Define recovery) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 191.00 Tm (sequence, restoring foundational services first, and assign personnel.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 169.00 Tm (\(2O2\) Record business owner and delegate, maximum tolerable downtime, RTO, RPO, minimum) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 155.00 Tm (business volume, alternate methods, recovery sequence and approval date on each critical activity) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 141.00 Tm (worksheet. Resolve unset items as management issues with deadlines and owners.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (4) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+44 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+45 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+46 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 696 564 714] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+47 0 obj
+<< /Length 6969 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (\(2O3\) Prepare offline or tamper-resistant backups, segregated administrative privileges,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (alternate sites and communications, staff rotation, emergency procurement and working capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 683.00 Tm (Store plans and contact details so they remain available during major cloud outages, with) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 669.00 Tm (restricted access.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 647.00 Tm (\(2O4\) Select measures based on risk assessment, BIA and cost-benefit analysis. State) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 633.00 Tm (assumptions and uncertainties of loss estimates and obtain residual-risk acceptance from the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 619.00 Tm (designated authority.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 597.00 Tm (Figure 2. Determining recovery requirements from BIA) Tj ET
+.32 .32 .27 RG .65 w 204 557 m 228 557 l S
+.32 .32 .27 RG .65 w 228 557 m 223.61208719054812 559.397127693021 l S
+.32 .32 .27 RG .65 w 228 557 m 223.61208719054812 554.602872306979 l S
+.32 .32 .27 RG .65 w 384 557 m 408 557 l S
+.32 .32 .27 RG .65 w 408 557 m 403.61208719054815 559.397127693021 l S
+.32 .32 .27 RG .65 w 408 557 m 403.61208719054815 554.602872306979 l S
+.32 .32 .27 RG .65 w 306 537 m 306 525 l S
+.32 .32 .27 RG .65 w 306 525 m 308.397127693021 529.3879128094519 l S
+.32 .32 .27 RG .65 w 306 525 m 303.602872306979 529.3879128094519 l S
+.32 .32 .27 RG .65 w 204 505 m 228 505 l S
+.32 .32 .27 RG .65 w 228 505 m 223.61208719054812 507.397127693021 l S
+.32 .32 .27 RG .65 w 228 505 m 223.61208719054812 502.602872306979 l S
+.32 .32 .27 RG .65 w 384 505 m 408 505 l S
+.32 .32 .27 RG .65 w 408 505 m 403.61208719054815 507.397127693021 l S
+.32 .32 .27 RG .65 w 408 505 m 403.61208719054815 502.602872306979 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 537 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 565.00 Tm (Management objectives) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 554.00 Tm (Obligations to customers) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 537 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 565.00 Tm (Critical activities) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 554.00 Tm (Time-dependent impacts) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 537 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 565.00 Tm (Dependencies) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 554.00 Tm (People, facilities, IT, suppliers) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 485 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 513.00 Tm (Maximum tolerable downtime) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 485 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 513.00 Tm (RTO / RPO) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 502.00 Tm (Minimum business volume) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 485 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 513.00 Tm (Approval) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 502.00 Tm (Priorities and budget) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 463.00 Tm (Figure 3. Time relationship of RPO and RTO) Tj ET
+.32 .32 .27 RG .65 w 75 421 m 553 421 l S
+.32 .32 .27 RG .65 w 553 421 m 548.6120871905481 423.397127693021 l S
+.32 .32 .27 RG .65 w 553 421 m 548.6120871905481 418.602872306979 l S
+.32 .32 .27 RG .65 w 75 415 m 75 427 l S
+BT /F3 8.8 Tf .32 .32 .27 rg 1 0 0 1 31.84 433.00 Tm (Data recovery point) Tj ET
+.32 .32 .27 RG .65 w 210 415 m 210 427 l S
+BT /F3 8.8 Tf .32 .32 .27 rg 1 0 0 1 192.93 433.00 Tm (Incident) Tj ET
+.32 .32 .27 RG .65 w 388 415 m 388 427 l S
+BT /F3 8.8 Tf .32 .32 .27 rg 1 0 0 1 352.23 433.00 Tm (Target recovery) Tj ET
+.32 .32 .27 RG .65 w 546 415 m 546 427 l S
+BT /F3 8.8 Tf .32 .32 .27 rg 1 0 0 1 514.67 433.00 Tm (Tolerable limit) Tj ET
+.32 .32 .27 RG .65 w 75 396 m 210 396 l S
+.32 .32 .27 RG .65 w 75 392 m 75 400 l S
+.32 .32 .27 RG .65 w 210 392 m 210 400 l S
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 85.75 384.00 Tm (RPO: acceptable data loss) Tj ET
+.32 .32 .27 RG .65 w 210 373 m 388 373 l S
+.32 .32 .27 RG .65 w 210 369 m 210 377 l S
+.32 .32 .27 RG .65 w 388 369 m 388 377 l S
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 239.78 361.00 Tm (RTO: target recovery time) Tj ET
+.32 .32 .27 RG .65 w 210 350 m 546 350 l S
+.32 .32 .27 RG .65 w 210 346 m 210 354 l S
+.32 .32 .27 RG .65 w 546 346 m 546 354 l S
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 285.30 338.00 Tm (Maximum tolerable downtime \(MTD, etc.\)) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 311.00 Tm (Chapter 3. Detection, Reporting and Initial Response) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 306 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 312.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 283.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 263.00 Tm (\(3P1\) Accept reports at the suspicion stage and verify facts while preventing escalation of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 249.00 Tm (damage.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 227.00 Tm ([Standards]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 207.00 Tm (\(3S1\) Report unauthorized access, information leakage, misdirected transmissions, device loss,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 193.00 Tm (malware, service outages, disasters, facility failures and supplier incidents.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 171.00 Tm (\(3S2\) Also report erroneous AI input, output beyond privileges, unauthorized sharing, suspicious) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 157.00 Tm (instructions, significant erroneous output or bias, and AI service outages.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 135.00 Tm (\(3S4\) Report personal information and corporate secret leakage, unauthorized acquisition, use or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 121.00 Tm (disclosure of trade secrets, infringement of copyright, patents or trademarks, actual or suspected) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 107.00 Tm (violations of the Penal Code, Unfair Competition Prevention Act or other applicable laws, and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 93.00 Tm (large-scale system outages.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (5) Tj ET
+endstream
+endobj
+48 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+49 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+50 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+51 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 306 564 324] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+52 0 obj
+<< /Length 8049 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (\(3S3\) Discoverers shall report immediately without awaiting investigation or determination of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (responsibility. Do not delete usage records, email, logs or files, or independently initialize, recover) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 683.00 Tm (or restart systems.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 661.00 Tm ([Procedures]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 641.00 Tm (\(3O1\) Ensure safety and stop affected operations, sharing and transmissions. Disconnect) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 627.00 Tm (suspected infected endpoints from the network where safely possible and follow responsible) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 613.00 Tm (personnel's instructions for power operations.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 591.00 Tm (\(3O2\) Report discovery time, estimated occurrence time, target, symptoms, business impact,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 577.00 Tm (presence of personal information, actions taken and available contact method to the Service Desk.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 563.00 Tm (Report unknown matters as unknown.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 541.00 Tm (\(3O3\) The Service Desk shall assign an incident ID, record receipt time, reporter and content, and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 527.00 Tm (immediately notify the response coordinator. Manage assigned personnel and next update time) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 513.00 Tm (separately from ordinary inquiries.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 491.00 Tm (\(3O4\) The response coordinator shall convene technical, business, legal and privacy personnel and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 477.00 Tm (assign provisional severity under Table 3. Revise as new facts emerge.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 455.00 Tm (Table 3. Severity and response) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 412 78 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 423.00 Tm (Level) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 126 412 250 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 423.00 Tm (Assessment guide) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 376 412 188 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 423.00 Tm (Communication / response) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 351 78 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 398.00 Tm (Critical) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 126 351 250 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 398.00 Tm (Danger to life, critical operations stopped or risk) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 386.00 Tm (of exceeding RTO, major leakage or widespread) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 374.00 Tm (compromise) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 376 351 188 61 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 398.00 Tm (Immediately contact President /) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 386.00 Tm (delegate. Decide on emergency) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 374.00 Tm (headquarters and BCP / DRP) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 362.00 Tm (activation.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 302 78 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 337.00 Tm (High) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 126 302 250 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 337.00 Tm (Limited business outage, suspected compromise of) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 325.00 Tm (confidential information or credentials, risk of) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 313.00 Tm (escalation) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 376 302 188 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 337.00 Tm (Immediately contact response) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 325.00 Tm (coordinator; activate IRP and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 313.00 Tm (contain.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 265 78 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 288.00 Tm (Normal) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 126 265 250 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 288.00 Tm (Limited impact; no confirmed spread to critical) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 276.00 Tm (operations) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 376 265 188 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 288.00 Tm (Assign investigator; escalate) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 276.00 Tm (immediately if impact expands.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 248.00 Tm (Assess severity separately from statutory reporting requirements. Even for normal incidents, do) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 234.00 Tm (not omit statutory reporting assessment for personal information or other relevant matters.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 212.00 Tm (Figure 4. Discovery and initial response) Tj ET
+.32 .32 .27 RG .65 w 204 169.5 m 228 169.5 l S
+.32 .32 .27 RG .65 w 228 169.5 m 223.61208719054812 171.89712769302102 l S
+.32 .32 .27 RG .65 w 228 169.5 m 223.61208719054812 167.10287230697898 l S
+.32 .32 .27 RG .65 w 384 169.5 m 408 169.5 l S
+.32 .32 .27 RG .65 w 408 169.5 m 403.61208719054815 171.89712769302102 l S
+.32 .32 .27 RG .65 w 408 169.5 m 403.61208719054815 167.10287230697898 l S
+.32 .32 .27 RG .65 w 306 147 m 306 135 l S
+.32 .32 .27 RG .65 w 306 135 m 308.397127693021 139.38791280945188 l S
+.32 .32 .27 RG .65 w 306 135 m 303.602872306979 139.38791280945188 l S
+.32 .32 .27 RG .65 w 204 112.5 m 228 112.5 l S
+.32 .32 .27 RG .65 w 228 112.5 m 223.61208719054812 114.89712769302102 l S
+.32 .32 .27 RG .65 w 228 112.5 m 223.61208719054812 110.10287230697898 l S
+.32 .32 .27 RG .65 w 384 112.5 m 408 112.5 l S
+.32 .32 .27 RG .65 w 408 112.5 m 403.61208719054815 114.89712769302102 l S
+.32 .32 .27 RG .65 w 408 112.5 m 403.61208719054815 110.10287230697898 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 147 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 180.00 Tm (Discoverer) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 169.00 Tm (Ensure safety; stop operation) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 147 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 180.00 Tm (Service Desk) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 169.00 Tm (Report immediately on suspicion) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 147 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 180.00 Tm (Response coordinator) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 169.00 Tm (Assess severity; convene) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 159.00 Tm (personnel) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 90 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 123.00 Tm (Evidence and records) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 112.00 Tm (Do not initialize independently) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 90 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 123.00 Tm (Isolation / access suspension) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 112.00 Tm (Emergency action within) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 102.00 Tm (delegated authority) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 90 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 123.00 Tm (Critical business impact) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 112.00 Tm (Decide BCP / DRP activation) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (6) Tj ET
+endstream
+endobj
+53 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+54 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+55 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+56 0 obj
+<< /Length 7982 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 711.00 Tm (Figure 8. Emergency response flow) Tj ET
+.32 .32 .27 RG .65 w 306 651 m 306 639 l S
+.32 .32 .27 RG .65 w 306 639 m 308.397127693021 643.3879128094519 l S
+.32 .32 .27 RG .65 w 306 639 m 303.602872306979 643.3879128094519 l S
+.32 .32 .27 RG .65 w 306 594 m 306 582 l S
+.32 .32 .27 RG .65 w 306 582 m 308.397127693021 586.3879128094519 l S
+.32 .32 .27 RG .65 w 306 582 m 303.602872306979 586.3879128094519 l S
+.32 .32 .27 RG .65 w 306 542 m 306 530 l S
+.32 .32 .27 RG .65 w 306 530 m 308.397127693021 534.3879128094519 l S
+.32 .32 .27 RG .65 w 306 530 m 303.602872306979 534.3879128094519 l S
+.32 .32 .27 RG .65 w 306 485 m 306 473 l S
+.32 .32 .27 RG .65 w 306 473 m 308.397127693021 477.38791280945185 l S
+.32 .32 .27 RG .65 w 306 473 m 303.602872306979 477.38791280945185 l S
+.32 .32 .27 RG .65 w 306 428 m 126 416 l S
+.32 .32 .27 RG .65 w 126 416 m 130.53764883747886 413.9000611847659 l S
+.32 .32 .27 RG .65 w 126 416 m 130.21873971300107 418.68369805193277 l S
+.32 .32 .27 RG .65 w 306 428 m 486 416 l S
+.32 .32 .27 RG .65 w 486 416 m 481.78126028699893 418.68369805193277 l S
+.32 .32 .27 RG .65 w 486 416 m 481.46235116252114 413.9000611847659 l S
+.32 .32 .27 RG .65 w 126 361 m 126 349 l S
+.32 .32 .27 RG .65 w 126 349 m 128.39712769302102 353.38791280945185 l S
+.32 .32 .27 RG .65 w 126 349 m 123.60287230697898 353.38791280945185 l S
+.32 .32 .27 RG .65 w 126 361 m 306 349 l S
+.32 .32 .27 RG .65 w 306 349 m 301.78126028699893 351.68369805193277 l S
+.32 .32 .27 RG .65 w 306 349 m 301.46235116252114 346.9000611847659 l S
+.32 .32 .27 RG .65 w 486 361 m 486 349 l S
+.32 .32 .27 RG .65 w 486 349 m 488.397127693021 353.38791280945185 l S
+.32 .32 .27 RG .65 w 486 349 m 483.602872306979 353.38791280945185 l S
+.32 .32 .27 RG .65 w 126 293 m 306 281 l S
+.32 .32 .27 RG .65 w 306 281 m 301.78126028699893 283.68369805193277 l S
+.32 .32 .27 RG .65 w 306 281 m 301.46235116252114 278.9000611847659 l S
+.32 .32 .27 RG .65 w 306 293 m 306 281 l S
+.32 .32 .27 RG .65 w 306 281 m 308.397127693021 285.38791280945185 l S
+.32 .32 .27 RG .65 w 306 281 m 303.602872306979 285.38791280945185 l S
+.32 .32 .27 RG .65 w 486 293 m 306 281 l S
+.32 .32 .27 RG .65 w 306 281 m 310.53764883747886 278.9000611847659 l S
+.32 .32 .27 RG .65 w 306 281 m 310.21873971300107 283.68369805193277 l S
+.32 .32 .27 RG .65 w 306 241 m 306 229 l S
+.32 .32 .27 RG .65 w 306 229 m 308.397127693021 233.38791280945188 l S
+.32 .32 .27 RG .65 w 306 229 m 303.602872306979 233.38791280945188 l S
+.32 .32 .27 RG .65 w 306 189 m 306 177 l S
+.32 .32 .27 RG .65 w 306 177 m 308.397127693021 181.38791280945188 l S
+.32 .32 .27 RG .65 w 306 177 m 303.602872306979 181.38791280945188 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 651 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 679.00 Tm (Discovery / detection) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 668.00 Tm (Ensure safety, stop operations, preserve evidence) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 594 254 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 627.00 Tm (Danger to human life?) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 616.00 Tm (If yes, evacuate and call 119 / 110 first; otherwise) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 606.00 Tm (report directly) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 542 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 570.00 Tm (Report immediately to Service Desk) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 559.00 Tm (Use alternate registered contact if unavailable) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 485 254 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 518.00 Tm (Provisional severity and impact) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 507.00 Tm (Coordinator convenes legal, technical and business) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 497.00 Tm (personnel) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 428 254 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 461.00 Tm (Critical incident or continuity risk?) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 450.00 Tm (Assess whether emergency headquarters and BCP / DRP) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 440.00 Tm (are needed) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 361 156 55 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 404.00 Tm (Critical / continuity risk) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 393.00 Tm (President or delegate activates) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 383.00 Tm (headquarters, assigns resources) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 373.00 Tm (and deadlines) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 361 156 55 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 404.00 Tm (Other incidents) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 393.00 Tm (Assigned response team continues) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 383.00 Tm (monitoring; reassess severity on) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 373.00 Tm (escalation) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 293 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 337.00 Tm (Business continuity / recovery) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 326.00 Tm (Alternate operations and data) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 316.00 Tm (reconciliation) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 293 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 337.00 Tm (Notification, disclosure and) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 326.00 Tm (press conference preparation) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 315.00 Tm (Legal / PR verify deadlines,) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 305.00 Tm (affected parties and approvals) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 293 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 337.00 Tm (Containment, investigation and) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 326.00 Tm (evidence) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 315.00 Tm (Technical, Legal and Privacy) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 305.00 Tm (personnel) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 241 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 269.00 Tm (Safety, integrity and business acceptance) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 258.00 Tm (If criteria are unmet, continue response and recovery) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 189 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 217.00 Tm (Approve normal return / headquarters termination) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 206.00 Tm (President / delegate verifies residual risks) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 137 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 165.00 Tm (Post-incident review and prevention) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 154.00 Tm (Owners and deadlines; feed back into exercises) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 115.00 Tm (Leakage response, legal assessment, notification and disclosure, business continuity and recovery) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 101.00 Tm (proceed in parallel. Assess statutory reporting even for normal incidents. If normal return criteria) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 87.00 Tm (are not satisfied, continue response under emergency headquarters command.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (7) Tj ET
+endstream
+endobj
+57 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+58 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+59 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+60 0 obj
+<< /Length 7827 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 701.00 Tm (Chapter 4. Activation, Command and Information Sharing) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 696 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 702.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 673.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 653.00 Tm (\(4P1\) Activate incident response, system recovery and business continuity in parallel according to) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 639.00 Tm (impacts. Do not make sequential completion a condition for activation.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 617.00 Tm (Table 4. Plan activation and decision authority) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 574 78 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 585.00 Tm (Plan) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 126 574 250 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 585.00 Tm (Activation condition) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 376 574 188 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 585.00 Tm (Decision authority) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 525 78 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 560.00 Tm (IRP) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 126 525 250 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 560.00 Tm (Suspected compromise or incident requiring) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 548.00 Tm (investigation and containment) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 376 525 188 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 560.00 Tm (Response coordinator. Emergency) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 548.00 Tm (isolation by personnel authorized in) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 536.00 Tm (advance.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 476 78 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 511.00 Tm (DRP) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 126 476 250 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 511.00 Tm (Recovery within RTO in normal environment is) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 499.00 Tm (difficult or safety cannot be assured; alternate) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 487.00 Tm (environment or backup restoration required) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 376 476 188 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 511.00 Tm (President or delegate; IT recovery) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 499.00 Tm (officer within delegated scope.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 427 78 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 462.00 Tm (BCP) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 126 427 250 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 462.00 Tm (Critical business continuity levels cannot be) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 450.00 Tm (maintained or RTO / maximum tolerable downtime) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 132.00 438.00 Tm (may be exceeded) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 376 427 188 49 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 462.00 Tm (President or delegate; predefine) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 382.00 450.00 Tm (delegation if delegate is absent.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 410.00 Tm (Figure 5. Coordination of response, continuity and recovery) Tj ET
+.32 .32 .27 RG .65 w 204 370 m 228 370 l S
+.32 .32 .27 RG .65 w 228 370 m 223.61208719054812 372.397127693021 l S
+.32 .32 .27 RG .65 w 228 370 m 223.61208719054812 367.602872306979 l S
+.32 .32 .27 RG .65 w 384 370 m 408 370 l S
+.32 .32 .27 RG .65 w 408 370 m 403.61208719054815 372.397127693021 l S
+.32 .32 .27 RG .65 w 408 370 m 403.61208719054815 367.602872306979 l S
+.32 .32 .27 RG .65 w 306 350 m 306 338 l S
+.32 .32 .27 RG .65 w 306 338 m 308.397127693021 342.38791280945185 l S
+.32 .32 .27 RG .65 w 306 338 m 303.602872306979 342.38791280945185 l S
+.32 .32 .27 RG .65 w 486 350 m 486 338 l S
+.32 .32 .27 RG .65 w 486 338 m 488.397127693021 342.38791280945185 l S
+.32 .32 .27 RG .65 w 486 338 m 483.602872306979 342.38791280945185 l S
+.32 .32 .27 RG .65 w 204 310 m 228 310 l S
+.32 .32 .27 RG .65 w 228 310 m 223.61208719054812 312.397127693021 l S
+.32 .32 .27 RG .65 w 228 310 m 223.61208719054812 307.602872306979 l S
+.32 .32 .27 RG .65 w 306 282 m 306 270 l S
+.32 .32 .27 RG .65 w 306 270 m 308.397127693021 274.38791280945185 l S
+.32 .32 .27 RG .65 w 306 270 m 303.602872306979 274.38791280945185 l S
+.32 .32 .27 RG .65 w 486 282 m 306 270 l S
+.32 .32 .27 RG .65 w 306 270 m 310.53764883747886 267.9000611847659 l S
+.32 .32 .27 RG .65 w 306 270 m 310.21873971300107 272.68369805193277 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 350 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 378.00 Tm (Detection / safety) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 367.00 Tm (Report to Service Desk) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 350 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 378.00 Tm (Assessment / severity) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 367.00 Tm (Notify response coordinator) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 350 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 378.00 Tm (IRP activation) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 367.00 Tm (Contain and investigate) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 282 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 326.00 Tm (Continual impact / deadline) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 315.00 Tm (review) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 304.00 Tm (Additional measures and) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 294.00 Tm (communications) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 282 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 326.00 Tm (BCP activation decision) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 315.00 Tm (Operate alternate business) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 305.00 Tm (activities in parallel) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 282 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 326.00 Tm (DRP activation decision) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 315.00 Tm (Recover to a safe environment) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 179 230 254 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 185.00 258.00 Tm (Recovery verification and reconciliation) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 185.00 247.00 Tm (Approve return; post-incident review) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 208.00 Tm ([Standards]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 188.00 Tm (\(4S2\) Do not wait until RTO failure is certain. Activate based on recovery estimates, time) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 174.00 Tm (remaining, time to establish alternate methods and data loss.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 152.00 Tm ([Procedures]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 132.00 Tm (\(4O1\) Emergency headquarters shall set objectives, personnel, resources, decision deadlines and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 118.00 Tm (reporting intervals, recording them in decision logs. For critical incidents, initially review as a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 104.00 Tm (principle every 30 minutes, adjusting as circumstances require.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (8) Tj ET
+endstream
+endobj
+61 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+62 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+63 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+64 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 696 564 714] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+65 0 obj
+<< /Length 5442 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (\(4O2\) The Service Desk shall share situation reports distinguishing confirmed facts, estimates and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (unverified matters. Do not use suspected compromised email or chat; switch to preregistered) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 683.00 Tm (alternate channels.) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 651.00 Tm (Chapter 5. Containment, Investigation and External) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 633.00 Tm (Response) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 646 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 652.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 605.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 585.00 Tm (\(5P1\) Limit escalation of damage and verify causes and impacts while protecting evidence and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 571.00 Tm (individuals' rights.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 549.00 Tm ([Standards]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 529.00 Tm (\(5S1\) Record impact and approver when isolating systems, suspending accounts, revoking tokens or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 515.00 Tm (keys and disabling external connections. Prevention of danger to life or serious damage may precede) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 501.00 Tm (approval within predefined delegation.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 479.00 Tm (\(5S2\) Preserve original evidence, record collector, time, target, method and custody transfer, and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 465.00 Tm (restrict access. Record hashes where required and standardize time and time zone.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 443.00 Tm (\(5S3\) For regulatory reports, individual notification, notification of entrusting parties and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 429.00 Tm (customers, and disclosure, Legal and Privacy personnel verify applicable laws, contracts and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 415.00 Tm (deadlines, and authorized persons approve. Establish alternate approval routes to prevent missed) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 401.00 Tm (deadlines due to internal approval delays.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 379.00 Tm ([Procedures]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 359.00 Tm (\(5O1\) Technical personnel shall investigate intrusion paths, compromise period, affected accounts,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 345.00 Tm (connection destinations, lateral movement, exfiltration and backup contamination. Do not conclude) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 331.00 Tm (no leakage merely because logs are missing or data is encrypted.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 309.00 Tm (\(5O2\) Privacy personnel shall organize information type, number of records and individuals,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 295.00 Tm (affected persons, special care-required information, suspected financial harm or improper purpose,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 281.00 Tm (outsourcing relationships and foreign-country involvement. Register reporting and notification) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 267.00 Tm (decisions, start dates, deadlines, personnel and basis.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 245.00 Tm (\(5O3\) If the full facts are not known by the deadline, report known facts promptly under applicable) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 231.00 Tm (rules and manage follow-up and final reports. Even after reporting to the entrusting party, verify) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 217.00 Tm (the Company's own obligations.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 195.00 Tm (\(5O4\) Public Relations shall communicate confirmed impacts, actions users should take, contacts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 181.00 Tm (and next update schedules consistently. Personnel shall not independently explain incidents) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 167.00 Tm (externally or post on social media.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 145.00 Tm (\(5O5\) For ransomware and similar incidents, consider coordination with specialists and police.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 131.00 Tm (Personnel shall not individually negotiate with or pay attackers. For erroneous AI input, stop) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 117.00 Tm (further transmission, request deletion or sharing suspension from the provider through designated) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 103.00 Tm (personnel, and retain the response.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (9) Tj ET
+endstream
+endobj
+66 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+67 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+68 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+69 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 646 564 664] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+70 0 obj
+<< /Length 5623 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (\(5O6\) Verify incident scope, recovery estimate, evidence preservation, spread to subcontractors) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (and notification details with suppliers and cloud providers. Request extended retention of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 683.00 Tm (necessary logs and independently verify impact on Company operations.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 661.00 Tm (The Service Desk coordinates external communications. Record actual contractual contacts,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 647.00 Tm (after-hours channels, primary and alternate personnel and last contact verification date in the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 633.00 Tm (register, available offline. Telephone consultation with the PPC alone does not complete required) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 619.00 Tm (formal reporting.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 597.00 Tm (\(5O7\) For corporate secret leakage, Legal and Information Management shall verify information) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 583.00 Tm (content, holder, confidentiality management, acquisition, use and disclosure routes, and affected) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 569.00 Tm (parties. Verify trade-secret status under the Unfair Competition Prevention Act and applicability) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 555.00 Tm (of contracts, copyright and criminal law; consider preservation of evidence, requests to stop use or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 541.00 Tm (disclosure, police consultation and legal action.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 519.00 Tm (\(5O8\) For large-scale system outages, verify outage scope, critical operations and customer) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 505.00 Tm (impacts, dependent services, data integrity and recovery estimates. Activate BCP / DRP, reduced) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 491.00 Tm (or alternate operations and user communications in parallel. State the basis and uncertainty of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 477.00 Tm (recovery estimates.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 455.00 Tm (\(5O9\) For major information leakage, corporate secret leakage or large-scale system outage,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 441.00 Tm (emergency headquarters shall coordinate with Legal, PR and responsible functions and determine) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 427.00 Tm (whether, when and by whom a press conference is needed based on societal impact, prevention of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 413.00 Tm (escalation and the need for explanation; President or delegate approves. Do not delay necessary) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 399.00 Tm (initial reports, notifications or disclosures to prepare a press conference.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 377.00 Tm (\(5O10\) PR shall distinguish confirmed and unverified facts and compile explanatory materials and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 363.00 Tm (anticipated Q&A covering chronology, impacts, cause investigation status, immediate measures,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 349.00 Tm (recovery outlook, recurrence prevention, victim response, contacts and next update. Do not assert) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 335.00 Tm (cause or responsibility before verification.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 313.00 Tm (\(5O11\) Legal, Privacy and technical personnel shall review public statements to prevent disclosure) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 299.00 Tm (of personal information, trade secrets and information that could facilitate attacks. PR shall) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 285.00 Tm (prepare speaker responsibilities, rehearsal, venue and streaming, media reception, Q&A records,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 271.00 Tm (post-conference corrections and further disclosure, and retain approval records and published) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 257.00 Tm (versions.) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 225.00 Tm (Chapter 6. Alternate Operations, Disaster Recovery and) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 207.00 Tm (Return to Normal) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 220 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 226.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 179.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 159.00 Tm (\(6P1\) Prioritize critical operations, maintain minimum service levels, verify security and data) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 145.00 Tm (integrity and return to normal operations in stages.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 123.00 Tm ([Standards]) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (10) Tj ET
+endstream
+endobj
+71 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+72 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+73 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+74 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 220 564 238] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+75 0 obj
+<< /Length 7199 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (\(6S1\) Business owners shall plan reduced operation, manual work, alternate sites, remote work,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (alternate outsourcing and restrictions on customer service. Even in emergencies, do not transfer) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 683.00 Tm (confidential information to unauthorized personal cloud services, personal media or external AI.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 661.00 Tm (\(6S2\) IT recovery officer shall select a verified clean recovery point and restore in dependency) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 647.00 Tm (order: authentication, network, infrastructure, applications and data. Successful backup) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 633.00 Tm (acquisition alone does not establish restorability.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 611.00 Tm (\(6S3\) Before normal return, verify containment and cause remediation, monitoring, vulnerability) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 597.00 Tm (treatment, data reconciliation, business acceptance, residual risk and rollback procedure; obtain) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 583.00 Tm (President or delegate approval.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 561.00 Tm ([Procedures]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 541.00 Tm (\(6O1\) Business owners shall record alternate operation start time, personnel, processing limits) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 527.00 Tm (and pending cases. Apply sequential numbering and approval for manual processing, prevent) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 513.00 Tm (duplicates, protect personal information and reconcile data entry upon return.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 491.00 Tm (\(6O2\) Before recovery, IT shall remove compromised elements, perform necessary rebuilding and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 477.00 Tm (rotate credentials. Isolate recovery environments, verify keys, certificates and settings, inspect) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 463.00 Tm (restored data, and test load and connectivity.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 441.00 Tm (\(6O3\) Identify the gap between recovery point and incident occurrence. Business personnel shall) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 427.00 Tm (reconcile lost transactions, backlogs, consistency with external services and duplicates. Record) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 413.00 Tm (actual RTO and RPO and report impacts of missed objectives.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 391.00 Tm (\(6O4\) Increase connections, users and transaction volume gradually. Stop or roll back if anomalies) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 377.00 Tm (occur. Set post-return monitoring period and assessment criteria for each incident.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 355.00 Tm (\(6O5\) Plan return from alternate environments as a separate change and test downtime, data) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 341.00 Tm (synchronization, user communications and rollback. Do not decide business resumption solely from a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 327.00 Tm (provider's recovery declaration.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 305.00 Tm (\(6O6\) Emergency headquarters shall verify continuity levels and residual risk and record President) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 291.00 Tm (or delegate approval to terminate activation. Continue investigation, statutory reporting,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 277.00 Tm (customer response and improvement thereafter.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 255.00 Tm (Figure 6. Alternate operations and normal return decision) Tj ET
+.32 .32 .27 RG .65 w 204 207 m 228 207 l S
+.32 .32 .27 RG .65 w 228 207 m 223.61208719054812 209.39712769302102 l S
+.32 .32 .27 RG .65 w 228 207 m 223.61208719054812 204.60287230697898 l S
+.32 .32 .27 RG .65 w 384 207 m 408 207 l S
+.32 .32 .27 RG .65 w 408 207 m 403.61208719054815 209.39712769302102 l S
+.32 .32 .27 RG .65 w 408 207 m 403.61208719054815 204.60287230697898 l S
+.32 .32 .27 RG .65 w 306 179 m 306 167 l S
+.32 .32 .27 RG .65 w 306 167 m 308.397127693021 171.38791280945188 l S
+.32 .32 .27 RG .65 w 306 167 m 303.602872306979 171.38791280945188 l S
+.32 .32 .27 RG .65 w 204 144.5 m 228 144.5 l S
+.32 .32 .27 RG .65 w 228 144.5 m 223.61208719054812 146.89712769302102 l S
+.32 .32 .27 RG .65 w 228 144.5 m 223.61208719054812 142.10287230697898 l S
+.32 .32 .27 RG .65 w 384 144.5 m 408 144.5 l S
+.32 .32 .27 RG .65 w 408 144.5 m 403.61208719054815 146.89712769302102 l S
+.32 .32 .27 RG .65 w 408 144.5 m 403.61208719054815 142.10287230697898 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 179 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 223.00 Tm (Begin alternate operations) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 212.00 Tm (Record backlog and duplicate) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 202.00 Tm (transactions) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 179 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 223.00 Tm (Remediate causes / safe) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 212.00 Tm (recovery) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 201.00 Tm (Restore dependent foundation) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 191.00 Tm (first) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 179 156 56 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 223.00 Tm (Business reconciliation /) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 212.00 Tm (acceptance) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 201.00 Tm (Evaluate actual RTO / RPO) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 122 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 155.00 Tm (Meet return conditions) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 54.00 144.00 Tm (President / delegate approves) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 122 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 155.00 Tm (Resume use gradually) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 234.00 144.00 Tm (Stop / roll back on anomalies) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 122 156 45 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 155.00 Tm (Monitor / decide termination) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 144.00 Tm (Continue reporting and) Tj ET
+BT /F1 8.6 Tf 0 0 0 rg 1 0 0 1 414.00 134.00 Tm (investigation) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (11) Tj ET
+endstream
+endobj
+76 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+77 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+78 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+79 0 obj
+<< /Length 5286 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 701.00 Tm (Chapter 7. Training, Exercises, Records and Improvement) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 696 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 702.00 Tm (Back to Contents) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 673.00 Tm ([Policy]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 653.00 Tm (\(7P1\) Verify feasibility of plans through exercises and actual results, and use audit and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 639.00 Tm (post-incident review results for improvement.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 617.00 Tm ([Standards]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 597.00 Tm (\(7S1\) All persons in scope shall learn reporting contacts, initial response, prohibited operations and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 583.00 Tm (alternate communication methods upon joining and annually. Verify competence of responsible) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 569.00 Tm (personnel and delegates to perform assigned duties.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 547.00 Tm (\(7S2\) In addition to tabletop exercises at least annually, test restoration of critical systems,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 533.00 Tm (alternate communications, contact trees and business reconciliation according to risk. Obtain prior) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 519.00 Tm (approval for impact, stop conditions and rollback for production tests.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 497.00 Tm (\(7S3\) Internal audit personnel shall maintain independence from response implementation and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 483.00 Tm (evaluate plans, records, exercises and corrective action. Do not make auditors emergency response) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 469.00 Tm (approvers.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 447.00 Tm ([Procedures]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 427.00 Tm (\(7O1\) Exercises shall combine scenarios such as ransomware, SaaS outage, site loss, major) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 413.00 Tm (supplier outage, staff shortages and erroneous AI input, including simultaneous loss of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 399.00 Tm (authentication and communications.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 377.00 Tm (\(7O6\) Include information leakage, corporate secret leakage, legal violations such as intellectual) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 363.00 Tm (property infringement and large-scale system outages. Exercise headquarters establishment, Legal) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 349.00 Tm (referrals, disclosure decisions and simulated press conferences. Determine treatment of violations) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 335.00 Tm (following fact-finding and prescribed procedures under disciplinary employment rules or contracts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 313.00 Tm (\(7O2\) Evaluate time from detection to receipt, decision and activation; restoration success; RTO) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 299.00 Tm (and RPO achievement; minimum business volume; contact reach rate; and backlog clearance. Review) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 285.00 Tm (significant incident delays as well as averages.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 263.00 Tm (\(7O3\) For critical incidents, aim to begin a post-incident review within 10 business days after) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 249.00 Tm (stabilization. Examine timeline, root causes, appropriateness of decisions, supplier response, costs) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 235.00 Tm (and effective measures.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 213.00 Tm (\(7O4\) Assign owners, deadlines, required budget and completion verifiers to improvements.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 199.00 Tm (Governance Committee shall review progress and reflect improvements in business objectives, risk) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 185.00 Tm (register, BIA, procedures and training.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 163.00 Tm (\(7O5\) The Service Desk shall link and retain incident records, approvals, evidence locations,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 149.00 Tm (notifications, recovery results and reviews. Determine retention under laws, contracts and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 135.00 Tm (records management rules; suspend disposal during litigation or investigation.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (12) Tj ET
+endstream
+endobj
+80 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+81 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+82 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+83 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 696 564 714] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+84 0 obj
+<< /Length 7479 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 711.00 Tm (Table 5. Required worksheets and management items) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 668 140 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Worksheet) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 188 668 376 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 679.00 Tm (Mandatory items) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 631 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (Emergency contact) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 642.00 Tm (register) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 631 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 654.00 Tm (Role, name, primary and alternate contacts, telephone, alternate route, night) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 642.00 Tm (/ holiday contact, last verification date) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 594 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 617.00 Tm (Critical activity / recovery) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 605.00 Tm (worksheet) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 594 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 617.00 Tm (BIA, RTO, RPO, dependencies, minimum business volume, alternate procedure,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 605.00 Tm (recovery and acceptance criteria) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 557 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 580.00 Tm (Incident / decision /) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 568.00 Tm (reporting register) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 557 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 580.00 Tm (Timeline, severity, decision-maker, response, notification deadline, evidence) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 568.00 Tm (location, next update time) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 520 140 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 543.00 Tm (Exercise / improvement) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 531.00 Tm (register) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 188 520 376 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 543.00 Tm (Scenario, measurement results, issues, owner, deadline, retest and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 194.00 531.00 Tm (completion verification) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 503.00 Tm (The Service Desk manages worksheet locations; responsible persons update them. Approved) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 489.00 Tm (registers are authoritative for actual contacts and activity-specific targets; do not use) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 475.00 Tm (illustrative telephone numbers or similar examples for operations.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 453.00 Tm (Figure 7. Exercises, post-incident review and improvement) Tj ET
+.32 .32 .27 RG .65 w 204 413 m 228 413 l S
+.32 .32 .27 RG .65 w 228 413 m 223.61208719054812 415.397127693021 l S
+.32 .32 .27 RG .65 w 228 413 m 223.61208719054812 410.602872306979 l S
+.32 .32 .27 RG .65 w 384 413 m 408 413 l S
+.32 .32 .27 RG .65 w 408 413 m 403.61208719054815 415.397127693021 l S
+.32 .32 .27 RG .65 w 408 413 m 403.61208719054815 410.602872306979 l S
+.32 .32 .27 RG .65 w 306 393 m 306 381 l S
+.32 .32 .27 RG .65 w 306 381 m 308.397127693021 385.38791280945185 l S
+.32 .32 .27 RG .65 w 306 381 m 303.602872306979 385.38791280945185 l S
+.32 .32 .27 RG .65 w 204 361 m 228 361 l S
+.32 .32 .27 RG .65 w 228 361 m 223.61208719054812 363.397127693021 l S
+.32 .32 .27 RG .65 w 228 361 m 223.61208719054812 358.602872306979 l S
+.32 .32 .27 RG .65 w 384 361 m 408 361 l S
+.32 .32 .27 RG .65 w 408 361 m 403.61208719054815 363.397127693021 l S
+.32 .32 .27 RG .65 w 408 361 m 403.61208719054815 358.602872306979 l S
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 393 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 421.00 Tm (Plans / BIA / recovery) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 410.00 Tm (procedures) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 393 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 421.00 Tm (Training / tabletop exercises /) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 410.00 Tm (restoration tests) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 393 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 421.00 Tm (Measure actual results /) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 410.00 Tm (post-incident review) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 341 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 54.00 369.00 Tm (Identify root causes and issues) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 228 341 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 369.00 Tm (Assign owners, deadlines and) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 234.00 358.00 Tm (budget) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 408 341 156 40 re B
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 369.00 Tm (Verify corrective action /) Tj ET
+BT /F2 9.2 Tf .32 .32 .27 rg 1 0 0 1 414.00 358.00 Tm (reflect in plans) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 309.00 Tm (Chapter 8. Related Documents, References and Revision) Tj ET
+BT /F2 14 Tf .32 .32 .27 rg 1 0 0 1 48.00 291.00 Tm (History) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 468 304 96 18 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 475.00 310.00 Tm (Back to Contents) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 263.00 Tm (Related documents: AI Acceptable Use Policy; Purchasing Procedure; Third-Party Management) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 249.00 Tm (Procedure; Security Management Procedure; Personal Information Procedure; Training and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 235.00 Tm (Awareness Policy; Cybersecurity Policy \(integrated development controls\); Risk Governance Policy;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 221.00 Tm (and Internal Audit Procedure. This document includes the functions of the Incident Response) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 207.00 Tm (Procedure. Where related documents refer to that title, apply this procedure.) Tj ET
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 48.00 185.00 Tm ([References]) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 165.00 Tm (1. NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 151.00 Tm (Cybersecurity Risk Management. 3 April 2025. NIST.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 137.00 Tm (https://csrc.nist.gov/pubs/sp/800/61/r3/final) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 115.00 Tm (2. Business Continuity Guidelines: Strategies and Responses to Overcome All Critical Events. March) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 101.00 Tm (2023. Cabinet Office, disaster management \(at publication\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 87.00 Tm (https://www.bousai.go.jp/kyoiku/kigyou/pdf/guideline202303.pdf) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (13) Tj ET
+endstream
+endobj
+85 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+86 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+87 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+88 0 obj
+<< /Type /Annot /Subtype /Link /Rect [468 304 564 322] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+89 0 obj
+<< /Length 5020 >>
+stream
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / BCP & INCIDENT RESPONSE) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 296 749 58 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 311.12 757.00 Tm (English) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 361 749 64 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 432 749 132 22 re B
+BT /F3 8 Tf .32 .32 .27 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
+.70 .56 .30 RG 1.2 w 48 738 m 461 738 l S
+.87 .77 .57 RG 1.2 w 461 738 m 564 738 l S
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 711.00 Tm (3. Act on the Protection of Personal Information \(Act No. 57 of 2003\). Promulgated 30 May) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 697.00 Tm (2003. Government / e-Gov. https://laws.e-gov.go.jp/law/415AC0000000057) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 675.00 Tm (4. Effective date of the 2015 amendment and history of the supervisory system. Fully effective) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 661.00 Tm (30 May 2017. PPC FY2025 annual report.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 647.00 Tm (https://www.ppc.go.jp/aboutus/report/annual_report_2025/) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 625.00 Tm (5. 2020 APPI amendment. Promulgated 12 June 2020; generally effective 1 April 2022. PPC.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 611.00 Tm (https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 589.00 Tm (6. Responses to leakage and useful materials. Continuously updated; accessed 25 November 2026 in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 575.00 Tm (original. PPC. https://www.ppc.go.jp/personalinfo/legal/leakAction/) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 553.00 Tm (7. Handbook for Protection of Confidential Information, Chapter 6, Response to Leakage Incidents.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 539.00 Tm (METI. https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/handbook/full.pdf) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 517.00 Tm (The Company's operational standards are based on these references. Internal exercise frequency,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 503.00 Tm (reporting interval and target review commencement are Company-defined and are not uniformly) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 489.00 Tm (mandated by the references. For legislation, verify provisions in force at the time of the incident,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 475.00 Tm (applicability and transitional measures.) Tj ET
+BT /F2 10.5 Tf .32 .32 .27 rg 1 0 0 1 48.00 453.00 Tm (Table 6. Document revision history) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 48 413.00 100 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 54.00 422.00 Tm (Date / version) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 148 413.00 170 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 154.00 422.00 Tm (Related date / basis) Tj ET
+.97 .95 .89 rg .72 .68 .58 RG .5 w 318 413.00 246 22.00 re B
+BT /F2 9 Tf 0 0 0 rg 1 0 0 1 324.00 422.00 Tm (Principal changes) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 383.00 100 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 54.00 400.00 Tm (30 May 2017 / 1.0) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 148 383.00 170 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 154.00 400.00 Tm (Initial issue; 2015 APPI amendment) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 318 383.00 246 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 324.00 400.00 Tm (Established BCP, incident response and personal) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 324.00 389.00 Tm (information incident coordination.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 361.00 100 22.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 54.00 370.00 Tm (Oct 2019 / 1.1) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 148 361.00 170 22.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 154.00 370.00 Tm (ISO 22301:2019) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 318 361.00 246 22.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 324.00 370.00 Tm (Aligned BIA, continuity strategy and exercises.) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 48 331.00 100 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 54.00 348.00 Tm (1 Apr 2022 / 1.2) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 148 331.00 170 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 154.00 348.00 Tm (General enforcement of 2020 APPI) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 154.00 337.00 Tm (amendment) Tj ET
+1 1 1 rg .72 .68 .58 RG .5 w 318 331.00 246 30.00 re B
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 324.00 348.00 Tm (Established leakage reporting and individual notification) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 324.00 337.00 Tm (assessment, deadline management and records.) Tj ET
+BT /F1 8.5 Tf 0 0 0 rg 1 0 0 1 48.00 318.00 Tm (Sample history; effective date: 30 May 2017. Later entries illustrate substantive changes.) Tj ET
+BT /F1 8.5 Tf 0 0 0 rg 1 0 0 1 48.00 307.00 Tm (Dates are model dates, not actual historical approval records.) Tj ET
+.32 .32 .27 RG .65 w 48 43 m 564 43 l S
+BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (14) Tj ET
+endstream
+endobj
+90 0 obj
+<< /Type /Annot /Subtype /Link /Rect [296 749 354 771] /Border [0 0 0] /Dest [7 0 R /Fit] >>
+endobj
+91 0 obj
+<< /Type /Annot /Subtype /Link /Rect [361 749 425 771] /Border [0 0 0] /A << /S /URI /URI (japanese-not-public.html) >> >>
+endobj
+92 0 obj
+<< /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
+endobj
+93 0 obj
+<< /Type /Outlines /First 94 0 R /Last 101 0 R /Count 8 >>
+endobj
+94 0 obj
+<< /Title (Chapter 1. Purpose, Scope and Response Structure) /Parent 93 0 R  /Next 95 0 R /Dest [8 0 R /XYZ null 725 null] >>
+endobj
+95 0 obj
+<< /Title (Chapter 2. Business Impact Analysis and Preparedness) /Parent 93 0 R /Prev 94 0 R /Next 96 0 R /Dest [10 0 R /XYZ null 725 null] >>
+endobj
+96 0 obj
+<< /Title (Chapter 3. Detection, Reporting and Initial Response) /Parent 93 0 R /Prev 95 0 R /Next 97 0 R /Dest [11 0 R /XYZ null 335 null] >>
+endobj
+97 0 obj
+<< /Title (Chapter 4. Activation, Command and Information Sharing) /Parent 93 0 R /Prev 96 0 R /Next 98 0 R /Dest [14 0 R /XYZ null 725 null] >>
+endobj
+98 0 obj
+<< /Title (Chapter 5. Containment, Investigation and External Response) /Parent 93 0 R /Prev 97 0 R /Next 99 0 R /Dest [15 0 R /XYZ null 675 null] >>
+endobj
+99 0 obj
+<< /Title (Chapter 6. Alternate Operations, Disaster Recovery and Return to Normal) /Parent 93 0 R /Prev 98 0 R /Next 100 0 R /Dest [16 0 R /XYZ null 249 null] >>
+endobj
+100 0 obj
+<< /Title (Chapter 7. Training, Exercises, Records and Improvement) /Parent 93 0 R /Prev 99 0 R /Next 101 0 R /Dest [18 0 R /XYZ null 725 null] >>
+endobj
+101 0 obj
+<< /Title (Chapter 8. Related Documents, References and Revision History) /Parent 93 0 R /Prev 100 0 R  /Dest [19 0 R /XYZ null 333 null] >>
+endobj
+xref
+0 102
+0000000000 65535 f 
+0000000009 00000 n 
+0000000100 00000 n 
+0000000247 00000 n 
+0000000346 00000 n 
+0000000444 00000 n 
+0000000541 00000 n 
+0000000682 00000 n 
+0000000916 00000 n 
+0000001101 00000 n 
+0000001279 00000 n 
+0000001465 00000 n 
+0000001651 00000 n 
+0000001830 00000 n 
+0000002009 00000 n 
+0000002195 00000 n 
+0000002381 00000 n 
+0000002567 00000 n 
+0000002746 00000 n 
+0000002932 00000 n 
+0000003118 00000 n 
+0000003297 00000 n 
+0000005878 00000 n 
+0000005987 00000 n 
+0000006126 00000 n 
+0000006259 00000 n 
+0000006381 00000 n 
+0000006504 00000 n 
+0000006627 00000 n 
+0000006750 00000 n 
+0000006873 00000 n 
+0000006996 00000 n 
+0000007119 00000 n 
+0000007242 00000 n 
+0000013816 00000 n 
+0000013925 00000 n 
+0000014064 00000 n 
+0000014197 00000 n 
+0000014306 00000 n 
+0000023156 00000 n 
+0000023265 00000 n 
+0000023404 00000 n 
+0000023537 00000 n 
+0000029282 00000 n 
+0000029391 00000 n 
+0000029530 00000 n 
+0000029663 00000 n 
+0000029772 00000 n 
+0000036793 00000 n 
+0000036902 00000 n 
+0000037041 00000 n 
+0000037174 00000 n 
+0000037283 00000 n 
+0000045384 00000 n 
+0000045493 00000 n 
+0000045632 00000 n 
+0000045765 00000 n 
+0000053799 00000 n 
+0000053908 00000 n 
+0000054047 00000 n 
+0000054180 00000 n 
+0000062059 00000 n 
+0000062168 00000 n 
+0000062307 00000 n 
+0000062440 00000 n 
+0000062549 00000 n 
+0000068043 00000 n 
+0000068152 00000 n 
+0000068291 00000 n 
+0000068424 00000 n 
+0000068533 00000 n 
+0000074208 00000 n 
+0000074317 00000 n 
+0000074456 00000 n 
+0000074589 00000 n 
+0000074698 00000 n 
+0000081949 00000 n 
+0000082058 00000 n 
+0000082197 00000 n 
+0000082330 00000 n 
+0000087668 00000 n 
+0000087777 00000 n 
+0000087916 00000 n 
+0000088049 00000 n 
+0000088158 00000 n 
+0000095689 00000 n 
+0000095798 00000 n 
+0000095937 00000 n 
+0000096070 00000 n 
+0000096179 00000 n 
+0000101251 00000 n 
+0000101360 00000 n 
+0000101499 00000 n 
+0000101632 00000 n 
+0000101707 00000 n 
+0000101849 00000 n 
+0000102008 00000 n 
+0000102167 00000 n 
+0000102328 00000 n 
+0000102494 00000 n 
+0000102673 00000 n 
+0000102837 00000 n 
+trailer
+<< /Size 102 /Root 1 0 R /Info 6 0 R >>
+startxref
+102995
+%%EOF
