@@ -71,11 +71,15 @@ const documents = [
   {
     "file": "GOV_AI_Acceptable_Use_Policy_JS_EN.pdf",
     "title": "Sample AI Acceptable Use Policy (AI AUP)"
+  },
+  {
+    "file": "GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+    "title": "Sample Training and Awareness Policy"
   }
 ];
 
 const fallbackFiles = {};
-const resolvedFiles = new Map([["GOV_01_BCP_and_Risk_Management.pdf","GOV_01_BCP_and_Risk_Management.pdf"],["GOV_13_PRINCE2_Project_Methodology.pdf","GOV_13_PRINCE2_Project_Methodology.pdf"],["GOV_05_Six_Sigma_DMADV.pdf","GOV_05_Six_Sigma_DMADV.pdf"],["GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","GOV_AI_Acceptable_Use_Policy_JS_EN.pdf"]]);
+const resolvedFiles = new Map([["GOV_01_BCP_and_Risk_Management.pdf","GOV_01_BCP_and_Risk_Management.pdf"],["GOV_13_PRINCE2_Project_Methodology.pdf","GOV_13_PRINCE2_Project_Methodology.pdf"],["GOV_05_Six_Sigma_DMADV.pdf","GOV_05_Six_Sigma_DMADV.pdf"],["GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","GOV_AI_Acceptable_Use_Policy_JS_EN.pdf"],["GOV_Training_and_Awareness_Policy_JS_EN.pdf","GOV_Training_and_Awareness_Policy_JS_EN.pdf"]]);
 const availableFiles = new Set(resolvedFiles.keys());
 const englishFiles = {};
 const list = document.getElementById('document-list');
