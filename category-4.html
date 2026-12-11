@@ -126,7 +126,7 @@ async function refreshAvailability() {
         if (response.status !== 404 && response.status !== 410) uncertain = true;
       } catch (_) { uncertain = true; }
     }
-    if (!uncertain) { availableFiles.delete(doc.file); resolvedFiles.delete(doc.file); }
+    // Preserve repository-confirmed links during deployment, cache or HEAD failures.
   }));
   render();
 }
