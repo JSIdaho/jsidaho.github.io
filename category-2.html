@@ -56,10 +56,10 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 // The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-2-itil";
 const documents = [
-{
-  "file": "ITIL_14_ITIL_2011_47_Case_Studies.pdf",
-  "title": "Applying ITIL 2011 to Business — 47 Case Studies (English / Japanese)"
-},
+  {
+    "file": "ITIL_14_ITIL_2011_47_Case_Studies.pdf",
+    "title": "Applying ITIL 2011 to Business — 47 Case Studies (English / Japanese)"
+  },
   {
     "file": "ITIL_04_ITIL_v3_Process_Mapping.pdf",
     "title": "ITIL v3 Process Mapping"
@@ -67,15 +67,11 @@ const documents = [
   {
     "file": "ITIL_02_ITIL4_Business_Hotel_JS.pdf",
     "title": "Another ITIL® 4 Story of a Japanese Business Hotel"
-  },
-  {
-    "file": "ITIL_04_ITIL_2011_Business_Strategy_JS.pdf",
-    "title": "ITIL 2011 and Business Strategy"
   }
 ];
 
 const fallbackFiles = {};
-const resolvedFiles = new Map([["ITIL_04_ITIL_v3_Process_Mapping.pdf","ITIL_04_ITIL_v3_Process_Mapping.pdf"],["ITIL_02_ITIL4_Business_Hotel_JS.pdf","ITIL_02_ITIL4_Business_Hotel_JS.pdf"],["ITIL_04_ITIL_2011_Business_Strategy_JS.pdf","ITIL_04_ITIL_2011_Business_Strategy_JS.pdf"]]);
+const resolvedFiles = new Map([["ITIL_04_ITIL_v3_Process_Mapping.pdf","ITIL_04_ITIL_v3_Process_Mapping.pdf"],["ITIL_02_ITIL4_Business_Hotel_JS.pdf","ITIL_02_ITIL4_Business_Hotel_JS.pdf"]]);
 resolvedFiles.set("ITIL_14_ITIL_2011_47_Case_Studies.pdf","ITIL_14_ITIL_2011_47_Case_Studies.pdf");
 const availableFiles = new Set(resolvedFiles.keys());
 const englishFiles = {"ITIL_14_ITIL_2011_47_Case_Studies.pdf":"ITIL_14_ITIL_2011_47_Case_Studies.pdf"};
