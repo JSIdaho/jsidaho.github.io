@@ -87,7 +87,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 154 0 R /Annots [155 0 R 156 0 R 157 0 R] >>
 endobj
 30 0 obj
-<< /Length 3936 >>
+<< /Length 3917 >>
 stream
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / CYBERSECURITY) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 296 749 58 22 re B
@@ -135,7 +135,7 @@ BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 215.00 Tm (Document Revision History) Tj E
 BT /F2 10.5 Tf .34 .40 .15 rg 1 0 0 1 544.00 215.00 Tm (18) Tj ET
 BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 190.00 Tm (Control-to-Chapter Mapping) Tj ET
 BT /F2 10.5 Tf .34 .40 .15 rg 1 0 0 1 544.00 190.00 Tm (19) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 165.00 Tm (Appendix A. Historical PCI DSS v4.0 Numeric Reference) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 165.00 Tm (Appendix A. Cybersecurity Standards) Tj ET
 BT /F2 10.5 Tf .34 .40 .15 rg 1 0 0 1 544.00 165.00 Tm (20) Tj ET
 .34 .40 .15 RG .5 w 48 43 m 564 43 l S [] 0 d
 BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
@@ -1737,7 +1737,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [468 696 564 714] /Border [0 0 0] /Dest [7 0 R /Fit] >>
 endobj
 141 0 obj
-<< /Length 7767 >>
+<< /Length 6932 >>
 stream
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / CYBERSECURITY) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 296 749 58 22 re B
@@ -1835,22 +1835,13 @@ BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 307.00 Tm (A.3.17, A.3.25) Tj ET
 BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 190.00 307.00 Tm (Training, logs) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 464 296 100 25 re B
 BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 470.00 307.00 Tm (11, 12) Tj ET
-BT /F2 14 Tf .34 .40 .15 rg 1 0 0 1 48.00 269.00 Tm (Appendix A. Historical PCI DSS v4.0 Numeric Reference) Tj ET
+BT /F2 14 Tf .34 .40 .15 rg 1 0 0 1 48.00 269.00 Tm (Appendix A. Cybersecurity Standards) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 468 264 96 18 re B
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 475.00 270.00 Tm (Back to Contents) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 241.00 Tm (The following English table transcribes the numeric comparisons in the author's PCI DSS v4.0) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 227.00 Tm (study, pages 2-6. It is a historical reference, not an authoritative PCI DSS checklist or a) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 213.00 Tm (statement of current compliance. Original requirement numbering and interpretations are retained) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 199.00 Tm (for review; some references and values require checking against the applicable official standard) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 185.00 Tm (before use. Company standards in Chapters 4, 6, 10 and 11 take precedence internally where) Tj ET
-BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 171.00 Tm (stricter; separately satisfy applicable contractual requirements.) Tj ET
-BT /F2 10.5 Tf .34 .40 .15 rg 1 0 0 1 48.00 149.00 Tm (Table A1. Source PCI DSS v4.0 numerical comparisons) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 48 106 85 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 117.00 Tm (Source ref.) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 133 106 210 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 117.00 Tm (Subject / numeric value in source study) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 343 106 221 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 117.00 Tm (Comparison and source notes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 241.00 Tm (These standards set the organization's minimum cybersecurity requirements. Apply them to) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 227.00 Tm (in-scope assets and activities as appropriate. Chapters 4, 6, 10 and 11 take precedence) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 213.00 Tm (where stricter; separately comply with applicable legal and contractual requirements.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 48.00 199.00 Tm (Any exception must be time-limited, risk-assessed and approved under the relevant procedure.) Tj ET
 .34 .40 .15 RG .5 w 48 43 m 564 43 l S [] 0 d
 BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
 BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (20) Tj ET
@@ -1869,7 +1860,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [468 264 564 282] /Border [0 0 0] /Dest [7 0 R /Fit] >>
 endobj
 146 0 obj
-<< /Length 9135 >>
+<< /Length 5722 >>
 stream
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / CYBERSECURITY) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 296 749 58 22 re B
@@ -1880,127 +1871,75 @@ BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
 .92 .52 .19 RG 1.2 w 48 738 m 461 738 l S
 .69 .79 .31 RG 1.2 w 461 738 m 564 738 l S
-BT /F2 10 Tf .34 .40 .15 rg 1 0 0 1 48.00 711.00 Tm (Table A1. Source PCI DSS v4.0 numerical comparisons \(continued\)) Tj ET
+BT /F2 10 Tf .34 .40 .15 rg 1 0 0 1 48.00 711.00 Tm (Table A1. Cybersecurity Standards) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 48 668 85 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Source ref.) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 133 668 210 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 679.00 Tm (Subject / numeric value in source study) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 343 668 221 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 679.00 Tm (Comparison and source notes) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 619 85 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (1.2.7) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 619 210 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 654.00 Tm (NSC ruleset review: at least every 6) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 642.00 Tm (months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 619 221 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 654.00 Tm (Unchanged; terminology broadened from) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 642.00 Tm (firewall/router to network security) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 630.00 Tm (controls.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 582 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 605.00 Tm (3.2.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 582 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 605.00 Tm (Account-data retention review: at least) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 593.00 Tm (every 3 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 582 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 605.00 Tm (Frequency unchanged; account data scope) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 593.00 Tm (broader than CHD in source comparison.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 545 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 568.00 Tm (3.3) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 545 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 568.00 Tm (PAN display: BIN and last 4 digits) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 556.00 Tm (maximum) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 545 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 568.00 Tm (Source reference retained; BIN replaces) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 556.00 Tm (fixed first six digits terminology.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 496 85 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 531.00 Tm (5.3.2) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 496 210 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 531.00 Tm (Anti-malware auto-update; risk-based) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 519.00 Tm (periodic/active scans or continuous) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 507.00 Tm (behavioral analysis) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 496 221 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 531.00 Tm (Source distinguishes continuous behavioral) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 519.00 Tm (analysis from earlier scanning.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 459 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 482.00 Tm (6.2.2) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 459 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 482.00 Tm (Bespoke/custom developer training: at) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 470.00 Tm (least every 12 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 459 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 482.00 Tm (Annual frequency retained; scope and timing) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 470.00 Tm (clarified.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 422 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 445.00 Tm (6.3.3) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 422 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 445.00 Tm (Critical/high security patches: within 1) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 433.00 Tm (month of release) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 422 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 445.00 Tm (Unchanged in source; stricter company) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 433.00 Tm (deadline for critical: 7 days.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 385 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 408.00 Tm (6.3.3) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 385 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 408.00 Tm (Other patches: risk-appropriate period) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 385 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 408.00 Tm (Risk analysis determines priority; source) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 396.00 Tm (compares previous 2-3 month guidance.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 348 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 371.00 Tm (6.4.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 348 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 371.00 Tm (Public web application assessment: at) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 359.00 Tm (least every 12 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 348 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 371.00 Tm (Source comparison; manual/automated) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 359.00 Tm (review.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 299 85 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 334.00 Tm (7.2.4) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 299 210 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 334.00 Tm (All user access reviews incl.) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 322.00 Tm (third-party/vendor cloud accounts: every) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 310.00 Tm (6 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 299 221 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 334.00 Tm (New requirement in source study; owners) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 322.00 Tm (review appropriateness.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 262 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 285.00 Tm (8.2.6) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 262 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 285.00 Tm (Inactive accounts: remove/disable within) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 273.00 Tm (90 days) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 262 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 285.00 Tm (Frequency unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 225 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 248.00 Tm (8.2.8) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 225 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 248.00 Tm (Idle session reauthentication: 15 minutes) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 236.00 Tm (or more) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 225 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 248.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 176 85 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 211.00 Tm (8.3.4) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 176 210 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 211.00 Tm (Lockout: no more than 10 failed) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 199.00 Tm (attempts; at least 30 minutes or identity) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 187.00 Tm (confirmed) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 176 221 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 211.00 Tm (Source compares earlier 6 attempts and) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 199.00 Tm (administrator reset.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 127 85 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 162.00 Tm (8.3.9) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 127 210 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 162.00 Tm (Password change: source says no periodic) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 150.00 Tm (change with MFA; without MFA 90 days) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 138.00 Tm (or dynamic risk analysis) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 127 221 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 162.00 Tm (Historical study interpretation; verify) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 150.00 Tm (applicability and exact condition.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 90 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 113.00 Tm (8.3.6) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 90 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 113.00 Tm (Password minimum: 12 characters; 8 if) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 101.00 Tm (system cannot support 12) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 90 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 113.00 Tm (Source compares 7-character previous) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 101.00 Tm (minimum; Company requires 15.) Tj ET
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Control ID) Tj ET
+.96 .96 .85 rg .70 .72 .57 RG .5 w 133 668 431 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 679.00 Tm (Mandatory cybersecurity requirement) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 631 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (A1-01) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 631 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 654.00 Tm (Review network security control rulesets at least every 6 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 594 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 617.00 Tm (A1-02) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 594 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 617.00 Tm (Review account-data retention at least every 3 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 557 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 580.00 Tm (A1-03) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 557 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 580.00 Tm (Where PAN is handled, display no more than the BIN and last 4 digits.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 520 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 543.00 Tm (A1-04) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 520 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 543.00 Tm (Automatically update anti-malware; use risk-based periodic or active scans,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 531.00 Tm (or continuous behavioral analysis.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 483 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 506.00 Tm (A1-05) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 483 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 506.00 Tm (Train bespoke and custom software developers at least every 12 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 446 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 469.00 Tm (A1-06) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 446 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 469.00 Tm (Remediate critical vulnerabilities generally within 7 days and high within 30) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 457.00 Tm (days \(Chapter 10\).) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 409 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 432.00 Tm (A1-07) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 409 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 432.00 Tm (Remediate other vulnerabilities according to Chapter 10: medium within 90) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 420.00 Tm (days; low within 180 days.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 372 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 395.00 Tm (A1-08) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 372 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 395.00 Tm (Assess public web applications at least annually, before initial release and) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 383.00 Tm (after significant changes.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 335 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 358.00 Tm (A1-09) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 335 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 358.00 Tm (Review user and third-party access at least every 6 months; review privileged) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 346.00 Tm (access quarterly.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 298 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 321.00 Tm (A1-10) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 298 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 321.00 Tm (Remove or disable inactive accounts within 90 days.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 261 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 284.00 Tm (A1-11) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 261 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 284.00 Tm (Require reauthentication after 15 minutes of inactivity.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 224 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 247.00 Tm (A1-12) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 224 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 247.00 Tm (Lock accounts after no more than 10 failed attempts; maintain lockout for at) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 235.00 Tm (least 30 minutes or until identity is confirmed.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 187 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 210.00 Tm (A1-13) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 187 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 210.00 Tm (Follow Table 3: generally no periodic password change; change on compromise,) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 198.00 Tm (suspicion or initial password.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 150 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 173.00 Tm (A1-14) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 150 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 173.00 Tm (Require passwords of at least 15 characters, including where MFA is used) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 161.00 Tm (\(Table 3\).) Tj ET
 .34 .40 .15 RG .5 w 48 43 m 564 43 l S [] 0 d
 BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
 BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (21) Tj ET
@@ -2016,7 +1955,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
 endobj
 150 0 obj
-<< /Length 9412 >>
+<< /Length 6422 >>
 stream
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / CYBERSECURITY) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 296 749 58 22 re B
@@ -2027,135 +1966,85 @@ BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
 .92 .52 .19 RG 1.2 w 48 738 m 461 738 l S
 .69 .79 .31 RG 1.2 w 461 738 m 564 738 l S
-BT /F2 10 Tf .34 .40 .15 rg 1 0 0 1 48.00 711.00 Tm (Table A1. Source PCI DSS v4.0 numerical comparisons \(continued\)) Tj ET
+BT /F2 10 Tf .34 .40 .15 rg 1 0 0 1 48.00 711.00 Tm (Table A1. Cybersecurity Standards \(continued\)) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 48 668 85 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Source ref.) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 133 668 210 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 679.00 Tm (Subject / numeric value in source study) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 343 668 221 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 679.00 Tm (Comparison and source notes) Tj ET
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Control ID) Tj ET
+.96 .96 .85 rg .70 .72 .57 RG .5 w 133 668 431 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 679.00 Tm (Mandatory cybersecurity requirement) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 631 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (8.3.7) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 631 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 654.00 Tm (Password reuse: source states MFA N/A;) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 642.00 Tm (without MFA at least last 4 / 12 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 631 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 654.00 Tm (Historical interpretation; verify against) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 642.00 Tm (official wording, not a company exception.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (A1-15) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 631 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 654.00 Tm (Prohibit password reuse regardless of MFA; follow Table 3 and any stricter) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 642.00 Tm (applicable obligations.) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 594 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 617.00 Tm (8.3.10.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 594 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 617.00 Tm (SP password interval: source states MFA) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 605.00 Tm (no periodic change; otherwise 90 days) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 594 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 617.00 Tm (Historical interpretation; verify official) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 605.00 Tm (requirement.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 617.00 Tm (A1-16) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 594 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 617.00 Tm (Apply Table 3 to service-provider passwords; meet any applicable 90-day) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 605.00 Tm (contractual rotation requirement.) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 557 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 580.00 Tm (9.2.2) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 557 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 580.00 Tm (Sensitive CDE physical access records: at) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 568.00 Tm (least 3 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 557 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 580.00 Tm (Subject to legal restrictions.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 580.00 Tm (A1-17) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 557 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 580.00 Tm (Retain sensitive physical-access records for at least 3 months, subject to) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 568.00 Tm (legal restrictions.) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 520 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 543.00 Tm (10.5.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 520 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 543.00 Tm (Audit logs: 12 months; last 3 immediately) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 531.00 Tm (available) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 520 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 543.00 Tm (Unchanged.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 543.00 Tm (A1-18) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 520 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 543.00 Tm (Retain audit logs for at least 12 months; keep the most recent 3 months) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 531.00 Tm (immediately available.) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 483 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 506.00 Tm (10.6.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 483 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 506.00 Tm (Log review: daily) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 483 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 506.00 Tm (Source numbering retained; daily includes) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 494.00 Tm (non-business days.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 506.00 Tm (A1-19) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 483 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 506.00 Tm (Review applicable security logs daily, including non-business days.) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 446 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 469.00 Tm (11.2.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 446 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 469.00 Tm (Unauthorized wireless AP detection: at) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 457.00 Tm (least every 3 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 446 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 469.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 397 85 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 432.00 Tm (11.3.1.2 /) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 420.00 Tm (11.3.1.3) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 397 210 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 432.00 Tm (Internal vulnerability scans: every 3) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 420.00 Tm (months and as needed after changes) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 408.00 Tm (affecting CDE) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 397 221 49 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 432.00 Tm (Source numbering retained; verify exact) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 420.00 Tm (references.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 360 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 383.00 Tm (11.3.2 /) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 371.00 Tm (11.3.2.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 360 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 383.00 Tm (External scans: every 3 months and after) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 371.00 Tm (significant changes) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 360 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 383.00 Tm (Source notes ASV requirement; company) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 371.00 Tm (external scans monthly.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 323 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 346.00 Tm (11.4.2) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 323 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 346.00 Tm (Internal penetration test: every 12) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 334.00 Tm (months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 323 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 346.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 286 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 309.00 Tm (11.4.3) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 286 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 309.00 Tm (External penetration test: every 12) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 297.00 Tm (months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 286 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 309.00 Tm (Source also refers to 11.4.7 for) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 297.00 Tm (multi-tenant provider support.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 249 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 272.00 Tm (11.4.5) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 249 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 272.00 Tm (Segmentation penetration test: every 12) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 260.00 Tm (months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 249 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 272.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 212 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 235.00 Tm (11.4.6) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 212 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 235.00 Tm (SP segmentation penetration test: every) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 223.00 Tm (6 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 212 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 235.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 175 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 198.00 Tm (11.5.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 175 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 198.00 Tm (Critical-file comparison/change) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 186.00 Tm (detection: source states daily) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 175 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 198.00 Tm (Historical study wording/number retained;) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 186.00 Tm (verify current applicable frequency.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 138 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 161.00 Tm (12.4.2) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 138 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 161.00 Tm (SP operational policy/procedure review:) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 149.00 Tm (every 3 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 138 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 161.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 101 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 124.00 Tm (12.5.1) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 101 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 124.00 Tm (CDE component inventory review: source) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 112.00 Tm (states every 12 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 101 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 124.00 Tm (Historical study; verify exact requirement.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 64 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 87.00 Tm (12.6.2) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 64 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 87.00 Tm (Awareness programme: at least every 12) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 75.00 Tm (months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 64 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 87.00 Tm (Source notes phishing/social engineering and) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 75.00 Tm (31 March 2025 transition.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 469.00 Tm (A1-20) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 446 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 469.00 Tm (Detect unauthorized wireless access points at least every 3 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 409 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 432.00 Tm (A1-21) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 409 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 432.00 Tm (Scan internal assets at least quarterly and after significant changes \(Table) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 420.00 Tm (4\).) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 372 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 395.00 Tm (A1-22) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 372 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 395.00 Tm (Scan external-facing assets at least monthly and after significant changes) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 383.00 Tm (\(Table 4\).) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 335 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 358.00 Tm (A1-23) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 335 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 358.00 Tm (Perform internal penetration testing at least annually and after significant) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 346.00 Tm (changes.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 298 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 321.00 Tm (A1-24) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 298 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 321.00 Tm (Perform external penetration testing at least annually and after significant) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 309.00 Tm (changes.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 261 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 284.00 Tm (A1-25) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 261 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 284.00 Tm (Verify segmentation at least annually and after significant changes.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 224 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 247.00 Tm (A1-26) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 224 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 247.00 Tm (For service providers, test applicable segmentation at least every 6 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 187 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 210.00 Tm (A1-27) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 187 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 210.00 Tm (Compare critical files and detect unauthorized changes daily.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 150 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 173.00 Tm (A1-28) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 150 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 173.00 Tm (For service providers, review operational policies and procedures at least) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 161.00 Tm (every 3 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 113 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 136.00 Tm (A1-29) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 113 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 136.00 Tm (Review the inventory of in-scope system components at least every 12 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 76 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 99.00 Tm (A1-30) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 76 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 99.00 Tm (Provide security awareness training at least every 12 months, including) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 87.00 Tm (phishing and social engineering.) Tj ET
 .34 .40 .15 RG .5 w 48 43 m 564 43 l S [] 0 d
 BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
 BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (22) Tj ET
@@ -2171,7 +2060,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [432 749 564 771] /Border [0 0 0] /A << /S /URI /URI (../category-3.html) >> >>
 endobj
 154 0 obj
-<< /Length 3946 >>
+<< /Length 2846 >>
 stream
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 48.00 757.00 Tm (GOVERNANCE / CYBERSECURITY) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 296 749 58 22 re B
@@ -2182,52 +2071,35 @@ BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 374.84 757.00 Tm (Japanese) Tj ET
 BT /F3 8 Tf .34 .40 .15 rg 1 0 0 1 452.08 757.00 Tm (Back to Category Home) Tj ET
 .92 .52 .19 RG 1.2 w 48 738 m 461 738 l S
 .69 .79 .31 RG 1.2 w 461 738 m 564 738 l S
-BT /F2 10 Tf .34 .40 .15 rg 1 0 0 1 48.00 711.00 Tm (Table A1. Source PCI DSS v4.0 numerical comparisons \(continued\)) Tj ET
+BT /F2 10 Tf .34 .40 .15 rg 1 0 0 1 48.00 711.00 Tm (Table A1. Cybersecurity Standards \(continued\)) Tj ET
 .96 .96 .85 rg .70 .72 .57 RG .5 w 48 668 85 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Source ref.) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 133 668 210 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 679.00 Tm (Subject / numeric value in source study) Tj ET
-.96 .96 .85 rg .70 .72 .57 RG .5 w 343 668 221 25 re B
-BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 679.00 Tm (Comparison and source notes) Tj ET
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 679.00 Tm (Control ID) Tj ET
+.96 .96 .85 rg .70 .72 .57 RG .5 w 133 668 431 25 re B
+BT /F2 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 679.00 Tm (Mandatory cybersecurity requirement) Tj ET
 1 1 1 rg .70 .72 .57 RG .5 w 48 631 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (12.6.3) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 631 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 654.00 Tm (Policy/procedure acknowledgement: every) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 642.00 Tm (12 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 631 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 654.00 Tm (Source compares applicable personnel and) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 642.00 Tm (records; verify acknowledgement wording.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 606 85 25 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 617.00 Tm (12.8.4) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 606 210 25 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 617.00 Tm (TPSP PCI DSS status: every 12 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 606 221 25 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 617.00 Tm (Unchanged.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 569 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 592.00 Tm (12.8.4) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 569 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 592.00 Tm (Review shared/TPSP responsibilities:) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 580.00 Tm (risk-appropriate frequency) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 569 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 592.00 Tm (Source customized approach note; verify) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 580.00 Tm (precise reference.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 532 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 555.00 Tm (12.10.4) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 532 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 555.00 Tm (Incident response personnel training:) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 543.00 Tm (risk-appropriate frequency) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 532 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 555.00 Tm (Source customized approach note; verify) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 543.00 Tm (exact requirement and frequency.) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 48 495 85 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 518.00 Tm (Appendix) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 506.00 Tm (A1.1.4) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 133 495 210 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 518.00 Tm (Multi-tenant SP segmentation) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 506.00 Tm (effectiveness: at least every 6 months) Tj ET
-1 1 1 rg .70 .72 .57 RG .5 w 343 495 221 37 re B
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 518.00 Tm (Source notes penetration testing; verify) Tj ET
-BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 349.00 506.00 Tm (scope and numbering.) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 654.00 Tm (A1-31) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 631 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 654.00 Tm (Obtain acknowledgement of applicable policies and procedures at least every) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 642.00 Tm (12 months.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 594 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 617.00 Tm (A1-32) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 594 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 617.00 Tm (Review third-party service provider compliance status at least every 12) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 605.00 Tm (months, where applicable.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 557 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 580.00 Tm (A1-33) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 557 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 580.00 Tm (Review shared and third-party service-provider responsibilities at a) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 568.00 Tm (risk-appropriate frequency.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 520 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 543.00 Tm (A1-34) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 520 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 543.00 Tm (Train incident-response personnel at a risk-appropriate frequency.) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 48 483 85 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 54.00 506.00 Tm (A1-35) Tj ET
+1 1 1 rg .70 .72 .57 RG .5 w 133 483 431 37 re B
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 506.00 Tm (For multi-tenant service providers, test applicable segmentation) Tj ET
+BT /F1 9.5 Tf 0 0 0 rg 1 0 0 1 139.00 494.00 Tm (effectiveness at least every 6 months.) Tj ET
 .34 .40 .15 RG .5 w 48 43 m 564 43 l S [] 0 d
 BT /F3 8 Tf 0 0 0 rg 1 0 0 1 48.00 28.00 Tm (Copyright J.S. All rights reserved.) Tj ET
 BT /F3 9 Tf 0 0 0 rg 1 0 0 1 303.00 28.00 Tm (23) Tj ET
@@ -2297,7 +2169,7 @@ endobj
 << /Title (Control-to-Chapter Mapping) /Parent 158 0 R /Prev 174 0 R /Next 176 0 R /Dest [25 0 R /XYZ null 725 null] >>
 endobj
 176 0 obj
-<< /Title (Appendix A. Historical PCI DSS v4.0 Numeric Reference) /Parent 158 0 R /Prev 175 0 R  /Dest [26 0 R /XYZ null 293 null] >>
+<< /Title (Appendix A. Cybersecurity Standards) /Parent 158 0 R /Prev 175 0 R  /Dest [26 0 R /XYZ null 293 null] >>
 endobj
 xref
 0 177
@@ -2332,154 +2204,154 @@ xref
 0000004786 00000 n 
 0000004969 00000 n 
 0000005152 00000 n 
-0000009140 00000 n 
-0000009249 00000 n 
-0000009388 00000 n 
-0000009521 00000 n 
-0000009643 00000 n 
-0000009765 00000 n 
-0000009888 00000 n 
-0000010011 00000 n 
-0000010134 00000 n 
-0000010257 00000 n 
-0000010380 00000 n 
-0000010503 00000 n 
-0000010626 00000 n 
-0000010749 00000 n 
-0000010872 00000 n 
-0000010995 00000 n 
-0000011118 00000 n 
-0000011241 00000 n 
-0000011364 00000 n 
-0000011487 00000 n 
-0000011610 00000 n 
-0000011733 00000 n 
-0000018447 00000 n 
-0000018556 00000 n 
-0000018695 00000 n 
-0000018828 00000 n 
-0000018937 00000 n 
-0000025342 00000 n 
-0000025451 00000 n 
-0000025590 00000 n 
-0000025723 00000 n 
-0000025832 00000 n 
-0000031060 00000 n 
-0000031169 00000 n 
-0000031308 00000 n 
-0000031441 00000 n 
-0000031550 00000 n 
-0000031659 00000 n 
-0000037204 00000 n 
-0000037313 00000 n 
-0000037452 00000 n 
-0000037585 00000 n 
-0000037694 00000 n 
-0000042691 00000 n 
-0000042800 00000 n 
-0000042939 00000 n 
-0000043072 00000 n 
-0000043181 00000 n 
-0000043290 00000 n 
-0000048212 00000 n 
-0000048321 00000 n 
-0000048460 00000 n 
-0000048593 00000 n 
-0000048702 00000 n 
-0000048811 00000 n 
-0000054411 00000 n 
-0000054520 00000 n 
-0000054659 00000 n 
-0000054792 00000 n 
-0000054901 00000 n 
-0000061421 00000 n 
-0000061530 00000 n 
-0000061669 00000 n 
-0000061802 00000 n 
-0000069191 00000 n 
-0000069300 00000 n 
-0000069439 00000 n 
-0000069572 00000 n 
-0000077720 00000 n 
-0000077829 00000 n 
-0000077969 00000 n 
-0000078103 00000 n 
-0000085548 00000 n 
-0000085658 00000 n 
-0000085798 00000 n 
-0000085932 00000 n 
-0000092454 00000 n 
-0000092564 00000 n 
-0000092704 00000 n 
-0000092838 00000 n 
-0000098989 00000 n 
-0000099099 00000 n 
-0000099239 00000 n 
-0000099373 00000 n 
-0000099483 00000 n 
-0000103943 00000 n 
-0000104053 00000 n 
-0000104193 00000 n 
-0000104327 00000 n 
-0000104437 00000 n 
-0000104547 00000 n 
-0000104657 00000 n 
-0000110189 00000 n 
-0000110299 00000 n 
-0000110439 00000 n 
-0000110573 00000 n 
-0000110683 00000 n 
-0000115795 00000 n 
-0000115905 00000 n 
-0000116045 00000 n 
-0000116179 00000 n 
-0000121875 00000 n 
-0000121985 00000 n 
-0000122125 00000 n 
-0000122259 00000 n 
-0000122369 00000 n 
-0000131232 00000 n 
-0000131342 00000 n 
-0000131482 00000 n 
-0000131616 00000 n 
-0000131726 00000 n 
-0000139546 00000 n 
-0000139656 00000 n 
-0000139796 00000 n 
-0000139930 00000 n 
-0000140040 00000 n 
-0000149228 00000 n 
-0000149338 00000 n 
-0000149478 00000 n 
-0000149612 00000 n 
-0000159077 00000 n 
-0000159187 00000 n 
-0000159327 00000 n 
-0000159461 00000 n 
-0000163460 00000 n 
-0000163570 00000 n 
-0000163710 00000 n 
-0000163844 00000 n 
-0000163922 00000 n 
-0000164059 00000 n 
-0000164210 00000 n 
-0000164369 00000 n 
-0000164524 00000 n 
-0000164687 00000 n 
-0000164825 00000 n 
-0000164969 00000 n 
-0000165105 00000 n 
-0000165258 00000 n 
-0000165434 00000 n 
-0000165586 00000 n 
-0000165755 00000 n 
-0000165896 00000 n 
-0000166068 00000 n 
-0000166189 00000 n 
-0000166325 00000 n 
-0000166462 00000 n 
+0000009122 00000 n 
+0000009231 00000 n 
+0000009370 00000 n 
+0000009503 00000 n 
+0000009625 00000 n 
+0000009747 00000 n 
+0000009870 00000 n 
+0000009993 00000 n 
+0000010116 00000 n 
+0000010239 00000 n 
+0000010362 00000 n 
+0000010485 00000 n 
+0000010608 00000 n 
+0000010731 00000 n 
+0000010854 00000 n 
+0000010977 00000 n 
+0000011100 00000 n 
+0000011223 00000 n 
+0000011346 00000 n 
+0000011469 00000 n 
+0000011592 00000 n 
+0000011715 00000 n 
+0000018429 00000 n 
+0000018538 00000 n 
+0000018677 00000 n 
+0000018810 00000 n 
+0000018919 00000 n 
+0000025324 00000 n 
+0000025433 00000 n 
+0000025572 00000 n 
+0000025705 00000 n 
+0000025814 00000 n 
+0000031042 00000 n 
+0000031151 00000 n 
+0000031290 00000 n 
+0000031423 00000 n 
+0000031532 00000 n 
+0000031641 00000 n 
+0000037186 00000 n 
+0000037295 00000 n 
+0000037434 00000 n 
+0000037567 00000 n 
+0000037676 00000 n 
+0000042673 00000 n 
+0000042782 00000 n 
+0000042921 00000 n 
+0000043054 00000 n 
+0000043163 00000 n 
+0000043272 00000 n 
+0000048194 00000 n 
+0000048303 00000 n 
+0000048442 00000 n 
+0000048575 00000 n 
+0000048684 00000 n 
+0000048793 00000 n 
+0000054393 00000 n 
+0000054502 00000 n 
+0000054641 00000 n 
+0000054774 00000 n 
+0000054883 00000 n 
+0000061403 00000 n 
+0000061512 00000 n 
+0000061651 00000 n 
+0000061784 00000 n 
+0000069173 00000 n 
+0000069282 00000 n 
+0000069421 00000 n 
+0000069554 00000 n 
+0000077702 00000 n 
+0000077811 00000 n 
+0000077951 00000 n 
+0000078085 00000 n 
+0000085530 00000 n 
+0000085640 00000 n 
+0000085780 00000 n 
+0000085914 00000 n 
+0000092436 00000 n 
+0000092546 00000 n 
+0000092686 00000 n 
+0000092820 00000 n 
+0000098971 00000 n 
+0000099081 00000 n 
+0000099221 00000 n 
+0000099355 00000 n 
+0000099465 00000 n 
+0000103925 00000 n 
+0000104035 00000 n 
+0000104175 00000 n 
+0000104309 00000 n 
+0000104419 00000 n 
+0000104529 00000 n 
+0000104639 00000 n 
+0000110171 00000 n 
+0000110281 00000 n 
+0000110421 00000 n 
+0000110555 00000 n 
+0000110665 00000 n 
+0000115777 00000 n 
+0000115887 00000 n 
+0000116027 00000 n 
+0000116161 00000 n 
+0000121857 00000 n 
+0000121967 00000 n 
+0000122107 00000 n 
+0000122241 00000 n 
+0000122351 00000 n 
+0000131214 00000 n 
+0000131324 00000 n 
+0000131464 00000 n 
+0000131598 00000 n 
+0000131708 00000 n 
+0000138694 00000 n 
+0000138804 00000 n 
+0000138944 00000 n 
+0000139078 00000 n 
+0000139188 00000 n 
+0000144964 00000 n 
+0000145074 00000 n 
+0000145214 00000 n 
+0000145348 00000 n 
+0000151824 00000 n 
+0000151934 00000 n 
+0000152074 00000 n 
+0000152208 00000 n 
+0000155108 00000 n 
+0000155218 00000 n 
+0000155358 00000 n 
+0000155492 00000 n 
+0000155570 00000 n 
+0000155707 00000 n 
+0000155858 00000 n 
+0000156017 00000 n 
+0000156172 00000 n 
+0000156335 00000 n 
+0000156473 00000 n 
+0000156617 00000 n 
+0000156753 00000 n 
+0000156906 00000 n 
+0000157082 00000 n 
+0000157234 00000 n 
+0000157403 00000 n 
+0000157544 00000 n 
+0000157716 00000 n 
+0000157837 00000 n 
+0000157973 00000 n 
+0000158110 00000 n 
 trailer
 << /Size 177 /Root 1 0 R /Info 6 0 R >>
 startxref
-166613
+158243
 %%EOF
