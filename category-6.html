@@ -71,7 +71,7 @@ function addAction(parent, label, url, download=false) {
 function render() {
   list.replaceChildren();
   count.textContent = `${documents.filter(d=>availableFiles.has(d.file)).length} available / ${documents.length} listed`;
-  status.textContent = documents.length ? '' : 'No files available yet.';
+  status.textContent = documents.length ? '' : 'Under construction.';
   for (const doc of documents) {
     if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx)$/i.test(doc.file)) continue;
     const card=document.createElement('article');card.className='item';
