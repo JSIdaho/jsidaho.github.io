@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Miscellaneous documents and presentations.">
-<title>Miscellaneous | Portfolio</title>
+<meta name="description" content="Economics documents and presentations.">
+<title>Economics | Portfolio</title>
 <style>
 :root{color-scheme:light;--bg:#fafaf8;--surface:#fff;--ink:#263142;--muted:#596373;--line:#dcdfe2;--accent:#526579;--tint:#fff}
 *{box-sizing:border-box} [hidden]{display:none!important}
@@ -40,8 +40,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 <main>
   <nav class="crumb" aria-label="Page navigation"><span class="copyright">&copy; J.S.</span></nav>
   <header>
-    <svg class="icon" viewBox="4 4 56 56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="19" height="19" rx="3"/><rect x="37" y="8" width="19" height="19" rx="3"/><rect x="8" y="37" width="19" height="19" rx="3"/><rect x="37" y="37" width="19" height="19" rx="3"/></svg>
-    <h1>Miscellaneous</h1>
+    <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 8v47h47M17 43l12-13 10 7 16-20M44 17h11v11"/><path d="M19 49v-7M31 49V35M43 49v-8"/></svg>
+    <h1>Economics</h1>
     <div class="home-return"><a href="index.html">← Back to Home</a></div>
     <p>Portfolio</p>
   </header>
@@ -54,12 +54,10 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 <script>
 // EDIT HERE: file name and display title. For PowerPoint, change .pdf to .ppt or .pptx.
 // The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
-const folder = "category-6";
-const documents = [
+const folder = "category-6-economics";
+const documents = [{"file":"EC_03_Global_Supply_Chain_Privacy_JS.pdf","title":"Global Supply Chain and Privacy"}];
 
-];
-
-const availableFiles = new Set([]);
+const availableFiles = new Set(["EC_03_Global_Supply_Chain_Privacy_JS.pdf"]);
 const list = document.getElementById('document-list');
 const status = document.getElementById('status');
 const count = document.getElementById('count');
@@ -80,7 +78,7 @@ function render() {
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(doc.file);
-    if(availableFiles.has(doc.file)){addAction(actions,'Open',url);addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
+    if(availableFiles.has(doc.file)){addAction(actions,'Open',url+'#page=1');addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
