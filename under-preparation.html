@@ -13,8 +13,8 @@ h1{font:400 clamp(26px,5vw,34px)/1.3 Georgia,serif;margin:0 0 18px}p{color:var(-
 nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}a{color:var(--accent);border:1px solid var(--line);border-radius:4px;padding:7px 16px;text-decoration:none;font-size:13px}a:hover{border-color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}footer{margin-top:30px;font-size:12px;color:var(--muted)}
 </style>
 </head>
-<body><main><h1>Under preparation</h1><p>This content or feature is currently being prepared.<br>Please check back later.</p><nav><a href="index.html">Back to Home</a><a id="return-link" href="index.html" hidden>Back to Category</a></nav><footer>© J.S. All rights reserved.</footer></main>
+<body><main><h1>Under preparation</h1><p>This content or feature is currently being prepared.<br>Please check back later.</p><nav><a id="return-link" href="index.html">Back to Category Home</a></nav><footer>© J.S. All rights reserved.</footer></main>
 <script>
 const back=new URLSearchParams(location.search).get('from');
-if(/^category-[1-6]\.html$/.test(back||'')){const link=document.getElementById('return-link');link.href=back;link.hidden=false;}
+if(/^category-[1-6]\.html$/.test(back||'')){const link=document.getElementById('return-link');link.href=back;}
 </script></body></html>
