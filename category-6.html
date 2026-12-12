@@ -69,7 +69,7 @@ function addAction(parent, label, url, download=false) {
 function render() {
   list.replaceChildren();
   count.textContent = `${documents.filter(d=>availableFiles.has(d.file)).length} available / ${documents.length} listed`;
-  status.textContent = documents.length ? '' : 'Under construction.';
+  status.innerHTML = documents.length ? '' : '<a href="under-preparation.html?from=category-6.html">Under preparation</a>';
   for (const doc of documents) {
     if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx)$/i.test(doc.file)) continue;
     const card=document.createElement('article');card.className='item';
@@ -78,7 +78,7 @@ function render() {
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(doc.file);
-    if(availableFiles.has(doc.file)){addAction(actions,'Open',url+'#page=1');addAction(actions,'Download',url,true);}else{const pending=document.createElement('span');pending.textContent='Coming soon';pending.style.color='var(--muted)';actions.append(pending);}
+    if(availableFiles.has(doc.file)){addAction(actions,'Open',url+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-6.html');}else{addAction(actions,'Coming soon','under-preparation.html?from=category-6.html');}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
