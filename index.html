@@ -147,5 +147,28 @@ contactForm.addEventListener('submit', async (event) => {
  document.documentElement.classList.toggle('sheep-today',date===20261212);
 })();
 </script>
+<script id="forest-video-clearance">
+(() => {
+ const forest=document.querySelector('.seasonal-ground-firs');
+ const video=document.querySelector('.capstone-video video');
+ if(!forest || !video) return;
+ const update=()=>{
+  const r=video.getBoundingClientRect();
+  const h=forest.getBoundingClientRect().height;
+  const top=innerHeight-h;
+  if(!h || r.top>=innerHeight || r.bottom<=top){forest.style.clipPath='none';return;}
+  const left=Math.max(0,r.left-20),right=Math.min(innerWidth,r.right+20);
+  const gapTop=Math.max(0,Math.min(h,r.top-top-16));
+  forest.style.clipPath='polygon(0 0,100% 0,100% 100%,'+right+'px 100%,'+right+'px '+gapTop+'px,'+left+'px '+gapTop+'px,'+left+'px 100%,0 100%)';
+ };
+ let pending=false;
+ const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;update();});}};
+ addEventListener('resize',schedule);
+ addEventListener('scroll',schedule,{passive:true});
+ addEventListener('load',schedule);
+ video.addEventListener('loadedmetadata',schedule);
+ update();
+})();
+</script>
 </body>
 </html>
