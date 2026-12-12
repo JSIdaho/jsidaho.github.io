@@ -71,7 +71,7 @@ body[data-theme="night"]{--accent:#405678}
 .contact .contact-back-home:hover{border-color:var(--accent)}
 #home-view h1{font-size:clamp(32px,5vw,42px);font-weight:400;letter-spacing:.035em;line-height:1.2;margin:0 0 16px}
 .category.knowledge-base{min-height:104px;padding:18px 16px}.rag-label{display:flex;flex-direction:column;gap:5px;align-items:center}.rag-title{font-size:16px}.rag-description{font-size:12px;color:var(--muted);font-weight:400}.rag-status{font-size:11px;color:var(--accent);font-weight:400}
-.capstone-video{margin-top:20px;padding-top:0;border:0}.capstone-video h2{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;margin:0 0 8px}.capstone-video>p{font-size:13px;color:var(--muted);margin:0 0 15px}.capstone-video video{display:block;width:min(100%,440px,90vh);height:auto;aspect-ratio:16/9;margin:0 auto;border:0;border-radius:0;outline:0;box-shadow:none;background:var(--bg)}.video-transcript{margin-top:13px;font-size:13px;line-height:1.7;color:var(--muted)}.video-transcript summary{cursor:pointer;color:var(--accent)}/* Compact homepage spacing */#home-view{padding-top:16px;padding-bottom:16px}#home-view>header{padding-bottom:12px;margin-bottom:12px}#home-view .categories{gap:10px}#home-view .category{min-height:96px;padding:10px 8px;gap:10px}#home-view .category.knowledge-base{min-height:76px;padding:12px}#home-view>footer{margin-top:14px;padding-top:10px}#home-view .capstone-note{margin-top:8px!important}#home-view .capstone-video{margin-top:10px}@media(max-width:600px){#home-view{padding-top:12px}#home-view .category{min-height:88px}}</style>
+.capstone-video{margin-top:20px;padding-top:0;border:0}.capstone-video h2{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;margin:0 0 8px}.capstone-video>p{font-size:13px;color:var(--muted);margin:0 0 15px}.capstone-video video{display:block;width:min(100%,440px,90vh);height:auto;aspect-ratio:16/9;margin:0 auto;border:0;border-radius:0;outline:0;box-shadow:none;background:var(--bg)}.video-transcript{margin-top:13px;font-size:13px;line-height:1.7;color:var(--muted)}.video-transcript summary{cursor:pointer;color:var(--accent)}/* Compact homepage spacing */#home-view{padding-top:16px;padding-bottom:16px}#home-view>header{padding-bottom:12px;margin-bottom:12px}#home-view .categories{gap:10px}#home-view .category{min-height:96px;padding:10px 8px;gap:10px}#home-view .category.knowledge-base{min-height:76px;padding:12px}#home-view>footer{margin-top:14px;padding-top:10px}#home-view .capstone-note{margin-top:8px!important}#home-view .capstone-video{margin-top:10px}@media(max-width:600px){#home-view{padding-top:12px}#home-view .category{min-height:88px}}.header-links{display:flex;justify-content:center;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-top:10px}.header-links>.contact{margin:0}.header-links>.privacy-link{color:var(--accent);font-size:14px;text-decoration:underline;text-underline-offset:4px;line-height:normal}</style>
 </head>
 <body>
 
@@ -79,7 +79,7 @@ body[data-theme="night"]{--accent:#405678}
   <header>
     <h1>Capstone Portfolio</h1>
     <p class="tagline">Insights from Japanese sources</p>
-  <details class="contact">
+  <div class="header-links"><details class="contact">
     <summary>Contact</summary>
     <form id="contact-form" method="POST">
       <button type="button" id="contact-back-home" class="contact-back-home">← Back to Home</button>
@@ -91,7 +91,7 @@ body[data-theme="night"]{--accent:#405678}
       <button type="submit" id="contact-send" disabled>Send</button>
       <p id="contact-status" role="status">Contact form is not yet available.</p>
     </form>
-  </details>
+  </details><a class="privacy-link" href="privacy-policy.html">Privacy Policy</a></div>
   </header>
   <!-- Edit the category labels here. Keep the category page filenames unchanged. -->
   <nav class="categories" aria-label="Portfolio categories">
@@ -103,7 +103,7 @@ body[data-theme="night"]{--accent:#405678}
     <a class="category" href="category-6.html" data-category="economics"><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="26" cy="27" r="21"/><ellipse cx="26" cy="27" rx="9" ry="21"/><path d="M6 21h40M6 33h29"/><circle cx="46" cy="45" r="14" fill="var(--surface,white)"/><path d="M50 39h-6a3 3 0 0 0 0 6h3a3 3 0 0 1 0 6h-6M46 36v18"/></svg><span>Economics</span></a>
     <a class="category knowledge-base" href="knowledge-base.html"><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="15" cy="23" rx="12" ry="5"/><path d="M3 23v27c0 7 24 7 24 0V23M3 32c0 7 24 7 24 0M3 41c0 7 24 7 24 0M27 39h9"/><path d="M47 10C41 3 33 9 33 16c-7 0-9 10-4 15 0 7 8 11 13 7 2 5 5 5 5 1V10Zm0 0c6-7 14-1 14 6 3 2 3 11 0 15 0 7-8 11-13 7"/><path d="M33 16l7 5 7-4 8 4 6-5M40 21v10l7 4 8-4V21"/><g fill="currentColor" stroke="none"><circle cx="40" cy="21" r="1.8"/><circle cx="40" cy="31" r="1.8"/><circle cx="55" cy="21" r="1.8"/><circle cx="55" cy="31" r="1.8"/><circle cx="47" cy="17" r="1.8"/></g></svg><span class="rag-label"><span class="rag-title">Portfolio AI Assistant (RAG)</span><span class="rag-description">Ask questions and explore answers grounded in the portfolio documents.</span></span></a>
   </nav>
-  <footer><a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; &copy; J.S.<p class="capstone-note" style="margin:12px 0 0">An ongoing capstone that began in December 2026.</p></footer>
+  <footer>&copy; J.S.<p class="capstone-note" style="margin:12px 0 0">An ongoing capstone that began in December 2026.</p></footer>
 <section class="capstone-video" aria-label="Capstone video"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/capstone-overview-poster.jpg?v=50-final" aria-label="AI Assistant development plan"><source src="assets/capstone-overview.mp4?v=50-final" type="video/mp4">Your browser does not support embedded video. <a href="assets/capstone-overview.mp4?v=50-final">Watch the overview</a>.</video></section>
 </main>
 
