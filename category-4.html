@@ -34,16 +34,15 @@ body[data-theme="lime"]{--accent:#657a38} body[data-theme="orange"]{--accent:#98
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.list{grid-template-columns:1fr}}
 .home-return{margin:0 0 12px;text-align:center}.home-return a{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:5px 12px;color:var(--accent);font-size:13px;text-decoration:none}.home-return a:hover{text-decoration:underline;text-underline-offset:3px}nav[aria-label="Page navigation"]{justify-content:flex-end}
-</style>
+.category-heading{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 12px}.category-heading .icon{margin:0;flex:none}.category-heading h1{margin:0;text-align:left}@media(max-width:600px){.category-heading{gap:10px}}main{padding-top:20px}.crumb{margin-bottom:12px}header{padding:0 0 14px;margin-bottom:16px}.category-heading{margin-bottom:8px}.home-return{margin-bottom:0}@media(max-width:600px){main{padding-top:16px}}</style>
 </head>
 <body data-theme="coffee">
 <main>
   <nav class="crumb" aria-label="Page navigation"><span class="copyright">&copy; J.S.</span></nav>
   <header>
-    <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M38 56H9V7h34v19M17 5h18v7H17Z"/><path d="m16 23 3 3 5-6M29 23h8M16 35l3 3 5-6M29 35h4M16 47h9"/><circle cx="43" cy="42" r="12"/><path d="m52 51 9 9m-24-18 4 4 8-9"/></svg>
-    <h1>Audit</h1>
+    <div class="category-heading"><svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M38 56H9V7h34v19M17 5h18v7H17Z"/><path d="m16 23 3 3 5-6M29 23h8M16 35l3 3 5-6M29 35h4M16 47h9"/><circle cx="43" cy="42" r="12"/><path d="m52 51 9 9m-24-18 4 4 8-9"/></svg><h1>Audit</h1></div>
     <div class="home-return"><a href="index.html">← Back to Home</a></div>
-    <p>Portfolio</p>
+    
   </header>
   <section aria-label="Documents">
     <div class="section-label"><h2>Documents</h2><span id="count"></span></div>
