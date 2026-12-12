@@ -205,7 +205,7 @@ contactForm.addEventListener('submit', async (event) => {
  const place=()=>{
   const r=moon.getBoundingClientRect();
   rider.style.setProperty('--moon-sheep-x',(r.left+r.width*.48)+'px');
-  rider.style.setProperty('--moon-sheep-y',(r.top+r.height*.32)+'px');
+  rider.style.setProperty('--moon-sheep-y',(r.top+r.height*.56)+'px');
  };
  addEventListener('resize',place);addEventListener('load',place);place();
 })();
