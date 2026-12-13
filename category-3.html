@@ -55,6 +55,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 // The links below use the supplied PDF filenames. Keep the category suffix when renaming files.
 const folder = "category-3-governance";
 const documents = [
+  {"file":"GOV_BIA_Template_JS.xlsx","title":"Business Impact Analysis (BIA) Template"},
   {
     "file": "GOV_01_BCP_and_Risk_Management.pdf",
     "title": "Business Continuity Planning and Risk Management"
@@ -99,6 +100,7 @@ const documents = [
 
 const fallbackFiles = {};
 const resolvedFiles = new Map([["GOV_01_BCP_and_Risk_Management.pdf","GOV_01_BCP_and_Risk_Management.pdf"],["GOV_13_PRINCE2_Project_Methodology.pdf","GOV_13_PRINCE2_Project_Methodology.pdf"],["GOV_05_Six_Sigma_DMADV.pdf","GOV_05_Six_Sigma_DMADV.pdf"],["GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","GOV_AI_Acceptable_Use_Policy_JS_EN.pdf"],["GOV_Training_and_Awareness_Policy_JS_EN.pdf","GOV_Training_and_Awareness_Policy_JS_EN.pdf"],["GOV_Third_Party_Management_Procedure_JS_EN.pdf","GOV_Third_Party_Management_Procedure_JS_EN.pdf"],["GOV_Internal_Audit_Procedure_JS_EN.pdf","GOV_Internal_Audit_Procedure_JS_EN.pdf"],["GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf"],["GOV_Cybersecurity_Policy_JS_EN.pdf","GOV_Cybersecurity_Policy_JS_EN.pdf"],["GOV_Risk_Governance_Policy_JS_EN.pdf","GOV_Risk_Governance_Policy_JS_EN.pdf"]]);
+resolvedFiles.set("GOV_BIA_Template_JS.xlsx","GOV_BIA_Template_JS.xlsx");
 const availableFiles = new Set(resolvedFiles.keys());
 const englishFiles = {};
 const list = document.getElementById('document-list');
@@ -114,14 +116,14 @@ function render() {
   count.textContent = `${documents.filter(d=>availableFiles.has(d.file)).length} available / ${documents.length} listed`;
   status.textContent = documents.length ? '' : 'No files available.';
   for (const doc of documents) {
-    if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx)$/i.test(doc.file)) continue;
+    if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx|xlsx)$/i.test(doc.file)) continue;
     const card=document.createElement('article');card.className='item';
     const top=document.createElement('div');top.className='item-top';
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
-    if(availableFiles.has(doc.file)){addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-3.html');}else{addAction(actions,'Coming soon','under-preparation.html?from=category-3.html');}
+    if (/\.xlsx$/i.test(doc.file) && availableFiles.has(doc.file)) {addAction(actions,'Download Excel',url,true);} else if(availableFiles.has(doc.file)){addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-3.html');}else{addAction(actions,'Coming soon','under-preparation.html?from=category-3.html');}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
@@ -141,7 +143,7 @@ async function refreshAvailability() {
       try {
         const response = await fetch(folder + '/' + encodeURIComponent(file), {method:'HEAD', cache:'no-store'});
         const type = response.headers.get('content-type') || '';
-        if (response.ok && /application\/(pdf|octet-stream)/i.test(type)) {
+        if (response.ok && /application\/(pdf|octet-stream|vnd\.openxmlformats-officedocument\.spreadsheetml\.sheet)/i.test(type)) {
           resolvedFiles.set(doc.file,file);
           availableFiles.add(doc.file);
           return;
