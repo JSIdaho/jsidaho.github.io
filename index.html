@@ -173,7 +173,7 @@ contactForm.addEventListener('submit', async (event) => {
 
 <script id="decoration-side-layout">
 (()=>{const zone=document.querySelector('.decoration-zone'),video=document.querySelector('.capstone-video video'),footer=document.querySelector('#home-view footer');if(!zone||!video||!footer)return;
-const place=()=>{const v=video.getBoundingClientRect(),f=footer.getBoundingClientRect(),w=innerWidth;const top=Math.max(0,f.top),bottom=Math.min(innerHeight,v.bottom),left=Math.max(0,v.left-16),right=Math.min(w,v.right+16),side=Math.min(left,w-right),height=bottom-top;
+const place=()=>{const v=video.getBoundingClientRect(),f=footer.getBoundingClientRect(),w=innerWidth;const ai=document.querySelector('#home-view .category.knowledge-base'),aiBottom=ai?ai.getBoundingClientRect().bottom:0;const top=Math.max(0,f.bottom+18,aiBottom+32),bottom=Math.min(innerHeight,v.bottom),left=Math.max(0,v.left-16),right=Math.min(w,v.right+16),side=Math.min(left,w-right),height=bottom-top;
 zone.style.display=side<56||height<80?'none':'block';
 zone.style.clipPath='path("M0 '+top+' H'+left+' V'+bottom+' H0 Z M'+right+' '+top+' H'+w+' V'+bottom+' H'+right+' Z")';
 const moon=zone.querySelector('.night-moon');moon.style.left=Math.max(8,left*.23)+'px';moon.style.top=(top+38)+'px';
