@@ -45,11 +45,11 @@
       const counter = document.createElement('span');
       counter.className = 'file-open-count';
       counter.style.cssText = 'font-size:12px;color:var(--muted,#596373);font-weight:400';
-      counter.textContent = 'Opens: —';
+      counter.textContent = 'Users: —';
       counter.title = 'Clicks on Open from this website since analytics was enabled. Direct PDF visits are excluded. Counts may take up to four hours to update.';
       card.querySelector('.item-top').append(counter);
       readCount(item.key).then(value => {
-        if (value !== null) counter.textContent = 'Opens: ' + value;
+        if (value !== null) counter.textContent = 'Users: ' + value;
         else counter.title += ' The public count is not available yet.';
       });
     });
