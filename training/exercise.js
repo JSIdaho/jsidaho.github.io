@@ -78,8 +78,8 @@
   score=((kind==='report'&&c.phishing)||(kind==='no-issue'&&!c.phishing))?1:0;
   answers[current]={score,heading,reason,kind};close();render();showAnswer();
  }
- function modal(title,kind){modalKind=kind;$('modal-body').replaceChildren(el('h2','',title));$('modal-actions').replaceChildren();const button=dialog.querySelector('.close-button');button.textContent='×';button.dataset.action='close';button.setAttribute('aria-label','Close');if(!dialog.open)dialog.showModal();}
- function close(){if(downloadTimer!==null){clearTimeout(downloadTimer);downloadTimer=null;}if(dialog.open)dialog.close();modalKind=null;}
+ function modal(title,kind){modalKind=kind;$('modal-body').replaceChildren(el('h2','',title));$('modal-actions').replaceChildren();dialog.classList.toggle('ransomware-active',kind==='ransomware');const button=dialog.querySelector('.close-button');button.hidden=kind==='ransomware';button.textContent='×';button.dataset.action='close';button.setAttribute('aria-label','Close');if(!dialog.open)dialog.showModal();}
+ function close(){if(downloadTimer!==null){clearTimeout(downloadTimer);downloadTimer=null;}if(dialog.open)dialog.close();dialog.classList.remove('ransomware-active');dialog.querySelector('.close-button').hidden=false;modalKind=null;}
  function showPickedUpCall(){
   if(answers[current])return;
   modal('Incoming call — IT Helpdesk','phone-call');
@@ -114,7 +114,7 @@
    modal('DOWNLOAD — SIMULATION','download-simulation');
    $('modal-body').replaceChildren();
    const card=el('section','simulated-download');
-   card.append(el('div','download-icon','↓'),el('h2','download-title','Downloading…'),
+   card.append(el('div','download-icon','↓'),el('div','download-progress',''),el('h2','download-title','Downloading…'),
      el('p','download-file',fileName),el('p','download-status','Opening downloaded file…'),
      el('p','download-disclaimer','TRAINING SIMULATION — No file was downloaded or executed.'));
    $('modal-body').append(card);
