@@ -8,10 +8,35 @@
 .level-button.pending{opacity:.62;cursor:not-allowed}
 .level-button small{font-size:11px;letter-spacing:.02em;font-weight:450}
 @media(max-width:580px){.exercise-levels{grid-template-columns:1fr;max-width:330px;gap:10px}}
+
+/* Match the light Governance document cards and restrained champagne-gold links. */
+:root{color-scheme:light;--bg:#fafaf8;--ink:#263142;--muted:#596373;--line:#dcdfe2;--gold:#b59c69}
+body{background:var(--bg);color:var(--ink)}
+main{max-width:860px;padding:28px 24px 24px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+.title-icon{color:#cbb787;stroke:currentColor}
+.home{border:1px solid var(--line);color:#ac9464;background:#fff;padding:5px 12px}
+.home:hover{background:#f8f5ed}
+.intro{color:var(--muted);margin:20px 0 23px}
+.exercise-levels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:none;margin:0 0 26px}
+.level-card{min-width:0;display:flex;flex-direction:column;gap:11px;min-height:170px;border:1px solid var(--line);border-radius:6px;padding:19px 20px;background:#fff}
+.level-top{display:flex;align-items:center;gap:10px}
+.type-label{display:inline-block;background:#101c31;color:#d8c49d;border-radius:3px;padding:5px 9px;font-size:11px;font-weight:650;letter-spacing:.025em}
+.availability{font-size:12px;color:#777e85}
+.level-card h2{font-size:16px;font-weight:600;margin:0;line-height:1.5;color:var(--ink)}
+.level-actions{margin-top:auto;font-size:13px}
+.level-actions a{color:#aa9160;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.level-actions a:hover{color:#806631}
+.level-actions span{color:#8d9298}
+.notice{color:var(--muted);border-top:1px solid var(--line);font-size:12px}
+.notice strong{color:var(--ink)}
+footer{color:var(--muted)}
+a:focus-visible{outline:2px solid #aa9160;outline-offset:3px}
+@media(max-width:620px){.exercise-levels{grid-template-columns:1fr;gap:12px}.level-card{min-height:145px}main{padding:24px 16px}}
 </style><script defer src="assets/portfolio-analytics.js?v=page-users-20261214"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Training</h1><a class="home" href="index.html">Back to Home</a></header><p class="intro">Learn by doing. Interactive exercises in a simulated environment.</p><section class="exercise-levels" aria-label="Training levels">
-  <a class="level-button active" href="training/phishing-exercise.html?v=20261214-direct"><span>Exercise 1: Beginner</span></a>
-  <button class="level-button pending" type="button" disabled><span>Exercise 2: Elementary</span><small>Under Construction</small></button>
-  <button class="level-button pending" type="button" disabled><span>Exercise 3: Intermediate</span><small>Under Construction</small></button>
-  <button class="level-button pending" type="button" disabled><span>Exercise 4: Advanced</span><small>Under Construction</small></button>
-  <button class="level-button pending" type="button" disabled><span>Exercise 5: Expert</span><small>Under Construction</small></button>
+  <article class="level-card"><div class="level-top"><span class="type-label">EXERCISE 1</span><span class="availability">Available</span></div><h2>Beginner</h2><div class="level-actions"><a href="training/phishing-exercise.html">Open</a></div></article>
+  <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 2</span></div><h2>Elementary</h2><div class="level-actions"><span>Under Construction</span></div></article>
+  <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 3</span></div><h2>Intermediate</h2><div class="level-actions"><span>Under Construction</span></div></article>
+  <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 4</span></div><h2>Advanced</h2><div class="level-actions"><span>Under Construction</span></div></article>
+  <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 5</span></div><h2>Expert</h2><div class="level-actions"><span>Under Construction</span></div></article>
 </section><p class="notice"><strong>Practice environment</strong><br>All messages, addresses and actions are fictional. No real messages or calls are sent and no credentials are collected. Scenarios and explanations are prepared in advance.</p><footer>© J.S.</footer></main></body></html>
