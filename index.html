@@ -117,6 +117,16 @@ html.morning-theme{color-scheme:dark;--bg:#183d66;--ink:#f4f1eb;--muted:#b1bdcf;
 /* Night: black trees and stars in the sky; the rest stays unchanged. */
 html:not(.morning-theme) .seasonal-ground-firs{background:#000}
 html:not(.morning-theme) .seasonal-tree-stars{display:none}
+
+/* Warm, slowly moving sunshine; only the sun animates. */
+.night-moon[data-phase="sun"]{filter:none}
+.night-moon[data-phase="sun"] .sun-glow{color:#ed9638;animation:sun-colours 12s ease-in-out infinite;filter:drop-shadow(0 0 6px currentColor)}
+.night-moon[data-phase="sun"] .sun-rays{transform-origin:50px 50px;animation:sun-rays-turn 32s linear infinite}
+.night-moon[data-phase="sun"] svg{transform-origin:center;animation:sun-breathe 5s ease-in-out infinite}
+@keyframes sun-colours{0%,100%{color:#ed9638}33%{color:#ffd34f}66%{color:#f16b4b}}
+@keyframes sun-rays-turn{to{transform:rotate(360deg)}}
+@keyframes sun-breathe{0%,100%{transform:scale(.96);opacity:.9}50%{transform:scale(1.06);opacity:1}}
+@media(prefers-reduced-motion:reduce){.night-moon[data-phase="sun"] .sun-glow,.night-moon[data-phase="sun"] .sun-rays,.night-moon[data-phase="sun"] svg{animation:none}}
 </style>
 <script defer src="assets/portfolio-analytics.js"></script>
 </head>
@@ -244,7 +254,7 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
     '<circle cx="50" cy="50" r="43" fill="#d8c49d"/>',
     '<g fill="#d8c49d" stroke="#d8c49d" stroke-linejoin="round"><path d="M17 25 Q49 5 83 25 L50 91 Z" fill-opacity=".16" stroke-width="2"/><path d="M17 25 Q49 5 83 25" fill="none" stroke-width="7" stroke-linecap="round"/><circle cx="38" cy="37" r="4"/><circle cx="60" cy="40" r="4"/><circle cx="50" cy="60" r="4"/></g>'
   ];
-  const sun = '<g fill="none" stroke="#ed9638" stroke-width="3" stroke-linecap="round"><circle cx="50" cy="50" r="24" fill="#ed9638"/><path d="M50 6v10M50 84v10M6 50h10M84 50h10M19 19l7 7M74 74l7 7M19 81l7-7M74 26l7-7"/></g>';
+  const sun = '<g class="sun-glow" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="50" cy="50" r="24" fill="currentColor"/><path class="sun-rays" d="M50 6v10M50 84v10M6 50h10M84 50h10M19 19l7 7M74 74l7 7M19 81l7-7M74 26l7-7"/></g>';
   const update = () => {
     clearTimeout(timer);
     const parts = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
