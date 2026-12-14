@@ -68,3 +68,9 @@ dialog:has(.ransomware-screen) #modal-actions{display:none}
 .exercise-main-title{margin:0 0 8px;font-size:clamp(30px,3.8vw,42px);line-height:1.15;font-weight:700;letter-spacing:.01em;color:#13283e}
 .topbar h1#question-number{font-size:clamp(19px,2.3vw,26px);font-weight:500;margin:0 0 5px}
 @media(max-width:650px){.exercise-main-title{font-size:30px}}
+
+/* Keep phone call choices side by side. */
+.phone-action-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 12px}
+.phone-action-row .mail-cta{margin:0;min-height:43px}
+.phone-pick-up{background:#fff;color:#315b83;border:1px solid #8da5b7}
+.phone-pick-up:hover{background:#eef4f8;color:#244c70}
