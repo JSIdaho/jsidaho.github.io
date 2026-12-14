@@ -246,7 +246,7 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
     const parts = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
     const value = type => Number(parts.find(p => p.type === type).value);
     const minutes = value('hour') * 60 + value('minute');
-    const morning = minutes >= 360 && minutes < 690;
+    const morning = true; // Temporary morning preview requested by owner; normal schedule: 06:00–11:30 Asia/Tokyo.
     document.documentElement.classList.toggle('morning-theme', morning);
     const video = document.querySelector('.capstone-video video');
     const mode = morning ? 'morning' : 'night';
