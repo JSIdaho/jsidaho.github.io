@@ -104,7 +104,7 @@
    modal('DOWNLOAD — SIMULATION','download-simulation');
    $('modal-body').replaceChildren();
    const card=el('section','simulated-download');
-   card.append(el('div','download-icon','↓'),el('h2','download-title','Download complete'),
+   card.append(el('div','download-icon','↓'),el('h2','download-title','Downloading…'),
      el('p','download-file',fileName),el('p','download-status','Opening downloaded file…'),
      el('p','download-disclaimer','TRAINING SIMULATION — No file was downloaded or executed.'));
    $('modal-body').append(card);
