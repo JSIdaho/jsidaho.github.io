@@ -103,3 +103,15 @@ dialog:has(.ransomware-screen) .close-button:hover{background:#244869;color:#fff
 dialog:has(.ransomware-screen) .close-button{display:none}
 dialog:has(.ransomware-screen) .ransomware-next{background:#315b83;border:1px solid #315b83;color:#fff;padding:10px 20px;border-radius:5px;font-size:13px;font-weight:700;min-width:140px}
 dialog:has(.ransomware-screen) .ransomware-next:hover{background:#244869}
+
+/* Reliable incident navigation and a lively, clearly fictional download indicator. */
+dialog.ransomware-active .close-button,dialog.ransomware-active .modal-top .close-button{display:none!important}
+dialog.ransomware-active #modal-actions{display:flex!important;justify-content:flex-end!important}
+dialog.ransomware-active .ransomware-next{display:inline-flex;align-items:center;justify-content:center}
+.download-icon{position:relative;animation:download-bob .65s ease-in-out infinite alternate}
+.download-icon::after{content:'';position:absolute;width:23px;height:2px;background:#315b83;border-radius:5px;bottom:9px;left:50%;transform:translateX(-50%);opacity:.65}
+.download-progress{height:5px;width:min(220px,70%);background:#e0e8ed;border-radius:10px;margin:0 auto 16px;overflow:hidden;position:relative}
+.download-progress::before{content:'';display:block;width:45%;height:100%;border-radius:10px;background:#315b83;animation:download-sweep 1.05s ease-in-out infinite alternate}
+@keyframes download-bob{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes download-sweep{from{transform:translateX(-100%)}to{transform:translateX(230%)}}
+@media(prefers-reduced-motion:reduce){.download-icon,.download-progress::before{animation:none}.download-progress::before{transform:translateX(60%)}}
