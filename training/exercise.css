@@ -63,3 +63,8 @@
 dialog:has(.ransomware-screen) .close-button{width:46px;height:46px;display:grid;place-items:center;border:2px solid #a33e3a;border-radius:50%;background:#fff1ee;color:#9f2825;font-size:32px;font-weight:700;line-height:1;box-shadow:0 1px 6px #8a2a2a24;cursor:pointer}
 dialog:has(.ransomware-screen) .close-button:hover{background:#a33e3a;color:#fff}
 dialog:has(.ransomware-screen) #modal-actions{display:none}
+
+/* Clear exercise title above the question number. */
+.exercise-main-title{margin:0 0 8px;font-size:clamp(30px,3.8vw,42px);line-height:1.15;font-weight:700;letter-spacing:.01em;color:#13283e}
+.topbar h1#question-number{font-size:clamp(19px,2.3vw,26px);font-weight:500;margin:0 0 5px}
+@media(max-width:650px){.exercise-main-title{font-size:30px}}
