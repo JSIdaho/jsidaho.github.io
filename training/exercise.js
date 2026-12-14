@@ -27,7 +27,7 @@
   if(c.cta){area.append(action(L(c.cta),'link','mail-cta'),action(L(['Link details','Link details']),'inspect','inspect-link'));if(checks[current].has(1))area.append(el('div','url-preview',c.url));}
   if(c.attachment){const b=action('','attachment','attachment');b.append(el('span','file-icon','▧'));const d=el('span','',c.attachment);d.append(el('small','',c.kind==='executable'?'Windows executable (.exe)':L(['Excel macro-enabled workbook · 38 KB','Excel macro-enabled workbook · 38 KB'])));b.append(d);area.append(b);}
   if(c.kind==='reply')area.append(action(L(['Reply','Reply']),'reply','reply-button'));
-  document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a);showChecks();
+  document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a && !(c.kind==='executable' && b.dataset.action==='attachment'));showChecks();
   $('feedback').hidden=!a;$('next').hidden=!a;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?L(['View results','View results']):T('next');
  }
  function showFeedback(a){
@@ -99,8 +99,8 @@
   $('modal-actions').append(action(L(['Return to scenario','Return to scenario']),'close'));renderUnchanged();
  }
  function showRansomwareSimulation(){
-  if(answers[current])return;
-  opened[current]=true;
+  const alreadyAnswered=!!answers[current];
+  if(!alreadyAnswered)opened[current]=true;
   modal('SECURITY INCIDENT — SIMULATION','ransomware');
   const body=$('modal-body');
   body.replaceChildren();
@@ -113,7 +113,8 @@
     el('p','ransomware-safety','TRAINING SIMULATION ONLY — No files were encrypted. No payment is possible.')
   );
   body.append(card);
-  $('modal-actions').append(action('View exercise result','ransom-result','primary'),action('Return to email','close'));
+  if(alreadyAnswered){$('modal-actions').append(action('Return to question','close','primary'));}
+  else {$('modal-actions').append(action('View exercise result','ransom-result','primary'),action('Return to email','close'));}
  }
  function renderUnchanged(){if(cases[current].cta&&checks[current].has(1)&&!document.querySelector('.url-preview')){const p=el('div','url-preview',cases[current].url);$('mail-interactions').append(p);}}
  function showHelp(){modal(L(['How to play','How to play']),'help');const b=$('modal-body');for(const p of [L(['You work at simulated JSIdaho organization. Its known domain is jsidaho.com. Work through ten scenarios: email, SMS, social media, Teams, phone and in-person interactions.','You work at simulated JSIdaho organization. Its known domain is jsidaho.com. Work through ten scenarios: email, SMS, social media, Teams, phone and in-person interactions.']),L(['Inspect sender details, link destinations, and attachments. Links, replies, and send buttons are interactive.','Inspect sender details, link destinations, and attachments. Links, replies, and send buttons are interactive.']),L(['Each correct answer earns one point. Avoid opening unexpected links or attachments.','Each correct answer earns one point. Avoid opening unexpected links or attachments.']),L(['All scenarios are pre-written. There is no AI connection, actual messaging or calling, data collection, or file execution. Closing this page resets your answers.','All scenarios are pre-written. There is no AI connection, actual messaging or calling, data collection, or file execution. Closing this page resets your answers.']),L(['This is a prototype in Training. Results do not certify professional competence.','This is a prototype in Training. Results do not certify professional competence.'])])b.append(el('p','',p));$('modal-actions').append(action(L(['Return to exercise','Return to exercise']),'close','primary'));}
