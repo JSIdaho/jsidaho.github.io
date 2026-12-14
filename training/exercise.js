@@ -32,17 +32,17 @@
  }
  function showFeedback(a){
   const c=cases[current],box=$('feedback');
-  const correct=(a.kind==='report'&&c.phishing)||(a.kind==='no-issue'&&!c.phishing);
+  const correct=(a.kind==='report'&&c.phishing)||(a.kind==='no-issue'&&!c.phishing)||(a.kind==='verify'&&(c.channel==='phone'||c.channel==='person'));
   box.className='feedback'+(correct?' correct':' bad');
   box.replaceChildren(
     el('h3','',correct?'✓ Correct!':'✕ Incorrect'),
-    el('p','expected-answer','Correct answer: '+(c.phishing?'Report phishing':'No issue')),
+    el('p','expected-answer','Correct answer: '+(c.channel==='phone'?'End call':c.channel==='person'?'Decline entry':c.phishing?'Report phishing':'No issue')),
     el('p','',L(c.explain))
   );
 }
  function showAnswer(){
    const c=cases[current],a=answers[current];if(!a)return;
-   const correct=(a.kind==='report'&&c.phishing)||(a.kind==='no-issue'&&!c.phishing);
+   const correct=(a.kind==='report'&&c.phishing)||(a.kind==='no-issue'&&!c.phishing)||(a.kind==='verify'&&(c.channel==='phone'||c.channel==='person'));
    $('exercise-view').hidden=true;$('results-view').hidden=true;$('answer-view').hidden=false;
    const card=document.querySelector('.answer-card');card.classList.toggle('is-correct',correct);card.classList.toggle('is-incorrect',!correct);
    $('answer-question').textContent='QUESTION '+(current+1)+' OF '+cases.length;
