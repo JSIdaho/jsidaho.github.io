@@ -139,7 +139,14 @@
     el('p','ransomware-safety','TRAINING SIMULATION ONLY — No files were encrypted. No payment is possible.')
   );
   body.append(card);
-  // Continue directly from the simulated incident; skip the incorrect-answer interstitial.
+  const explanation=el('section','ransomware-feedback');
+  explanation.append(
+    el('h3','','✕ Incorrect — 0 points'),
+    el('p','','You opened an unverified link or attachment. A malicious site or file can trigger malware, including ransomware.'),
+    el('p','','Warning signs: '+L(cases[current].explain))
+  );
+  body.append(explanation);
+  // Show the reason on the incident screen, with Next question in the existing bottom position.
   const next=action(current===cases.length-1?'View results':'Next question','ransom-next','primary ransomware-next');
   $('modal-actions').replaceChildren(next);
  }
