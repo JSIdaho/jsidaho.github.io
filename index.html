@@ -113,6 +113,10 @@ html.morning-theme{color-scheme:dark;--bg:#183d66;--ink:#f4f1eb;--muted:#b1bdcf;
 .morning-theme .seasonal-tree-stars span.tree-sparkle{font-size:9px!important;animation-name:tree-star-glimmer}
 @keyframes tree-star-glimmer{0%,100%{opacity:.5;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
 @media(prefers-reduced-motion:reduce){.morning-theme .seasonal-tree-stars span.tree-sparkle{animation:none;opacity:.85}}
+
+/* Night: black trees and stars in the sky; the rest stays unchanged. */
+html:not(.morning-theme) .seasonal-ground-firs{background:#000}
+html:not(.morning-theme) .seasonal-tree-stars{display:none}
 </style>
 <script defer src="assets/portfolio-analytics.js"></script>
 </head>
@@ -268,10 +272,10 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
       }
     }
     const phase = Math.floor(minutes / 15) % 4;
-    const name = morning ? 'sun' : names[phase];
+    const name = morning ? 'sun' : 'moon';
     if (moon.dataset.phase !== name) {
       moon.dataset.phase = name;
-      moon.innerHTML = '<svg viewBox="0 0 100 100" focusable="false">' + (morning ? sun : shapes[phase]) + '</svg>';
+      moon.innerHTML = '<svg viewBox="0 0 100 100" focusable="false">' + (morning ? sun : shapes[0]) + '</svg>';
       const size = matchMedia('(max-width:600px)').matches ? 48 : 72;
       moon.style.width = size + 'px';
       moon.style.height = size + 'px';
