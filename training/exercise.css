@@ -48,3 +48,13 @@
 .answer-navigation{display:flex;gap:12px;justify-content:space-between}
 .answer-navigation button{flex:1}
 @media(max-width:650px){.answer-card{padding:24px 18px}.answer-navigation{flex-direction:column}}
+
+/* Fictional download preview before the ransomware training alert. No transfer occurs. */
+.simulated-download{text-align:center;padding:18px 12px 20px;color:#27384a}
+.download-icon{margin:0 auto 12px;width:56px;height:56px;border-radius:14px;background:#eaf0f5;color:#305b83;display:grid;place-items:center;font-size:30px}
+.simulated-download .download-title{font-size:24px;margin:7px 0 10px}
+.download-file{font-size:16px;font-weight:700;color:#233950;word-break:break-word}
+.download-status{font-size:14px;color:#647889}
+.download-disclaimer{font-size:12px!important;color:#486b5f!important;margin-top:20px;border-top:1px solid #dce5e8;padding-top:14px;font-weight:600}
+.results-category-home{display:flex;align-items:center;justify-content:center;text-decoration:none;padding:10px 17px}
+.results-category-home:hover{text-decoration:underline}
