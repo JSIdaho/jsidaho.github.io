@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'">
+<meta name="description" content="Practice security awareness through simulated digital and physical security scenarios. J.S. Training.">
+<title>Security Awareness Exercise | J.S. Training</title>
+<link rel="stylesheet" href="exercise.css"><script defer src="scenarios.js"></script><script defer src="exercise.js"></script>
+</head>
+<body>
+<div class="shell">
+ <aside class="sidebar" hidden>
+  <a class="brand" href="../training.html"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M20 3 35 9v12c0 9-7 16-15 20C12 37 5 30 5 21V9Z"/><path d="m12 22 6 6 11-13"/></svg><span>J.S.<small>TRAINING</small></span></a>
+  <p class="rail-label" data-i="workspace">YOUR WORKSPACE</p>
+  <button class="rail-link active" data-action="inbox"><span class="rail-icon">▤</span><span data-i="inbox">Inbox</span><b id="scenario-count">10</b></button>
+  <button class="rail-link" data-action="results"><span class="rail-icon">◷</span><span data-i="results">Results</span></button>
+  <div class="side-divider"></div>
+  <p class="rail-label" data-i="scenarios">SCENARIOS</p><nav id="case-list" aria-label="Scenarios"></nav>
+  <div class="sidebar-bottom"><button class="help-link" data-action="help" data-i="help">How to play & about</button><a href="../training.html" data-i="back">Back to Training</a><span>© J.S.</span></div>
+ </aside>
+ <main>
+  <header class="topbar"><div><h1 id="question-number" aria-live="polite">Question 1 of 10</h1><span class="eyebrow">SECURITY AWARENESS EXERCISE</span></div><div class="top-controls"><a class="training-back" href="../training.html">Back to Training</a></div></header>
+  <section class="mission-strip" hidden><div><span class="mini-label" data-i="mission">YOUR MISSION</span><p data-i="missionText">Assess each interaction and decide what to do next.</p></div><button class="quiet-button" data-action="help" data-i="how">How to play</button></section>
+  <div class="progress-row" hidden><div><span id="progress-text"></span><div class="progress-track"><div id="progress-bar"></div></div></div><div class="score"><span data-i="score">SCORE</span><strong id="score">0</strong><small id="max-score">/ 10</small></div></div>
+  <section id="exercise-view">
+   <div class="exercise-layout">
+    <article class="mail" aria-labelledby="mail-subject">
+     <div class="mail-toolbar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-i="trainingMail">TRAINING MAIL</span></span><span id="mail-number" hidden></span></div>
+     <div class="mail-content"><div class="subject-row"><h2 id="mail-subject"></h2><span class="mail-category" id="mail-category" hidden></span></div><div class="sender-row"><div class="avatar" id="sender-avatar"></div><div class="sender-info"><strong id="sender-name"></strong><span id="sender-email"></span></div><span class="mail-time" id="mail-time"></span></div><div class="mail-to"><span id="recipient-text"><span data-i="to">To: </span>you@jsidaho.com</span> <button class="text-button" id="details-toggle" aria-expanded="false" data-action="details" data-i="details">Inspect details</button></div><div class="details-panel" id="sender-details" hidden></div><div class="mail-rule"></div><div class="mail-body" id="mail-body"></div><div id="mail-interactions"></div><div class="mail-signature" id="mail-signature"></div></div>
+     <div class="mail-footnote"><span class="lock-symbol">◇</span><span data-i="simulation">All interactions are simulated.</span></div>
+    </article>
+    <aside class="decision-panel"><h2 data-i="whatDo">What would you do?</h2><button class="decision-button" data-action="no-issue" type="button"><span>✓</span><div><strong>No issue</strong></div></button><button class="decision-button" data-action="report"><span>⚑</span><div><strong data-i="report">Report phishing</strong></div></button><div class="investigation" hidden><span data-i="checks">YOUR INVESTIGATION</span><ul id="checks"></ul></div><div class="feedback" id="feedback" aria-live="polite" hidden></div><div class="question-navigation"><button class="secondary" id="previous" data-action="previous" type="button" disabled>Back</button><button class="primary next-button" id="next" data-action="next" hidden data-i="next">Next question</button></div></aside>
+   </div>
+  </section>
+  <section id="answer-view" class="answer-view" hidden aria-live="polite">
+    <div class="answer-card">
+      <p class="answer-eyebrow" id="answer-question"></p>
+      <h2 id="answer-heading"></h2>
+      <p class="answer-expected" id="answer-expected"></p>
+      <p class="answer-reason" id="answer-reason"></p>
+      <div class="answer-navigation">
+        <button class="secondary" data-action="review-current" type="button">Back to question</button>
+        <button class="primary" data-action="answer-next" type="button" id="answer-next">Next question</button>
+      </div>
+    </div>
+  </section>
+  <section id="results-view" hidden></section>
+  <footer class="page-footer"><span>© J.S. · Training</span></footer>
+ </main>
+</div>
+<dialog id="modal"><div class="modal-top"><span class="mini-label" id="modal-kicker">SIMULATION</span><button class="close-button" data-action="close" aria-label="Close">×</button></div><div id="modal-body"></div><div id="modal-actions" class="modal-actions"></div></dialog>
+</body></html>
