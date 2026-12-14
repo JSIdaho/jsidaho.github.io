@@ -4,7 +4,8 @@
   const endpoint = 'https://jsidaho.goatcounter.com';
   const cache = new Map();
   const pending = [];
-  window.goatcounter = {no_events: true, path: () => location.pathname, referrer: ''};
+  const pagePath = location.pathname === '/index.html' ? '/' : location.pathname;
+  window.goatcounter = {no_events: true, no_session: true, path: () => pagePath, referrer: ''};
   const tracker = document.createElement('script');
   tracker.src = 'https://gc.zgo.at/count.js';
   tracker.async = true;
@@ -37,6 +38,22 @@
     })());
     return cache.get(key);
   }
+  function showPageCount() {
+    if (document.getElementById('page-user-count')) return;
+    const counter = document.createElement('p');
+    counter.id = 'page-user-count';
+    counter.style.cssText = 'text-align:center;font-size:12px;font-weight:400;line-height:1.5;margin:8px 0;color:var(--muted,#596373)';
+    counter.textContent = 'Users: —';
+    counter.title = 'Visits to this page, including repeat visits. Counts may take up to four hours to update.';
+    const main = document.querySelector('main') || document.body;
+    const footer = main.querySelector('footer');
+    (footer || main).append(counter);
+    readCount(pagePath).then(value => {
+      if (value !== null) counter.textContent = 'Users: ' + value;
+      else counter.title += ' The public count is not available yet.';
+    });
+  }
+  showPageCount();
   function decorate() {
     document.querySelectorAll('#document-list .item').forEach(card => {
       if (card.querySelector('.file-open-count')) return;
