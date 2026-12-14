@@ -25,7 +25,7 @@
   const area=$('mail-interactions');area.replaceChildren();
   if(live){if(channel==='phone'){const row=el('div','phone-action-row');row.append(action('End call','verify','mail-cta'),action('Pick up the call','pick-up-call','mail-cta phone-pick-up'));area.append(row);}else{const row=el('div','phone-action-row');row.append(action('Decline entry','verify','mail-cta'),action('Let them in','unsafe-live','mail-cta phone-pick-up'));area.append(row);}}
   if(c.cta){const link=action(L(c.cta),'link','mail-cta hover-url');link.title='Destination: '+c.url;link.dataset.destination=c.url;link.setAttribute('aria-label',L(c.cta)+' — destination: '+c.url);area.append(link,action(L(['Link details','Link details']),'inspect','inspect-link'));if(checks[current].has(1))area.append(el('div','url-preview',c.url));}
-  if(c.attachment){const b=action('','attachment','attachment');b.append(el('span','file-icon','▧'));const d=el('span','',c.attachment);d.append(el('small','',c.kind==='executable'?'Windows executable (.exe)':L(['Excel macro-enabled workbook · 38 KB','Excel macro-enabled workbook · 38 KB'])));b.append(d);area.append(b);}
+  if(c.attachment){const b=action('','attachment','attachment');b.append(el('span','file-icon','▧'));const d=el('span','',c.attachment);d.append(el('small','',c.kind==='executable'?'Compressed folder · 248 KB':L(['Excel macro-enabled workbook · 38 KB','Excel macro-enabled workbook · 38 KB'])));b.append(d);area.append(b);}
   if(c.kind==='reply')area.append(action(L(['Reply','Reply']),'reply','reply-button'));
   document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a && !(c.kind==='executable' && b.dataset.action==='attachment'));showChecks();
   $('feedback').hidden=!a;$('next').hidden=!a;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?L(['View results','View results']):T('next');
@@ -110,7 +110,7 @@
  }
   function showDownloadSimulation(){
    const c=cases[current];
-   const fileName=c.kind==='executable'?'sample.exe':c.id==='account'?'training_update.exe':'attendance_update.exe';
+   const fileName=c.kind==='executable'?c.attachment:c.id==='account'?'training_update.exe':'attendance_update.exe';
    modal('DOWNLOAD — SIMULATION','download-simulation');
    $('modal-body').replaceChildren();
    const card=el('section','simulated-download');
