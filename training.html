@@ -33,6 +33,20 @@ header{border-bottom:1px solid var(--line);padding-bottom:18px}
 footer{color:var(--muted)}
 a:focus-visible{outline:2px solid #aa9160;outline-offset:3px}
 @media(max-width:620px){.exercise-levels{grid-template-columns:1fr;gap:12px}.level-card{min-height:145px}main{padding:24px 16px}}
+
+/* Final alignment with Governance portfolio cards. */
+main{max-width:1000px;padding:24px 24px}
+header{padding-bottom:15px;margin-bottom:19px}
+header .title-icon{display:inline-block;width:46px;height:46px;margin:0 14px 0 0;vertical-align:middle;color:#d8c49d}
+header h1{display:inline-block;vertical-align:middle;font-size:31px;margin:0}
+header .home{display:table;margin:12px auto 0;font-weight:700;color:#b59c69}
+.exercise-levels{gap:16px;margin-top:15px}
+.level-card{min-height:166px;border:1px solid #dcdfe2;background:#fff;border-radius:6px;box-shadow:none}
+.level-card.pending{background:#fafaf9}
+.level-card.pending .type-label{opacity:.72}
+.level-card .level-actions a{font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#b59c69}
+.level-card .level-actions span{color:#93989d}
+@media(max-width:620px){main{padding:22px 16px}.exercise-levels{grid-template-columns:1fr}.level-card{min-height:140px}}
 </style><script defer src="assets/portfolio-analytics.js?v=page-users-20261214"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Training</h1><a class="home" href="index.html">Back to Home</a></header><p class="intro">Learn by doing. Interactive exercises in a simulated environment.</p><section class="exercise-levels" aria-label="Training levels">
   <article class="level-card"><div class="level-top"><span class="type-label">EXERCISE 1</span><span class="availability">Available</span></div><h2>Beginner</h2><div class="level-actions"><a href="training/phishing-exercise.html">Open</a></div></article>
   <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 2</span></div><h2>Elementary</h2><div class="level-actions"><span>Under Construction</span></div></article>
