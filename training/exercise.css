@@ -62,7 +62,7 @@
 /* Prominent close control for ransomware simulation only. */
 dialog:has(.ransomware-screen) .close-button{width:46px;height:46px;display:grid;place-items:center;border:2px solid #a33e3a;border-radius:50%;background:#fff1ee;color:#9f2825;font-size:32px;font-weight:700;line-height:1;box-shadow:0 1px 6px #8a2a2a24;cursor:pointer}
 dialog:has(.ransomware-screen) .close-button:hover{background:#a33e3a;color:#fff}
-dialog:has(.ransomware-screen) #modal-actions{display:none}
+dialog:has(.ransomware-screen) #modal-actions{display:flex;justify-content:flex-end;margin-top:16px}
 
 /* Clear exercise title above the question number. */
 .exercise-main-title{margin:0 0 8px;font-size:clamp(30px,3.8vw,42px);line-height:1.15;font-weight:700;letter-spacing:.01em;color:#13283e}
@@ -98,3 +98,8 @@ dialog:has(.ransomware-screen) .close-button{width:auto;min-width:132px;height:a
 dialog:has(.ransomware-screen) .close-button:hover{background:#244869;color:#fff}
 .result-fail .results-top h2{color:#a33e3a;font-weight:750}
 .result-pass .results-top h2{color:#237856;font-weight:750}
+
+/* Display the ransomware continuation at the bottom, not in the upper-right corner. */
+dialog:has(.ransomware-screen) .close-button{display:none}
+dialog:has(.ransomware-screen) .ransomware-next{background:#315b83;border:1px solid #315b83;color:#fff;padding:10px 20px;border-radius:5px;font-size:13px;font-weight:700;min-width:140px}
+dialog:has(.ransomware-screen) .ransomware-next:hover{background:#244869}
