@@ -74,3 +74,7 @@ dialog:has(.ransomware-screen) #modal-actions{display:none}
 .phone-action-row .mail-cta{margin:0;min-height:43px}
 .phone-pick-up{background:#fff;color:#315b83;border:1px solid #8da5b7}
 .phone-pick-up:hover{background:#eef4f8;color:#244c70}
+
+/* Display the actual simulated destination when a linked action is hovered or focused. */
+.hover-url{position:relative;overflow:visible}
+.hover-url:hover::after,.hover-url:focus-visible::after{content:attr(data-destination);position:absolute;z-index:50;top:calc(100% + 7px);left:0;width:max-content;max-width:min(440px,calc(100vw - 55px));overflow-wrap:anywhere;white-space:normal;text-align:left;background:#fff;color:#22384e;border:1px solid #b8c7d2;box-shadow:0 3px 10px #22384e29;border-radius:4px;padding:8px 10px;font:12px/1.5 ui-monospace,SFMono-Regular,monospace;pointer-events:none}
