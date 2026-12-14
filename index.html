@@ -90,9 +90,9 @@ body[data-theme="night"]{--accent:#405678}
 .decoration-zone{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 
 /* Morning in Japan: match the light-blue video background; keep navigation colours. */
-html.morning-theme{color-scheme:light;--bg:#dcecf5;--ink:#263d53;--muted:#50677b;--line:#a8c5d8}
+html.morning-theme{color-scheme:dark;--bg:#183d66;--ink:#f4f1eb;--muted:#b1bdcf;--line:#3c5d83}
 .morning-theme #home-view .category{--ink:#f4f1eb;--muted:#b1bdcf;--surface:#204872}
-.morning-theme .header-links>.privacy-link,.morning-theme .contact summary{color:#76623e}
+.morning-theme .header-links>.privacy-link,.morning-theme .contact summary{color:#d8c49d}
 .morning-theme .seasonal-stars{display:none}
 .morning-theme .seasonal-ground-firs{background:#328c6b}
 .morning-theme .night-moon{filter:drop-shadow(0 0 8px #e6b84f88)}
@@ -253,8 +253,8 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
     const mode = morning ? 'morning' : 'night';
     if (video && video.dataset.colourMode !== mode) {
       const source = video.querySelector('source');
-      const nextSource = morning ? 'assets/capstone-overview-morning.mp4' : 'assets/capstone-overview.mp4?v=github-pages-architecture';
-      video.poster = morning ? 'assets/capstone-overview-morning-poster.jpg' : 'assets/capstone-overview-poster.jpg?v=github-pages-architecture';
+      const nextSource = 'assets/capstone-overview.mp4?v=github-pages-architecture';
+      video.poster = 'assets/capstone-overview-poster.jpg?v=github-pages-architecture';
       video.dataset.colourMode = mode;
       if (source && source.getAttribute('src') !== nextSource) {
         const position = video.currentTime || 0;
