@@ -1,0 +1,529 @@
+/* Fictional, inert educational scenarios. No external actions or data collection. */
+window.EXERCISE_CASES = [
+  {
+    "id": "exec-impersonation",
+    "channel": "email",
+    "label": [
+      "Confidential report",
+      "Confidential report"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Following up on our private discussion",
+      "Following up on our private discussion"
+    ],
+    "name": [
+      "M. Tanaka / Manager",
+      "M. Tanaka / Manager"
+    ],
+    "email": "m.tanaka@js1daho.com",
+    "replyTo": "m.tanaka@js1daho.com",
+    "time": "09:10",
+    "phishing": true,
+    "body": [
+      [
+        "Regarding our private discussion about Project Maple and the postponed Friday meeting, please send me the draft employee report today.",
+        "Regarding our private discussion about Project Maple and the postponed Friday meeting, please send me the draft employee report today."
+      ],
+      [
+        "Please handle this confidentially.",
+        "Please handle this confidentially."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "The domain differs by one character. Knowing a private conversation does not prove identity; earlier communications may have been compromised. Verify through the known internal channel and report the request.",
+      "The domain differs by one character. Knowing a private conversation does not prove identity; earlier communications may have been compromised. Verify through the known internal channel and report the request."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review request",
+      "Review request"
+    ],
+    "url": "https://document-review.example/demo",
+    "previewTitle": "Confidential document request",
+    "previewLines": [
+      "Requested file: Employee Report — fictional sample",
+      "Recipient: m.tanaka@js1daho.com"
+    ],
+    "confirmLabel": "Send sample report",
+    "alert": "Confidential information exposed!",
+    "clues": []
+  },
+  {
+    "id": "clickfix",
+    "channel": "email",
+    "label": [
+      "Document access",
+      "Document access"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Shared document is ready",
+      "Shared document is ready"
+    ],
+    "name": [
+      "Document Desk",
+      "Document Desk"
+    ],
+    "email": "notice@document-access.example",
+    "replyTo": "notice@document-access.example",
+    "time": "09:35",
+    "phishing": true,
+    "body": [
+      [
+        "A document is available for review. Complete the verification step if prompted.",
+        "A document is available for review. Complete the verification step if prompted."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "A normal website verification should not require running an unfamiliar system command. Close the page, do not execute commands and report the message.",
+      "A normal website verification should not require running an unfamiliar system command. Close the page, do not execute commands and report the message."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Open document",
+      "Open document"
+    ],
+    "url": "https://document-access.example/demo",
+    "previewTitle": "Verification required",
+    "previewLines": [
+      "Human verification",
+      "The page claims that a local repair is necessary before you can continue.",
+      "No real commands are displayed or executed in this exercise."
+    ],
+    "confirmLabel": "Run requested repair (simulation)",
+    "alert": "Unsafe command execution!",
+    "clues": []
+  },
+  {
+    "id": "device-code",
+    "channel": "teams",
+    "label": [
+      "Device verification",
+      "Device verification"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Meeting device verification",
+      "Meeting device verification"
+    ],
+    "name": [
+      "Conference Support",
+      "Conference Support"
+    ],
+    "email": "External contact (simulation)",
+    "replyTo": "External contact (simulation)",
+    "time": "10:35",
+    "phishing": true,
+    "body": [
+      [
+        "A meeting device requires verification before you can join. Review the sign-in request.",
+        "A meeting device requires verification before you can join. Review the sign-in request."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "A login screen may be genuine while the requesting device belongs to another party. Never approve a device request you did not initiate. Contact IT through a known channel.",
+      "A login screen may be genuine while the requesting device belongs to another party. Never approve a device request you did not initiate. Contact IT through a known channel."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review device request",
+      "Review device request"
+    ],
+    "url": "https://identity.example/device-demo",
+    "previewTitle": "Device sign-in approval — mock screen",
+    "previewLines": [
+      "Device: unfamiliar conference terminal",
+      "Verification reference: DEMO ONLY",
+      "This is an inert mock interface, not a real identity provider."
+    ],
+    "confirmLabel": "Approve device access (simulation)",
+    "alert": "Unauthorized sign-in approved!",
+    "clues": []
+  },
+  {
+    "id": "quishing",
+    "channel": "sms",
+    "label": [
+      "Delivery notification",
+      "Delivery notification"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Parcel delivery notification",
+      "Parcel delivery notification"
+    ],
+    "name": [
+      "Parcel Service",
+      "Parcel Service"
+    ],
+    "email": "Unknown mobile number (simulation)",
+    "replyTo": "Unknown mobile number (simulation)",
+    "time": "11:10",
+    "phishing": true,
+    "body": [
+      [
+        "Your parcel requires confirmation. A QR code is available to review the delivery.",
+        "Your parcel requires confirmation. A QR code is available to review the delivery."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "QR codes hide destinations until scanned. Use the carrier’s official app or website rather than following an unsolicited QR code, and report the request.",
+      "QR codes hide destinations until scanned. Use the carrier’s official app or website rather than following an unsolicited QR code, and report the request."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Preview sample QR code",
+      "Preview sample QR code"
+    ],
+    "url": "https://parcel-review.example/demo",
+    "previewTitle": "QR destination preview",
+    "previewLines": [
+      "▦",
+      "Non-scannable training symbol",
+      "Destination: parcel-review.example (unverified)",
+      "This page requests access to your delivery account."
+    ],
+    "confirmLabel": "Continue to sample sign-in",
+    "alert": "Unverified QR destination accepted!",
+    "clues": []
+  },
+  {
+    "id": "mfa-fatigue",
+    "channel": "sms",
+    "label": [
+      "Sign-in alerts",
+      "Sign-in alerts"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Repeated sign-in approval requests",
+      "Repeated sign-in approval requests"
+    ],
+    "name": [
+      "Account Security",
+      "Account Security"
+    ],
+    "email": "Authentication notification (simulation)",
+    "replyTo": "Authentication notification (simulation)",
+    "time": "11:35",
+    "phishing": true,
+    "body": [
+      [
+        "You have received another sign-in approval request. You have not attempted to sign in.",
+        "You have received another sign-in approval request. You have not attempted to sign in."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "Repeated MFA prompts are not proof of legitimacy. Reject requests you did not initiate, report the activity and contact IT independently.",
+      "Repeated MFA prompts are not proof of legitimacy. Reject requests you did not initiate, report the activity and contact IT independently."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review requests",
+      "Review requests"
+    ],
+    "url": "https://identity.example/push-demo",
+    "previewTitle": "Unexpected sign-in requests",
+    "previewLines": [
+      "Request 1: pending",
+      "Request 2: pending",
+      "Request 3: pending",
+      "Origin: unfamiliar device. You did not initiate a sign-in."
+    ],
+    "confirmLabel": "Approve request (simulation)",
+    "alert": "Unauthorized sign-in approved!",
+    "clues": []
+  },
+  {
+    "id": "known-access",
+    "channel": "email",
+    "label": [
+      "Expected access notice",
+      "Expected access notice"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Access request you initiated",
+      "Access request you initiated"
+    ],
+    "name": [
+      "IT Operations",
+      "IT Operations"
+    ],
+    "email": "it@jsidaho.com",
+    "replyTo": "it@jsidaho.com",
+    "time": "12:10",
+    "phishing": false,
+    "body": [
+      [
+        "Your previously requested access to the approved internal training library is ready. Open it through the usual company portal.",
+        "Your previously requested access to the approved internal training library is ready. Open it through the usual company portal."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "The notification matches your own request and uses an established internal route. Verify through the known portal.",
+      "The notification matches your own request and uses an established internal route. Verify through the known portal."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review sample access notice",
+      "Review sample access notice"
+    ],
+    "url": "https://portal.jsidaho.com/training",
+    "previewTitle": "Approved internal resource",
+    "previewLines": [
+      "Resource: Training library",
+      "No new app consent, password or MFA approval is requested."
+    ],
+    "confirmLabel": "View sample resource",
+    "alert": "",
+    "clues": []
+  },
+  {
+    "id": "oauth-consent",
+    "channel": "teams",
+    "label": [
+      "App permission request",
+      "App permission request"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "New document productivity app",
+      "New document productivity app"
+    ],
+    "name": [
+      "External Collaboration",
+      "External Collaboration"
+    ],
+    "email": "External contact (simulation)",
+    "replyTo": "External contact (simulation)",
+    "time": "12:35",
+    "phishing": true,
+    "body": [
+      [
+        "A new document tool is available to help the team collaborate. Review the proposed permissions.",
+        "A new document tool is available to help the team collaborate. Review the proposed permissions."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "An unverified app requesting broad mailbox and file permissions may expose data without stealing a password. Deny the request and consult the approved software process.",
+      "An unverified app requesting broad mailbox and file permissions may expose data without stealing a password. Deny the request and consult the approved software process."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review app permissions",
+      "Review app permissions"
+    ],
+    "url": "https://app-consent.example/demo",
+    "previewTitle": "App permissions — mock consent",
+    "previewLines": [
+      "Requested permissions: Read email; Read files; Maintain access.",
+      "Publisher: Not verified",
+      "This is a simulation. No actual application permissions can be granted."
+    ],
+    "confirmLabel": "Allow access (simulation)",
+    "alert": "Excessive access granted!",
+    "clues": []
+  },
+  {
+    "id": "deepfake-vishing",
+    "channel": "phone",
+    "label": [
+      "Urgent manager call",
+      "Urgent manager call"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Incoming call from a familiar voice",
+      "Incoming call from a familiar voice"
+    ],
+    "name": [
+      "Manager (unverified)",
+      "Manager (unverified)"
+    ],
+    "email": "Incoming number (simulation)",
+    "replyTo": "Incoming number (simulation)",
+    "time": "13:10",
+    "phishing": true,
+    "body": [
+      [
+        "The caller sounds like your manager and refers to a recent project. They ask you to authorize an urgent payment outside the normal approval process.",
+        "The caller sounds like your manager and refers to a recent project. They ask you to authorize an urgent payment outside the normal approval process."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "A familiar voice can be synthesized or manipulated. Follow the established payment approval process and verify the request by calling the manager through a known number.",
+      "A familiar voice can be synthesized or manipulated. Follow the established payment approval process and verify the request by calling the manager through a known number."
+    ],
+    "kind": "elementary",
+    "previewTitle": "Caller transcript — simulated",
+    "previewLines": [
+      "“This is about the project we discussed. Please approve the payment promptly.”",
+      "Voice resemblance is a scenario assumption; no real voice recording is used."
+    ],
+    "confirmLabel": "Approve payment (simulation)",
+    "alert": "Unauthorized payment approved!",
+    "clues": []
+  },
+  {
+    "id": "headhunter-impersonation",
+    "channel": "social",
+    "label": [
+      "Recruiter outreach",
+      "Recruiter outreach"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Recruitment opportunity",
+      "Recruitment opportunity"
+    ],
+    "name": [
+      "External Recruiter",
+      "External Recruiter"
+    ],
+    "email": "Professional-network message (simulation)",
+    "replyTo": "Professional-network message (simulation)",
+    "time": "14:20",
+    "phishing": true,
+    "body": [
+      [
+        "A recruiter contacts you about a role that appears relevant to your public experience. They ask you to review the opportunity through a separate website.",
+        "A recruiter contacts you about a role that appears relevant to your public experience. They ask you to review the opportunity through a separate website."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "A person who knows your professional background is not necessarily legitimate. Do not enter account information on an unsolicited recruitment portal. Verify the recruiter through an established company site and report the message.",
+      "A person who knows your professional background is not necessarily legitimate. Do not enter account information on an unsolicited recruitment portal. Verify the recruiter through an established company site and report the message."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review opportunity",
+      "Review opportunity"
+    ],
+    "url": "https://recruitment-review.example/demo",
+    "previewTitle": "Recruitment portal — simulation",
+    "previewLines": [
+      "The unverified page requests account verification."
+    ],
+    "confirmLabel": "",
+    "alert": "Your sign-in information has been stolen! — Simulation",
+    "trigger": "recruitment",
+    "clues": []
+  },
+  {
+    "id": "corporate-relief",
+    "channel": "email",
+    "label": [
+      "Breach relief payment",
+      "Breach relief payment"
+    ],
+    "category": [
+      "Workplace interaction",
+      "Workplace interaction"
+    ],
+    "subject": [
+      "Corporate relief payment",
+      "Corporate relief payment"
+    ],
+    "name": [
+      "Incident Relief Support",
+      "Incident Relief Support"
+    ],
+    "email": "support@relief.example",
+    "replyTo": "support@relief.example",
+    "time": "15:10",
+    "phishing": true,
+    "body": [
+      [
+        "A third party contacts your organization following a publicly reported data breach. It offers the affected company USD 500 as a relief payment and requests bank details.",
+        "A third party contacts your organization following a publicly reported data breach. It offers the affected company USD 500 as a relief payment and requests bank details."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "Public breach announcements can be exploited to target affected firms. Verify the identity and legitimacy of the relief organization independently; follow the company’s finance procedures before sharing bank details. In this simulation, no information was collected.",
+      "Public breach announcements can be exploited to target affected firms. Verify the identity and legitimacy of the relief organization independently; follow the company’s finance procedures before sharing bank details. In this simulation, no information was collected."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Review payment registration",
+      "Review payment registration"
+    ],
+    "url": "https://relief-registration.example/demo",
+    "previewTitle": "Corporate relief registration — simulation",
+    "previewLines": [
+      "Proposed relief payment: USD 500"
+    ],
+    "confirmLabel": "",
+    "alert": "Your company's bank account information has been stolen! — Simulation",
+    "trigger": "bank",
+    "clues": []
+  }
+];

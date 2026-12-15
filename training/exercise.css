@@ -123,3 +123,64 @@ dialog.ransomware-active .ransomware-next{display:inline-flex;align-items:center
 
 /* Reuse the Beginner description from the Training category page. */
 .exercise-description{margin:7px 0 0;font-size:12px;line-height:1.6;color:#687785;letter-spacing:normal;font-weight:400}
+
+/* iPhone-inspired training device */
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]){
+ position:relative;max-width:382px;width:100%;margin:0 auto;border:7px solid #17191e;border-radius:47px;
+ box-shadow:0 0 0 2px #a5a8ad,0 15px 35px #17233322;overflow:hidden;min-height:585px;
+ display:flex;flex-direction:column;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.ios-status{display:flex;align-items:center;justify-content:space-between;position:relative;padding:15px 20px 10px;font-size:12px;font-weight:700;line-height:1;min-height:47px;color:inherit}
+.ios-island{position:absolute;left:50%;top:9px;transform:translateX(-50%);width:88px;height:25px;border-radius:20px;background:#101114}
+.ios-indicators{display:flex;gap:4px;align-items:center;font-size:10px}
+.ios-indicators svg{width:41px;height:13px;fill:currentColor}
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]) .mail-toolbar{padding:8px 16px;font-size:9px;letter-spacing:.08em;justify-content:center;background:transparent;border:0}
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]) .mail-toolbar svg{display:none}
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]) .mail-content{padding:9px 18px 24px;flex:1;display:flex;flex-direction:column}
+.mail:is([data-channel="sms"],[data-channel="social"]) .sender-row{margin:7px 0 0;display:flex;flex-direction:column;gap:5px;text-align:center}
+.mail:is([data-channel="sms"],[data-channel="social"]) .avatar{width:52px;height:52px;background:#a0a6b1;color:white;font-size:23px}
+.mail:is([data-channel="sms"],[data-channel="social"]) .sender-info strong{font-size:15px;color:#17191e}
+.mail:is([data-channel="sms"],[data-channel="social"]) .sender-info span{font-size:11px;color:#72747a}
+.mail:is([data-channel="sms"],[data-channel="social"]) .mail-time{margin:5px 0 0;color:#888;font-size:11px}
+.mail:is([data-channel="sms"],[data-channel="social"]) .subject-row h2{text-align:center;font-size:12px;font-weight:500;color:#71717a}
+.mail:is([data-channel="sms"],[data-channel="social"]) .mail-to{padding:0;text-align:center;margin:7px 0}
+.mail:is([data-channel="sms"],[data-channel="social"]) .text-button{padding:0;color:#007aff}
+.mail:is([data-channel="sms"],[data-channel="social"]) .mail-rule{margin:9px 0 18px}
+.mail:is([data-channel="sms"],[data-channel="social"]) .mail-body p{font-size:15px;line-height:1.4;color:#161616;background:#e9e9eb;padding:12px 14px;border-radius:20px 20px 20px 5px;max-width:94%;width:fit-content}
+.mail[data-channel="social"] .mail-body p{background:#f0f0f4}
+.mail:is([data-channel="sms"],[data-channel="social"]) .mail-cta{background:#e9e9eb;color:#007aff;text-decoration:underline;border-radius:15px;padding:10px 14px;margin:2px 0 5px;text-align:left}
+.mail:is([data-channel="sms"],[data-channel="social"]) .inspect-link{color:#007aff;margin-left:8px}
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]) .mail-footnote{justify-content:center;border:0;background:transparent;padding:8px 12px 23px;font-size:10px}
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"])::after{content:"";position:absolute;bottom:8px;left:50%;transform:translateX(-50%);height:4px;width:108px;border-radius:8px;background:currentColor;opacity:.8}
+.mail[data-channel="phone"]{background:linear-gradient(155deg,#455160,#242c38 58%,#18202c);color:#fff;min-height:605px}
+.mail[data-channel="phone"] .mail-toolbar,.mail[data-channel="phone"] .mail-footnote{color:#e0e4ea}
+.mail[data-channel="phone"] .subject-row h2{text-align:center;color:#e6e9ee;font-size:13px;font-weight:500}
+.mail[data-channel="phone"] .sender-row{flex-direction:column;text-align:center;gap:9px;margin:19px 0 0}
+.mail[data-channel="phone"] .avatar{width:70px;height:70px;background:#ffffff25;color:white;font-size:29px}
+.mail[data-channel="phone"] .sender-info strong{font-size:25px;font-weight:500;color:white}
+.mail[data-channel="phone"] .sender-info span{font-size:13px;color:#d6d9df}
+.mail[data-channel="phone"] .mail-time{display:none}
+.mail[data-channel="phone"] .mail-to{padding:0;text-align:center}
+.mail[data-channel="phone"] .text-button{padding:0;color:#e5ebf5}
+.mail[data-channel="phone"] .details-panel{background:#ffffff15;border-color:#ffffff20;color:#fff}
+.mail[data-channel="phone"] .mail-rule{border-color:#ffffff20;margin:16px 0}
+.mail[data-channel="phone"] .mail-body p{padding:0 8px;background:transparent;font-size:13px;color:#e2e6eb;text-align:center;line-height:1.6;margin-bottom:18px}
+.mail[data-channel="phone"] #mail-interactions{margin-top:auto}
+.mail[data-channel="phone"] .phone-action-row,dialog.ios-call-active .modal-actions{justify-content:space-around;gap:16px;flex-wrap:nowrap;margin:18px 0 0}
+.ios-call-control{display:flex!important;flex-direction:column;align-items:center;gap:8px;background:none!important;border:0!important;padding:0 5px!important;color:white!important;min-width:92px;font-size:12px!important;text-align:center;margin:0!important;box-shadow:none!important}
+.ios-call-control .ios-call-circle{height:64px;width:64px;border-radius:50%;background:#ff453a;display:grid;place-items:center}
+.ios-call-control[data-action="pick-up-call"] .ios-call-circle{background:#30d158}
+.ios-call-control[data-action="unsafe-live"] .ios-call-circle{background:#6b7280}
+.ios-call-circle svg{width:30px;height:30px;fill:none;stroke:white;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ios-call-control[data-action="verify"] .ios-call-circle svg{transform:rotate(135deg)}
+.ios-call-control:hover .ios-call-circle{filter:brightness(.9)}
+dialog.ios-call-active{max-width:382px;border:7px solid #17191e;border-radius:43px;min-height:470px;padding:32px 22px 35px;background:linear-gradient(155deg,#455160,#242c38 58%,#18202c);color:white;box-shadow:0 0 0 2px #a5a8ad,0 15px 35px #17233355}
+dialog.ios-call-active .mini-label,dialog.ios-call-active p,dialog.ios-call-active .close-button{color:#e0e4ea}
+dialog.ios-call-active h2{text-align:center;font-size:23px;font-weight:500;margin-top:26px}
+dialog.ios-call-active .modal-actions{margin-top:40px}
+dialog.ios-call-active::after{content:"";position:absolute;bottom:9px;left:50%;transform:translateX(-50%);height:4px;width:108px;border-radius:8px;background:#fff}
+@media(max-width:420px){.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]){border-width:5px;border-radius:37px;min-height:540px}.ios-status{padding-inline:14px}.ios-island{width:70px}.mail[data-channel="phone"] .phone-action-row{gap:4px}}
+
+/* Refined, original modern smartphone styling for the fictional training device. */
+.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]){max-width:365px;min-height:650px;border:8px solid #171b20;border-radius:45px;box-shadow:0 0 0 1px #707780,0 0 0 3px #b0b4bb,0 13px 28px #16213235;background-clip:padding-box}
+.ios-status{min-height:54px;padding:15px 18px 11px}.ios-island{width:93px;height:24px;top:10px;background:#0b0e12;box-shadow:inset 0 0 0 1px #24282f}.ios-island::before{content:"";width:24px;height:3px;border-radius:4px;background:#464c54;position:absolute;top:8px;left:22px}.ios-island::after{content:"";width:6px;height:6px;border-radius:50%;background:#39465b;position:absolute;right:14px;top:9px}.ios-indicators .earbud-status{width:14px;height:13px;flex:none}.ios-indicators{gap:3px;font-size:9px}.mail[data-channel="phone"]{background:linear-gradient(155deg,#485869,#263244 58%,#182534);min-height:650px}.mail[data-channel="phone"] .sender-row{margin-top:26px}.mail[data-channel="phone"] .avatar{width:78px;height:78px;font-size:31px}.mail[data-channel="phone"] .phone-action-row{margin-bottom:14px}.mail[data-channel="phone"] .ios-call-circle{width:68px;height:68px}.call-audio-status{display:flex;justify-content:center;align-items:center;padding:9px 12px;margin:9px auto!important;width:max-content;max-width:100%;border:1px solid #a9b6c74d;border-radius:20px;background:#ffffff12;color:#fff!important;font-size:12px!important}.mail[data-channel="phone"] .ios-status,.mail[data-channel="phone"] .ios-indicators{color:#f6f8fa}dialog.ios-call-active{max-width:min(365px,95vw);border:7px solid #171b20;border-radius:45px;box-shadow:0 0 0 2px #adb3bd,0 12px 30px #15203355;background:linear-gradient(155deg,#485869,#263244 58%,#182534)}dialog.ios-call-active::before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);height:17px;width:78px;border-radius:20px;background:#0b0e12}dialog.ios-call-active .modal-top{padding-top:8px}dialog.ios-call-active .modal-actions{flex-wrap:wrap}dialog.ios-call-active .modal-actions .secondary{color:#233950;background:#fff;border-color:#fff}dialog.ios-call-active .modal-actions .primary{background:#315b83;color:#fff} @media(max-width:420px){.mail:is([data-channel="sms"],[data-channel="social"],[data-channel="phone"]){max-width:100%;border-width:6px;border-radius:37px;min-height:590px}.ios-status{padding-inline:12px}.ios-island{width:70px}.ios-island::before{left:13px;width:19px}.ios-island::after{right:10px}.mail[data-channel="phone"]{min-height:590px}}
