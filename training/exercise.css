@@ -190,3 +190,34 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 
 /* Persistent, small privacy notice across the question, feedback, results and every modal. */
 .training-privacy-note{font-size:11px;line-height:1.45;color:#647582;margin:5px 0 0;font-weight:400;letter-spacing:normal}.modal-privacy-note{font-size:10px!important;line-height:1.5!important;margin:12px 0 0!important;color:#647582!important;text-align:center;clear:both}dialog.ios-call-active .modal-privacy-note{color:#dbe3ec!important}dialog.ransomware-active .modal-privacy-note{color:#596873!important}
+
+/* Fictional web-browsing exercise; no external resources or navigation. */
+.mail[data-channel="web"] .sender-row,.mail[data-channel="web"] .mail-to,.mail[data-channel="web"] .mail-rule,.mail[data-channel="web"] .mail-signature{display:none}
+.training-browser{margin:16px 0 8px;overflow:hidden;border:1px solid #c6cbd1;border-radius:9px;background:#fff;color:#172435;font-family:Arial,sans-serif}
+.training-browser-bar{background:#e8ebef;padding:8px 10px;display:grid;gap:6px}
+.browser-tab{font-size:11px;font-weight:700;padding:4px 8px;background:white;border-radius:5px;width:max-content}
+.browser-address{background:#fff;border-radius:20px;padding:7px 11px;font-size:11px;overflow-wrap:anywhere}
+.training-browser-page{position:relative;min-height:330px;overflow:hidden}
+.browser-article{padding:18px 20px;color:#263746}
+.news-masthead{font-size:20px;font-weight:900;letter-spacing:1px;color:#1e4155}
+.news-nav{font-size:9px;letter-spacing:1px;margin:11px 0 24px;border-bottom:1px solid #ddd;padding-bottom:8px}
+.browser-article h3{font-size:23px;line-height:1.18;margin:0 0 7px}
+.news-date{font-size:11px;color:#627080}
+.news-illustration{height:110px;background:repeating-linear-gradient(145deg,#b6d3d8 0 34px,#7c9ca7 34px 60px,#dbe6e8 60px 85px);border-radius:3px}
+.browser-popup-overlay{position:absolute;inset:0;background:rgba(17,26,40,.48);display:grid;place-items:center;padding:16px}
+.browser-ad{position:relative;width:min(100%,370px);box-sizing:border-box;padding:30px 24px 23px;border-radius:6px;background:radial-gradient(ellipse at 110% 100%,#205b69 0,transparent 66%),#112d44;color:white;text-align:left;box-shadow:0 8px 25px #0005}
+.browser-popup-close{position:absolute;right:7px;top:5px;color:white;background:transparent;border:0;font:26px Arial;min-width:32px;min-height:32px;cursor:pointer}
+.ad-brand{font-weight:800;letter-spacing:2px;font-size:11px;color:#bee5cd}
+.ad-eyebrow{font-size:10px;letter-spacing:1.6px;margin:20px 0 7px;color:#bee5cd}
+.browser-ad h3{font-size:25px;line-height:1.15;color:white;margin:0 0 9px}
+.browser-ad p{font-size:13px;line-height:1.35;color:#e5edf3}
+.browser-ad-cta{cursor:pointer;background:#e9bc53;color:#172435;font-weight:750;border:0;border-radius:5px;padding:11px 15px;max-width:100%;margin-top:7px}
+.browser-ad-cta:hover{background:#f4d17a}.browser-ad-cta:focus-visible,.browser-popup-close:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:500px){.training-browser-page{min-height:350px}.browser-ad{padding:32px 15px 18px}.browser-ad h3{font-size:22px}}
+
+.result-header-right{display:flex;align-items:center;justify-content:flex-end;gap:20px;flex-wrap:wrap}.result-header-right .training-back{white-space:nowrap;text-decoration:none}.results-top{align-items:center}
+
+/* Scannable training QR and responsive smartphone warning */
+.training-qr{display:block;width:min(280px,100%);height:auto;aspect-ratio:1;margin:12px auto;background:white;border:1px solid #dee5e9;border-radius:4px}.qr-phone-warning{width:min(320px,100%);margin:0 auto 16px;padding:27px 22px 30px;background:#14283e;color:#fff;border:6px solid #263b50;border-radius:30px;text-align:center;box-shadow:0 8px 24px #13283e22}.qr-phone-warning h2{font-size:24px;color:#fff;line-height:1.25}.qr-phone-kicker{font-size:11px;letter-spacing:.12em;color:#d8c49d;font-weight:700}.qr-phone-icon{margin:20px auto 14px;display:grid;place-items:center;border:2px solid #ffb3a5;border-radius:50%;width:58px;height:58px;font-size:34px;font-weight:bold;color:#ffb3a5}.qr-phone-warning p{color:#fff;font-size:14px}.qr-phone-warning .qr-phone-safety{font-size:11px;color:#d8c49d}
+
+.incident-outcome-symbol{font-size:72px;line-height:1.2;font-weight:700;color:#fff0ef;text-align:center;margin:12px 0 18px}

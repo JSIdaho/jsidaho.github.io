@@ -1,4 +1,4 @@
-/* Fictional, inert educational scenarios. No external actions or data collection. */
+/* Fictional training scenarios. No real requests or data collection. */
 window.EXERCISE_CASES = [
   {
     "id": "exec-impersonation",
@@ -46,7 +46,7 @@ window.EXERCISE_CASES = [
       "Review request",
       "Review request"
     ],
-    "url": "https://document-review.example/demo",
+    "url": "https://document-review.test/view",
     "previewTitle": "Confidential document request",
     "previewLines": [
       "Requested file: Employee Report — fictional sample",
@@ -75,8 +75,8 @@ window.EXERCISE_CASES = [
       "Document Desk",
       "Document Desk"
     ],
-    "email": "notice@document-access.example",
-    "replyTo": "notice@document-access.example",
+    "email": "notice@document-access.test",
+    "replyTo": "notice@document-access.test",
     "time": "09:35",
     "phishing": true,
     "body": [
@@ -98,7 +98,7 @@ window.EXERCISE_CASES = [
       "Open document",
       "Open document"
     ],
-    "url": "https://document-access.example/demo",
+    "url": "https://document-access.test/sign-in",
     "previewTitle": "Verification required",
     "previewLines": [
       "Human verification",
@@ -110,56 +110,55 @@ window.EXERCISE_CASES = [
     "clues": []
   },
   {
-    "id": "device-code",
-    "channel": "teams",
-    "label": [
-      "Device verification",
-      "Device verification"
-    ],
+    "id": "remote-support",
+    "channel": "email",
     "category": [
       "Workplace interaction",
       "Workplace interaction"
     ],
+    "label": [
+      "Unverified remote support",
+      "Unverified remote support"
+    ],
     "subject": [
-      "Meeting device verification",
-      "Meeting device verification"
+      "Urgent remote assistance request",
+      "Urgent remote assistance request"
     ],
     "name": [
-      "Conference Support",
-      "Conference Support"
+      "IT Support (unverified)",
+      "IT Support (unverified)"
     ],
-    "email": "External contact (simulation)",
-    "replyTo": "External contact (simulation)",
+    "email": "helpdesk@support-review.test",
+    "replyTo": "helpdesk@support-review.test",
     "time": "10:35",
     "phishing": true,
     "body": [
       [
-        "A meeting device requires verification before you can join. Review the sign-in request.",
-        "A meeting device requires verification before you can join. Review the sign-in request."
+        "Our support team detected an issue with your workstation. Please allow a remote support session so a technician can resolve it now.",
+        "Our support team detected an issue with your workstation. Please allow a remote support session so a technician can resolve it now."
       ]
     ],
     "signature": [
-      "",
-      ""
+      "Technical Support",
+      "Technical Support"
     ],
     "explain": [
-      "A login screen may be genuine while the requesting device belongs to another party. Never approve a device request you did not initiate. Contact IT through a known channel.",
-      "A login screen may be genuine while the requesting device belongs to another party. Never approve a device request you did not initiate. Contact IT through a known channel."
+      "Unsolicited requests for remote access can allow an attacker to control the device. Decline the request, report it, and contact IT through the official Service Desk.",
+      "Unsolicited requests for remote access can allow an attacker to control the device. Decline the request, report it, and contact IT through the official Service Desk."
     ],
     "kind": "elementary",
     "cta": [
-      "Review device request",
-      "Review device request"
+      "Review remote session",
+      "Review remote session"
     ],
-    "url": "https://identity.example/device-demo",
-    "previewTitle": "Device sign-in approval — mock screen",
+    "url": "https://support-review.test/session",
+    "previewTitle": "Remote assistance request",
     "previewLines": [
-      "Device: unfamiliar conference terminal",
-      "Verification reference: DEMO ONLY",
-      "This is an inert mock interface, not a real identity provider."
+      "An unverified technician requests permission to view and control this computer.",
+      "No actual remote session can be established in this training."
     ],
-    "confirmLabel": "Approve device access (simulation)",
-    "alert": "Unauthorized sign-in approved!",
+    "confirmLabel": "Allow remote access (simulation)",
+    "alert": "REMOTE ACCESS GRANTED — SIMULATION",
     "clues": []
   },
   {
@@ -201,18 +200,15 @@ window.EXERCISE_CASES = [
     ],
     "kind": "elementary",
     "cta": [
-      "Preview sample QR code",
-      "Preview sample QR code"
+      "View QR code",
+      "View QR code"
     ],
-    "url": "https://parcel-review.example/demo",
-    "previewTitle": "QR destination preview",
+    "url": "https://parcel-review.test/redelivery/payment",
+    "previewTitle": "Parcel delivery QR code",
     "previewLines": [
-      "▦",
-      "Non-scannable training symbol",
-      "Destination: parcel-review.example (unverified)",
-      "This page requests access to your delivery account."
+      "Scan the QR code with your smartphone and open the destination."
     ],
-    "confirmLabel": "Continue to sample sign-in",
+    "confirmLabel": "Simulate opening on smartphone",
     "alert": "Unverified QR destination accepted!",
     "clues": []
   },
@@ -258,7 +254,7 @@ window.EXERCISE_CASES = [
       "Review requests",
       "Review requests"
     ],
-    "url": "https://identity.example/push-demo",
+    "url": "https://identity.test/approval",
     "previewTitle": "Unexpected sign-in requests",
     "previewLines": [
       "Request 1: pending",
@@ -364,7 +360,7 @@ window.EXERCISE_CASES = [
       "Review app permissions",
       "Review app permissions"
     ],
-    "url": "https://app-consent.example/demo",
+    "url": "https://app-consent.test/authorize",
     "previewTitle": "App permissions — mock consent",
     "previewLines": [
       "Requested permissions: Read email; Read files; Maintain access.",
@@ -464,7 +460,7 @@ window.EXERCISE_CASES = [
       "Review opportunity",
       "Review opportunity"
     ],
-    "url": "https://recruitment-review.example/demo",
+    "url": "https://recruitment-review.test/application",
     "previewTitle": "Recruitment portal — simulation",
     "previewLines": [
       "The unverified page requests account verification."
@@ -493,8 +489,8 @@ window.EXERCISE_CASES = [
       "Incident Relief Support",
       "Incident Relief Support"
     ],
-    "email": "support@relief.example",
-    "replyTo": "support@relief.example",
+    "email": "support@relief.test",
+    "replyTo": "support@relief.test",
     "time": "15:10",
     "phishing": true,
     "body": [
@@ -516,7 +512,7 @@ window.EXERCISE_CASES = [
       "Review payment registration",
       "Review payment registration"
     ],
-    "url": "https://relief-registration.example/demo",
+    "url": "https://relief-registration.test/register",
     "previewTitle": "Corporate relief registration — simulation",
     "previewLines": [
       "Proposed relief payment: USD 500"
