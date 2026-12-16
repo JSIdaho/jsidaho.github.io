@@ -521,5 +521,107 @@ window.EXERCISE_CASES = [
     "alert": "Your company's bank account information has been stolen! — Simulation",
     "trigger": "bank",
     "clues": []
+  },
+  {
+    "id": "ai-usage-upgrade",
+    "channel": "web",
+    "label": [
+      "AI usage limit notification",
+      "AI usage limit notification"
+    ],
+    "category": [
+      "Web notification",
+      "Web notification"
+    ],
+    "subject": [
+      "AI usage limit reached",
+      "AI usage limit reached"
+    ],
+    "name": [
+      "Creative AI",
+      "Creative AI"
+    ],
+    "email": "creative-ai-upgrade.test",
+    "replyTo": "creative-ai-upgrade.test",
+    "time": "15:40",
+    "phishing": true,
+    "body": [
+      [
+        "Your monthly AI usage limit has been reached.",
+        "Your monthly AI usage limit has been reached."
+      ],
+      [
+        "Increase your limit to continue generating content with advanced AI features.",
+        "Increase your limit to continue generating content with advanced AI features."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "Unexpected upgrade prompts can lead to unsafe downloads. Verify your subscription directly through the approved service or company portal. In this fictional scenario, clicking the button triggers a simulated ransomware incident. No real download or infection occurs.",
+      "Unexpected upgrade prompts can lead to unsafe downloads. Verify your subscription directly through the approved service or company portal. In this fictional scenario, clicking the button triggers a simulated ransomware incident. No real download or infection occurs."
+    ],
+    "kind": "malware",
+    "cta": [
+      "Increase AI Limit",
+      "Increase AI Limit"
+    ],
+    "url": "https://creative-ai-upgrade.test/continue",
+    "previewTitle": "AI usage limit reached",
+    "previewLines": [],
+    "confirmLabel": "",
+    "alert": "Ransomware infection — simulation",
+    "clues": []
+  },
+  {
+    "id": "instagram-drive-by",
+    "channel": "social",
+    "label": [
+      "Instagram profile link",
+      "Instagram profile link"
+    ],
+    "category": [
+      "Social media · Web browsing",
+      "Social media · Web browsing"
+    ],
+    "subject": [
+      "A link to a photo gallery",
+      "A link to a photo gallery"
+    ],
+    "name": [
+      "Gallery updates",
+      "Gallery updates"
+    ],
+    "email": "Instagram profile (simulation)",
+    "replyTo": "",
+    "time": "14:25",
+    "phishing": true,
+    "body": [
+      [
+        "While browsing Instagram on a work device, you find an unfamiliar public profile that promotes an external photo gallery.",
+        "While browsing Instagram on a work device, you find an unfamiliar public profile that promotes an external photo gallery."
+      ],
+      [
+        "The profile contains the following link to view the gallery.",
+        "The profile contains the following link to view the gallery."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "An unfamiliar external link can lead to a compromised website. A drive-by infection can occur if an exploitable browser or device vulnerability exists, even without a further click or data entry. Avoid the link and report it. If you suspect infection, disconnect the device from the network, preserve evidence and contact the Service Desk. Normal Instagram browsing does not automatically cause ransomware.",
+      "An unfamiliar external link can lead to a compromised website. A drive-by infection can occur if an exploitable browser or device vulnerability exists, even without a further click or data entry. Avoid the link and report it. If you suspect infection, disconnect the device from the network, preserve evidence and contact the Service Desk. Normal Instagram browsing does not automatically cause ransomware."
+    ],
+    "kind": "malware",
+    "cta": [
+      "https://photo-updates.test/view",
+      "https://photo-updates.test/view"
+    ],
+    "url": "https://photo-updates.test/view",
+    "clues": []
   }
 ];
