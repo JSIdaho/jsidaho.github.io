@@ -75,7 +75,7 @@ function addAction(parent, label, url, download=false) {
     const pdfUrl=new URL(url,location.href);
     const reader=new URL('pdf-viewer/index.html',location.href);
     reader.searchParams.set('file',folder+'/'+decodeURIComponent(pdfUrl.pathname.split('/').pop()));
-    reader.searchParams.set('v','20261218-all');
+    reader.searchParams.set('v','20261218-all-raster-v1');
     reader.hash=pdfUrl.hash||'#page=1';url=reader.href;
   }
   const a=document.createElement('a'); a.href=url; a.textContent=label;

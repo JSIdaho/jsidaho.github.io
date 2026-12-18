@@ -76,7 +76,7 @@ function addAction(parent, label, url, download=false) {
     const pdfUrl=new URL(url,location.href);
     const reader=new URL('pdf-viewer/index.html',location.href);
     reader.searchParams.set('file',folder+'/'+decodeURIComponent(pdfUrl.pathname.split('/').pop()));
-    reader.searchParams.set('v','20261218-all');
+    reader.searchParams.set('v','20261218-all-raster-v1');
     reader.hash=pdfUrl.hash||'#page=1';url=reader.href;
   }
   const a=document.createElement('a'); a.href=url; a.textContent=label;
@@ -97,7 +97,7 @@ function render() {
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
-    if(availableFiles.has(doc.file)){if(doc.file==='BL_04_Personal_Information_Protection_APPI_2022_JS.pdf'){addAction(actions,'Open','pdf-viewer/index.html?file='+encodeURIComponent(folder+'/'+doc.file)+'&v=20261218-all#page=1');}else{addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-1.html');}}else{addAction(actions,'Coming soon','under-preparation.html?from=category-1.html');}
+    if(availableFiles.has(doc.file)){if(doc.file==='BL_04_Personal_Information_Protection_APPI_2022_JS.pdf'){addAction(actions,'Open','pdf-viewer/index.html?file='+encodeURIComponent(folder+'/'+doc.file)+'&v=20261218-all-raster-v1#page=1');}else{addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-1.html');}}else{addAction(actions,'Coming soon','under-preparation.html?from=category-1.html');}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }
