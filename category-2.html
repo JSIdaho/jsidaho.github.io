@@ -80,7 +80,10 @@ const status = document.getElementById('status');
 const count = document.getElementById('count');
 function addAction(parent, label, url, download=false) {
   if (/^Download/i.test(label)) { const a=document.createElement('a'); a.textContent='Download'; a.href='under-preparation.html?from=category-2.html'; parent.append(a); return; }
-  const a=document.createElement('a'); a.href=url; a.textContent=label;
+  const a=document.createElement('a'); const target = new URL(url, location.href);
+  a.href = target.origin === location.origin && /\.pdf$/i.test(target.pathname) && !download
+    ? 'pdf-viewer.html?file='+encodeURIComponent(target.pathname.slice(new URL('.',location.href).pathname.length))+target.hash
+    : url; a.textContent=label;
   if(download) a.download=''; else {a.target='_blank'; a.rel='noopener noreferrer';}
   parent.append(a);
 }
