@@ -66,6 +66,7 @@ body.awareness-modal-open{overflow:hidden}
 /* Media revision date: preserve the existing card layout and video titles. */
 .level-top{flex-wrap:wrap}
 .media-updated[hidden]{display:none}
+.media-new{display:inline-block;margin-left:5px;color:#b42318;font-weight:750;white-space:nowrap;font-size:11px}
 .media-updated{display:inline-block;color:#9b2929;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
 </style><script defer src="../assets/portfolio-analytics.js?v=page-users-20261214"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><a class="home" href="../index.html">Back to Home</a></header><p class="intro">With basic knowledge of Python or similar programming languages, AI can be used to create educational materials like these quickly and easily.</p><section class="exercise-levels" aria-label="Education levels">
   <article class="level-card"><div class="level-top"><span class="type-label">BEGINNER</span><span class="availability">Available</span></div><h2>Social Engineering 1</h2><p class="level-description">Recognize everyday phishing, suspicious links, and unsafe requests.</p><a class="exercise-thumbnail" href="../training/phishing-exercise.html" aria-label="Open Social Engineering 1"><div class="thumb-window" aria-hidden="true"><div class="thumb-header">✉ &nbsp; Inbox</div><strong>Account security notification</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div><span class="thumb-mark" aria-hidden="true">⚑</span></a><div class="level-actions"><a href="../training/phishing-exercise.html">Open</a></div></article>
@@ -184,7 +185,8 @@ loadChunkedVideos();
   if (!canonical) return;
   const base = new URL(canonical.href);
   const verifiedDates = {
-    'training/awareness-video-1-20261217-narrated.mp4': '2026-12-17T14:06:15Z'
+    'training/awareness-video-1-20261217-narrated.mp4': '2026-12-18T02:18:08Z',
+    'training/video-parts/awareness-video-1-20261217.part-01.mp4': '2026-12-18T02:18:08Z'
   };
   const pending = new Map();
   const formatter = new Intl.DateTimeFormat('en-US', {
@@ -202,7 +204,9 @@ loadChunkedVideos();
     const date = formatDate(value);
     if (!date) return;
     badge.dateTime = date.iso;
-    badge.textContent = date.label;
+    badge.replaceChildren(document.createTextNode(date.label));
+    const age=Date.now()-new Date(value).getTime();
+    if(age>=0 && age<7*86400000){const mark=document.createElement('span');mark.className='media-new';mark.textContent='[New]';badge.append(mark);}
     badge.hidden = false;
   }
   function latestDate(path) {
@@ -218,9 +222,10 @@ loadChunkedVideos();
     return pending.get(path);
   }
   const seen = new Map();
-  for (const node of document.querySelectorAll('main a[href], main video[src], main video source[src], main iframe[src], main embed[src], main object[data]')) {
+  for (const node of document.querySelectorAll('main a[href], main video[src], main video[data-video-parts], main video source[src], main iframe[src], main embed[src], main object[data]')) {
     try {
-      const url = new URL(node.getAttribute('href') || node.getAttribute('src') || node.getAttribute('data'), base);
+      const chunk = node.dataset.videoParts?.split(',')[0]?.trim();
+      const url = new URL(chunk || node.getAttribute('href') || node.getAttribute('src') || node.getAttribute('data'), base);
       if (url.origin !== base.origin || !/\.(pdf|mp4|webm|mov|m4v|ogv)$/i.test(url.pathname)) continue;
       const path = decodeURIComponent(url.pathname).replace(/^\//, '');
       const media = node.closest('video') || node;
