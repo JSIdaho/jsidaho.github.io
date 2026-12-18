@@ -89,6 +89,29 @@
         $('correct-answer').textContent = 'Correct answer: ' + correct;
         $('explanation').textContent = explanation;
         $('requirement').textContent = 'PCI DSS v4.0.1 · Requirement ' + req;
+        document.getElementById('requirement-excerpt')?.remove();
+        if (req === '10.4.1') {
+          const details = document.createElement('div');
+          details.id = 'requirement-excerpt';
+          const quote = document.createElement('blockquote');
+          quote.textContent = '“The following audit logs are reviewed at least once daily:”';
+          quote.style.margin = '12px 0';
+          const label = document.createElement('p');
+          label.textContent = 'Covered logs — summary:';
+          const list = document.createElement('ul');
+          for (const text of [
+            'Security-event records.',
+            'Logs from components handling cardholder data (CHD) or sensitive authentication data (SAD).',
+            'Logs from components essential to the environment.',
+            'Logs from systems providing security services, including network protection, intrusion detection/prevention and authentication.'
+          ]) {
+            const item = document.createElement('li');
+            item.textContent = text;
+            list.append(item);
+          }
+          details.append(quote, label, list);
+          $('requirement').after(details);
+        }
         $('feedback').hidden = false;
         $('progress').value = index + 1;
         $('score').textContent = 'Score: ' + score + ' / ' + (index+1);
