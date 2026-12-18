@@ -88,7 +88,7 @@
         $('feedback-title').textContent = isCorrect ? 'Correct' : 'Incorrect';
         $('correct-answer').textContent = 'Correct answer: ' + correct;
         $('explanation').textContent = explanation;
-        $('requirement').textContent = 'PCI DSS v4.0.1 · Requirement ' + req;
+        $('requirement').textContent = 'Refer to PCI DSS v4.0.1 · Requirement ' + req;
         document.getElementById('requirement-excerpt')?.remove();
         if (req === '10.4.1') {
           const details = document.createElement('div');
