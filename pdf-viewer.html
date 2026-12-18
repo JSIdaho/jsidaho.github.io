@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e6e6e6;color:#222;font:14px Arial,sans-serif;user-select:none;-webkit-user-select:none}
+header{position:sticky;top:0;z-index:10;background:#f9f9f9;border-bottom:1px solid #d1d1d1;padding:8px 12px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+button,input,a{font:inherit}button,header a{border:1px solid #bbb;border-radius:4px;background:white;color:#222;padding:6px 10px;text-decoration:none;cursor:pointer}button:disabled{opacity:.4;cursor:default}
+input{width:60px;text-align:center;padding:5px;border:1px solid #bbb;border-radius:4px}#pages{display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px;min-width:max-content}.page{position:relative;flex:none;background:white;box-shadow:0 1px 5px #0003;scroll-margin-top:70px}canvas{display:block;width:100%;height:100%}.link{position:absolute;display:block;text-decoration:none;cursor:pointer}.link:focus-visible{outline:2px solid #3367d6}#status{margin:16px;text-align:center}#status:empty{display:none}
+</style></head><body>
+<header>
+<a id="back" href="index.html">Back to Category</a>
+<button id="prev" aria-label="Previous page">‹</button><input id="pageInput" aria-label="Page number" type="number" min="1" value="1"><span id="count">/ –</span><button id="next" aria-label="Next page">›</button>
+<button id="minus" aria-label="Zoom out">−</button><button id="fit">Fit width</button><button id="plus" aria-label="Zoom in">+</button>
+</header><p id="status" role="status">Loading document…</p><main id="pages" aria-label="Document pages"></main>
+<script type="module" src="assets/pdf-viewer.mjs"></script></body></html>
