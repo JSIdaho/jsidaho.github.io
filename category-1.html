@@ -36,8 +36,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){main{width:calc(100% - 28px);padding-top:28px}.list{grid-template-columns:1fr}}
 .home-return{margin:0 0 12px;text-align:center}.home-return a{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:5px 12px;color:var(--accent);font-size:13px;text-decoration:none}.home-return a:hover{text-decoration:underline;text-underline-offset:3px}nav[aria-label="Page navigation"]{justify-content:flex-end}
 .category-heading{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 12px}.category-heading .icon{margin:0;flex:none;color:#d8c49d}.category-heading h1{margin:0;text-align:left}@media(max-width:600px){.category-heading{gap:10px}}main{padding-top:20px}.crumb{margin-bottom:12px}header{padding:0 0 14px;margin-bottom:16px}.category-heading{margin-bottom:8px}.home-return{margin-bottom:0}@media(max-width:600px){main{padding-top:16px}}body[data-theme]{--accent:#d8c49d}.actions a,.home-return a,.crumb a{font-weight:700}.type{background:#101c31;border-color:#101c31;color:#d8c49d}</style>
-<script defer src="assets/portfolio-analytics.js?v=page-users-20261214"></script>
-</head>
+
+<link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-visits-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script></head>
 <body data-theme="lime">
 <main>
   <nav class="crumb" aria-label="Page navigation"><span class="copyright">&copy; J.S.</span></nav>
@@ -76,7 +76,7 @@ function addAction(parent, label, url, download=false) {
     const pdfUrl=new URL(url,location.href);
     const reader=new URL('pdf-viewer/index.html',location.href);
     reader.searchParams.set('file',folder+'/'+decodeURIComponent(pdfUrl.pathname.split('/').pop()));
-    reader.searchParams.set('v','20261218-all-raster-v1');
+    reader.searchParams.set('v','20261218-hd-nav1');
     reader.hash=pdfUrl.hash||'#page=1';url=reader.href;
   }
   const a=document.createElement('a'); a.href=url; a.textContent=label;
@@ -97,7 +97,7 @@ function render() {
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
-    if(availableFiles.has(doc.file)){if(doc.file==='BL_04_Personal_Information_Protection_APPI_2022_JS.pdf'){addAction(actions,'Open','pdf-viewer/index.html?file='+encodeURIComponent(folder+'/'+doc.file)+'&v=20261218-all-raster-v1#page=1');}else{addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-1.html');}}else{addAction(actions,'Coming soon','under-preparation.html?from=category-1.html');}
+    if(availableFiles.has(doc.file)){if(doc.file==='BL_04_Personal_Information_Protection_APPI_2022_JS.pdf'){addAction(actions,'Open','pdf-viewer/index.html?file='+encodeURIComponent(folder+'/'+doc.file)+'&v=20261218-hd-nav1#page=1');}else{addAction(actions,'Open',folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file)+'#page=1');addAction(actions,'Download','under-preparation.html?from=category-1.html');}}else{addAction(actions,'Coming soon','under-preparation.html?from=category-1.html');}
     const home=document.createElement('a');home.href='index.html';home.textContent='Back to Home';actions.append(home);
     card.append(top,heading,actions);list.append(card);
   }

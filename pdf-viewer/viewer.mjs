@@ -45,7 +45,7 @@ const allowedPDFs = new Set([
 const valid = value => allowedPDFs.has(value);
 const viewerURL = (file, hash='#page=1') => {
  const url=new URL('pdf-viewer/index.html',base);
- url.searchParams.set('file',file);url.searchParams.set('v','20261218-all-raster-v1');url.hash=hash;return url.href;
+ url.searchParams.set('file',file);url.searchParams.set('v','20261218-hd-nav1');url.hash=hash;return url.href;
 };
 const relativeToBase = url => {
  if(url.origin===base.origin && url.pathname.startsWith(base.pathname))return decodeURIComponent(url.pathname.slice(base.pathname.length));
@@ -124,7 +124,7 @@ async function draw(slot){
    canvas.setAttribute('aria-label','Page '+slot.number+' of '+pdf.numPages);
    const links=document.createElement('div');links.className='page-links';
    const vp=slot.viewport;
-   const ratio=Math.min(2,devicePixelRatio||1,Math.sqrt(12000000/(vp.width*vp.height)));
+   const ratio=Math.min(3,Math.max(2,devicePixelRatio||1),Math.sqrt(16000000/(vp.width*vp.height)));
    canvas.width=Math.ceil(vp.width*ratio);canvas.height=Math.ceil(vp.height*ratio);
    slot.node.replaceChildren(canvas,links);
    marker.task=slot.page.render({canvasContext:canvas.getContext('2d',{alpha:false}),viewport:vp,transform:ratio===1?null:[ratio,0,0,ratio,0,0]});
@@ -142,6 +142,12 @@ async function draw(slot){
      el.setAttribute('aria-label',annotation.title||annotation.contents||'Document link');
      const [x1,y1,x2,y2]=vp.convertToViewportRectangle(annotation.rect);
      Object.assign(el.style,{left:Math.min(x1,x2)+'px',top:Math.min(y1,y2)+'px',width:Math.abs(x2-x1)+'px',height:Math.abs(y2-y1)+'px'});
+     if(link){const destination=new URL(link);if(destination.origin===base.origin){
+       const target=relativeToBase(destination);
+       const label=target===''||target==='index.html'?'Back to Home':/^category-[1-6]\.html$|^category-6-education\/index\.html$/.test(target||'')?'Back to Category':null;
+       if(label){el.classList.add('portfolio-back','portfolio-back-overlay');el.textContent=label;el.setAttribute('aria-label',label);
+       const h=Math.abs(y2-y1),w=Math.abs(x2-x1);el.style.setProperty('--portfolio-back-size',Math.max(6,Math.min(14,h*.55,w/(label.length*.63)))+'px');}
+     }}
      links.append(el);
    }
    slot.rendered=true;slot.node.setAttribute('aria-busy','false');
@@ -214,7 +220,7 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
  $('title').textContent=name.replace(/\.pdf$/i,'').replaceAll('_',' ');
  document.title=$('title').textContent+' | J.S.';
  const documentURL=new URL(folder+'/'+encodeURIComponent(name),base);
- documentURL.searchParams.set('v','20261218-all-raster-v1');
+ documentURL.searchParams.set('v','20261218-hd-nav1');
  const source=documentURL.href;
  const fontURL=new URL('./vendor/standard_fonts/',import.meta.url).href;
  const cMapURL=new URL('./vendor/cmaps/',import.meta.url).href;
