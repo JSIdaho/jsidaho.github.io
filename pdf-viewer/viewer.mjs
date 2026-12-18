@@ -14,14 +14,38 @@ const $ = id => document.getElementById(id);
 const controls=['previous','number','next','zoom-in','zoom-out','fit'];
 const base=new URL('../',location.href);
 const requested = new URLSearchParams(location.search).get('file') || '';
-const pilotFile = 'category-1-business-law/BL_04_Personal_Information_Protection_APPI_2022_JS.pdf';
-const valid = value => {
- const parts = value.split('/');
- return parts.length===2 && Object.hasOwn(folders,parts[0]) && /^[A-Za-z0-9_. -]+\.pdf$/i.test(parts[1]) && !parts[1].startsWith('.');
-};
+const allowedPDFs = new Set([
+  "category-1-business-law/BL_04_Personal_Information_Protection_APPI_2022_JS.pdf",
+  "category-2-itil/ITIL_02_ITIL4_Business_Hotel_JS.pdf",
+  "category-2-itil/ITIL_04_ITIL_v3_Process_Mapping.pdf",
+  "category-2-itil/ITIL_14_ITIL_2011_47_Case_Studies.pdf",
+  "category-3-governance/GOV_01_BCP_and_Risk_Management.pdf",
+  "category-3-governance/GOV_05_Six_Sigma_DMADV.pdf",
+  "category-3-governance/GOV_13_PRINCE2_Project_Methodology.pdf",
+  "category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf",
+  "category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+  "category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf",
+  "category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf",
+  "category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf",
+  "category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+  "category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+  "category-4-cybersecurity-audit/CA_02_JIS_Q_27002_2024_vs_2014.pdf",
+  "category-4-cybersecurity-audit/CA_03_NIST_SP_800-171_Rev3.pdf",
+  "category-4-cybersecurity-audit/CA_05_PCI_DSS_Security_Policy_Study_JS.pdf",
+  "category-4-cybersecurity-audit/CA_06_ISO27001_2022_vs_2013.pdf",
+  "category-4-cybersecurity-audit/CA_10_FISC_PCI_DSS_Mapping.pdf",
+  "category-4-cybersecurity-audit/CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf",
+  "category-4-cybersecurity-audit/GOV_01_BCMS_Audit_Report_JS.pdf",
+  "category-4-cybersecurity-audit/GOV_11_BCMS_PCI_DSS_Mapping.pdf",
+  "category-4-cybersecurity-audit/ITIL_07_SMS_Audit_Notes.pdf",
+  "category-4-cybersecurity-audit/ITIL_09_ISO20000_PCI_DSS_Mapping.pdf",
+  "category-5-culture/CUL_Henry_James_Cultural_Comparison_JS.pdf",
+  "category-6-economics/EC_03_Global_Supply_Chain_Privacy_JS.pdf"
+]);
+const valid = value => allowedPDFs.has(value);
 const viewerURL = (file, hash='#page=1') => {
  const url=new URL('pdf-viewer/index.html',base);
- url.searchParams.set('file',file);url.hash=hash;return url.href;
+ url.searchParams.set('file',file);url.searchParams.set('v','20261218-all');url.hash=hash;return url.href;
 };
 const relativeToBase = url => {
  if(url.origin===base.origin && url.pathname.startsWith(base.pathname))return decodeURIComponent(url.pathname.slice(base.pathname.length));
@@ -34,7 +58,7 @@ function safeLink(raw){
    if(!['https:','http:','mailto:'].includes(url.protocol))return null;
    const relative=relativeToBase(url);
    if(relative!==null){
-     if(relative===pilotFile)return viewerURL(relative,url.hash||'#page=1');
+     if(valid(relative))return viewerURL(relative,url.hash||'#page=1');
      if(/\.html$/i.test(relative) && !relative.includes('..'))return new URL(relative+url.search+url.hash,base).href;
    }
    return url.href;
@@ -184,7 +208,7 @@ window.addEventListener('scroll',schedule,{passive:true});
 window.addEventListener('hashchange',()=>go(pageFromHash()));
 let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth)layout();else schedule();},200);});
 (async()=>{
- if(requested!==pilotFile||!valid(requested))throw new Error('Invalid document');
+ if(!valid(requested))throw new Error('Invalid document');
  const [folder,name]=requested.split('/');
  $('back').href=new URL(folders[folder],base).href;
  $('title').textContent=name.replace(/\.pdf$/i,'').replaceAll('_',' ');
@@ -193,16 +217,20 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
  documentURL.searchParams.set('v','20261218-readonly');
  const source=documentURL.href;
  const fontURL=new URL('./vendor/standard_fonts/',import.meta.url).href;
- pdf=await pdfjs.getDocument({url:source,docBaseUrl:source,isEvalSupported:false,standardFontDataUrl:fontURL,useWasm:false}).promise;
+ const cMapURL=new URL('./vendor/cmaps/',import.meta.url).href;
+ pdf=await pdfjs.getDocument({url:source,docBaseUrl:source,isEvalSupported:false,standardFontDataUrl:fontURL,cMapUrl:cMapURL,cMapPacked:true,useWasm:false}).promise;
  current=clamp(pageFromHash());
  const fragment=document.createDocumentFragment();
  // Create lightweight placeholders with the correct aspect ratio. Draw only nearby pages.
- for(let n=1;n<=pdf.numPages;n++){
-   const page=await pdf.getPage(n);
+ for(let batch=1;batch<=pdf.numPages;batch+=12){
+  const batchPages=await Promise.all(Array.from({length:Math.min(12,pdf.numPages-batch+1)},(_,i)=>pdf.getPage(batch+i)));
+  for(let i=0;i<batchPages.length;i++){
+   const n=batch+i,page=batchPages[i];
    const node=document.createElement('article');node.className='pdf-page';
    node.setAttribute('aria-label','Page '+n+' of '+pdf.numPages);
    node.setAttribute('aria-busy','true');
    fragment.append(node);slots.push({number:n,page,node,original:page.getViewport({scale:1}),viewport:null,rendered:false,failed:false});
+  }
  }
  $('pages').replaceChildren(fragment);layout(false);
 })().catch(reportError);

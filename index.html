@@ -134,7 +134,7 @@ html.morning-theme{color-scheme:dark;--bg:#183d66;--ink:#f4f1eb;--muted:#b1bdcf;
 html:not(.morning-theme) .seasonal-ground-firs{background:#000}
 html:not(.morning-theme) .seasonal-tree-stars{display:none}
 
-/* Morning uses a quiet warm orb: no rays or rotation. */
+/* Morning uses a quiet sun with fixed rays; no rotation. */
 .night-moon[data-phase="sun"]{filter:none}
 .night-moon[data-phase="sun"] .warm-orb{color:#ed9638;animation:warm-orb-colours 12s ease-in-out infinite;filter:drop-shadow(0 0 6px currentColor)}
 @keyframes warm-orb-colours{0%,100%{color:#ed9638}33%{color:#ffd34f}66%{color:#f16b4b}}
@@ -271,7 +271,7 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
     '<circle cx="50" cy="50" r="43" fill="#d8c49d"/>',
     '<g fill="#d8c49d" stroke="#d8c49d" stroke-linejoin="round"><path d="M17 25 Q49 5 83 25 L50 91 Z" fill-opacity=".16" stroke-width="2"/><path d="M17 25 Q49 5 83 25" fill="none" stroke-width="7" stroke-linecap="round"/><circle cx="38" cy="37" r="4"/><circle cx="60" cy="40" r="4"/><circle cx="50" cy="60" r="4"/></g>'
   ];
-  const sun = '<circle class="warm-orb" cx="50" cy="50" r="24" fill="currentColor"/>';
+  const sun = '<g class="warm-orb"><circle cx="50" cy="50" r="24" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M50 14V21 M50 79V86 M14 50H21 M79 50H86 M24.5 24.5L29.5 29.5 M70.5 70.5L75.5 75.5 M24.5 75.5L29.5 70.5 M70.5 29.5L75.5 24.5"/></g></g>';
   const update = () => {
     clearTimeout(timer);
     const parts = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
