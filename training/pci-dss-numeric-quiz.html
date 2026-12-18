@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCI DSS v4.0.1 — Numerical Requirements | Education</title>
+<link rel="canonical" href="https://jsidaho.github.io/training/pci-dss-numeric-quiz.html">
+<link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav">
+<script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script>
+<script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script>
+<script defer src="./copy-protection.js?v=20261218"></script>
+<script defer src="./pci-dss-numeric-quiz.js?v=20261218-1"></script>
+<style>
+:root{color-scheme:light;--bg:#fafaf8;--ink:#263142;--muted:#596373;--line:#dcdfe2;--navy:#14283f;--gold:#b59c69}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:900px;margin:0 auto;padding:26px 24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 0 19px;border-bottom:1px solid var(--line)}
+h1{font:400 clamp(23px,3.5vw,30px)/1.2 Georgia,serif;margin:0}
+.subtitle{font-size:14px;color:var(--muted);margin:5px 0 0}
+.panel{background:white;border:1px solid var(--line);border-radius:6px;padding:25px;margin-top:20px}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);gap:12px;font-variant-numeric:tabular-nums;margin-bottom:7px}
+progress{display:block;appearance:none;width:100%;height:5px;border:0;border-radius:5px;background:#ebedf0;overflow:hidden;margin-bottom:23px}
+progress::-webkit-progress-bar{background:#ebedf0}progress::-webkit-progress-value{background:#b59c69}progress::-moz-progress-bar{background:#b59c69}
+h2{font-size:20px;line-height:1.45;font-weight:650;margin:0 0 19px}
+.choice-list{display:grid;gap:10px}.choice{display:flex;align-items:center;gap:13px;width:100%;min-height:54px;background:#fff;border:1px solid #cdd4db;border-radius:5px;color:var(--ink);font:inherit;text-align:left;padding:10px 14px;cursor:pointer}
+.choice:not(:disabled):hover{background:#f7f5ef;border-color:#a89368}
+.letter{display:grid;place-items:center;flex:0 0 30px;height:30px;background:#eff1f4;border:1px solid #d8dde3;border-radius:4px;font-size:13px;font-weight:650;color:#3e5062}
+.choice:disabled{opacity:1;cursor:default}.choice-mark{margin-left:auto;font-weight:650;font-size:12px;white-space:nowrap}
+.choice.choice-correct{background:#edf6f0;border-color:#6c9a7e;color:#22633d}.choice-correct .letter{background:#dbece0;border-color:#b2d0ba;color:#22633d}
+.choice.choice-incorrect{background:#fff1ef;border-color:#c08075;color:#9a3c33}.choice-incorrect .letter{background:#f7ddda;border-color:#e3b8b1;color:#9a3c33}
+.feedback{border-left:4px solid #6c9a7e;background:#f3f8f4;padding:14px 16px;margin-top:21px;border-radius:3px;scroll-margin:18px}
+.feedback.incorrect{border-color:#c08075;background:#fff5f3}
+.feedback h3{margin:0 0 6px;font-size:16px;color:#22633d}.feedback.incorrect h3{color:#9a3c33}
+.feedback p{margin:6px 0;font-size:14px}.feedback .reference{color:var(--muted);font-size:12px;margin:10px 0 0}
+.actions{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:18px}
+.primary{background:var(--navy);color:white;border:1px solid var(--navy);padding:10px 19px;border-radius:4px;font:600 14px/1.4 system-ui,sans-serif;cursor:pointer}
+.primary:hover{background:#254561}
+button:focus-visible,a:focus-visible{outline:2px solid #9b8352;outline-offset:3px}
+#question:focus,#result-heading:focus,#feedback:focus{outline:none}
+#results{text-align:center;padding:36px 24px}
+#result-score{font-size:48px;line-height:1.1;font-weight:700;color:var(--navy);margin:18px 0 8px;font-variant-numeric:tabular-nums}
+#result-percentage{color:var(--muted);font-size:18px;margin:0 0 24px}
+#results .actions{justify-content:center;flex-wrap:wrap}
+footer{color:var(--muted);font-size:12px;margin:20px 0;text-align:center}
+footer a{color:#806b3e}
+[hidden]{display:none!important}
+@media(max-width:600px){main{padding:18px 14px}header{flex-wrap:wrap;gap:12px}header .portfolio-back{margin-left:auto}.panel{padding:18px}h2{font-size:18px}.choice{padding:9px 11px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>PCI DSS v4.0.1</h1><p class="subtitle">Numerical Requirements &amp; Frequencies · 36 questions</p></div><a class="portfolio-back" href="../category-6-education/index.html">Back to Category</a></header>
+<noscript><p>JavaScript is required to take this quiz.</p></noscript>
+<section id="quiz" class="panel" aria-label="PCI DSS quiz">
+<div class="status"><span id="progress-label">Question 1 of 36</span><span id="score">Score: 0 / 0</span></div>
+<progress id="progress" max="36" value="0" aria-label="Quiz progress"></progress>
+<h2 id="question" tabindex="-1"></h2>
+<div class="choice-list" id="options" role="group" aria-labelledby="question"></div>
+<div id="feedback" class="feedback" tabindex="-1" aria-live="polite" aria-atomic="true" hidden>
+<h3 id="feedback-title"></h3>
+<p><strong id="correct-answer"></strong></p>
+<p id="explanation"></p>
+<p class="reference" id="requirement"></p>
+</div>
+<div class="actions"><button type="button" class="primary" id="next" hidden>Next question</button></div>
+</section>
+<section id="results" class="panel" hidden aria-label="Quiz results">
+<h2 id="result-heading" tabindex="-1">Quiz complete</h2>
+<p id="result-score"></p>
+<p id="result-percentage"></p>
+<div class="actions"><button id="retry" type="button" class="primary">Try again</button><a class="portfolio-back" href="../category-6-education/index.html">Back to Category</a></div>
+</section>
+<footer><p>Practice quiz only. Answers and scores are not saved or transmitted.</p><p>Based on the defined approach in <a href="https://www.pcisecuritystandards.org/document_library/" target="_blank" rel="noopener noreferrer">PCI DSS v4.0.1 (PCI SSC, June 2024)</a>. Applicability and exceptions depend on the full standard.</p><p>© J.S. · Education</p></footer>
+</main>
+</body>
+</html>
