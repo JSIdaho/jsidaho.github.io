@@ -197,7 +197,7 @@ loadChunkedVideos();
     if (!value || !Number.isFinite(date.getTime())) return null;
     const parts = Object.fromEntries(formatter.formatToParts(date).map(part => [part.type, part.value]));
     return { iso: [parts.year, String(date.toLocaleString('en-US', {timeZone: 'Asia/Tokyo', month: '2-digit'})).padStart(2, '0'), parts.day.padStart(2, '0')].join('-'),
-      label: '[Updated!]'
+      label: 'Updated!'
     };
   }
   function showDate(badge, value) {
