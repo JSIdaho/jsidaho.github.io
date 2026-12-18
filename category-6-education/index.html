@@ -62,6 +62,11 @@ header .home{display:table;margin:12px auto 0;font-weight:700;color:#b59c69}
 .awareness-modal-close:hover,.awareness-modal-close:focus-visible{outline:2px solid #d8c49d;outline-offset:2px}
 .awareness-modal video{display:block;width:100%;height:auto;max-height:calc(100vh - 112px);max-height:calc(100dvh - 112px);aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:4px}
 body.awareness-modal-open{overflow:hidden}
+
+/* Media revision date: preserve the existing card layout and video titles. */
+.level-top{flex-wrap:wrap}
+.media-updated[hidden]{display:none}
+.media-updated{display:inline-block;color:#9b2929;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
 </style><script defer src="../assets/portfolio-analytics.js?v=page-users-20261214"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><a class="home" href="../index.html">Back to Home</a></header><p class="intro">With basic knowledge of Python or similar programming languages, AI can be used to create educational materials like these quickly and easily.</p><section class="exercise-levels" aria-label="Education levels">
   <article class="level-card"><div class="level-top"><span class="type-label">BEGINNER</span><span class="availability">Available</span></div><h2>Social Engineering 1</h2><p class="level-description">Recognize everyday phishing, suspicious links, and unsafe requests.</p><a class="exercise-thumbnail" href="../training/phishing-exercise.html" aria-label="Open Social Engineering 1"><div class="thumb-window" aria-hidden="true"><div class="thumb-header">✉ &nbsp; Inbox</div><strong>Account security notification</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div><span class="thumb-mark" aria-hidden="true">⚑</span></a><div class="level-actions"><a href="../training/phishing-exercise.html">Open</a></div></article>
   <article class="level-card"><div class="level-top"><span class="type-label">ELEMENTARY</span><span class="availability">Available</span></div><h2>Social Engineering 2</h2><p class="level-description">Recognize modern phishing, deceptive approvals and impersonation.</p><a class="exercise-thumbnail" href="../training/elementary-exercise.html" aria-label="Open Social Engineering 2"><div class="thumb-phone" aria-hidden="true">Messages<span>Sign-in request</span><span>Approve?</span></div><div class="thumb-window" aria-hidden="true"><div class="thumb-header">AI service</div><strong>Usage limit reached</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div></a><div class="level-actions"><a href="../training/elementary-exercise.html">Open</a></div></article>
@@ -147,6 +152,72 @@ body.awareness-modal-open{overflow:hidden}
     trigger.append(preview, icon);
     trigger.addEventListener('click', () => openVideo(preview, trigger, title));
   });
+})();
+</script>
+
+<script>
+(() => {
+  // Use the public repository's per-file history, not the Pages deployment date.
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) return;
+  const base = new URL(canonical.href);
+  const verifiedDates = {
+    'training/awareness-video-1-20261217-narrated.mp4': '2026-12-17T14:06:15Z'
+  };
+  const pending = new Map();
+  const formatter = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Tokyo', year: 'numeric', month: 'short', day: 'numeric'
+  });
+  function formatDate(value) {
+    const date = new Date(value);
+    if (!value || !Number.isFinite(date.getTime())) return null;
+    const parts = Object.fromEntries(formatter.formatToParts(date).map(part => [part.type, part.value]));
+    return { iso: [parts.year, String(date.toLocaleString('en-US', {timeZone: 'Asia/Tokyo', month: '2-digit'})).padStart(2, '0'), parts.day.padStart(2, '0')].join('-'),
+      label: '[' + parts.year + ' ' + parts.month + ' ' + parts.day + ' Updated!]'
+    };
+  }
+  function showDate(badge, value) {
+    const date = formatDate(value);
+    if (!date) return;
+    badge.dateTime = date.iso;
+    badge.textContent = date.label;
+    badge.hidden = false;
+  }
+  function latestDate(path) {
+    if (!pending.has(path)) {
+      const endpoint = new URL('https://api.github.com/repos/JSIdaho/jsidaho.github.io/commits');
+      endpoint.searchParams.set('path', path);
+      endpoint.searchParams.set('per_page', '1');
+      pending.set(path, fetch(endpoint, { credentials: 'omit', referrerPolicy: 'no-referrer' })
+        .then(response => response.ok ? response.json() : null)
+        .then(commits => Array.isArray(commits) ? commits[0]?.commit?.committer?.date : null)
+        .catch(() => null));
+    }
+    return pending.get(path);
+  }
+  const seen = new Map();
+  for (const node of document.querySelectorAll('main a[href], main video[src], main video source[src], main iframe[src], main embed[src], main object[data]')) {
+    try {
+      const url = new URL(node.getAttribute('href') || node.getAttribute('src') || node.getAttribute('data'), base);
+      if (url.origin !== base.origin || !/\.(pdf|mp4|webm|mov|m4v|ogv)$/i.test(url.pathname)) continue;
+      const path = decodeURIComponent(url.pathname).replace(/^\//, '');
+      const media = node.closest('video') || node;
+      const card = media.closest('.level-card');
+      const scope = card || media;
+      if (!seen.has(scope)) seen.set(scope, new Set());
+      if (seen.get(scope).has(path)) continue;
+      seen.get(scope).add(path);
+      const badge = document.createElement('time');
+      badge.className = 'media-updated';
+      badge.hidden = true;
+      // Place a video's date beside its availability; PDFs beside their own links.
+      const top = card && media.tagName === 'VIDEO' && card.querySelector('.level-top');
+      if (top) top.append(badge);
+      else media.after(badge);
+      if (verifiedDates[path]) showDate(badge, verifiedDates[path]);
+      latestDate(path).then(date => { if (date) showDate(badge, date); });
+    } catch (_) { /* An invalid source must not affect the other cards. */ }
+  }
 })();
 </script>
 </body></html>
