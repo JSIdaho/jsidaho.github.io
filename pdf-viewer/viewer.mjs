@@ -47,7 +47,7 @@ const allowedPDFs = new Set([
 const valid = value => allowedPDFs.has(value);
 const viewerURL = (file, hash='#page=1') => {
  const url=new URL('pdf-viewer/index.html',base);
- url.searchParams.set('file',file);url.searchParams.set('v','20261218-navpdf-v3');url.hash=hash;return url.href;
+ url.searchParams.set('file',file);url.searchParams.set('v','20261218-muted-pdf-v4');url.hash=hash;return url.href;
 };
 const relativeToBase = url => {
  if(url.origin===base.origin && url.pathname.startsWith(base.pathname))return decodeURIComponent(url.pathname.slice(base.pathname.length));
@@ -227,7 +227,7 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
  $('title').textContent=name.replace(/\.pdf$/i,'').replaceAll('_',' ');
  document.title=$('title').textContent+' | J.S.';
  const documentURL=new URL(folder+'/'+encodeURIComponent(name),base);
- documentURL.searchParams.set('v','20261218-navpdf-v3');
+ documentURL.searchParams.set('v','20261218-muted-pdf-v4');
  const source=documentURL.href;
  const fontURL=new URL('./vendor/standard_fonts/',import.meta.url).href;
  const cMapURL=new URL('./vendor/cmaps/',import.meta.url).href;
