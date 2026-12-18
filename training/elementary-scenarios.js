@@ -576,6 +576,58 @@ window.EXERCISE_CASES = [
     "clues": []
   },
   {
+    "id": "compromised-contact-form",
+    "channel": "web",
+    "label": [
+      "Official contact form",
+      "Official contact form"
+    ],
+    "category": [
+      "Website interaction",
+      "Website interaction"
+    ],
+    "subject": [
+      "Contact support through the company website",
+      "Contact support through the company website"
+    ],
+    "name": [
+      "Example Vendor website",
+      "Example Vendor website"
+    ],
+    "email": "www.example-vendor.test/contact",
+    "replyTo": "",
+    "time": "16:05",
+    "phishing": true,
+    "body": [
+      [
+        "You open the company’s familiar official website and select its Contact page. The page asks for your name, email address and details of your enquiry.",
+        "You open the company’s familiar official website and select its Contact page. The page asks for your name, email address and details of your enquiry."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "explain": [
+      "This simulated contact page represents a compromised page on an otherwise legitimate website. A familiar official domain and normal-looking page are not conclusive evidence that an input form is safe. Do not submit personal information when the request is unexpected or sensitive; verify the contact route separately, for example by using a known telephone number or an authenticated customer portal, and report the concern.",
+      "This simulated contact page represents a compromised page on an otherwise legitimate website. A familiar official domain and normal-looking page are not conclusive evidence that an input form is safe. Do not submit personal information when the request is unexpected or sensitive; verify the contact route separately, for example by using a known telephone number or an authenticated customer portal, and report the concern."
+    ],
+    "kind": "elementary",
+    "cta": [
+      "Open contact form",
+      "Open contact form"
+    ],
+    "url": "https://www.example-vendor.test/contact",
+    "previewTitle": "Contact support — simulation",
+    "previewLines": [
+      "The site and URL look familiar. The form requests personal contact details."
+    ],
+    "confirmLabel": "",
+    "alert": "Personal information submitted to a compromised contact form! — Simulation",
+    "trigger": "contact",
+    "clues": []
+  },
+  {
     "id": "instagram-drive-by",
     "channel": "social",
     "label": [
