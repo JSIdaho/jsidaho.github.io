@@ -67,7 +67,7 @@ body.awareness-modal-open{overflow:hidden}
 .level-top{flex-wrap:wrap}
 .media-updated[hidden]{display:none}
 .media-new{display:inline-block;margin-left:5px;color:#b42318;font-weight:800;white-space:nowrap;font-size:11px}
-.media-updated{display:inline-block;color:#9b2929;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
+.media-updated{display:inline-block;color:#9b2929;font-size:11px;font-weight:800;line-height:1.5;white-space:nowrap}
 </style><script defer src="../assets/portfolio-analytics.js?v=page-users-20261214"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><a class="home" href="../index.html">Back to Home</a></header><p class="intro">With basic knowledge of Python or similar programming languages, AI can be used to create educational materials like these quickly and easily.</p><section class="exercise-levels" aria-label="Education levels">
   <article class="level-card"><div class="level-top"><span class="type-label">BEGINNER</span><span class="availability">Available</span></div><h2>Social Engineering 1</h2><p class="level-description">Recognize everyday phishing, suspicious links, and unsafe requests.</p><a class="exercise-thumbnail" href="../training/phishing-exercise.html" aria-label="Open Social Engineering 1"><div class="thumb-window" aria-hidden="true"><div class="thumb-header">✉ &nbsp; Inbox</div><strong>Account security notification</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div><span class="thumb-mark" aria-hidden="true">⚑</span></a><div class="level-actions"><a href="../training/phishing-exercise.html">Open</a></div></article>
   <article class="level-card"><div class="level-top"><span class="type-label">ELEMENTARY</span><span class="availability">Available</span></div><h2>Social Engineering 2</h2><p class="level-description">Recognize modern phishing, deceptive approvals and impersonation.</p><a class="exercise-thumbnail" href="../training/elementary-exercise.html" aria-label="Open Social Engineering 2"><div class="thumb-phone" aria-hidden="true">Messages<span>Sign-in request</span><span>Approve?</span></div><div class="thumb-window" aria-hidden="true"><div class="thumb-header">AI service</div><strong>Usage limit reached</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div></a><div class="level-actions"><a href="../training/elementary-exercise.html">Open</a></div></article>
@@ -189,34 +189,27 @@ loadChunkedVideos();
     'training/video-parts/awareness-video-1-20261217.part-01.mp4': '2026-12-18T02:18:08Z'
   };
   const pending = new Map();
-  const formatter = new Intl.DateTimeFormat('en-US', {
-    timeZone: 'Asia/Tokyo', year: 'numeric', month: 'short', day: 'numeric'
-  });
-  function formatDate(value) {
+  const recentWindow = 7 * 86400000;
+  function showStatus(badge, value, kind) {
     const date = new Date(value);
-    if (!value || !Number.isFinite(date.getTime())) return null;
-    const parts = Object.fromEntries(formatter.formatToParts(date).map(part => [part.type, part.value]));
-    return { iso: [parts.year, String(date.toLocaleString('en-US', {timeZone: 'Asia/Tokyo', month: '2-digit'})).padStart(2, '0'), parts.day.padStart(2, '0')].join('-'),
-      label: 'Updated!'
-    };
+    const age = Date.now() - date.getTime();
+    badge.hidden = !value || !Number.isFinite(age) || age < 0 || age >= recentWindow;
+    if (badge.hidden) return;
+    badge.dateTime = date.toISOString();
+    badge.textContent = kind === 'new' ? 'NEW!' : 'UPDATE!';
+    badge.className = 'media-updated ' + (kind === 'new' ? 'media-new' : 'media-update');
   }
-  function showDate(badge, value) {
-    const date = formatDate(value);
-    if (!date) return;
-    badge.dateTime = date.iso;
-    badge.replaceChildren(document.createTextNode(date.label));
-    const age=Date.now()-new Date(value).getTime();
-    if(age>=0 && age<7*86400000){const mark=document.createElement('span');mark.className='media-new';mark.textContent='NEW!';badge.append(mark);}
-    badge.hidden = false;
-  }
-  function latestDate(path) {
+  function latestStatus(path) {
     if (!pending.has(path)) {
       const endpoint = new URL('https://api.github.com/repos/JSIdaho/jsidaho.github.io/commits');
       endpoint.searchParams.set('path', path);
-      endpoint.searchParams.set('per_page', '1');
+      endpoint.searchParams.set('per_page', '2');
       pending.set(path, fetch(endpoint, { credentials: 'omit', referrerPolicy: 'no-referrer' })
         .then(response => response.ok ? response.json() : null)
-        .then(commits => Array.isArray(commits) ? commits[0]?.commit?.committer?.date : null)
+        .then(commits => Array.isArray(commits) && commits.length ? {
+          date: commits[0]?.commit?.committer?.date,
+          kind: verifiedDates[path] || commits.length > 1 ? 'update' : 'new'
+        } : null)
         .catch(() => null));
     }
     return pending.get(path);
@@ -241,8 +234,8 @@ loadChunkedVideos();
       const top = card && media.tagName === 'VIDEO' && card.querySelector('.level-top');
       if (top) top.append(badge);
       else media.after(badge);
-      if (verifiedDates[path]) showDate(badge, verifiedDates[path]);
-      latestDate(path).then(date => { if (date) showDate(badge, date); });
+      if (verifiedDates[path]) showStatus(badge, verifiedDates[path], 'update');
+      latestStatus(path).then(status => { if (status) showStatus(badge, status.date, status.kind); });
     } catch (_) { /* An invalid source must not affect the other cards. */ }
   }
 })();
