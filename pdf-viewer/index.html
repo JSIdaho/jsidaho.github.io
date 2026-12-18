@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Document viewer | J.S.</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:light}
+body{margin:0;background:#e8e9e5;color:#263142;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+header{position:sticky;top:0;z-index:5;background:#fafaf8;border-bottom:1px solid #c5c9be;padding:10px 16px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+#title{font-size:15px;font-weight:600;text-align:center;margin:0 0 8px;overflow-wrap:anywhere}
+button,a.control,input{min-height:36px;border:1px solid #a5aa9d;border-radius:4px;background:#fff;color:#263142;font:inherit;padding:5px 10px}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
+a.control{text-decoration:none;display:inline-flex;align-items:center}
+input{width:65px;text-align:center}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #657a38;outline-offset:2px}
+#status{min-height:20px;font-size:12px;color:#526055;text-align:center;padding-top:5px}
+main{padding:18px 12px;overflow:auto;min-height:70vh}
+#page{position:relative;background:#fff;box-shadow:0 2px 12px #0002;margin:auto;width:max-content}
+canvas{display:block;pointer-events:none;user-select:none;-webkit-user-select:none}
+#links{position:absolute;inset:0;pointer-events:none}
+#links a,#links button{position:absolute;pointer-events:auto;display:block;border:0;background:transparent;padding:0;min-height:0;border-radius:0}
+#links a:hover,#links button:hover{background:#a9bd5128}
+#links a:focus-visible,#links button:focus-visible{outline:2px solid #657a38;outline-offset:0}
+@media print {html,body{height:0!important;overflow:hidden!important;background:#fff!important}body>*{display:none!important}}
+</style>
+</head>
+<body>
+<header aria-label="Document controls">
+<h1 id="title">Document viewer</h1>
+<div class="toolbar">
+<a id="back" class="control" href="../index.html">Back to Category</a>
+<button id="previous" type="button" disabled aria-label="Previous page">←</button>
+<input id="number" type="number" min="1" value="1" disabled aria-label="Page number">
+<span id="total">/ —</span>
+<button id="next" type="button" disabled aria-label="Next page">→</button>
+<button id="zoom-out" type="button" disabled aria-label="Zoom out">−</button>
+<button id="fit" type="button" disabled>Fit width</button>
+<button id="zoom-in" type="button" disabled aria-label="Zoom in">+</button>
+</div>
+<div id="status" role="status">Loading document…</div>
+</header>
+<main id="reading">
+<div id="page" hidden><canvas id="canvas" role="img" aria-label="PDF page"></canvas><div id="links"></div></div>
+</main>
+<script type="module" src="./viewer.mjs?v=20261218"></script>
+</body>
+</html>
