@@ -66,7 +66,7 @@ body.awareness-modal-open{overflow:hidden}
 /* Media revision date: preserve the existing card layout and video titles. */
 .level-top{flex-wrap:wrap}
 .media-updated[hidden]{display:none}
-.media-new{display:inline-block;margin-left:5px;color:#b42318;font-weight:750;white-space:nowrap;font-size:11px}
+.media-new{display:inline-block;margin-left:5px;color:#b42318;font-weight:800;white-space:nowrap;font-size:11px}
 .media-updated{display:inline-block;color:#9b2929;font-size:11px;font-weight:650;line-height:1.5;white-space:nowrap}
 </style><script defer src="../assets/portfolio-analytics.js?v=page-users-20261214"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><a class="home" href="../index.html">Back to Home</a></header><p class="intro">With basic knowledge of Python or similar programming languages, AI can be used to create educational materials like these quickly and easily.</p><section class="exercise-levels" aria-label="Education levels">
   <article class="level-card"><div class="level-top"><span class="type-label">BEGINNER</span><span class="availability">Available</span></div><h2>Social Engineering 1</h2><p class="level-description">Recognize everyday phishing, suspicious links, and unsafe requests.</p><a class="exercise-thumbnail" href="../training/phishing-exercise.html" aria-label="Open Social Engineering 1"><div class="thumb-window" aria-hidden="true"><div class="thumb-header">✉ &nbsp; Inbox</div><strong>Account security notification</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div><span class="thumb-mark" aria-hidden="true">⚑</span></a><div class="level-actions"><a href="../training/phishing-exercise.html">Open</a></div></article>
@@ -197,7 +197,7 @@ loadChunkedVideos();
     if (!value || !Number.isFinite(date.getTime())) return null;
     const parts = Object.fromEntries(formatter.formatToParts(date).map(part => [part.type, part.value]));
     return { iso: [parts.year, String(date.toLocaleString('en-US', {timeZone: 'Asia/Tokyo', month: '2-digit'})).padStart(2, '0'), parts.day.padStart(2, '0')].join('-'),
-      label: '[' + parts.year + ' ' + parts.month + ' ' + parts.day + ' Updated!]'
+      label: '[Updated!]'
     };
   }
   function showDate(badge, value) {
@@ -206,7 +206,7 @@ loadChunkedVideos();
     badge.dateTime = date.iso;
     badge.replaceChildren(document.createTextNode(date.label));
     const age=Date.now()-new Date(value).getTime();
-    if(age>=0 && age<7*86400000){const mark=document.createElement('span');mark.className='media-new';mark.textContent='[New]';badge.append(mark);}
+    if(age>=0 && age<7*86400000){const mark=document.createElement('span');mark.className='media-new';mark.textContent='NEW!';badge.append(mark);}
     badge.hidden = false;
   }
   function latestDate(path) {
