@@ -1,4 +1,6 @@
 import * as pdfjs from './vendor/pdf.min.mjs';
+import {createPartRange} from './raster-parts.mjs?v=20261218-hires-v2';
+const highResolutionDocuments=Object.freeze({"category-2-itil/ITIL_14_ITIL_2011_47_Case_Studies.pdf":{"length":42499816,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-02.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-03.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-04.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-05.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-06.bin","size":2499816}],"sizes":[[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572]]},"category-4-cybersecurity-audit/CA_05_PCI_DSS_Security_Policy_Study_JS.pdf":{"length":15707174,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/CA_05_PCI_DSS_Security_Policy_Study_JS/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CA_05_PCI_DSS_Security_Policy_Study_JS/part-02.bin","size":7707174}],"sizes":[[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89]]},"category-5-culture/CUL_Henry_James_Cultural_Comparison_JS.pdf":{"length":25163075,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-02.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-03.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-04.bin","size":1163075}],"sizes":[[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826]]},"category-6-economics/EC_03_Global_Supply_Chain_Privacy_JS.pdf":{"length":79683399,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-02.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-03.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-04.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-05.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-06.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-07.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-08.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-09.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-10.bin","size":7683399}],"sizes":[[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756]]}});
 pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdf.worker.min.mjs', import.meta.url).href;
 const folders = Object.freeze({
  'category-1-business-law':'category-1.html',
@@ -45,7 +47,7 @@ const allowedPDFs = new Set([
 const valid = value => allowedPDFs.has(value);
 const viewerURL = (file, hash='#page=1') => {
  const url=new URL('pdf-viewer/index.html',base);
- url.searchParams.set('file',file);url.searchParams.set('v','20261218-hd-nav1');url.hash=hash;return url.href;
+ url.searchParams.set('file',file);url.searchParams.set('v','20261218-hires-v2');url.hash=hash;return url.href;
 };
 const relativeToBase = url => {
  if(url.origin===base.origin && url.pathname.startsWith(base.pathname))return decodeURIComponent(url.pathname.slice(base.pathname.length));
@@ -120,6 +122,11 @@ async function draw(slot){
  const marker={slot,version,task:null};active=marker;
  let canvas;
  try{
+   if(!slot.page){
+     const page=await pdf.getPage(slot.number);
+     if(marker.version!==version||active!==marker)return;
+     slot.page=page;slot.viewport=page.getViewport({scale});
+   }
    canvas=document.createElement('canvas');canvas.setAttribute('role','img');
    canvas.setAttribute('aria-label','Page '+slot.number+' of '+pdf.numPages);
    const links=document.createElement('div');links.className='page-links';
@@ -192,7 +199,7 @@ function layout(keepPage=true){
    scale=Math.min(2,Math.max(.15,($('reading').clientWidth-28)/maxWidth));
  }
  for(const slot of slots){
-   slot.viewport=slot.page.getViewport({scale});
+   slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};
    slot.node.style.width=slot.viewport.width+'px';
    slot.node.style.height=slot.viewport.height+'px';
    clearSlot(slot);
@@ -220,23 +227,50 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
  $('title').textContent=name.replace(/\.pdf$/i,'').replaceAll('_',' ');
  document.title=$('title').textContent+' | J.S.';
  const documentURL=new URL(folder+'/'+encodeURIComponent(name),base);
- documentURL.searchParams.set('v','20261218-hd-nav1');
+ documentURL.searchParams.set('v','20261218-hires-v2');
  const source=documentURL.href;
  const fontURL=new URL('./vendor/standard_fonts/',import.meta.url).href;
  const cMapURL=new URL('./vendor/cmaps/',import.meta.url).href;
- pdf=await pdfjs.getDocument({url:source,docBaseUrl:source,isEvalSupported:false,standardFontDataUrl:fontURL,cMapUrl:cMapURL,cMapPacked:true,useWasm:false}).promise;
+ const pdfOptions={docBaseUrl:source,isEvalSupported:false,standardFontDataUrl:fontURL,cMapUrl:cMapURL,cMapPacked:true,useWasm:false};
+ const spec=new URLSearchParams(location.search).get('compact')==='1'?null:highResolutionDocuments[requested];
+ let highResolution=false;
+ if(spec){
+   const failure=Promise.withResolvers();
+   let task;
+   try{
+     const transport=createPartRange(pdfjs,spec,async(part,signal)=>{
+       const url=new URL(part.path,base);url.searchParams.set('v','20261218-hires-v2');
+       const response=await fetch(url,{signal,credentials:'same-origin'});
+       if(!response.ok)throw new Error('High-resolution PDF part is not available');
+       return response.arrayBuffer();
+     },error=>{
+       failure.reject(error);
+       if(highResolution){
+         const fallback=new URL(location.href);fallback.searchParams.set('compact','1');location.replace(fallback.href);
+       }
+     });
+     task=pdfjs.getDocument({...pdfOptions,range:transport,disableStream:true,disableAutoFetch:true,rangeChunkSize:262144});
+     pdf=await Promise.race([task.promise,failure.promise]);
+     if(pdf.numPages!==spec.sizes.length)throw new Error('Unexpected document page count');
+     highResolution=true;
+   }catch(error){console.warn('High-resolution PDF not available; using compatible image-only PDF.',error);if(task)await task.destroy();pdf=null;}
+ }
+ if(!highResolution)pdf=await pdfjs.getDocument({...pdfOptions,url:source}).promise;
  current=clamp(pageFromHash());
  const fragment=document.createDocumentFragment();
- // Create lightweight placeholders with the correct aspect ratio. Draw only nearby pages.
- for(let batch=1;batch<=pdf.numPages;batch+=12){
-  const batchPages=await Promise.all(Array.from({length:Math.min(12,pdf.numPages-batch+1)},(_,i)=>pdf.getPage(batch+i)));
-  for(let i=0;i<batchPages.length;i++){
-   const n=batch+i,page=batchPages[i];
+ function placeholder(n,page,original){
    const node=document.createElement('article');node.className='pdf-page';
-   node.setAttribute('aria-label','Page '+n+' of '+pdf.numPages);
-   node.setAttribute('aria-busy','true');
-   fragment.append(node);slots.push({number:n,page,node,original:page.getViewport({scale:1}),viewport:null,rendered:false,failed:false});
-  }
+   node.setAttribute('aria-label','Page '+n+' of '+pdf.numPages);node.setAttribute('aria-busy','true');
+   fragment.append(node);slots.push({number:n,page,node,original,viewport:null,rendered:false,failed:false});
+ }
+ // For large files, use verified page dimensions; only request page objects near the viewport.
+ if(highResolution){
+   spec.sizes.forEach(([width,height],i)=>placeholder(i+1,null,{width,height}));
+ }else{
+   for(let batch=1;batch<=pdf.numPages;batch+=12){
+     const batchPages=await Promise.all(Array.from({length:Math.min(12,pdf.numPages-batch+1)},(_,i)=>pdf.getPage(batch+i)));
+     for(let i=0;i<batchPages.length;i++)placeholder(batch+i,batchPages[i],batchPages[i].getViewport({scale:1}));
+   }
  }
  $('pages').replaceChildren(fragment);layout(false);
 })().catch(reportError);
