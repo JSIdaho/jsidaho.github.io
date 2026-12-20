@@ -70,7 +70,7 @@ for(const event of ['contextmenu','copy','cut','selectstart','dragstart'])docume
 document.addEventListener('keydown',e=>{
  if((e.ctrlKey||e.metaKey)&&['p','s','c','x','a'].includes(e.key.toLowerCase())){e.preventDefault();e.stopPropagation();}
 },true);
-let pdf=null,current=1,scale=1,fitWidth=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
+let pdf=null,current=1,scale=1.28,fitWidth=true,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
 const pageFromHash=()=>Number(new URLSearchParams(location.hash.slice(1)).get('page'))||1;
 const clamp=page=>Math.min(pdf.numPages,Math.max(1,Math.trunc(Number(page)||1)));
 const headerBottom=()=>document.querySelector('header').getBoundingClientRect().bottom;
@@ -196,7 +196,7 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
-   scale=Math.min(2,Math.max(.15,($('reading').clientWidth-28)/maxWidth));
+   scale=Math.min(defaultView?1.28:2,Math.max(.15,($('reading').clientWidth-28)/maxWidth));
  }
  for(const slot of slots){
    slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};
@@ -216,7 +216,7 @@ $('number').addEventListener('change',()=>go($('number').value));
 $('number').addEventListener('keydown',e=>{if(e.key==='Enter'){go($('number').value);$('number').blur();}});
 $('zoom-in').addEventListener('click',()=>zoom(1.25));
 $('zoom-out').addEventListener('click',()=>zoom(.8));
-$('fit').addEventListener('click',()=>{fitWidth=true;layout();});
+$('fit').addEventListener('click',()=>{defaultView=false;fitWidth=true;layout();});
 window.addEventListener('scroll',schedule,{passive:true});
 window.addEventListener('hashchange',()=>go(pageFromHash()));
 let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth)layout();else schedule();},200);});
