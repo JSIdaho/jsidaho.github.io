@@ -24,5 +24,45 @@ function display(counter,key,label){counter.textContent=label+': —';counter.ti
 function showPageCount(){if(document.getElementById('page-user-count'))return;const c=document.createElement('p');c.id='page-user-count';c.style.cssText='text-align:center;font-size:12px;font-weight:400;line-height:1.5;margin:8px 0;color:var(--muted,#596373)';const header=current.pathname==='/pdf-viewer/index.html'?document.querySelector('header'):null,main=document.querySelector('main')||document.body,footer=main.querySelector('footer')||document.querySelector('footer');(header||footer||main).append(c);display(c,pagePath,'Visitors')}
 function decorate(){document.querySelectorAll('#document-list .item').forEach(card=>{if(card.querySelector('.file-open-count'))return;const item=Array.from(card.querySelectorAll('a')).map(resource).find(Boolean),top=card.querySelector('.item-top');if(!item||!top)return;const c=document.createElement('span');c.className='file-open-count';c.style.cssText='font-size:12px;color:var(--muted,#596373);font-weight:400';top.append(c);display(c,item.key,item.kind==='download'?'Opens':'Visitors')})}
 document.addEventListener('click',event=>{if(event.button!==0)return;const link=event.target.closest?.('a'),item=resource(link);if(!item||!link.closest('#document-list'))return;if(item.kind==='download')send({path:item.key,title:link.closest('.item')?.querySelector('h3')?.textContent||'',event:true,no_session:true,referrer:''})});
+
+/* Education cards: track actual opens/plays, not page impressions. */
+function decorateEducation(){
+ const cards=[
+  ['awareness-video-card','awareness-video-1','Awareness Video 1'],
+  ['fde-video-card','fde','Working as an AI-Enabled Forward Deployed Engineer'],
+  ['study-tour-video-card','study-tour','ISO27001 Lead Implementation Exam Tour'],
+  ['social-engineering-card','social-engineering','Social Engineering'],
+  ['pci-quiz-card','pci-dss','PCI DSS v4.0.1']
+ ];
+ const counted=new Set(),entries=new Map();
+ function track(item){
+  if(!item||counted.has(item.key))return;
+  counted.add(item.key);
+  send({path:item.key,title:item.title,event:true,referrer:''});
+ }
+ for(const [className,id,title] of cards){
+  const card=document.querySelector('.level-card.'+className),top=card?.querySelector('.level-top');
+  if(!top)continue;
+  const key='education-view:'+id,item={key,title};
+  entries.set(card,item);
+  const c=document.createElement('span');
+  c.className='education-view-count';
+  c.style.cssText='font-size:12px;color:var(--muted,#596373);font-weight:400;white-space:nowrap;margin-left:auto';
+  top.append(c);display(c,key,'Viewers');
+  card.querySelector('video')?.addEventListener('playing',()=>track(item));
+  if(!card.querySelector('video')){
+   card.querySelectorAll('a[href]').forEach(a=>{a.addEventListener('click',()=>track(item));a.addEventListener('auxclick',e=>{if(e.button===1)track(item)})});
+  }
+ }
+ const player=document.querySelector('#awareness-modal video');
+ if(player)player.addEventListener('playing',()=>{
+  // The enlarged player shares the source with the selected thumbnail.
+  const src=player.getAttribute('src');
+  if(!src)return;
+  for(const [card,item] of entries)if(card.querySelector('video')?.getAttribute('src')===src){track(item);break;}
+ });
+}
+decorateEducation();
+
 showPageCount();const list=document.getElementById('document-list');if(list){new MutationObserver(decorate).observe(list,{childList:true});decorate()}
 })();
