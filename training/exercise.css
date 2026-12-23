@@ -236,3 +236,6 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 .result-status-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:13px}.result-status-row .module-tag{margin:0}.result-status-row .training-back{white-space:nowrap}.results-top .result-manager{margin-top:8px;color:#a33e3a;font-weight:650}
 
 .results-top .result-next-material{margin-top:8px;display:inline-block;font-weight:650;color:#237856}
+
+/* Recently added question marker, scoped to the exercise heading. */
+#question-number .question-new{margin-left:10px;color:#b42318;font-size:0.65em;font-weight:800;white-space:nowrap;vertical-align:middle}
