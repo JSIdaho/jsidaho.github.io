@@ -2,6 +2,7 @@
 window.EXERCISE_CASES = [
   {
     "id": "fake-job-interview-coding-test",
+    "newSince": "2026-12-23T11:11:25Z",
     "category": [
       "Recruitment · Technical assessment",
       "Recruitment · Technical assessment"
