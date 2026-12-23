@@ -1,6 +1,60 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "fake-job-interview-coding-test",
+    "category": [
+      "Recruitment · Technical assessment",
+      "Recruitment · Technical assessment"
+    ],
+    "label": [
+      "Technical interview assessment",
+      "Technical interview assessment"
+    ],
+    "subject": [
+      "Next step: technical assessment for your application",
+      "Next step: technical assessment for your application"
+    ],
+    "name": [
+      "Talent Acquisition / Recruiting",
+      "Talent Acquisition / Recruiting"
+    ],
+    "email": "recruiter@careers-example.test",
+    "replyTo": "recruiter@careers-example.test",
+    "time": "09:00",
+    "phishing": true,
+    "body": [
+      [
+        "Thank you for your interest in our software engineering position. Before your interview, please complete the technical assessment.",
+        "Thank you for your interest in our software engineering position. Before your interview, please complete the technical assessment."
+      ],
+      [
+        "The assessment package includes the project files, sample data, and setup instructions. Please download the complete package to your company PC and prepare the project for the live coding interview.",
+        "The assessment package includes the project files, sample data, and setup instructions. Please download the complete package to your company PC and prepare the project for the live coding interview."
+      ]
+    ],
+    "cta": [
+      "Download technical assessment",
+      "Download technical assessment"
+    ],
+    "url": "https://careers-example.test/assessment",
+    "kind": "elementary",
+    "signature": [
+      "Talent Acquisition Team",
+      "Talent Acquisition Team"
+    ],
+    "previewTitle": "Technical assessment package — simulation",
+    "previewLines": [
+      "The recruiter asks you to save the complete interview assignment on your company PC and follow its setup instructions."
+    ],
+    "confirmLabel": "Download to company PC (simulation)",
+    "alert": "Unsafe assessment package downloaded! — Simulation",
+    "explain": [
+      "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer. In the November 2026 1Password incident, a fake interview coding task compromised a personal device, enabling access to a corporate device and ultimately the deployment of unreviewed code. Source: 1Password, December 17, 2026, incident root-cause report.",
+      "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer. In the November 2026 1Password incident, a fake interview coding task compromised a personal device, enabling access to a corporate device and ultimately the deployment of unreviewed code. Source: 1Password, December 17, 2026, incident root-cause report."
+    ],
+    "clues": []
+  },
+  {
     "id": "account",
     "category": [
       "Training",
