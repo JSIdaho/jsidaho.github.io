@@ -173,7 +173,7 @@ function render() {
     label.textContent=Object.entries(thumbnailLabels).find(([prefix])=>doc.file.startsWith(prefix))?.[1]||doc.file.split('.').pop().toUpperCase();
     thumb.append(mini,label);
     if(titleLink && /\.pdf$/i.test(doc.file)){
-      thumb.dataset.contentPdf=folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file);
+      thumb.dataset.contentPdf=folder+'/'+encodeURIComponent(doc.file);
       thumb.dataset.contentRevision=materialDates[doc.file]||'';
     }else if(titleLink && /\.xlsx$/i.test(doc.file)){
       thumb.dataset.contentHtml='bia-template.html';thumb.dataset.captureSelector='#sheet1';
