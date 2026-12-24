@@ -41,7 +41,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 @media(max-width:620px){main{width:100%;padding:22px 16px}}
 
 .list{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;grid-auto-flow:row dense;align-items:stretch;gap:16px}@media(min-width:621px){.list>.item.template-card{grid-column:2}}
-.list>.item{min-height:320px;min-width:0;gap:11px;padding:19px 20px;background:#fff}
+.list>.item{min-height:236px;min-width:0;gap:11px;padding:19px 20px;background:#fff}
 .item h3{font-size:16px;font-weight:600;min-height:3em;line-height:1.5;overflow-wrap:anywhere}
 .item h3 a{color:inherit;text-decoration:none}
 .item h3 a:hover{text-decoration:underline;text-underline-offset:3px}
@@ -52,6 +52,14 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 .document-thumbnail .mini-label{font:650 10px/1.3 system-ui,sans-serif;overflow-wrap:anywhere}
 .item .document-thumbnail:hover{background:#243f58}
 @media(max-width:620px){.list{grid-template-columns:1fr;gap:12px}}
+
+/* Match the Education training-card footprint without truncating long titles. */
+.list>.item{min-height:236px;box-sizing:border-box;display:grid;grid-template-columns:128px minmax(0,1fr);grid-template-rows:auto auto minmax(72px,1fr);column-gap:14px;row-gap:11px}
+.list>.item>.item-top,.list>.item>h3{grid-column:1/-1}
+.list>.item>h3{min-height:0}
+.list>.item>.document-thumbnail{align-self:end;margin-top:0;grid-column:1}
+.list>.item>.actions{grid-column:2;align-self:end;justify-content:flex-end;flex-wrap:wrap;gap:7px}
+@media(max-width:360px){.list>.item{grid-template-columns:1fr;grid-template-rows:auto auto 1fr auto}.list>.item>.actions{grid-column:1;justify-content:flex-start}}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head>
