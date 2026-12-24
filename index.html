@@ -143,20 +143,17 @@ html:not(.morning-theme) .seasonal-tree-stars{display:none}
 #home-view .categories{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:600px){#home-view .categories{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* Christmas Eve: Santa seated in the existing sleigh; ornaments on the fir trees. */
+/* Christmas Eve: Santa seated in the existing sleigh; stars on the fir trees. */
 .sleigh-santa{display:none}.christmas-season .sleigh-santa{display:inline}
 .christmas-season .seasonal-sheep span.sleigh-puller{animation:santa-glide 8s ease-in-out infinite;opacity:1}
 .christmas-season .sleigh-puller .sheep-sleigh{width:68px;height:40px;left:82%;top:8%}
 @keyframes santa-glide{0%,100%{opacity:.82;transform:translate(-50%,-50%) rotate(11deg)}50%{opacity:1;transform:translate(calc(-50% - 6px),calc(-50% - 3px)) rotate(11deg)}}
 html.christmas-season .seasonal-tree-stars{display:block}
-html.christmas-season .seasonal-tree-stars .tree-ornament{position:absolute;width:7px;height:8px;border:1px solid #b89658;border-radius:50%;background:#e8be70;font-size:0!important;box-shadow:0 0 5px #e8be70a6;opacity:.95;animation:ornament-glow 3.4s ease-in-out infinite;transform:translate(-50%,-50%)}
-html.christmas-season .seasonal-tree-stars .tree-ornament:nth-child(4n+2){background:#bf4f54;border-color:#e2ae8c;box-shadow:0 0 4px #e2ae8c88}
-html.christmas-season .seasonal-tree-stars .tree-ornament:nth-child(4n+3){background:#f4ead4;border-color:#c8a974;box-shadow:0 0 5px #fff5d8ad}
-html.christmas-season .seasonal-tree-stars .tree-ornament::before{content:'';position:absolute;left:50%;bottom:100%;height:4px;width:1px;background:#c4a36a}
-html.christmas-season .seasonal-tree-stars .tree-ornament::after{content:'';position:absolute;left:2px;top:-2px;width:3px;height:2px;background:#d8c49d;border-radius:1px}
-@keyframes ornament-glow{0%,100%{opacity:.28;filter:brightness(.65)}35%,65%{opacity:1;filter:brightness(1.35);box-shadow:0 0 9px 2px currentColor}50%{opacity:1;filter:brightness(1.5);box-shadow:0 0 12px 2px #f4e0b5b8}}
+html.christmas-season .seasonal-tree-stars span.tree-sparkle{position:absolute;width:auto;height:auto;border:0;border-radius:0;background:transparent;color:#f6e5b9;font-size:10px!important;line-height:1;box-shadow:none;text-shadow:0 0 5px #ffefc1;animation:fir-star-twinkle 4s ease-in-out infinite;transform:translate(-50%,-50%)}
+html.christmas-season .seasonal-tree-stars span.tree-sparkle::before,html.christmas-season .seasonal-tree-stars span.tree-sparkle::after{display:none}
+@keyframes fir-star-twinkle{0%,100%{opacity:.42;transform:translate(-50%,-50%) scale(.85)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.1);text-shadow:0 0 7px #fff3d2}}
 @media(max-width:600px){.christmas-season .sleigh-puller .sheep-sleigh{width:49px;height:30px}}
-@media(prefers-reduced-motion:reduce){.christmas-season .seasonal-sheep span.sleigh-puller,.christmas-season .seasonal-tree-stars .tree-ornament{animation:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.christmas-season .seasonal-sheep span.sleigh-puller,.christmas-season .seasonal-tree-stars span.tree-sparkle{animation:none;opacity:1}}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script></head>
@@ -256,7 +253,7 @@ const others=[...zone.querySelectorAll('.seasonal-sheep span:not(.moon-rider):no
 const forest=zone.querySelector('.seasonal-ground-firs');const fh=Math.min(innerWidth<=600?160:220,height*.42);
 const treeLeft=Math.max(0,v.left-40),treeRight=Math.min(w,v.right+40);
 const treeShape='M50 0 L56 22 L53 20 L63 39 L58 36 L73 58 L65 55 L83 80 L73 76 L91 103 L79 98 L98 128 L85 121 L100 151 L84 146 L87 155 L56 151 L55 180 L45 180 L44 151 L13 155 L16 146 L0 151 L15 121 L2 128 L21 98 L9 103 L27 76 L17 80 L35 55 L27 58 L42 36 L37 39 L47 20 L44 22 Z';
-let trees='';const ornaments=[];
+let trees='';const firStars=[];
 for(const [origin,space] of [[0,treeLeft],[treeRight,w-treeRight]]){
  if(space<40)continue;
  const n=Math.max(2,Math.floor(space/43));
@@ -264,14 +261,14 @@ for(const [origin,space] of [[0,treeLeft],[treeRight,w-treeRight]]){
   const th=Math.min(fh*.72,70+((i*37+19)%69)),scale=th/180,half=50*scale;
   const cx=origin+half+4+(space-2*half-8)*(n===1?.5:i/(n-1));
   trees+='<path d="'+treeShape+'" transform="translate('+(cx-half)+' '+(fh-th)+') scale('+scale+')"/>';
-  for(const [ox,oy] of [[0,46],[-12,74],[12,76],[-23,105],[19,108],[-31,135],[30,136],[0,142]]){ornaments.push({x:cx+ox*scale,y:bottom-th+oy*scale});}
+  for(const [ox,oy] of [[0,46],[-15,91],[17,105],[0,137]]){firStars.push({x:cx+ox*scale,y:bottom-th+oy*scale});}
  }
 }
 const forestMask='url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+fh+'" viewBox="0 0 '+w+' '+fh+'"><g fill="white">'+trees+'</g></svg>')+'")';
 forest.style.height=fh+'px';forest.style.bottom=(innerHeight-bottom)+'px';forest.style.clipPath='none';forest.style.maskImage=forestMask;forest.style.webkitMaskImage=forestMask;forest.style.maskSize=w+'px '+fh+'px';forest.style.webkitMaskSize=w+'px '+fh+'px';forest.style.maskRepeat='no-repeat';forest.style.webkitMaskRepeat='no-repeat';
 [...zone.querySelectorAll('.seasonal-stars span')].forEach((s,i)=>{const l=i%2===0,x=l?12+(left-30)*((i*.37)%1):right+12+(w-right-30)*((i*.43)%1);s.style.left=x+'px';s.style.top=(top+18+(height-40)*((i*.27)%1))+'px'});
 const treeLights=zone.querySelector('.seasonal-tree-stars');treeLights.style.maskImage=forestMask;treeLights.style.webkitMaskImage=forestMask;treeLights.style.maskSize=w+'px '+fh+'px';treeLights.style.webkitMaskSize=w+'px '+fh+'px';treeLights.style.maskPosition='center '+(bottom-fh)+'px';treeLights.style.webkitMaskPosition='center '+(bottom-fh)+'px';treeLights.style.maskRepeat='no-repeat';treeLights.style.webkitMaskRepeat='no-repeat';
-const decorations=document.createDocumentFragment();ornaments.forEach((o,i)=>{const s=document.createElement('span');s.className='tree-ornament';s.style.left=o.x+'px';s.style.top=o.y+'px';s.style.animationDelay=(-i*.53)+'s';s.style.animationDuration=(2.8+(i%5)*.37)+'s';decorations.appendChild(s)});treeLights.replaceChildren(decorations);
+const decorations=document.createDocumentFragment();firStars.forEach((o,i)=>{const s=document.createElement('span');s.className='tree-sparkle';s.textContent='★';s.style.left=o.x+'px';s.style.top=o.y+'px';s.style.animationDelay=(-i*.53)+'s';s.style.animationDuration=(3.8+(i%5)*.37)+'s';decorations.appendChild(s)});treeLights.replaceChildren(decorations);
 };
 let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;place()})}};addEventListener('resize',schedule);addEventListener('scroll',schedule,{passive:true});addEventListener('load',schedule);video.addEventListener('loadedmetadata',schedule);place()})();
 </script>
