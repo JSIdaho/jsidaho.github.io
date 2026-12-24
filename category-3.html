@@ -59,6 +59,12 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 .list>.item>.document-thumbnail{align-self:end;margin-top:0;grid-column:1}
 .list>.item>.actions{grid-column:2;align-self:end;justify-content:flex-end;flex-wrap:wrap;gap:7px}
 @media(max-width:360px){.list>.item{grid-template-columns:1fr;grid-template-rows:auto auto 1fr auto}.list>.item>.actions{grid-column:1;justify-content:flex-start}}
+/* Compact description and thumbnail */
+.list>.item{min-height:236px;grid-template-rows:auto auto auto minmax(72px,1fr);row-gap:8px}
+.list>.item>.document-description{grid-column:1/-1;font-size:12px;line-height:1.5;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.list>.item>.document-thumbnail{grid-row:4}
+.list>.item>.actions{grid-row:4}
+@media(max-width:360px){.list>.item{grid-template-rows:auto auto auto 1fr auto}.list>.item>.actions{grid-row:5}}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head>
@@ -148,7 +154,7 @@ function addAction(parent, label, url, download=false) {
 // Sort by actual material revision, not by the date the category page was deployed.
 const materialDates = {"GOV_BIA_Template_JS.xlsx":"2026-12-13T05:37:42Z","GOV_01_BCP_and_Risk_Management.pdf":"2026-12-18T04:38:49Z","GOV_13_PRINCE2_Project_Methodology.pdf":"2026-12-18T04:38:49Z","GOV_05_Six_Sigma_DMADV.pdf":"2026-12-18T04:38:49Z","GOV_AI_Acceptable_Use_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Training_and_Awareness_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Third_Party_Management_Procedure_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Internal_Audit_Procedure_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Cybersecurity_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Risk_Governance_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z"};
 const materialDate = doc => Date.parse(materialDates[doc.file] || '') || 0;
-function sortMaterials() { documents.sort((a,b)=>materialDate(b)-materialDate(a)); }
+function sortMaterials() { const isTemplate=d=>/template/i.test(d.title)||/template/i.test(d.file); documents.sort((a,b)=>Number(isTemplate(b))-Number(isTemplate(a))||materialDate(b)-materialDate(a)); }
 async function refreshMaterialOrder() {
   const repo = 'https://api.github.com/repos/jsidaho/jsidaho.github.io/commits';
   const before = documents.map(doc=>doc.file).join('|');
@@ -177,6 +183,7 @@ async function refreshMaterialOrder() {
   if (before!==documents.map(doc=>doc.file).join('|')) render();
 }
 sortMaterials();
+const materialDescriptions = {"BL_04":"Overview of Japan’s personal information protection requirements under the April 2022 APPI edition.","ITIL_14":"Forty-seven business case studies applying ITIL 2011 practices in English and Japanese.","ITIL_04":"A reference mapping of ITIL v3 processes.","ITIL_02":"A Japanese business hotel case study illustrating ITIL 4 service management.","GOV_BIA":"A worksheet for assessing business impacts and recovery priorities.","GOV_01_BCP":"Business continuity planning and risk management concepts and practices.","GOV_13":"An overview of the PRINCE2 project management methodology.","GOV_05":"An overview of the Define, Measure, Analyze, Design and Verify methodology.","GOV_AI":"A sample policy for responsible and acceptable AI use.","GOV_Training":"A sample policy for employee training and awareness.","GOV_Third":"A sample procedure for managing third-party relationships.","GOV_Internal":"A sample procedure for planning and conducting internal audits.","GOV_Business":"A sample procedure for continuity planning and incident response.","GOV_Cybersecurity":"A sample cybersecurity policy for integrated development.","GOV_Risk":"A sample policy for risk governance and oversight.","CA_02":"A comparison of the 2024 and 2014 editions of JIS Q 27002.","CA_03":"A study of NIST SP 800-171 Revision 3.","CA_06":"A comparison of the 2022 and 2013 versions of ISO/IEC 27001.","CA_10":"A mapping of FISC and PCI DSS requirements.","CA_12":"A cross-reference between ISMS, cloud, PIMS and PCI DSS requirements.","CA_05":"A study of security policy in the PCI DSS context.","ITIL_07":"Notes for auditing a service management system.","ITIL_09":"A mapping of ISO/IEC 20000 and PCI DSS requirements.","GOV_01_BCMS":"A business continuity management system audit report.","GOV_11":"A cross-reference between BCMS and PCI DSS.","CUL_":"A cultural comparison through Henry James’s artist literature, commercialisation and copyright law.","EC_03":"An examination of privacy in global supply chains."};
 function render() {
   list.replaceChildren();
   count.textContent = `${documents.filter(d=>availableFiles.has(d.file)).length} available / ${documents.length} listed`;
@@ -204,7 +211,8 @@ function render() {
     const thumbnailLabels={"BL_04":"APPI","ITIL_14":"ITIL 2011","ITIL_04":"Process Mapping","ITIL_02":"ITIL 4","GOV_BIA":"BIA","GOV_01_BCP":"BCP / Risk","GOV_13":"PRINCE2","GOV_05":"Six Sigma","GOV_AI":"AI AUP","GOV_Training":"Awareness","GOV_Third":"Third Parties","GOV_Internal":"Internal Audit","GOV_Business":"Incident Response","GOV_Cybersecurity":"Cybersecurity","GOV_Risk":"Risk Governance","CA_02":"JIS Q 27002","CA_03":"NIST 800-171","CA_06":"ISO 27001","CA_10":"FISC / PCI DSS","CA_12":"ISMS / PIMS","CA_05":"PCI DSS","ITIL_07":"SMS Audit","ITIL_09":"ISO 20000","GOV_01_BCMS":"BCMS Audit","GOV_11":"BCMS / PCI DSS","CUL_":"Henry James","EC_03":"Supply Chain"};
     label.textContent=Object.entries(thumbnailLabels).find(([prefix])=>doc.file.startsWith(prefix))?.[1]||doc.file.split('.').pop().toUpperCase();
     thumb.append(mini,label);
-    card.append(top,heading,thumb,actions);list.append(card);
+    const description=document.createElement('p');description.className='document-description';description.textContent=Object.entries(materialDescriptions).find(([prefix])=>doc.file.startsWith(prefix))?.[1]||doc.title;
+    card.append(top,heading,description,thumb,actions);list.append(card);
   }
 }
 async function refreshAvailability() {
