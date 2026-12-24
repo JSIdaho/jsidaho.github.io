@@ -21,10 +21,14 @@
   $('recipient-text').hidden=channel!=='email';$('scenario-count').textContent=cases.length;$('max-score').textContent='/ '+cases.length;
 
   $('question-number').textContent=`Question ${current+1} of ${cases.length}`;
-  const newAge=Date.now()-Date.parse(c.newSince||'');
-  if(newAge>=0&&newAge<7*86400000){
-   const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',month:'short',day:'numeric',year:'numeric'}).formatToParts(new Date(c.newSince)).map(p=>[p.type,p.value]));
-   $('question-number').append(el('span','question-new',`${parts.month}. ${parts.day}. ${parts.year} Added`));
+  const added=$('question-added'), addedAt=Date.parse(c.newSince||'');
+  added.hidden=!Number.isFinite(addedAt);
+  added.textContent='';
+  added.removeAttribute('datetime');
+  if(!added.hidden){
+   const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',month:'short',day:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(addedAt)).map(p=>[p.type,p.value]));
+   added.dateTime=new Date(addedAt).toISOString();
+   added.textContent=`${parts.month}. ${parts.day}. ${parts.year} ${parts.hour}:${parts.minute} JST Added`;
   }
   $('progress-text').textContent=L([`${answers.filter(Boolean).length} / ${cases.length} questions completed`,`${answers.filter(Boolean).length} / ${cases.length} questions completed`]);$('progress-bar').style.width=(answers.filter(Boolean).length/cases.length*100)+'%';$('score').textContent=sum();
   $('case-list').replaceChildren(...cases.map((item,i)=>{const b=el('button','case-button'+(i===current?' current':'')+(answers[i]?' done':''));b.dataset.case=String(i);b.append(el('span','case-number',answers[i]?'✓':String(i+1).padStart(2,'0')),el('span','',L(item.label)));b.disabled=!answers[i]&&i!==answers.findIndex(x=>!x);b.setAttribute('aria-current',i===current?'step':'false');return b;}));
