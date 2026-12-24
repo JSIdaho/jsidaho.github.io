@@ -238,4 +238,4 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 .results-top .result-next-material{margin-top:8px;display:inline-block;font-weight:650;color:#237856}
 
 /* Recently added question marker, scoped to the exercise heading. */
-#question-number .question-new{margin-left:10px;color:#b42318;font-size:0.65em;font-weight:800;white-space:nowrap;vertical-align:middle}
+#question-added{display:block;color:#b42318;font-size:12px;font-weight:800;text-align:right;line-height:1.5;margin:0 0 8px;overflow-wrap:anywhere}
