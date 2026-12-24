@@ -71,6 +71,9 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 .document-thumbnail.content-captured,.exercise-thumbnail.content-captured{padding:0!important;background:white!important;border:1px solid #ccd4d8!important;display:block!important}
 .document-thumbnail.content-captured img,.exercise-thumbnail.content-captured img{width:100%;height:100%;object-fit:cover;display:block}
 .document-thumbnail iframe,.exercise-thumbnail iframe{pointer-events:none}
+.item a.document-thumbnail{cursor:pointer;pointer-events:auto}
+.item a.document-thumbnail img,.item a.document-thumbnail iframe,.item a.document-thumbnail>*{pointer-events:none}
+.item a.document-thumbnail:hover,.item a.document-thumbnail:focus-visible{outline:2px solid #a88b55;outline-offset:2px}
 .level-description{max-width:none!important}
 </style>
 
@@ -170,8 +173,8 @@ function render() {
     
     // Move the existing open destination to the title and thumbnail; retain its PDF viewer routing.
     const titleLink=Array.from(actions.children).find(a=>a.textContent==='Open');
-    const thumb=titleLink?titleLink.cloneNode(false):document.createElement('span');
-    if(titleLink){titleLink.textContent=doc.title;titleLink.dataset.resourceOpen='true';heading.replaceChildren(titleLink);thumb.dataset.resourceOpen='true';thumb.setAttribute('aria-label',doc.title);thumb.tabIndex=-1;}
+    const thumb=document.createElement(titleLink?'a':'span');
+    if(titleLink){titleLink.textContent=doc.title;titleLink.dataset.resourceOpen='true';heading.replaceChildren(titleLink);thumb.href=titleLink.href;thumb.target=titleLink.target;thumb.rel=titleLink.rel;thumb.dataset.resourceOpen='true';thumb.setAttribute('aria-label','View '+doc.title);thumb.title='View full material';thumb.tabIndex=0;}
     else{thumb.setAttribute('aria-hidden','true');}
     thumb.className='document-thumbnail';
     const mini=document.createElement('span');mini.className='mini-page';mini.setAttribute('aria-hidden','true');
