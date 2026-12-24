@@ -125,7 +125,7 @@ header a.home{display:table;margin:12px auto 0}
 /* Independent newest-first columns: video and practice. */
 .exercise-levels{align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));}
 .education-column{display:flex;flex-direction:column;gap:16px;min-width:0;}
-.education-column>.level-card{width:100%;}
+.education-column>.level-card{width:100%;height:100%;box-sizing:border-box;}
 @media(max-width:620px){.exercise-levels{grid-template-columns:1fr;gap:12px}.education-column{gap:12px}}
 .education-mobile[hidden],.education-column[hidden]{display:none!important}
 /* Equal-sized Education cards while retaining the video/practice columns and mobile chronology. */
@@ -136,7 +136,7 @@ header a.home{display:table;margin:12px auto 0}
   .education-practice>.level-card{grid-column:2;}
 }
 @media(max-width:620px){
-  .education-mobile:not([hidden]){display:grid;grid-auto-rows:1fr;align-items:stretch;}
+  .education-mobile:not([hidden]){display:grid;grid-auto-rows:1fr;align-items:stretch;}.education-mobile>.level-card{height:100%;box-sizing:border-box;}
 }
 
 
@@ -427,7 +427,7 @@ loadChunkedVideos();
       videos.hidden=practice.hidden=true;
     } else {
       videos.hidden=practice.hidden=false;
-      place(videos,videoCards);
+      place(videos,latest(videoCards));
       place(practice,latest(practiceCards));
       mobile.hidden=true;
     }

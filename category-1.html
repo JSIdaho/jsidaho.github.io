@@ -22,7 +22,7 @@ header p{margin:0;color:var(--muted);font-size:13px}
 .section-label h2{font-size:17px;font-weight:600;margin:0}.section-label span{font-size:12px;color:var(--muted)}
 #status{font-size:14px;color:var(--muted);text-align:center;margin:0;padding:30px 0;line-height:1.7}
 #status:empty{display:none}
-.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.list{display:grid;grid-auto-rows:1fr;align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
 .item{min-width:0;border:1px solid var(--line);border-radius:6px;padding:16px;background:var(--tint);display:flex;flex-direction:column;gap:12px}
 .item-top{display:flex;align-items:center;gap:10px;min-height:28px}
 .media-new{color:#b42318;font-size:11px;font-weight:800;white-space:nowrap}
@@ -83,6 +83,38 @@ function addAction(parent, label, url, download=false) {
   if(download) a.download=''; else {a.target='_blank'; a.rel='noopener noreferrer';}
   parent.append(a);
 }
+// Sort by actual material revision, not by the date the category page was deployed.
+const materialDates = {"BL_04_Personal_Information_Protection_APPI_2022_JS.pdf":"2026-12-18T04:38:49Z"};
+const materialDate = doc => Date.parse(materialDates[doc.file] || '') || 0;
+function sortMaterials() { documents.sort((a,b)=>materialDate(b)-materialDate(a)); }
+async function refreshMaterialOrder() {
+  const repo = 'https://api.github.com/repos/jsidaho/jsidaho.github.io/commits';
+  const before = documents.map(doc=>doc.file).join('|');
+  await Promise.all(documents.map(async doc=>{
+    const path = folder+'/'+doc.file;
+    const key = 'portfolio:material-revision:'+path;
+    try {
+      let cached;
+      try { cached=JSON.parse(localStorage.getItem(key)||'null'); } catch (_) {}
+      let date = cached && Date.now()-cached.checked<3600000 ? cached.date : null;
+      if (!date) {
+        const endpoint = new URL(repo);
+        endpoint.searchParams.set('path',path);
+        endpoint.searchParams.set('per_page','1');
+        const response = await fetch(endpoint,{headers:{Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(8000)});
+        if (!response.ok) return;
+        const history = await response.json();
+        date=history[0]?.commit?.committer?.date;
+        if (!date || !Number.isFinite(Date.parse(date))) return;
+        try { localStorage.setItem(key,JSON.stringify({date,checked:Date.now()})); } catch (_) {}
+      }
+      if (Date.parse(date)>materialDate(doc)) materialDates[doc.file]=date;
+    } catch (_) { /* Keep the verified publication snapshot if history is unavailable. */ }
+  }));
+  sortMaterials();
+  if (before!==documents.map(doc=>doc.file).join('|')) render();
+}
+sortMaterials();
 function render() {
   list.replaceChildren();
   count.textContent = `${documents.filter(d=>availableFiles.has(d.file)).length} available / ${documents.length} listed`;
@@ -130,6 +162,7 @@ async function refreshAvailability() {
   render();
 }
 render();
+refreshMaterialOrder();
 refreshAvailability();
 </script>
 </body>
