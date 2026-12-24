@@ -13,7 +13,7 @@ tracker.addEventListener('load',()=>{for(const event of pending.splice(0))send(e
 function send(event){if(typeof window.goatcounter.count!=='function'){pending.push(event);return}try{window.goatcounter.count(event)}catch(_){}}
 document.head.append(tracker);
 function resource(link){
- if(!link||link.textContent.trim()!=='Open')return null;let url;try{url=new URL(link.href,location.href)}catch{return null}if(url.origin!==location.origin)return null;
+ if(!link||(link.dataset.resourceOpen!=='true'&&link.textContent.trim()!=='Open'))return null;let url;try{url=new URL(link.href,location.href)}catch{return null}if(url.origin!==location.origin)return null;
  const file=pdfPath(url);if(file)return {key:file,link,kind:'pdf'};
  if(url.pathname==='/bia-template.html')return {key:url.pathname,link,kind:'page'};
  if(/\.(pptx?|xlsx)$/i.test(url.pathname))return {key:'file-open:'+decode(url.pathname),link,kind:'download'};
@@ -29,7 +29,7 @@ document.addEventListener('click',event=>{if(event.button!==0)return;const link=
 function decorateEducation(){
  const cards=[
   ['awareness-video-card','awareness-video-1','Ransomware Training'],
-  ['fde-video-card','fde','AI Training 1 - AI in the loop'],
+  ['fde-video-card','fde','AI Training 1 - Responsible AI'],
   ['study-tour-video-card','study-tour','ISO27001 Lead Implementation Exam Tour'],
   ['social-engineering-card','social-engineering','Social Engineering Training'],
   ['pci-quiz-card','pci-dss','PCI DSS 4.0.1 Training']
