@@ -29,7 +29,7 @@ document.addEventListener('click',event=>{if(event.button!==0)return;const link=
 function decorateEducation(){
  const cards=[
   ['awareness-video-card','awareness-video-1','Ransomware Training'],
-  ['fde-video-card','fde','Human Centered Operations #AI Training 1'],
+  ['fde-video-card','fde','AI Training 1 - AI in the loop'],
   ['study-tour-video-card','study-tour','ISO27001 Lead Implementation Exam Tour'],
   ['social-engineering-card','social-engineering','Social Engineering Training'],
   ['pci-quiz-card','pci-dss','PCI DSS 4.0.1 Training']
