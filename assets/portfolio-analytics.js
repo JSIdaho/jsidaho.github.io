@@ -28,11 +28,11 @@ document.addEventListener('click',event=>{if(event.button!==0)return;const link=
 /* Education cards: track actual opens/plays, not page impressions. */
 function decorateEducation(){
  const cards=[
-  ['awareness-video-card','awareness-video-1','Awareness Video 1'],
-  ['fde-video-card','fde','Working as an AI-Enabled Forward Deployed Engineer'],
+  ['awareness-video-card','awareness-video-1','Ransomware Training'],
+  ['fde-video-card','fde','Human Centered Operations #AI Training 1'],
   ['study-tour-video-card','study-tour','ISO27001 Lead Implementation Exam Tour'],
-  ['social-engineering-card','social-engineering','Social Engineering'],
-  ['pci-quiz-card','pci-dss','PCI DSS v4.0.1']
+  ['social-engineering-card','social-engineering','Social Engineering Training'],
+  ['pci-quiz-card','pci-dss','PCI DSS 4.0.1 Training']
  ];
  const counted=new Set(),entries=new Map();
  function track(item){
