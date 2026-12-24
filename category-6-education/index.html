@@ -128,6 +128,17 @@ header a.home{display:table;margin:12px auto 0}
 .education-column>.level-card{width:100%;}
 @media(max-width:620px){.exercise-levels{grid-template-columns:1fr;gap:12px}.education-column{gap:12px}}
 .education-mobile[hidden],.education-column[hidden]{display:none!important}
+/* Equal-sized Education cards while retaining the video/practice columns and mobile chronology. */
+@media(min-width:621px){
+  .exercise-levels{align-items:stretch;grid-auto-flow:row dense;grid-auto-rows:1fr;}
+  .education-videos:not([hidden]),.education-practice:not([hidden]){display:contents;}
+  .education-videos>.level-card{grid-column:1;}
+  .education-practice>.level-card{grid-column:2;}
+}
+@media(max-width:620px){
+  .education-mobile:not([hidden]){display:grid;grid-auto-rows:1fr;align-items:stretch;}
+}
+
 </style><link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=education-views-20261223"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><div class="category-home-row"><a class="home" href="../index.html">Back to Home</a></div></header><section class="exercise-levels" aria-label="Education levels">
   <div class="education-column education-videos" role="group" aria-label="Videos, newest first">
     
