@@ -65,6 +65,13 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 .list>.item>.document-thumbnail{grid-row:4}
 .list>.item>.actions{grid-row:4}
 @media(max-width:360px){.list>.item{grid-template-rows:auto auto auto 1fr auto}.list>.item>.actions{grid-row:5}}
+
+/* Actual document and exercise content previews. */
+.document-thumbnail,.exercise-thumbnail{position:relative;overflow:hidden;box-sizing:border-box;width:128px!important;height:72px!important;max-width:128px!important;aspect-ratio:16/9;flex:none}
+.document-thumbnail.content-captured,.exercise-thumbnail.content-captured{padding:0!important;background:white!important;border:1px solid #ccd4d8!important;display:block!important}
+.document-thumbnail.content-captured img,.exercise-thumbnail.content-captured img{width:100%;height:100%;object-fit:cover;display:block}
+.document-thumbnail iframe,.exercise-thumbnail iframe{pointer-events:none}
+.level-description{max-width:none!important}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head>
@@ -209,6 +216,12 @@ function render() {
     const thumbnailLabels={"BL_04":"APPI","ITIL_14":"ITIL 2011","ITIL_04":"Process Mapping","ITIL_02":"ITIL 4","GOV_BIA":"BIA","GOV_01_BCP":"BCP / Risk","GOV_13":"PRINCE2","GOV_05":"Six Sigma","GOV_AI":"AI AUP","GOV_Training":"Awareness","GOV_Third":"Third Parties","GOV_Internal":"Internal Audit","GOV_Business":"Incident Response","GOV_Cybersecurity":"Cybersecurity","GOV_Risk":"Risk Governance","CA_02":"JIS Q 27002","CA_03":"NIST 800-171","CA_06":"ISO 27001","CA_10":"FISC / PCI DSS","CA_12":"ISMS / PIMS","CA_05":"PCI DSS","ITIL_07":"SMS Audit","ITIL_09":"ISO 20000","GOV_01_BCMS":"BCMS Audit","GOV_11":"BCMS / PCI DSS","CUL_":"Henry James","EC_03":"Supply Chain"};
     label.textContent=Object.entries(thumbnailLabels).find(([prefix])=>doc.file.startsWith(prefix))?.[1]||doc.file.split('.').pop().toUpperCase();
     thumb.append(mini,label);
+    if(titleLink && /\.pdf$/i.test(doc.file)){
+      thumb.dataset.contentPdf=folder+'/'+encodeURIComponent(englishFiles[doc.file] || resolvedFiles.get(doc.file) || doc.file);
+      thumb.dataset.contentRevision=materialDates[doc.file]||'';
+    }else if(titleLink && /\.xlsx$/i.test(doc.file)){
+      thumb.dataset.contentHtml='bia-template.html';thumb.dataset.captureSelector='#sheet1';
+    }
     const description=document.createElement('p');description.className='document-description';description.textContent=Object.entries(materialDescriptions).find(([prefix])=>doc.file.startsWith(prefix))?.[1]||doc.title;
     card.append(top,heading,description,thumb,actions);list.append(card);
   }
@@ -244,5 +257,5 @@ render();
 refreshMaterialOrder();
 refreshAvailability();
 </script>
-</body>
+<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script></body>
 </html>
