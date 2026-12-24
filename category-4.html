@@ -173,7 +173,7 @@ function render() {
   status.textContent = documents.length ? '' : 'No files available.';
   for (const doc of documents) {
     if(!/^[a-zA-Z0-9_. -]+\.(pdf|ppt|pptx)$/i.test(doc.file)) continue;
-    const card=document.createElement('article');card.className='item';if(/template/i.test(doc.title)||/template/i.test(doc.file))card.classList.add('template-card');
+    const card=document.createElement('article');card.className='item';if(/template/i.test(doc.title)||/template/i.test(doc.file)||/\.pptx?$/i.test(doc.file)||/\b(?:PPT|PowerPoint|Presentation)\b/i.test(doc.title))card.classList.add('template-card');
     const top=document.createElement('div');top.className='item-top';
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
     const heading=document.createElement('h3');heading.textContent=doc.title;
