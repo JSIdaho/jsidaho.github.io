@@ -329,6 +329,21 @@ loadChunkedVideos();
       titleButton.addEventListener('click', () => trigger.click());
       new MutationObserver(() => { titleButton.disabled = trigger.disabled; }).observe(trigger,{attributes:true,attributeFilter:['disabled']});
     }
+    // A homepage update link opens this exact video, rather than the category list.
+    const requestedVideo = new URLSearchParams(location.search).get('video');
+    if (requestedVideo === title) {
+      const launch = () => {
+        if (trigger.disabled) return false;
+        preview.closest('.level-card')?.scrollIntoView({block:'center',behavior:'auto'});
+        openVideo(preview, trigger, title);
+        return true;
+      };
+      if (!launch()) {
+        const wait = new MutationObserver(() => {if (launch()) wait.disconnect();});
+        wait.observe(trigger,{attributes:true,attributeFilter:['disabled']});
+      }
+    }
+
   });
 })();
 </script>
