@@ -205,6 +205,7 @@ function render() {
     const card=document.createElement('article');card.className='item';if(/template/i.test(doc.title)||/template/i.test(doc.file)||/\.pptx?$/i.test(doc.file)||/\b(?:PPT|PowerPoint|Presentation)\b/i.test(doc.title))card.classList.add('template-card');
     const top=document.createElement('div');top.className='item-top';
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
+    if(/^Sample\b/i.test(doc.title)){const auto=document.createElement('span');auto.className='media-new auto-update';auto.textContent='Auto Update';top.append(auto);}
     if(availableFiles.has(doc.file)){const mark=document.createElement('span');mark.className='media-new';mark.textContent='NEW';mark.dataset.materialUpdated=String(materialDate(doc));top.append(mark);const age=Date.now()-materialDate(doc);mark.hidden=age<0||age>5*86400000;}
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
