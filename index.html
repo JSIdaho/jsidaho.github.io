@@ -154,6 +154,20 @@ html.christmas-season .seasonal-tree-stars span.tree-sparkle::before,html.christ
 @keyframes fir-star-twinkle{0%,100%{opacity:.42;transform:translate(-50%,-50%) scale(.85)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.1);text-shadow:0 0 7px #fff3d2}}
 @media(max-width:600px){.christmas-season .sleigh-puller .sheep-sleigh{width:49px;height:30px}}
 @media(prefers-reduced-motion:reduce){.christmas-season .seasonal-sheep span.sleigh-puller,.christmas-season .seasonal-tree-stars span.tree-sparkle{animation:none;opacity:1}}
+
+/* Homepage overview and publication feed */
+#home-view .home-updates-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;align-self:center;width:min(1060px,calc(100vw - 40px));margin-top:auto;padding-top:20px;padding-bottom:12px;flex-shrink:0}
+#home-view .home-updates-layout .capstone-video{margin:0;padding:0;min-width:0;width:100%}
+#home-view .home-updates-layout .capstone-video video{width:100%;max-width:none;height:auto;aspect-ratio:16/7;margin:0}
+.recent-updates{min-width:0;border:1px solid var(--line);background:#101c31;border-radius:6px;overflow:hidden;color:#f4f1eb}
+.recent-updates h2{font-size:14px;font-weight:600;color:#d8c49d;margin:0;padding:10px 14px;border-bottom:1px solid var(--line)}
+.recent-updates ul{margin:0;padding:0;list-style:none;max-height:clamp(180px,23vw,260px);overflow:auto;overscroll-behavior:contain;scrollbar-color:#617792 #101c31}
+.recent-updates li+li{border-top:1px solid #35445b}
+.recent-updates a{display:block;padding:8px 14px;color:#f4f1eb;text-decoration:none;line-height:1.35;font-size:13px;overflow-wrap:anywhere}
+.recent-updates a:hover,.recent-updates a:focus-visible{background:#204872;text-decoration:underline}
+.recent-updates .update-meta{display:block;color:#b1bdcf;font-size:11px;margin-bottom:3px}
+.recent-updates .update-title{display:block}
+@media(max-width:700px){#home-view .home-updates-layout{width:100%;grid-template-columns:1fr;gap:12px;padding-top:16px}.recent-updates ul{max-height:260px}}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script></head>
@@ -192,7 +206,43 @@ html.christmas-season .seasonal-tree-stars span.tree-sparkle::before,html.christ
     <a class="category knowledge-base" href="knowledge-base.html"><svg class="symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="15" cy="23" rx="12" ry="5"/><path d="M3 23v27c0 7 24 7 24 0V23M3 32c0 7 24 7 24 0M3 41c0 7 24 7 24 0M27 39h9"/><path d="M47 10C41 3 33 9 33 16c-7 0-9 10-4 15 0 7 8 11 13 7 2 5 5 5 5 1V10Zm0 0c6-7 14-1 14 6 3 2 3 11 0 15 0 7-8 11-13 7"/><path d="M33 16l7 5 7-4 8 4 6-5M40 21v10l7 4 8-4V21"/><g fill="currentColor" stroke="none"><circle cx="40" cy="21" r="1.8"/><circle cx="40" cy="31" r="1.8"/><circle cx="55" cy="21" r="1.8"/><circle cx="55" cy="31" r="1.8"/><circle cx="47" cy="17" r="1.8"/></g></svg><span class="rag-label"><span class="rag-title">Portfolio AI Assistant (RAG)</span><span class="rag-description">Ask questions and explore answers grounded in the portfolio documents.</span></span></a>
   </nav>
   <footer>&copy; J.S.<p class="capstone-note" style="margin:12px 0 0">An ongoing capstone that began in December 2026.</p></footer>
+<div class="home-updates-layout">
 <section class="capstone-video" aria-label="Capstone video"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/capstone-overview-poster.jpg?v=github-pages-architecture" aria-label="AI Assistant development plan"><source src="assets/capstone-overview.mp4?v=github-pages-architecture" type="video/mp4">Your browser does not support embedded video. <a href="assets/capstone-overview.mp4?v=github-pages-architecture">Watch the overview</a>.</video></section>
+<section class="recent-updates" aria-labelledby="recent-updates-title"><h2 id="recent-updates-title">Latest Updates</h2><ul id="recent-updates-list" tabindex="0" aria-label="Recently updated materials, newest first">
+<li><a href="category-6-education/index.html?video=AI%20Training%201%20-%20Responsible%20AI"><span class="update-meta"><time datetime="2026-12-24T14:28:00Z">Dec 24, 2026, 23:28 JST</time> · Education</span><span class="update-title">AI Training 1 - Responsible AI</span></a></li>
+<li><a href="misc.html?video=ISO27001%20Lead%20Implementation%20Exam%20Tour"><span class="update-meta"><time datetime="2026-12-24T11:25:10Z">Dec 24, 2026, 20:25 JST</time> · Misc</span><span class="update-title">ISO27001 Lead Implementation Exam Tour</span></a></li>
+<li><a href="training/social-engineering-exercise.html"><span class="update-meta"><time datetime="2026-12-24T00:22:18Z">Dec 24, 2026, 09:22 JST</time> · Education</span><span class="update-title">Social Engineering Training</span></a></li>
+<li><a href="category-6-education/index.html?video=Ransomware%20Training"><span class="update-meta"><time datetime="2026-12-21T14:21:36Z">Dec 21, 2026, 23:21 JST</time> · Education</span><span class="update-title">Ransomware Training</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-1-business-law%2FBL_04_Personal_Information_Protection_APPI_2022_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Business Law</span><span class="update-title">Personal Information Protection Requirements and APPI — 2022 Apr 1 Edition</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-2-itil%2FITIL_14_ITIL_2011_47_Case_Studies.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Services</span><span class="update-title">Applying ITIL 2011 to Business — 47 Case Studies (English / Japanese)</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-2-itil%2FITIL_04_ITIL_v3_Process_Mapping.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Services</span><span class="update-title">ITIL v3 Process Mapping</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-2-itil%2FITIL_02_ITIL4_Business_Hotel_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Services</span><span class="update-title">Another ITIL® 4 Story of a Japanese Business Hotel</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_01_BCP_and_Risk_Management.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Business Continuity Planning and Risk Management</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_13_PRINCE2_Project_Methodology.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">PRINCE2 Project Methodology</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_05_Six_Sigma_DMADV.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Six Sigma DMADV</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_AI_Acceptable_Use_Policy_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample AI Acceptable Use Policy (AI AUP)</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_Training_and_Awareness_Policy_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample Training and Awareness Policy</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_Third_Party_Management_Procedure_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample Third-Party Management Procedure</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_Internal_Audit_Procedure_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample Internal Audit Procedure</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample Business Continuity and Incident Response Procedure</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_Cybersecurity_Policy_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample Cybersecurity Policy (Integrated Development)</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_Risk_Governance_Policy_JS_EN.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Governance</span><span class="update-title">Sample Risk Governance Policy</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_02_JIS_Q_27002_2024_vs_2014.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">JIS Q 27002:2024 vs. 2014</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_03_NIST_SP_800-171_Rev3.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">NIST SP 800-171 Rev. 3</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_06_ISO27001_2022_vs_2013.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">ISO/IEC 27001:2022 vs. 2013</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_10_FISC_PCI_DSS_Mapping.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">FISC and PCI DSS Mapping</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">ISMS, Cloud, PIMS and PCI DSS Mapping</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_05_PCI_DSS_Security_Policy_Study_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">PCI DSS Security Policy Study</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FITIL_07_SMS_Audit_Notes.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">Service Management System Audit Notes</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FITIL_09_ISO20000_PCI_DSS_Mapping.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">ISO/IEC 20000 and PCI DSS Mapping</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FGOV_01_BCMS_Audit_Report_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">BCMS Audit Report</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FGOV_11_BCMS_PCI_DSS_Mapping.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Audit</span><span class="update-title">BCMS and PCI DSS Mapping</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-5-culture%2FCUL_Henry_James_Cultural_Comparison_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Culture</span><span class="update-title">A Cultural Comparison of Europe and America Through Henry James’s Artist Literature: Against the Background of the Commercialisation of Art and Copyright Law</span></a></li>
+<li><a href="pdf-viewer/index.html?file=category-6-economics%2FEC_03_Global_Supply_Chain_Privacy_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z">Dec 18, 2026, 13:38 JST</time> · Economics</span><span class="update-title">Global Supply Chain and Privacy</span></a></li>
+<li><a href="training/pci-dss-numeric-quiz.html"><span class="update-meta"><time datetime="2026-12-18T02:18:08Z">Dec 18, 2026, 11:18 JST</time> · Education</span><span class="update-title">PCI DSS 4.0.1 Training</span></a></li>
+<li><a href="category-3-governance/GOV_BIA_Template_JS.xlsx"><span class="update-meta"><time datetime="2026-12-13T05:37:42Z">Dec 13, 2026, 14:37 JST</time> · Governance</span><span class="update-title">Business Impact Analysis (BIA) Template</span></a></li>
+</ul></section>
+</div>
 </main>
 
 <script>
@@ -242,7 +292,7 @@ contactForm.addEventListener('submit', async (event) => {
 
 <script id="decoration-side-layout">
 (()=>{const zone=document.querySelector('.decoration-zone'),video=document.querySelector('.capstone-video video'),footer=document.querySelector('#home-view footer');if(!zone||!video||!footer)return;
-const place=()=>{const v=video.getBoundingClientRect(),f=footer.getBoundingClientRect(),w=innerWidth;const ai=document.querySelector('#home-view .category.knowledge-base'),aiBottom=ai?ai.getBoundingClientRect().bottom:0;const top=Math.max(0,f.bottom+18,aiBottom+32),bottom=Math.min(innerHeight,v.bottom),left=Math.max(0,v.left-16),right=Math.min(w,v.right+16),side=Math.min(left,w-right),height=bottom-top;
+const place=()=>{const v=(document.querySelector('.home-updates-layout')||video).getBoundingClientRect(),f=footer.getBoundingClientRect(),w=innerWidth;const ai=document.querySelector('#home-view .category.knowledge-base'),aiBottom=ai?ai.getBoundingClientRect().bottom:0;const top=Math.max(0,f.bottom+18,aiBottom+32),bottom=Math.min(innerHeight,v.bottom),left=Math.max(0,v.left-16),right=Math.min(w,v.right+16),side=Math.min(left,w-right),height=bottom-top;
 zone.style.display=side<56||height<80?'none':'block';
 zone.style.clipPath='path("M0 '+top+' H'+left+' V'+bottom+' H0 Z M'+right+' '+top+' H'+w+' V'+bottom+' H'+right+' Z")';
 const moon=zone.querySelector('.night-moon');moon.style.left=Math.max(8,left*.23)+'px';moon.style.top=(top+38)+'px';
@@ -325,6 +375,93 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
   };
   document.addEventListener('visibilitychange', () => { if (!document.hidden) update(); });
   update();
+})();
+</script>
+
+<script id="recent-updates-feed">
+(() => {
+  const list = document.getElementById('recent-updates-list');
+  if (!list) return;
+  const snapshot = [{"title":"Personal Information Protection Requirements and APPI — 2022 Apr 1 Edition","category":"Business Law","date":"2026-12-18T04:38:49Z","path":"category-1-business-law/BL_04_Personal_Information_Protection_APPI_2022_JS.pdf","href":"pdf-viewer/index.html?file=category-1-business-law%2FBL_04_Personal_Information_Protection_APPI_2022_JS.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Applying ITIL 2011 to Business — 47 Case Studies (English / Japanese)","category":"Services","date":"2026-12-18T04:38:49Z","path":"category-2-itil/ITIL_14_ITIL_2011_47_Case_Studies.pdf","href":"pdf-viewer/index.html?file=category-2-itil%2FITIL_14_ITIL_2011_47_Case_Studies.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"ITIL v3 Process Mapping","category":"Services","date":"2026-12-18T04:38:49Z","path":"category-2-itil/ITIL_04_ITIL_v3_Process_Mapping.pdf","href":"pdf-viewer/index.html?file=category-2-itil%2FITIL_04_ITIL_v3_Process_Mapping.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Another ITIL® 4 Story of a Japanese Business Hotel","category":"Services","date":"2026-12-18T04:38:49Z","path":"category-2-itil/ITIL_02_ITIL4_Business_Hotel_JS.pdf","href":"pdf-viewer/index.html?file=category-2-itil%2FITIL_02_ITIL4_Business_Hotel_JS.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Business Impact Analysis (BIA) Template","category":"Governance","date":"2026-12-13T05:37:42Z","path":"category-3-governance/GOV_BIA_Template_JS.xlsx","href":"category-3-governance/GOV_BIA_Template_JS.xlsx"},{"title":"Business Continuity Planning and Risk Management","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_01_BCP_and_Risk_Management.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_01_BCP_and_Risk_Management.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"PRINCE2 Project Methodology","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_13_PRINCE2_Project_Methodology.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_13_PRINCE2_Project_Methodology.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Six Sigma DMADV","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_05_Six_Sigma_DMADV.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_05_Six_Sigma_DMADV.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample AI Acceptable Use Policy (AI AUP)","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_AI_Acceptable_Use_Policy_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample Training and Awareness Policy","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_Training_and_Awareness_Policy_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample Third-Party Management Procedure","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_Third_Party_Management_Procedure_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample Internal Audit Procedure","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_Internal_Audit_Procedure_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample Business Continuity and Incident Response Procedure","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample Cybersecurity Policy (Integrated Development)","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_Cybersecurity_Policy_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Sample Risk Governance Policy","category":"Governance","date":"2026-12-18T04:38:49Z","path":"category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf","href":"pdf-viewer/index.html?file=category-3-governance%2FGOV_Risk_Governance_Policy_JS_EN.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"JIS Q 27002:2024 vs. 2014","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/CA_02_JIS_Q_27002_2024_vs_2014.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_02_JIS_Q_27002_2024_vs_2014.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"NIST SP 800-171 Rev. 3","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/CA_03_NIST_SP_800-171_Rev3.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_03_NIST_SP_800-171_Rev3.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"ISO/IEC 27001:2022 vs. 2013","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/CA_06_ISO27001_2022_vs_2013.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_06_ISO27001_2022_vs_2013.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"FISC and PCI DSS Mapping","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/CA_10_FISC_PCI_DSS_Mapping.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_10_FISC_PCI_DSS_Mapping.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"ISMS, Cloud, PIMS and PCI DSS Mapping","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/CA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_12_ISMS_Cloud_PIMS_PCI_DSS_Mapping.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"PCI DSS Security Policy Study","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/CA_05_PCI_DSS_Security_Policy_Study_JS.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FCA_05_PCI_DSS_Security_Policy_Study_JS.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Service Management System Audit Notes","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/ITIL_07_SMS_Audit_Notes.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FITIL_07_SMS_Audit_Notes.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"ISO/IEC 20000 and PCI DSS Mapping","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/ITIL_09_ISO20000_PCI_DSS_Mapping.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FITIL_09_ISO20000_PCI_DSS_Mapping.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"BCMS Audit Report","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/GOV_01_BCMS_Audit_Report_JS.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FGOV_01_BCMS_Audit_Report_JS.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"BCMS and PCI DSS Mapping","category":"Audit","date":"2026-12-18T04:38:49Z","path":"category-4-cybersecurity-audit/GOV_11_BCMS_PCI_DSS_Mapping.pdf","href":"pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FGOV_11_BCMS_PCI_DSS_Mapping.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"A Cultural Comparison of Europe and America Through Henry James’s Artist Literature: Against the Background of the Commercialisation of Art and Copyright Law","category":"Culture","date":"2026-12-18T04:38:49Z","path":"category-5-culture/CUL_Henry_James_Cultural_Comparison_JS.pdf","href":"pdf-viewer/index.html?file=category-5-culture%2FCUL_Henry_James_Cultural_Comparison_JS.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"Global Supply Chain and Privacy","category":"Economics","date":"2026-12-18T04:38:49Z","path":"category-6-economics/EC_03_Global_Supply_Chain_Privacy_JS.pdf","href":"pdf-viewer/index.html?file=category-6-economics%2FEC_03_Global_Supply_Chain_Privacy_JS.pdf&v=20261218-muted-pdf-v4#page=1"},{"title":"AI Training 1 - Responsible AI","category":"Education","date":"2026-12-24T14:28:00Z","path":"training/video-parts/fde-working-ai-enabled-20261224-clean-meeting.part-01.mp4","href":"category-6-education/index.html?video=AI%20Training%201%20-%20Responsible%20AI"},{"title":"Ransomware Training","category":"Education","date":"2026-12-21T14:21:36Z","path":"training/video-parts/awareness-video-1-device-removed.part-01.mp4","href":"category-6-education/index.html?video=Ransomware%20Training"},{"title":"Social Engineering Training","category":"Education","date":"2026-12-24T00:22:18Z","path":"training/social-engineering-exercise.html","href":"training/social-engineering-exercise.html"},{"title":"PCI DSS 4.0.1 Training","category":"Education","date":"2026-12-18T02:18:08Z","path":"training/pci-dss-numeric-quiz.html","href":"training/pci-dss-numeric-quiz.html"},{"title":"ISO27001 Lead Implementation Exam Tour","category":"Misc","date":"2026-12-24T11:25:10Z","path":"training/video-parts/iso27001-lead-implementation-exam-tour-20261224-light-bands.part-01.mp4","href":"misc.html?video=ISO27001%20Lead%20Implementation%20Exam%20Tour"}];
+  const sources = [["category-1.html","Business Law"],["category-2.html","Services"],["category-3.html","Governance"],["category-4.html","Audit"],["category-5.html","Culture"],["category-6.html","Economics"],["category-6-education/index.html","Education"],["misc.html","Misc"]];
+  const format = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+  const stamp = row => Date.parse(row.date || '') || 0;
+  const all = new Map(snapshot.map(row => [row.path,row]));
+  const readJSON = (html,name,fallback) => {
+    try { return JSON.parse(html.match(new RegExp('const '+name+'\\s*=\\s*([\\s\\S]*?);'))[1]); } catch (_) { return fallback; }
+  };
+  function render() {
+    const ordered = [...all.values()].filter(row=>stamp(row)>0).sort((a,b)=>stamp(b)-stamp(a)||a.title.localeCompare(b.title));
+    const fragment = document.createDocumentFragment();
+    for (const row of ordered) {
+      const li = document.createElement('li'), link = document.createElement('a'), meta = document.createElement('span'), time = document.createElement('time'), title = document.createElement('span');
+      link.href = row.href; meta.className='update-meta'; title.className='update-title';
+      time.dateTime = row.date; time.textContent = format.format(new Date(row.date))+' JST'; title.textContent = row.title;
+      meta.append(time, ' · '+row.category); link.append(meta,title); li.append(link); fragment.append(li);
+    }
+    list.replaceChildren(fragment);
+  }
+  const sameSitePath = (href,page) => {
+    try {const url=new URL(href,new URL(page,location.href));return url.origin===location.origin?decodeURIComponent(url.pathname).replace(/^\//,''):null;}catch(_){return null;}
+  };
+  async function collect(page,category) {
+    const response = await fetch(page,{cache:'no-store',signal:AbortSignal.timeout(8000)});
+    if (!response.ok) return;
+    const html = await response.text(), found = [];
+    if (category==='Education'||category==='Misc') {
+      const fragments = html.match(/<article\b[^>]*data-education-updated="[^"]+"[^>]*>[\s\S]*?<\/article>/g)||[];
+      for(const fragment of fragments){
+        const card=new DOMParser().parseFromString(fragment,'text/html').querySelector('article');
+        const title=card?.querySelector('h2')?.textContent.trim(), date=card?.dataset.educationUpdated;
+        const video=card?.querySelector('video'), anchor=card?.querySelector('h2 a[href]');
+        const media=video?.dataset.videoParts||video?.dataset.studyTourParts||video?.getAttribute('src')||video?.querySelector('source')?.getAttribute('src');
+        const path=sameSitePath(media?.split(',')[0]||anchor?.getAttribute('href')||'',page);
+        if(!title||!path||(!media&&!anchor))continue;
+        found.push({title,category,date,path,href:media?page+'?video='+encodeURIComponent(title):path});
+      }
+      if (!found.length) return;
+    } else {
+      const folder=readJSON(html,'folder',null), docs=readJSON(html,'documents',null), dates=readJSON(html,'materialDates',{});
+      if(!folder||!Array.isArray(docs))return;
+      for (const doc of docs) {
+        if(!doc.title||!doc.file||!(/\.(pdf|xlsx|pptx|docx)$/i.test(doc.file)))continue;
+        // Only include listed, published files, not works in preparation.
+        const path=folder+'/'+doc.file, date=dates[doc.file]||null;
+        if(!date&&!all.has(path)){
+          const check=await fetch(path,{method:'HEAD',cache:'no-store'}).catch(()=>null);
+          if(!check?.ok)continue;
+        }
+        const href=/\.pdf$/i.test(path)?'pdf-viewer/index.html?file='+encodeURIComponent(path)+'&v=20261218-muted-pdf-v4#page=1':path;
+        found.push({title:doc.title,category,date,path,href});
+      }
+    }
+    for(const [key,row] of all) if(row.category===category&&!found.some(item=>item.path===key))all.delete(key);
+    for(const row of found){const previous=all.get(row.path);if(previous&&stamp(previous)>stamp(row))row.date=previous.date;all.set(row.path,row);}
+  }
+  async function refreshDate(row) {
+    const key='portfolio:material-revision:'+row.path;
+    try {
+      let cached;try{cached=JSON.parse(localStorage.getItem(key)||'null');}catch(_){}
+      let date=cached&&Date.now()-cached.checked<6*3600000?cached.date:null;
+      if(!date){
+        const api=new URL('https://api.github.com/repos/jsidaho/jsidaho.github.io/commits');
+        api.searchParams.set('path',row.path);api.searchParams.set('per_page','1');
+        const response=await fetch(api,{headers:{Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(8000)});
+        if(!response.ok)return;
+        const commits=await response.json();date=commits[0]?.commit?.committer?.date;
+        if(!Number.isFinite(Date.parse(date)))return;
+        try{localStorage.setItem(key,JSON.stringify({date,checked:Date.now()}));}catch(_){}
+      }
+      if(Date.parse(date)>stamp(row))row.date=date;
+    }catch(_){}
+  }
+  (async()=>{
+    await Promise.allSettled(sources.map(([page,category])=>collect(page,category)));
+    render();
+    const queue=[...all.values()].sort((a,b)=>stamp(b)-stamp(a));
+    await Promise.all(Array.from({length:4},async()=>{while(queue.length)await refreshDate(queue.shift());}));
+    render();
+  })();
 })();
 </script>
 </body>
