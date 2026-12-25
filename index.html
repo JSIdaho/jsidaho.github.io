@@ -392,11 +392,20 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
   setInterval(refreshTodayLabels,60000);
   const stamp = row => Date.parse(row.date || '') || 0;
   const all = new Map(snapshot.map(row => [row.path,row]));
+  // Publication control: all updates appear by default.
+  // For a request to omit a particular update, set its "Category / Title" key
+  // to the UTC timestamp through which updates are hidden. A later revision can appear again.
+  // Set/update this cutoff only after the excluded publication completes.
+  const excludedThrough = {};
+  const showInLatest = row => {
+    const cutoff = Date.parse(excludedThrough[row.category+' / '+row.title] || '');
+    return !Number.isFinite(cutoff) || stamp(row)>cutoff;
+  };
   const readJSON = (html,name,fallback) => {
     try { return JSON.parse(html.match(new RegExp('const '+name+'\\s*=\\s*([\\s\\S]*?);'))[1]); } catch (_) { return fallback; }
   };
   function render() {
-    const ordered = [...all.values()].filter(row=>stamp(row)>0).sort((a,b)=>stamp(b)-stamp(a)||a.title.localeCompare(b.title));
+    const ordered = [...all.values()].filter(row=>stamp(row)>0 && showInLatest(row)).sort((a,b)=>stamp(b)-stamp(a)||a.title.localeCompare(b.title));
     const fragment = document.createDocumentFragment();
     for (const row of ordered) {
       const li = document.createElement('li'), link = document.createElement('a'), meta = document.createElement('span'), time = document.createElement('time'), title = document.createElement('span');
@@ -460,6 +469,7 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
       if(Date.parse(date)>stamp(row))row.date=date;
     }catch(_){}
   }
+  render();
   (async()=>{
     await Promise.allSettled(sources.map(([page,category])=>collect(page,category)));
     render();
