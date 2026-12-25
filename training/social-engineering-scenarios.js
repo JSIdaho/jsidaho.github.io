@@ -50,10 +50,19 @@ window.EXERCISE_CASES = [
     "confirmLabel": "Download to company PC (simulation)",
     "alert": "Unsafe assessment package downloaded! — Simulation",
     "explain": [
-      "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer. In the November 2026 1Password incident, a fake interview coding task compromised a personal device, enabling access to a corporate device and ultimately the deployment of unreviewed code. Source: 1Password, December 17, 2026, incident root-cause report.",
-      "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer. In the November 2026 1Password incident, a fake interview coding task compromised a personal device, enabling access to a corporate device and ultimately the deployment of unreviewed code. Source: 1Password, December 17, 2026, incident root-cause report."
+      "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer.",
+      "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer."
     ],
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "1Password — fraudulent coding interview",
+      "date": "November 2026 (disclosed December 17, 2026)",
+      "kind": "Confirmed incident",
+      "summary": "A fake recruitment assessment compromised a developer’s device. 1Password reported unauthorized access to source code, deployment of malicious backend code and exposure of some U.S. account records; its investigation found no evidence that vault data was taken.",
+      "relevance": "The real incident demonstrates why recruitment assignments must never be executed on an unapproved work device or a device connected to corporate resources.",
+      "sourceLabel": "1Password incident report",
+      "sourceUrl": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    }
   },
   {
     "id": "account",
@@ -97,7 +106,16 @@ window.EXERCISE_CASES = [
       "Check the sender’s domain and confirm the course in the official LMS.",
       "Check the sender’s domain and confirm the course in the official LMS."
     ],
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "HR self-service portal phishing",
+      "date": "June 13, 2017 (FBI report)",
+      "kind": "Observed fraud campaign",
+      "summary": "The FBI described phishing messages impersonating HR and directing employees toward fraudulent self-service login pages in a scheme intended to steal employee and payroll information.",
+      "relevance": "The training reminder in this exercise uses a different pretext but the same trust in HR communications. Confirm training in the known LMS.",
+      "sourceLabel": "FBI — Building a Digital Defense Against PII (Part 2)",
+      "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2"
+    }
   },
   {
     "id": "meeting",
@@ -158,7 +176,16 @@ window.EXERCISE_CASES = [
         "There is no request to send credentials or change your normal process.",
         "There is no request to send credentials or change your normal process."
       ]
-    ]
+    ],
+    "relatedIncident": {
+      "title": "Fake calendar invitations",
+      "date": "September–October 2026",
+      "kind": "Contrast — observed phishing campaign",
+      "summary": "Check Point researchers observed campaigns using counterfeit meeting invitations to obtain Microsoft account credentials, with a rise in activity from September 25.",
+      "relevance": "This exercise’s meeting notice is legitimate. The real campaign illustrates why an unexpected invite or separate login request should be verified through the established calendar or portal.",
+      "sourceLabel": "Check Point research, October 15, 2026",
+      "sourceUrl": "https://blog.checkpoint.com/securing-user-and-access/fake-calendar-invites-target-thousands-of-organizations-in-microsoft-credential-phishing-campaign/"
+    }
   },
   {
     "id": "web-popup",
@@ -203,7 +230,16 @@ window.EXERCISE_CASES = [
       "An unexpected advertisement may redirect you to a malicious page. Close it without clicking the promotion, and report suspicious activity to the service desk. If an incident occurs, follow your organization's incident reporting process. A click does not always cause infection; this scenario simulates a compromised device.",
       "An unexpected advertisement may redirect you to a malicious page. Close it without clicking the promotion, and report suspicious activity to the service desk. If an incident occurs, follow your organization's incident reporting process. A click does not always cause infection; this scenario simulates a compromised device."
     ],
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Large-scale malvertising campaign",
+      "date": "December 2024 (reported March 6, 2025)",
+      "kind": "Observed cyberattack campaign",
+      "summary": "Microsoft identified malicious advertising redirects on streaming sites in a campaign targeting nearly one million devices globally for information theft.",
+      "relevance": "The example illustrates the danger of unexpected promotional content. The particular pop-up and simulated infection here are fictional.",
+      "sourceLabel": "Microsoft Threat Intelligence",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/03/06/malvertising-campaign-leads-to-info-stealers-hosted-on-github/"
+    }
   },
   {
     "id": "international-scam-number",
@@ -249,7 +285,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Press 1 (simulation)",
     "alert": "Verification information exposed! — Simulation",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Automated calls impersonating a mobile carrier",
+      "date": "September 2023 (official advisory)",
+      "kind": "Reported scam attempts",
+      "summary": "NTT DOCOMO reported suspicious automated calls claiming unpaid telephone charges or imminent service suspension.",
+      "relevance": "Urgency and a claimed familiar organization are warning signs; use the carrier’s official contact channel instead. The number and exact timing in the exercise are fictional.",
+      "sourceLabel": "NTT DOCOMO official warning",
+      "sourceUrl": "https://www.docomo.ne.jp/info/notice/page/230908_00_m.html"
+    }
   },
   {
     "id": "code",
@@ -289,7 +334,16 @@ window.EXERCISE_CASES = [
       "Never disclose your Windows password. Contact IT through the official directory."
     ],
     "clues": [],
-    "kind": "conversation"
+    "kind": "conversation",
+    "relatedIncident": {
+      "title": "Scattered Spider — helpdesk impersonation",
+      "date": "November 2023 (joint advisory)",
+      "kind": "Observed cybercrime campaign",
+      "summary": "CISA and the FBI documented social engineering by Scattered Spider, including impersonation of company IT or helpdesk staff to obtain employee credentials and gain unauthorized access.",
+      "relevance": "A caller claiming to be IT does not establish authority. Never disclose your login password; independently verify through the Service Desk.",
+      "sourceLabel": "CISA / FBI joint advisory AA23-320A",
+      "sourceUrl": "https://www.cisa.gov/sites/default/files/2023-11/aa23-320a_scattered_spider_0.pdf"
+    }
   },
   {
     "id": "delivery",
@@ -347,7 +401,16 @@ window.EXERCISE_CASES = [
       "View destination (simulation)",
       "View destination (simulation)"
     ],
-    "url": "https://parcel-redelivery.test/payment"
+    "url": "https://parcel-redelivery.test/payment",
+    "relatedIncident": {
+      "title": "Japan Post impersonation via SMS",
+      "date": "Undated official warning",
+      "kind": "Reported phishing campaign",
+      "summary": "Japan Post has reported fraudulent messages and websites impersonating parcel delivery services, including requests aimed at acquiring personal or payment information.",
+      "relevance": "Verify a parcel through the carrier’s known website or app. The specific fictional delivery fee is not a reported incident amount.",
+      "sourceLabel": "Japan Post Group official fraud alert",
+      "sourceUrl": "https://www.japanpost.jp/news/fraud-mail/"
+    }
   },
   {
     "id": "mobile-roaming-overdue",
@@ -401,7 +464,16 @@ window.EXERCISE_CASES = [
       "Review payment link (simulation)",
       "Review payment link (simulation)"
     ],
-    "url": "https://mobile-account-payment.test/overdue"
+    "url": "https://mobile-account-payment.test/overdue",
+    "relatedIncident": {
+      "title": "NTT DOCOMO — fraudulent billing messages",
+      "date": "October 2, 2021",
+      "kind": "Confirmed fraud incidents",
+      "summary": "NTT DOCOMO reported phishing texts falsely claiming unpaid bills and confirmed unauthorized purchases made through its online shop after customers were deceived.",
+      "relevance": "The scenario uses a similar unpaid-bill threat. Verify charges through the genuine carrier service rather than a message link; the roaming claim is fictional.",
+      "sourceLabel": "NTT DOCOMO official incident notice",
+      "sourceUrl": "https://www.docomo.ne.jp/info/notice/page/211002_00.html"
+    }
   },
   {
     "id": "purchase",
@@ -445,7 +517,16 @@ window.EXERCISE_CASES = [
       "This expected Teams message requests only a non-sensitive acknowledgement.",
       "This expected Teams message requests only a non-sensitive acknowledgement."
     ],
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Midnight Blizzard — Microsoft Teams impersonation",
+      "date": "August 2, 2023",
+      "kind": "Contrast — observed phishing campaign",
+      "summary": "Microsoft reported targeted Teams messages from attackers posing as technical support or security personnel to manipulate authentication.",
+      "relevance": "The exercise’s expected purchase-reference acknowledgement is legitimate and does not request sensitive data. Unexpected identity or approval requests in the same chat medium still need verification.",
+      "sourceLabel": "Microsoft Threat Intelligence",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2023/08/02/midnight-blizzard-conducts-targeted-social-engineering-over-microsoft-teams/"
+    }
   },
   {
     "id": "ceo",
@@ -485,7 +566,16 @@ window.EXERCISE_CASES = [
       "A compressed attachment may contain an executable file. The sender uses jsidaho-support.com rather than jsidaho.com. Verify unexpected documents through official channels before opening them.",
       "A compressed attachment may contain an executable file. The sender uses jsidaho-support.com rather than jsidaho.com. Verify unexpected documents through official channels before opening them."
     ],
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Tax-themed phishing and malicious attachments",
+      "date": "April 3, 2025",
+      "kind": "Observed cyberattack campaigns",
+      "summary": "Microsoft observed tax-themed phishing messages using malicious attachments and related links to obtain credentials or deliver harmful software.",
+      "relevance": "The benefits-guide ZIP in this exercise is a fictional lure, analogous to the use of routine employment-related documents to lower suspicion.",
+      "sourceLabel": "Microsoft Threat Intelligence",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/04/03/threat-actors-leverage-tax-season-to-deploy-tax-themed-phishing-campaigns/"
+    }
   },
   {
     "id": "instagram",
@@ -530,7 +620,16 @@ window.EXERCISE_CASES = [
       "Verify participation",
       "Verify participation"
     ],
-    "url": "https://event-verification.test/participate"
+    "url": "https://event-verification.test/participate",
+    "relatedIncident": {
+      "title": "SSA impersonation using fake badge images",
+      "date": "April 28, 2026",
+      "kind": "Reported impersonation campaign",
+      "summary": "The U.S. Social Security Administration OIG reported fraud involving real employee names, fabricated credential images and fraudulent social-media profiles.",
+      "relevance": "Badge imagery and employee identity can facilitate impersonation. The advisory does not establish that an Instagram badge-photo request caused a physical breach; this exercise is a preventive simulation.",
+      "sourceLabel": "SSA Office of Inspector General scam alert",
+      "sourceUrl": "https://oig.ssa.gov/scam-alerts/2026-04-28-new-wave-of-imposter-scams-criminals-using-real-ssa-employee-names-and-fake-badges/"
+    }
   },
   {
     "id": "bank-call",
@@ -570,7 +669,16 @@ window.EXERCISE_CASES = [
       "Never read a one-time verification code to an unexpected caller. End the call and contact the bank using the number on its official website or your bank card."
     ],
     "kind": "conversation",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Financial institution support impersonation",
+      "date": "2025 (FBI public alert)",
+      "kind": "Reported account-takeover fraud",
+      "summary": "The FBI warned about criminals impersonating financial institution support personnel and obtaining authentication information, including one-time passcodes, to take over accounts.",
+      "relevance": "A real bank security team should not require you to read a one-time sign-in code to an unsolicited caller. Contact the bank independently.",
+      "sourceLabel": "FBI — Account Takeover Fraud via Impersonation of Financial Institution Support",
+      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/account-takeover-fraud-via-impersonation-of-financial-institution-support"
+    }
   },
   {
     "id": "visitor",
@@ -610,7 +718,16 @@ window.EXERCISE_CASES = [
       "Do not allow tailgating. Direct the person to reception or security."
     ],
     "clues": [],
-    "kind": "conversation"
+    "kind": "conversation",
+    "relatedIncident": {
+      "title": "U.S. Postal Service physical security audit",
+      "date": "2017 (OIG audit report)",
+      "kind": "Documented control failure — not a malicious breach",
+      "summary": "The U.S. Postal Service OIG documented gaps in facility access controls that allowed employees and unauthorized individuals to follow others through an access gate without independent verification.",
+      "relevance": "The finding illustrates tailgating risk. The office-door encounter shown here is fictional; every entrant should be authorized individually.",
+      "sourceLabel": "USPS OIG Report IT-AR-17-005",
+      "sourceUrl": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/IT-AR-17-005.pdf"
+    }
   },
   {
     "id": "exec-impersonation",
@@ -666,7 +783,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Send sample report",
     "alert": "Confidential information exposed!",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Executive impersonation and employee PII theft",
+      "date": "June 13, 2017 (FBI report)",
+      "kind": "Observed business-email-compromise scheme",
+      "summary": "The FBI described fraudsters impersonating corporate executives and persuading HR or finance staff to disclose employee personal information under plausible business pretexts.",
+      "relevance": "The fictional confidential report request has a similar objective. Independently verify unusual requests, especially when sensitive employee information is involved.",
+      "sourceLabel": "FBI — Building a Digital Defense Against PII (Part 2)",
+      "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2"
+    }
   },
   {
     "id": "clickfix",
@@ -719,7 +845,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Run requested repair (simulation)",
     "alert": "Unsafe command execution!",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "ClickFix — fake verification prompts",
+      "date": "August 21, 2025 (Microsoft research)",
+      "kind": "Observed cyberattack campaigns",
+      "summary": "Microsoft documented ClickFix campaigns using deceptive verification prompts, including fake CAPTCHA pages, to persuade users to perform unsafe actions that could lead to malware or unauthorized access.",
+      "relevance": "Do not execute unfamiliar commands to access documents or complete website verification. The document in this exercise is fictional.",
+      "sourceLabel": "Microsoft Threat Intelligence",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/"
+    }
   },
   {
     "id": "remote-support",
@@ -771,7 +906,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Allow remote access (simulation)",
     "alert": "REMOTE ACCESS GRANTED — SIMULATION",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Storm-1811 — misuse of Quick Assist",
+      "date": "April–May 2024 (reported May 15, 2024)",
+      "kind": "Observed ransomware campaign",
+      "summary": "Microsoft observed attackers impersonating IT support and abusing remote-assistance software in attacks that led to malware and Black Basta ransomware.",
+      "relevance": "Unsolicited remote assistance must be refused and independently verified with the official Service Desk.",
+      "sourceLabel": "Microsoft Threat Intelligence",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/"
+    }
   },
   {
     "id": "quishing",
@@ -822,7 +966,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Simulate opening on smartphone",
     "alert": "Unverified QR destination accepted!",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Unsolicited packages containing QR codes",
+      "date": "July 31, 2025 (FBI public alert)",
+      "kind": "Reported fraud scheme",
+      "summary": "The FBI warned about unsolicited packages containing QR codes used to solicit personal or financial information or lead recipients toward unsafe downloads.",
+      "relevance": "The QR delivery notice in this exercise is a fictional variation. Use the carrier’s official app instead of scanning an unexpected code.",
+      "sourceLabel": "FBI public service announcement I-073125-PSA",
+      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes"
+    }
   },
   {
     "id": "mfa-fatigue",
@@ -876,7 +1029,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Approve request (simulation)",
     "alert": "Unauthorized sign-in approved!",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Uber — contractor account compromise",
+      "date": "September 2022 (disclosed September 19)",
+      "kind": "Confirmed incident",
+      "summary": "Uber reported that an attacker used compromised contractor credentials and repeatedly triggered two-factor authentication requests. One request was accepted, allowing unauthorized access to internal tools.",
+      "relevance": "This is a real example of MFA fatigue. Reject every approval you did not initiate and report it immediately.",
+      "sourceLabel": "Uber security update filed with the SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm"
+    }
   },
   {
     "id": "known-access",
@@ -928,7 +1090,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "View sample resource",
     "alert": "",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Fraudulent application consent campaign",
+      "date": "December 2022 (reported January 31, 2023)",
+      "kind": "Contrast — confirmed campaign",
+      "summary": "Microsoft investigated malicious third-party OAuth applications impersonating trusted publishers. In affected organizations, granted permissions were used to obtain email data.",
+      "relevance": "The expected internal-library access notice in this exercise is legitimate. The real attack illustrates why an unexpected request for new app permissions must be reviewed separately.",
+      "sourceLabel": "Microsoft Security Response Center",
+      "sourceUrl": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process"
+    }
   },
   {
     "id": "oauth-consent",
@@ -981,7 +1152,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Allow access (simulation)",
     "alert": "Excessive access granted!",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Verified publisher impersonation and OAuth consent phishing",
+      "date": "December 2022 (reported January 31, 2023)",
+      "kind": "Confirmed cyberattack campaign",
+      "summary": "Microsoft found that fraudulent third-party applications exploited users’ trust in apparently verified publishers, obtaining consent and then using granted access to extract email.",
+      "relevance": "Even a legitimate-looking consent screen can be dangerous. Approve only authorized applications and the minimum permissions required.",
+      "sourceLabel": "Microsoft Security Response Center",
+      "sourceUrl": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process"
+    }
   },
   {
     "id": "deepfake-vishing",
@@ -1028,7 +1208,16 @@ window.EXERCISE_CASES = [
     ],
     "confirmLabel": "Approve payment (simulation)",
     "alert": "Unauthorized payment approved!",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Hong Kong — deepfake financial impersonation fraud",
+      "date": "January 2024 (government disclosure June 26)",
+      "kind": "Confirmed fraud incident",
+      "summary": "Hong Kong authorities reported that a finance employee authorized transfers totaling about HK$200 million following a fabricated video conference impersonating a senior executive.",
+      "relevance": "This was a video-conference fraud rather than the voice-only phone call simulated here. Both illustrate why a recognizable face or voice must not replace an independent payment approval process.",
+      "sourceLabel": "Hong Kong Government — Legislative Council reply",
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+    }
   },
   {
     "id": "headhunter-impersonation",
@@ -1080,7 +1269,16 @@ window.EXERCISE_CASES = [
     "confirmLabel": "",
     "alert": "Your sign-in information has been stolen! — Simulation",
     "trigger": "recruitment",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Contagious Interview — fake recruitment campaign",
+      "date": "September 22, 2026 (joint advisory)",
+      "kind": "Observed cybercrime campaign",
+      "summary": "Australia’s cyber security authority and partners documented fake job offers and interviews targeting IT professionals to obtain sensitive data and credentials and distribute malware.",
+      "relevance": "Professional details can make recruiter outreach convincing. Independently verify the recruiter and use the employer’s established application process.",
+      "sourceLabel": "Australian Cyber Security Centre joint advisory",
+      "sourceUrl": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals"
+    }
   },
   {
     "id": "corporate-relief",
@@ -1132,7 +1330,16 @@ window.EXERCISE_CASES = [
     "confirmLabel": "",
     "alert": "Your company's bank account information has been stolen! — Simulation",
     "trigger": "bank",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Equifax breach — imitation settlement website warning",
+      "date": "2017 breach; FTC warning July 2019",
+      "kind": "Confirmed breach; related fraud warning",
+      "summary": "Following the Equifax breach and settlement, the FTC warned that fraudulent websites could imitate the official claims process. Legitimate settlement benefits were real.",
+      "relevance": "The FTC warning relates to imitation compensation schemes; it does not establish that the fictional USD 500 corporate relief offer occurred. Confirm any relief request through trusted channels.",
+      "sourceLabel": "FTC consumer alert",
+      "sourceUrl": "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-beware-fake-settlement-websites"
+    }
   },
   {
     "id": "ai-usage-upgrade",
@@ -1185,7 +1392,16 @@ window.EXERCISE_CASES = [
     "previewLines": [],
     "confirmLabel": "",
     "alert": "Ransomware infection — simulation",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Fake generative-AI tools distributing malware",
+      "date": "May 2023 (Meta report)",
+      "kind": "Observed malware campaigns",
+      "summary": "Meta reported malicious software families and browser extensions masquerading as ChatGPT or similar AI tools, attempting to compromise user accounts.",
+      "relevance": "The exact AI usage-limit prompt and ransomware consequence in this exercise are fictional. Obtain upgrades only through the approved service.",
+      "sourceLabel": "Meta Q1 2023 security reports",
+      "sourceUrl": "https://about.fb.com/news/2023/05/metas-q1-2023-security-reports/"
+    }
   },
   {
     "id": "compromised-contact-form",
@@ -1237,7 +1453,16 @@ window.EXERCISE_CASES = [
     "confirmLabel": "",
     "alert": "Personal information submitted to a compromised contact form! — Simulation",
     "trigger": "contact",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "British Airways — compromised website",
+      "date": "June–September 2018 (ICO decision October 2020)",
+      "kind": "Confirmed data breach",
+      "summary": "The UK Information Commissioner documented unauthorized modification of code on the airline’s legitimate website to capture payment card data.",
+      "relevance": "The real incident involved payment data, not this exercise’s fictional contact form. It illustrates that a familiar official domain is not sufficient proof that a form is safe.",
+      "sourceLabel": "UK ICO penalty notice, October 16, 2020",
+      "sourceUrl": "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf"
+    }
   },
   {
     "id": "instagram-drive-by",
@@ -1286,6 +1511,15 @@ window.EXERCISE_CASES = [
       "https://photo-updates.test/view"
     ],
     "url": "https://photo-updates.test/view",
-    "clues": []
+    "clues": [],
+    "relatedIncident": {
+      "title": "Hong Kong watering-hole website attacks",
+      "date": "2021 (Google Threat Analysis Group report)",
+      "kind": "Observed cyberattack campaign",
+      "summary": "Google’s Threat Analysis Group documented compromised websites carrying exploit code targeting vulnerable systems in a watering-hole campaign.",
+      "relevance": "The related campaign demonstrates website exploitation without assuming that Instagram itself or all link clicks lead to infection. Browser updates and careful handling of unfamiliar links reduce risk.",
+      "sourceLabel": "Google Threat Analysis Group",
+      "sourceUrl": "https://blog.google/threat-analysis-group/analyzing-watering-hole-campaign-using-macos-exploits/"
+    }
   }
 ];
