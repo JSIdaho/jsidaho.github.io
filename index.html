@@ -215,11 +215,6 @@ html.christmas-season .seasonal-tree-stars span.tree-sparkle::before,html.christ
 <li><a href="training/social-engineering-exercise.html"><span class="update-meta"><time datetime="2026-12-24T00:22:18Z" hidden>Today</time> Education</span><span class="update-title">Social Engineering Training</span></a></li>
 <li><a href="category-6-education/index.html?video=Ransomware%20Training"><span class="update-meta"><time datetime="2026-12-21T14:21:36Z" hidden>Today</time> Education</span><span class="update-title">Ransomware Training</span></a></li>
 <li><a href="pdf-viewer/index.html?file=category-5-culture%2FCUL_Henry_James_Cultural_Comparison_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z" hidden>Today</time> Culture</span><span class="update-title">A Cultural Comparison of Europe and America Through Henry James’s Artist Literature: Against the Background of the Commercialisation of Art and Copyright Law</span></a></li>
-<li><a href="pdf-viewer/index.html?file=category-2-itil%2FITIL_02_ITIL4_Business_Hotel_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z" hidden>Today</time> Services</span><span class="update-title">Another ITIL® 4 Story of a Japanese Business Hotel</span></a></li>
-<li><a href="pdf-viewer/index.html?file=category-2-itil%2FITIL_14_ITIL_2011_47_Case_Studies.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z" hidden>Today</time> Services</span><span class="update-title">Applying ITIL 2011 to Business — 47 Case Studies (English / Japanese)</span></a></li>
-<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FGOV_11_BCMS_PCI_DSS_Mapping.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z" hidden>Today</time> Audit</span><span class="update-title">BCMS and PCI DSS Mapping</span></a></li>
-<li><a href="pdf-viewer/index.html?file=category-4-cybersecurity-audit%2FGOV_01_BCMS_Audit_Report_JS.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z" hidden>Today</time> Audit</span><span class="update-title">BCMS Audit Report</span></a></li>
-<li><a href="pdf-viewer/index.html?file=category-3-governance%2FGOV_01_BCP_and_Risk_Management.pdf&amp;v=20261218-muted-pdf-v4#page=1"><span class="update-meta"><time datetime="2026-12-18T04:38:49Z" hidden>Today</time> Governance</span><span class="update-title">Business Continuity Planning and Risk Management</span></a></li>
 </ul></section>
 </div>
 </main>
@@ -389,7 +384,7 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
   };
   function render() {
     const sorted = [...all.values()].filter(row=>stamp(row)>0 && showInLatest(row)).sort((a,b)=>stamp(b)-stamp(a)||a.title.localeCompare(b.title));
-    const ordered = sorted.slice(0,10);
+    const ordered = sorted.slice(0,5);
     const fragment = document.createDocumentFragment();
     for (const row of ordered) {
       const li = document.createElement('li'), link = document.createElement('a'), meta = document.createElement('span'), time = document.createElement('time'), title = document.createElement('span');
