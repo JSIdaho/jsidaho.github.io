@@ -60,8 +60,9 @@ header .home{display:table;margin:12px auto 0;font-weight:700;color:#b59c69}
 .awareness-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
 .awareness-modal-title{font-size:16px;font-weight:600;margin:0;line-height:1.4}
 .awareness-modal-close{flex:none;width:40px;height:40px;border:1px solid #3c5d83;border-radius:4px;background:transparent;color:#f4f1eb;font:28px/1 system-ui,sans-serif;cursor:pointer}
+.video-category-top{display:block;margin:0 0 9px auto;padding:6px 12px;border:1px solid #d8c49d;border-radius:4px;background:#101c31;color:#f4f1eb;font:600 13px/1.4 system-ui,sans-serif;cursor:pointer}.video-category-top:hover,.video-category-top:focus-visible{background:#283b55;outline:2px solid #d8c49d;outline-offset:2px}
 .awareness-modal-close:hover,.awareness-modal-close:focus-visible{outline:2px solid #d8c49d;outline-offset:2px}
-.awareness-modal video{display:block;width:100%;height:auto;max-height:calc(100vh - 112px);max-height:calc(100dvh - 112px);aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:4px}
+.awareness-modal video{display:block;width:100%;height:auto;max-height:calc(100vh - 158px);max-height:calc(100dvh - 158px);aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:4px}
 body.awareness-modal-open{overflow:hidden}
 
 /* Media revision date: preserve the existing card layout and video titles. */
@@ -90,7 +91,7 @@ header a.home{display:table;margin:12px auto 0}
 .study-tour-video-card .study-tour-new{font-size:11px;font-weight:700;color:#8b3c21}
 .study-tour-video-card .study-tour-new[hidden]{display:none}
 .study-tour-video-card .awareness-video-trigger[aria-busy="true"] .video-play-icon{width:auto;min-width:32px;padding:0 6px;font-size:11px}
-.awareness-modal video.study-tour-portrait{width:auto;max-width:100%;height:auto;max-height:calc(100vh - 112px);max-height:calc(100dvh - 112px);aspect-ratio:9/16;object-fit:contain;margin:auto}
+.awareness-modal video.study-tour-portrait{width:auto;max-width:100%;height:auto;max-height:calc(100vh - 158px);max-height:calc(100dvh - 158px);aspect-ratio:9/16;object-fit:contain;margin:auto}
 
 /* On phones the modal is an edge-to-edge player, without a separate title bar. */
 @media (max-width:760px), (max-width:1024px) and (max-height:500px) and (pointer:coarse) {
@@ -192,6 +193,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
     <h2 id="awareness-modal-title" class="awareness-modal-title">Ransomware Training</h2>
     <button type="button" class="awareness-modal-close" aria-label="Close video" autofocus>×</button>
   </div>
+  <button type="button" class="video-category-top">Back to Category Top</button>
   <video controls playsinline preload="metadata" aria-labelledby="awareness-modal-title"></video>
 </dialog>
 <script>
@@ -324,6 +326,13 @@ loadChunkedVideos();
     if (dialog.open) dialog.close();
   }
   closeButton.addEventListener('click', closeVideo);
+  dialog.querySelector('.video-category-top').addEventListener('click',()=>{
+    opener=null;
+    const url=new URL(location.href);url.searchParams.delete('video');url.hash='';
+    history.replaceState(history.state,'',url);
+    closeVideo();
+    requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({top:0,behavior:'instant'})));
+  });
   dialog.addEventListener('click', event => {
     if (event.target === dialog) {
       const bounds = dialog.getBoundingClientRect();

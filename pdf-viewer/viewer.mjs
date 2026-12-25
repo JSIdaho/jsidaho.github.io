@@ -130,14 +130,22 @@ function scrollToSlot(slot,fraction=0){
  const top=window.scrollY+r.top-headerBottom()-12+Math.max(0,Math.min(.99,fraction))*r.height;
  window.scrollTo({top:Math.max(0,top),behavior:'auto'});
 }
-function go(page){
+function go(page,fraction=0){
  if(!pdf||!layoutReady)return;
  const target=clamp(page);setCurrent(target);$('number').value=target;
- scrollToSlot(slots[target-1]);schedule();
+ scrollToSlot(slots[target-1],fraction);schedule();
 }
 async function followDestination(dest){
  try{const target=typeof dest==='string'?await pdf.getDestination(dest):dest;if(!Array.isArray(target))return;
- const i=typeof target[0]==='number'?target[0]:await pdf.getPageIndex(target[0]);go(i+1);}catch{}
+ const i=typeof target[0]==='number'?target[0]:await pdf.getPageIndex(target[0]);
+ let fraction=0;
+ if(target[1]?.name==='XYZ' && Number.isFinite(target[3])){
+   const page=slots[i]?.page || await pdf.getPage(i+1);
+   const vp=page.getViewport({scale:1});
+   const [,y]=vp.convertToViewportPoint(Number.isFinite(target[2])?target[2]:0,target[3]);
+   fraction=y/vp.height;
+ }
+ go(i+1,fraction);}catch{}
 }
 function clearSlot(slot){
  slot.node.replaceChildren();slot.rendered=false;slot.failed=false;
@@ -246,6 +254,69 @@ $('number').addEventListener('keydown',e=>{if(e.key==='Enter'){go($('number').va
 $('zoom-in').addEventListener('click',()=>zoom(1.25));
 $('zoom-out').addEventListener('click',()=>zoom(.8));
 $('fit').addEventListener('click',()=>{defaultView=false;fitWidth=true;layout();});
+
+const redUpdateDocuments=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
+const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
+let redScanId=0,redResults=null;
+function redRegionBounds(ctx,w,h,scale){
+ const pixels=ctx.getImageData(0,0,w,h).data,rows=[];
+ for(let y=0;y<h;y++){
+   let count=0,left=w,right=-1;
+   for(let x=0;x<w;x++){
+     const i=(y*w+x)*4,r=pixels[i],g=pixels[i+1],b=pixels[i+2];
+     if(r>=100&&r-g>=45&&r-b>=38&&g<=175){count++;left=Math.min(left,x);right=Math.max(right,x);}
+   }
+   if(count>=3)rows.push({y,count,left,right});
+ }
+ const groups=[];
+ for(const row of rows){
+   let group=groups.at(-1);
+   if(!group||row.y-group.bottom>Math.ceil(10*scale)){group={top:row.y,bottom:row.y,left:row.left,right:row.right,count:0};groups.push(group);}
+   group.bottom=row.y;group.left=Math.min(group.left,row.left);group.right=Math.max(group.right,row.right);group.count+=row.count;
+ }
+ return groups.filter(g=>g.bottom-g.top>=4*scale&&g.count>=30);
+}
+function displayRedResults(results){
+ redList.replaceChildren();
+ if(!results.length){redList.textContent='No red-text updates found.';return;}
+ for(const item of results){
+   const entry=document.createElement('section'),head=document.createElement('div'),label=document.createElement('strong'),goButton=document.createElement('button');
+   entry.className='red-update-entry';head.className='red-update-head';label.textContent='Page '+item.page;goButton.type='button';goButton.textContent='Go to page';
+   goButton.addEventListener('click',()=>{redDialog.close();go(item.page,item.fraction);});
+   head.append(label,goButton);entry.append(head,item.canvas);redList.append(entry);
+ }
+}
+async function showRedUpdates(){
+ if(!pdf||!redUpdateDocuments.has(requested))return;
+ redDialog.showModal();if(redResults){displayRedResults(redResults);return;}
+ const scan=++redScanId,results=[],scanScale=1.6;
+ redList.textContent='Finding red-text updates…';
+ try{
+   for(let n=1;n<=pdf.numPages;n++){
+     if(scan!==redScanId||!redDialog.open)return;
+     redList.textContent='Finding red-text updates… '+n+' / '+pdf.numPages;
+     const page=await pdf.getPage(n),vp=page.getViewport({scale:scanScale}),canvas=document.createElement('canvas');
+     canvas.width=Math.ceil(vp.width);canvas.height=Math.ceil(vp.height);
+     const ctx=canvas.getContext('2d',{alpha:false,willReadFrequently:true});
+     await page.render({canvasContext:ctx,viewport:vp}).promise;
+     for(const region of redRegionBounds(ctx,canvas.width,canvas.height,scanScale)){
+       const pad=Math.ceil(5*scanScale),x=Math.max(0,region.left-pad),y=Math.max(0,region.top-pad);
+       const right=Math.min(canvas.width,region.right+pad+1),bottom=Math.min(canvas.height,region.bottom+pad+1);
+       const crop=document.createElement('canvas');crop.width=right-x;crop.height=bottom-y;
+       crop.getContext('2d',{alpha:false}).drawImage(canvas,x,y,crop.width,crop.height,0,0,crop.width,crop.height);
+       crop.style.width=Math.min(100,100*crop.width/canvas.width)+'%';crop.style.height='auto';
+       crop.setAttribute('aria-label','Red-text update on page '+n);
+       results.push({page:n,fraction:Math.max(0,(y-8)/canvas.height),canvas:crop});
+     }
+     canvas.width=canvas.height=1;
+   }
+   if(scan===redScanId&&redDialog.open){redResults=results;displayRedResults(results);}
+ }catch(error){console.warn(error);if(scan===redScanId)redList.textContent='Unable to identify red updates. Please use the full document.';}
+}
+redButton.addEventListener('click',showRedUpdates);
+$('red-updates-close').addEventListener('click',()=>redDialog.close());
+redDialog.addEventListener('close',()=>{redScanId++;});
+
 window.addEventListener('scroll',schedule,{passive:true});
 window.addEventListener('hashchange',()=>go(pageFromHash()));
 let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth)layout();else schedule();},200);});
@@ -256,7 +327,7 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
  $('title').textContent=name.replace(/\.pdf$/i,'').replaceAll('_',' ');
  document.title=$('title').textContent+' | J.S.';
  const documentURL=new URL(folder+'/'+encodeURIComponent(name),base);
- documentURL.searchParams.set('v',requested==='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf'?'20261226-v19':'20261218-muted-pdf-v4');
+ documentURL.searchParams.set('v',requested==='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf'?'20261226-v19-layout':'20261218-muted-pdf-v4');
  const source=documentURL.href;
  const fontURL=new URL('./vendor/standard_fonts/',import.meta.url).href;
  const cMapURL=new URL('./vendor/cmaps/',import.meta.url).href;
@@ -302,4 +373,5 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
    }
  }
  $('pages').replaceChildren(fragment);layout(false);
+ if(redUpdateDocuments.has(requested)){redButton.hidden=false;redButton.disabled=false;}
 })().catch(reportError);
