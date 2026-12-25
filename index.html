@@ -159,16 +159,16 @@ html.christmas-season .seasonal-tree-stars span.tree-sparkle::before,html.christ
 #home-view .home-updates-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start;align-self:center;width:100%;max-width:100%;margin-top:auto;padding-top:20px;padding-bottom:12px;flex-shrink:0}
 #home-view .home-updates-layout .capstone-video{margin:0;padding:0;min-width:0;width:100%}
 #home-view .home-updates-layout .capstone-video video{width:100%;max-width:none;height:auto;aspect-ratio:16/7;margin:0}
-.recent-updates{min-width:0;border:1px solid #42658a;background:#25496f;border-radius:6px;overflow:hidden;color:#f4f1eb}
-.recent-updates h2{font-size:14px;font-weight:600;color:#d8c49d;margin:0;padding:10px 14px;border-bottom:1px solid var(--line)}
-.recent-updates ul{margin:0;padding:0;list-style:none;max-height:380px;overflow:auto;overscroll-behavior:contain;scrollbar-color:#809ab5 #25496f}
+.recent-updates{min-width:0;width:92%;justify-self:center;border:1px solid #42658a;background:#25496f;border-radius:6px;overflow:hidden;color:#f4f1eb}
+.recent-updates h2{font-size:14px;font-weight:600;color:#d8c49d;margin:0;padding:8px 12px;border-bottom:1px solid var(--line)}
+.recent-updates ul{margin:0;padding:0;list-style:none;max-height:340px;overflow:auto;overscroll-behavior:contain;scrollbar-color:#809ab5 #25496f}
 .recent-updates li+li{border-top:1px solid #42658a}
-.recent-updates a{display:block;padding:8px 14px;color:#f4f1eb;text-decoration:none;line-height:1.35;font-size:13px;overflow-wrap:anywhere}
+.recent-updates a{display:block;padding:6px 12px;color:#f4f1eb;text-decoration:none;line-height:1.35;font-size:13px;overflow-wrap:anywhere}
 .recent-updates a:hover,.recent-updates a:focus-visible{background:#355d85;text-decoration:underline}
-.recent-updates .update-meta{display:block;color:#c5d4e5;font-size:11px;margin-bottom:3px}
+.recent-updates .update-meta{display:block;color:#c5d4e5;font-size:11px;margin-bottom:2px}
 .recent-updates .update-meta time{color:#d8c49d;font-weight:600}.recent-updates .update-meta time::after{content:' · ';font-weight:400;color:#b1bdcf}
 .recent-updates .update-title{display:block}
-@media(max-width:700px){#home-view .home-updates-layout{width:100%;grid-template-columns:1fr;gap:12px;padding-top:16px}.recent-updates ul{max-height:380px}}
+@media(max-width:700px){#home-view .home-updates-layout{width:100%;grid-template-columns:1fr;gap:12px;padding-top:16px}.recent-updates{width:94%}.recent-updates ul{max-height:340px}}
 #home-view h1{font-size:clamp(23px,3.3vw,28px)}
 /* Shift homepage content upward and keep the lower panels close to the footer. */
 #home-view{padding-top:22px}
