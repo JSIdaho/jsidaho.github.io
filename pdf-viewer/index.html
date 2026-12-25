@@ -48,14 +48,14 @@ canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none
 <button id="zoom-out" type="button" disabled aria-label="Zoom out">−</button>
 <button id="fit" type="button" disabled>Fit width</button>
 <button id="zoom-in" type="button" disabled aria-label="Zoom in">+</button>
-<button id="red-updates" type="button" hidden disabled>View Red Updates</button>
+<button id="red-updates" type="button" hidden disabled>View Updates</button>
 </div>
 <div id="status" role="status">Loading document…</div>
 </header>
 <main id="reading">
 <div id="pages" aria-label="Document pages"></div>
 </main>
-<dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Red Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
+<dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
 <script type="module" src="./viewer.mjs?v=20261226-red-incident-v2"></script>
 </body>
 </html>
