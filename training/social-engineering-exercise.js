@@ -74,7 +74,37 @@ function showFeedback(a){
     el('p','expected-answer','Correct answer: '+(c.channel==='phone'?'End call':c.channel==='person'?'Decline entry':c.id==='instagram-drive-by'?'Report suspicious link':c.id==='web-popup'?'Close pop-up / Report suspicious activity':c.phishing?'Report phishing':'No issue')),
     el('p','',(a.kind==='card-digit'||a.kind==='password-digit')?L(a.reason):L(c.explain))
   );
+  appendRelatedIncident(box,c,'feedback-related-incident-heading');
 }
+ function appendRelatedIncident(parent,c,headingId){
+   if(!c.relatedIncident)return;
+   const section=el('section','answer-incident');
+   section.setAttribute('aria-labelledby',headingId);
+   showRelatedIncident(c,section,headingId);
+   parent.append(section);
+ }
+ function showRelatedIncident(c,section=$('related-incident'),headingId='related-incident-heading'){
+   if(!section)return;
+   const incident=c.relatedIncident;
+   section.replaceChildren();
+   if(!incident){section.hidden=true;return;}
+   const heading=el('h3','related-incident-heading','Related security incident');
+   heading.id=headingId;
+   const meta=el('p','incident-meta',incident.kind+' · '+incident.date);
+   const title=el('h4','incident-title',incident.title);
+   const overview=el('p','incident-summary',incident.summary);
+   const context=el('p','incident-relevance');
+   context.append(el('strong','','Relevance to this exercise: '),document.createTextNode(incident.relevance));
+   const source=el('p','incident-source');
+   source.append(el('strong','','Source: '));
+   if(/^https:\/\//i.test(incident.sourceUrl)){
+     const link=el('a','',incident.sourceLabel);
+     link.href=incident.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
+     source.append(link);
+   }else source.append(document.createTextNode(incident.sourceLabel));
+   section.append(heading,meta,title,overview,context,source);
+   section.hidden=false;
+ }
  function showAnswer(){
    const c=cases[current],a=answers[current];if(!a)return;
    const correct=(a.kind==='report'&&c.phishing)||(a.kind==='no-issue'&&!c.phishing)||(a.kind==='verify'&&(c.channel==='phone'||c.channel==='person'));
@@ -86,6 +116,7 @@ function showFeedback(a){
    $('answer-heading').textContent=elementaryIncident?c.alert:cardIncident?L(a.heading):correct?'✓ Correct!':'✕ Incorrect';
    $('answer-expected').textContent=(cardIncident?'FAIL — 0 points · ':'')+'Correct answer: '+(c.channel==='phone'?'End call / Report phishing':c.channel==='person'?'Decline entry':c.id==='instagram-drive-by'?'Report suspicious link':c.id==='web-popup'?'Close pop-up / Report suspicious activity':c.phishing?'Report phishing':'No issue');
    $('answer-reason').textContent=elementaryIncident?L(c.explain)+' This was a simulation; no real action occurred.':cardIncident?L(a.reason):L(c.explain);
+   showRelatedIncident(c);
    $('answer-next').textContent=current===cases.length-1?'View results':(a.kind==='card-digit'||a.kind==='password-digit')?'Next Question':'Next question';
    window.scrollTo({top:0,behavior:'instant'});
  }
@@ -237,6 +268,7 @@ function showFeedback(a){
   const phone=el('section','qr-phone-warning');
   phone.append(el('div','qr-phone-kicker','TRAINING SIMULATION'),el('div','qr-phone-icon','!'),el('h2','','SMARTPHONE INFECTION ALERT'),el('p','','The unverified QR destination has been opened. In this scenario, the device is compromised.'),el('p','qr-phone-safety','No actual malware was downloaded or executed.'));
   body.append(phone,el('p','','FAIL — 0 points'),el('p','','Report the suspicious QR code and contact the Service Desk.'));
+  appendRelatedIncident(body,c,'modal-related-incident-heading');
   $('modal-actions').append(action(current===cases.length-1?'View results':'Next question','ransom-next','primary'));
  }
  function showIncidentProgress(c,a,ransomware){
@@ -280,6 +312,7 @@ function showFeedback(a){
   feedback.append(el('h3','','✕ FAIL — 0 points'),el('p','',(c.kind==='elementary'?L(c.explain):L(a.reason))),el('p','','Correct action: '+(c.channel==='phone'?'End the call and verify independently.':c.channel==='person'?'Decline entry and verify authorization.':'Report phishing and verify independently.')));
   if(c.kind!=='elementary')feedback.append(el('p','',L(c.explain)));
   body.append(feedback);
+  appendRelatedIncident(body,c,'modal-related-incident-heading');
   $('modal-actions').replaceChildren(action(current===cases.length-1?'View results':'Next Question','ransom-next','primary ransomware-next'));
  }
  function showRansomwareSimulation(){
@@ -304,6 +337,7 @@ function showFeedback(a){
     el('p','','Warning signs: '+(cases[current].id==='account' ? 'Check the sender’s domain and verify the training request directly through the official LMS.' : L(cases[current].explain)))
   );
   body.append(explanation);
+  appendRelatedIncident(body,cases[current],'modal-related-incident-heading');
   // Show the reason on the incident screen, with Next question in the existing bottom position.
   const next=action(current===cases.length-1?'View results':'Next question','ransom-next','primary ransomware-next');
   $('modal-actions').replaceChildren(next);
