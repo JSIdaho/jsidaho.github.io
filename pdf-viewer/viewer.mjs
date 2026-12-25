@@ -258,6 +258,7 @@ $('fit').addEventListener('click',()=>{defaultView=false;fitWidth=true;layout();
 const redUpdateDocuments=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
 const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
 let redScanId=0,redResults=null;
+const redIncidents=$('red-update-incidents');
 function redRegionBounds(ctx,w,h,scale){
  const pixels=ctx.getImageData(0,0,w,h).data,rows=[];
  for(let y=0;y<h;y++){
@@ -276,8 +277,39 @@ function redRegionBounds(ctx,w,h,scale){
  }
  return groups.filter(g=>g.bottom-g.top>=4*scale&&g.count>=30);
 }
+async function displayRedIncidents(scan){
+ redIncidents.hidden=true;redIncidents.replaceChildren();
+ try{
+   const response=await fetch(new URL('./red-update-incidents.json',import.meta.url),{cache:'no-cache',credentials:'same-origin'});
+   if(!response.ok)return;
+   const metadata=await response.json(),items=metadata[requested];
+   if(scan!==redScanId||!redDialog.open||!Array.isArray(items)||!items.length)return;
+   const heading=document.createElement('h2');heading.textContent='Related Security Incident';redIncidents.append(heading);
+   for(const item of items){
+     const article=document.createElement('article'),title=document.createElement('h3'),date=document.createElement('p'),summary=document.createElement('p'),relevance=document.createElement('p');
+     title.textContent=item.title;date.className='red-incident-date';date.textContent=item.date;summary.textContent=item.summary;
+     const relevanceLabel=document.createElement('strong');relevanceLabel.textContent='Relevance to the policy: ';
+     relevance.append(relevanceLabel,document.createTextNode(item.relevance||''));
+     article.append(title,date,summary,relevance);
+     if(Array.isArray(item.references)&&item.references.length){
+       const label=document.createElement('h4');label.textContent='English Reference'+(item.references.length>1?'s':'');
+       const list=document.createElement('ul');list.className='red-incident-references';
+       for(const reference of item.references){
+         let url;try{url=new URL(reference.url);}catch{continue;}
+         if(url.protocol!=='https:')continue;
+         const li=document.createElement('li'),link=document.createElement('a');
+         link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent=reference.title;
+         li.append(link,document.createTextNode(' — '+[reference.publisher,reference.date].filter(Boolean).join(', ')));list.append(li);
+       }
+       if(list.children.length)article.append(label,list);
+     }
+     redIncidents.append(article);
+   }
+   redIncidents.hidden=false;
+ }catch(error){console.warn('Related security incident could not be loaded.',error);}
+}
 function displayRedResults(results){
- redList.replaceChildren();
+ redList.replaceChildren();redIncidents.hidden=true;
  if(!results.length){redList.textContent='No red-text updates found.';return;}
  for(const item of results){
    const entry=document.createElement('section'),head=document.createElement('div'),label=document.createElement('strong'),goButton=document.createElement('button');
@@ -285,11 +317,12 @@ function displayRedResults(results){
    goButton.addEventListener('click',()=>{redDialog.close();go(item.page,item.fraction);});
    head.append(label,goButton);entry.append(head,item.canvas);redList.append(entry);
  }
+ displayRedIncidents(redScanId);
 }
 async function showRedUpdates(){
  if(!pdf||!redUpdateDocuments.has(requested))return;
- redDialog.showModal();if(redResults){displayRedResults(redResults);return;}
- const scan=++redScanId,results=[],scanScale=1.6;
+ redIncidents.hidden=true;redDialog.showModal();if(redResults){displayRedResults(redResults);return;}
+ const scan=++redScanId,results=[],scanScale=2;
  redList.textContent='Finding red-text updates…';
  try{
    for(let n=1;n<=pdf.numPages;n++){
@@ -304,7 +337,7 @@ async function showRedUpdates(){
        const right=Math.min(canvas.width,region.right+pad+1),bottom=Math.min(canvas.height,region.bottom+pad+1);
        const crop=document.createElement('canvas');crop.width=right-x;crop.height=bottom-y;
        crop.getContext('2d',{alpha:false}).drawImage(canvas,x,y,crop.width,crop.height,0,0,crop.width,crop.height);
-       crop.style.width=Math.min(100,100*crop.width/canvas.width)+'%';crop.style.height='auto';
+       crop.style.width=Math.min(100,115*crop.width/canvas.width)+'%';crop.style.height='auto';
        crop.setAttribute('aria-label','Red-text update on page '+n);
        results.push({page:n,fraction:Math.max(0,(y-8)/canvas.height),canvas:crop});
      }
