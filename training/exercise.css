@@ -45,6 +45,17 @@
 .answer-card.is-incorrect h2{color:#a33e3a}
 .answer-expected{font-size:16px;font-weight:700;margin:0 0 12px;color:#26394a}
 .answer-reason{font-size:14px;line-height:1.65;margin:0 0 28px}
+.answer-incident{background:#fff;border:1px solid #cbdbe6;border-left:4px solid #597a92;border-radius:7px;padding:17px 18px;margin:0 0 24px;color:#26394a;overflow-wrap:anywhere}
+.answer-incident[hidden]{display:none}
+#modal-body .answer-incident,#feedback .answer-incident{margin:14px 0 4px}
+#feedback .answer-incident{padding:12px}
+.related-incident-heading{font-size:15px;font-weight:700;color:#244961;margin:0 0 9px}
+.incident-meta{font-size:12px;line-height:1.5;color:#5c6a75;margin:0 0 5px}
+.incident-title{font-size:16px;font-weight:700;line-height:1.4;margin:0 0 9px;color:#26394a}
+.answer-incident .incident-summary,.answer-incident .incident-relevance{font-size:14px;line-height:1.6;margin:0 0 10px}
+.answer-incident .incident-source{font-size:13px;line-height:1.5;margin:0}
+.incident-source a{color:#245d80;text-decoration:underline;text-underline-offset:2px}
+.incident-source a:focus-visible{outline:2px solid #245d80;outline-offset:3px}
 .answer-navigation{display:flex;gap:12px;justify-content:space-between}
 .answer-navigation button{flex:1}
 @media(max-width:650px){.answer-card{padding:24px 18px}.answer-navigation{flex-direction:column}}
