@@ -130,7 +130,7 @@ const materialDate = doc => Date.parse(materialDates[doc.file] || '') || 0;
 function sortMaterials() { const isTemplate=d=>/template/i.test(d.title)||/template/i.test(d.file); documents.sort((a,b)=>Number(isTemplate(b))-Number(isTemplate(a))||materialDate(b)-materialDate(a)); }
 async function refreshMaterialOrder() {
   const repo = 'https://api.github.com/repos/jsidaho/jsidaho.github.io/commits';
-  const before = documents.map(doc=>doc.file).join('|');
+  const before = documents.map(doc=>doc.file+':'+materialDate(doc)).join('|');
   await Promise.all(documents.map(async doc=>{
     const path = folder+'/'+doc.file;
     const key = 'portfolio:material-revision:'+path;
@@ -153,9 +153,10 @@ async function refreshMaterialOrder() {
     } catch (_) { /* Keep the verified publication snapshot if history is unavailable. */ }
   }));
   sortMaterials();
-  if (before!==documents.map(doc=>doc.file).join('|')) render();
+  if (before!==documents.map(doc=>doc.file+':'+materialDate(doc)).join('|')) render();
 }
 sortMaterials();
+setInterval(()=>{for(const mark of document.querySelectorAll('[data-material-updated]')){const age=Date.now()-Number(mark.dataset.materialUpdated);mark.hidden=age<0||age>5*86400000;}},60000);
 const materialDescriptions = {"BL_04":"Overview of Japan’s personal information protection requirements under the April 2022 APPI edition.","ITIL_14":"Forty-seven business case studies applying ITIL 2011 practices in English and Japanese.","ITIL_04":"A reference mapping of ITIL v3 processes.","ITIL_02":"A Japanese business hotel case study illustrating ITIL 4 service management.","GOV_BIA":"A worksheet for assessing business impacts and recovery priorities.","GOV_01_BCP":"Business continuity planning and risk management concepts and practices.","GOV_13":"An overview of the PRINCE2 project management methodology.","GOV_05":"An overview of the Define, Measure, Analyze, Design and Verify methodology.","GOV_AI":"A sample policy for responsible and acceptable AI use.","GOV_Training":"A sample policy for employee training and awareness.","GOV_Third":"A sample procedure for managing third-party relationships.","GOV_Internal":"A sample procedure for planning and conducting internal audits.","GOV_Business":"A sample procedure for continuity planning and incident response.","GOV_Cybersecurity":"A sample cybersecurity policy for integrated development.","GOV_Risk":"A sample policy for risk governance and oversight.","CA_02":"A comparison of the 2024 and 2014 editions of JIS Q 27002.","CA_03":"A study of NIST SP 800-171 Revision 3.","CA_06":"A comparison of the 2022 and 2013 versions of ISO/IEC 27001.","CA_10":"A mapping of FISC and PCI DSS requirements.","CA_12":"A cross-reference between ISMS, cloud, PIMS and PCI DSS requirements.","CA_05":"A study of security policy in the PCI DSS context.","ITIL_07":"Notes for auditing a service management system.","ITIL_09":"A mapping of ISO/IEC 20000 and PCI DSS requirements.","GOV_01_BCMS":"A business continuity management system audit report.","GOV_11":"A cross-reference between BCMS and PCI DSS.","CUL_":"A cultural comparison through Henry James’s artist literature, commercialisation and copyright law.","EC_03":"An examination of privacy in global supply chains."};
 function render() {
   list.replaceChildren();
@@ -166,8 +167,7 @@ function render() {
     const card=document.createElement('article');card.className='item';if(/template/i.test(doc.title)||/template/i.test(doc.file)||/\.pptx?$/i.test(doc.file)||/\b(?:PPT|PowerPoint|Presentation)\b/i.test(doc.title))card.classList.add('template-card');
     const top=document.createElement('div');top.className='item-top';
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
-    const age=Date.now()-Date.parse('2026-12-18T00:00:00+09:00');
-    if(doc.file==='BL_04_Personal_Information_Protection_APPI_2022_JS.pdf' && age>=0 && age<7*86400000){const mark=document.createElement('span');mark.className='media-new';mark.textContent='UPDATE!';top.append(mark);}
+    if(availableFiles.has(doc.file)){const mark=document.createElement('span');mark.className='media-new';mark.textContent='NEW';mark.dataset.materialUpdated=String(materialDate(doc));top.append(mark);const age=Date.now()-materialDate(doc);mark.hidden=age<0||age>5*86400000;}
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);

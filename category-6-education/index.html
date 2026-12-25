@@ -66,7 +66,7 @@ body.awareness-modal-open{overflow:hidden}
 
 /* Media revision date: preserve the existing card layout and video titles. */
 .level-top{flex-wrap:wrap}
-.media-updated[hidden]{display:none}
+.media-updated[hidden],.media-new[hidden]{display:none}
 .social-engineering-updated{font-weight:800!important;color:#b42318!important}
 .media-new{display:inline-block;margin-left:5px;color:#b42318;font-weight:800;white-space:nowrap;font-size:11px}
 .media-updated{display:inline-block;color:#9b2929;font-size:11px;font-weight:800;line-height:1.5;white-space:nowrap}
@@ -180,7 +180,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
   </div>
   <div class="education-column education-practice" role="group" aria-label="Exercises and quizzes, newest first">
     <article class="level-card social-engineering-card" data-education-updated="2026-12-24T00:22:18Z"><div class="level-top"><span class="type-label">EXERCISE</span><span class="availability">26 questions</span><span class="media-updated social-engineering-updated">DAILY AUTO UPDATE</span></div><h2><a class="training-title-link" href="../training/social-engineering-exercise.html?v=20261224-card-added">Social Engineering Training</a></h2><p class="level-description">Recognize social engineering attacks, including AI-enabled deception, phishing, impersonation, and unsafe requests.</p><a class="exercise-thumbnail" href="../training/social-engineering-exercise.html?v=20261224-card-added" aria-label="Open Social Engineering Training" data-content-html="../training/social-engineering-exercise.html" data-capture-selector="#exercise-view"><div class="thumb-phone" aria-hidden="true">Messages<span>Sign-in request</span><span>Approve?</span></div><div class="thumb-window" aria-hidden="true"><div class="thumb-header">AI service</div><strong>Usage limit reached</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div></a></article>
-    <article class="level-card pci-quiz-card" data-education-updated="2026-12-18T02:18:08Z"><div class="level-top"><span class="type-label">QUIZ</span><span class="availability">36 questions</span><span class="media-new">NEW!</span></div><h2><a class="training-title-link" href="../training/pci-dss-numeric-quiz.html?v=20261218-2">PCI DSS 4.0.1 Training</a></h2><p class="level-description">Numerical requirements and frequencies.</p><a class="exercise-thumbnail pci-quiz-thumbnail" href="../training/pci-dss-numeric-quiz.html?v=20261218-2" aria-label="Open PCI DSS numerical requirements quiz" data-content-html="../training/pci-dss-numeric-quiz.html" data-capture-selector="#quiz"><span class="pci-card-icon" aria-hidden="true"></span><span aria-hidden="true">PCI</span></a></article>
+    <article class="level-card pci-quiz-card" data-education-updated="2026-12-18T02:18:08Z"><div class="level-top"><span class="type-label">QUIZ</span><span class="availability">36 questions</span></div><h2><a class="training-title-link" href="../training/pci-dss-numeric-quiz.html?v=20261218-2">PCI DSS 4.0.1 Training</a></h2><p class="level-description">Numerical requirements and frequencies.</p><a class="exercise-thumbnail pci-quiz-thumbnail" href="../training/pci-dss-numeric-quiz.html?v=20261218-2" aria-label="Open PCI DSS numerical requirements quiz" data-content-html="../training/pci-dss-numeric-quiz.html" data-capture-selector="#quiz"><span class="pci-card-icon" aria-hidden="true"></span><span aria-hidden="true">PCI</span></a></article>
   </div>
   <div class="education-column education-mobile" role="group" aria-label="Education materials, most recently added or updated first" hidden></div>
   <!-- Temporarily hidden: <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 3</span></div><h2>Intermediate</h2><p class="level-description">Investigate convincing impersonation and multi-step attacks.</p><div class="level-actions"><span>Under Construction</span></div></article> -->
@@ -343,7 +343,7 @@ loadChunkedVideos();
 
   document.querySelectorAll('[data-study-tour-published]').forEach(badge => {
     const age = Date.now() - Date.parse(badge.dataset.studyTourPublished);
-    badge.hidden = !Number.isFinite(age) || age < 0 || age >= 7 * 86400000;
+    badge.hidden = !Number.isFinite(age) || age < 0 || age > 5 * 86400000;
   });
   document.querySelectorAll('.awareness-video-card video, .fde-video-card video, .study-tour-video-card video').forEach(preview => {
     const title = preview.getAttribute('aria-label')?.replace(' — Ransomware response', ' — Ransomware Response')
@@ -413,73 +413,34 @@ loadChunkedVideos();
     'training/awareness-video-1-20261217-narrated.mp4': '2026-12-18T02:18:08Z',
     'training/video-parts/awareness-video-1-20261217.part-01.mp4': '2026-12-18T02:18:08Z'
   };
-  const pending = new Map();
-  const recentWindow = 7 * 86400000;
-  function showStatus(badge, value, kind) {
-    const date = new Date(value);
-    const age = Date.now() - date.getTime();
-    badge.hidden = !value || !Number.isFinite(age) || age < 0 || age >= recentWindow;
-    if (badge.hidden) return;
-    badge.dateTime = date.toISOString();
-    badge.textContent = kind === 'new' ? 'NEW!' : 'UPDATE!';
-    badge.className = 'media-updated ' + (kind === 'new' ? 'media-new' : 'media-update');
+  const recentWindow = 5 * 86400000;
+  const cards = [...document.querySelectorAll('.level-card[data-education-updated]')];
+  function showNew(card) {
+    const top=card.querySelector('.level-top');if(!top)return;
+    let badge=top.querySelector('[data-recent-badge]');
+    if(!badge){badge=document.createElement('span');badge.className='media-new';badge.dataset.recentBadge='true';badge.textContent='NEW';top.append(badge);}
+    const age=Date.now()-Date.parse(card.dataset.educationUpdated||'');
+    badge.hidden=!Number.isFinite(age)||age<0||age>recentWindow;
   }
-  function latestStatus(path) {
-    if (!pending.has(path)) {
-      const endpoint = new URL('https://api.github.com/repos/JSIdaho/jsidaho.github.io/commits');
-      endpoint.searchParams.set('path', path);
-      endpoint.searchParams.set('per_page', '2');
-      pending.set(path, fetch(endpoint, { credentials: 'omit', referrerPolicy: 'no-referrer' })
-        .then(response => response.ok ? response.json() : null)
-        .then(commits => Array.isArray(commits) && commits.length ? {
-          date: commits[0]?.commit?.committer?.date,
-          kind: verifiedDates[path] || commits.length > 1 ? 'update' : 'new'
-        } : null)
-        .catch(() => null));
-    }
-    return pending.get(path);
+  for(const card of cards){
+    showNew(card);
+    const video=card.querySelector('video');
+    const source=video?.dataset.studyTourParts?.split(',')[0]||video?.dataset.videoParts?.split(',')[0]||video?.getAttribute('src')||card.querySelector('h2 a[href]')?.getAttribute('href');
+    if(!source)continue;
+    try{
+      const url=new URL(source,location.href);if(url.origin!==location.origin)continue;
+      const path=decodeURIComponent(url.pathname).replace(/^\//,'');
+      const endpoint=new URL('https://api.github.com/repos/JSIdaho/jsidaho.github.io/commits');
+      endpoint.searchParams.set('path',path);endpoint.searchParams.set('per_page','1');
+      fetch(endpoint,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(8000)})
+        .then(response=>response.ok?response.json():null)
+        .then(history=>{const date=history?.[0]?.commit?.committer?.date;
+          if(Date.parse(date)>Date.parse(card.dataset.educationUpdated||''))card.dataset.educationUpdated=date;
+          showNew(card);
+        }).catch(()=>{});
+    }catch(_){}
   }
-  // Update card ordering from the latest commit of each actual learning asset.
-  for (const card of document.querySelectorAll('.education-column .level-card')) {
-    const video = card.querySelector('video');
-    const source = video?.dataset.studyTourParts?.split(',')[0] || video?.dataset.videoParts?.split(',')[0] || video?.getAttribute('src') || card.querySelector('a[href]')?.getAttribute('href');
-    if (!source) continue;
-    try {
-      const url = new URL(source, base);
-      if(url.origin !== base.origin) continue;
-      const path = decodeURIComponent(url.pathname).replace(/^\//,'');
-      latestStatus(path).then(status=>{
-        if(status?.date && Number.isFinite(Date.parse(status.date))) {
-          const last=Date.parse(card.dataset.educationUpdated||'')||0;
-          if(Date.parse(status.date)>last) card.dataset.educationUpdated=status.date;
-        }
-      });
-    } catch (_) {}
-  }
-  const seen = new Map();
-  for (const node of document.querySelectorAll('main a[href], main video[src], main video[data-video-parts], main video source[src], main iframe[src], main embed[src], main object[data]')) {
-    try {
-      const chunk = node.dataset.videoParts?.split(',')[0]?.trim();
-      const url = new URL(chunk || node.getAttribute('href') || node.getAttribute('src') || node.getAttribute('data'), base);
-      if (url.origin !== base.origin || !/\.(pdf|mp4|webm|mov|m4v|ogv)$/i.test(url.pathname)) continue;
-      const path = decodeURIComponent(url.pathname).replace(/^\//, '');
-      const media = node.closest('video') || node;
-      const card = media.closest('.level-card');
-      const scope = card || media;
-      if (!seen.has(scope)) seen.set(scope, new Set());
-      if (seen.get(scope).has(path)) continue;
-      seen.get(scope).add(path);
-      const badge = document.createElement('time');
-      badge.className = 'media-updated';
-      badge.hidden = true;
-      // Place a video's date beside its availability; PDFs beside their own links.
-      const top = card && media.tagName === 'VIDEO' && card.querySelector('.level-top');
-      if (top) top.append(badge);
-      else media.after(badge);
-      if (verifiedDates[path]) showStatus(badge, verifiedDates[path], 'update');
-      latestStatus(path).then(status => { if (status) showStatus(badge, status.date, status.kind); });
-    } catch (_) { /* An invalid source must not affect the other cards. */ }
-  }
+  setInterval(()=>cards.forEach(showNew),60000);
 })();
 </script>
 
