@@ -16,6 +16,34 @@ const $ = id => document.getElementById(id);
 const controls=['previous','number','next','zoom-in','zoom-out','fit'];
 const base=new URL('../',location.href);
 const requested = new URLSearchParams(location.search).get('file') || '';
+// Policy cover: display the temporary status outside the raster PDF so it can expire.
+const policyCoverPath='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf';
+const policyNewWindow=5*86400000;
+let policyUpdated=Date.parse('2026-12-25T23:12:49Z');
+function refreshPolicyCoverNew(){
+ const age=Date.now()-policyUpdated;
+ const visible=Number.isFinite(age)&&age>=0&&age<=policyNewWindow;
+ for(const badge of document.querySelectorAll('.policy-cover-new'))badge.hidden=!visible;
+}
+function addPolicyCoverNew(slot){
+ if(requested!==policyCoverPath||slot.number!==1)return;
+ const badge=document.createElement('span');
+ badge.className='policy-cover-new';
+ badge.textContent='NEW';
+ badge.style.fontSize=(slot.viewport.width*.024)+'px';
+ slot.node.append(badge);
+ refreshPolicyCoverNew();
+}
+if(requested===policyCoverPath){
+ const endpoint=new URL('https://api.github.com/repos/JSIdaho/jsidaho.github.io/commits');
+ endpoint.searchParams.set('path',policyCoverPath);endpoint.searchParams.set('per_page','1');
+ fetch(endpoint,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(8000)})
+   .then(r=>r.ok?r.json():null)
+   .then(rows=>{const date=Date.parse(rows?.[0]?.commit?.committer?.date||'');if(Number.isFinite(date)&&date>policyUpdated){policyUpdated=date;refreshPolicyCoverNew();}})
+   .catch(()=>{});
+ setInterval(refreshPolicyCoverNew,30000);
+}
+
 const allowedPDFs = new Set([
   "category-1-business-law/BL_04_Personal_Information_Protection_APPI_2022_JS.pdf",
   "category-2-itil/ITIL_02_ITIL4_Business_Hotel_JS.pdf",
@@ -157,6 +185,7 @@ async function draw(slot){
      }}
      links.append(el);
    }
+   addPolicyCoverNew(slot);
    slot.rendered=true;slot.node.setAttribute('aria-busy','false');
  }catch(e){
    if(marker.version===version&&e.name!=='RenderingCancelledException'){
