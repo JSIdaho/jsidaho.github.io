@@ -194,7 +194,7 @@ function horizontalCrop(canvas, protectedRects=[]){
    right=Math.min(right,Math.max(0,Math.floor((1-b)*w)));
  }
  // A generous equal safety margin around detected content, with no vertical crop.
- const pad=Math.ceil(w*.035);
+ const pad=Math.ceil(w*.055);
  return [Math.max(0,left-pad)/w,Math.max(0,right-pad)/w];
 }
 function applyHorizontalCrop(slot,inner,canvas,rects){
@@ -292,12 +292,14 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
-   const available=Math.max(1,$('reading').clientWidth-28);
-   const desktop=available>=850;
+   // Reserve identical left/right gutters and fit the complete paper within them.
+   // Explicit zoom remains the only mode that can require horizontal scrolling.
+   const reading=$('reading'),style=getComputedStyle(reading);
+   const gutters=(parseFloat(style.paddingLeft)||0)+(parseFloat(style.paddingRight)||0);
+   const available=Math.max(1,reading.clientWidth-gutters-2);
    const wide=slots.some(s=>s.original.width>s.original.height*1.08);
-   const fit=Math.max(.15,available/maxWidth);
-   // Denser landscape tables need larger text on desktop; Fit width remains available.
-   scale=defaultView?Math.min(wide?2.4:1.80,fit*(desktop&&wide?1.25:1)):Math.min(2,fit);
+   const fit=available/maxWidth;
+   scale=Math.min(defaultView?(wide?2.4:1.80):2,fit);
  }
  for(const slot of slots){
    slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};
