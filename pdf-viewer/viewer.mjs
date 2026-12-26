@@ -372,7 +372,7 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
  $('title').textContent=name.replace(/\.pdf$/i,'').replaceAll('_',' ');
  document.title=$('title').textContent+' | J.S.';
  const documentURL=new URL(folder+'/'+encodeURIComponent(name),base);
- documentURL.searchParams.set('v',requested==='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf'?'20261226-v19-layout':'20261218-muted-pdf-v4');
+ documentURL.searchParams.set('v',/^category-3-governance\/GOV_.*_JS_EN\.pdf$/.test(requested)?'20261226-admin-reader-links':'20261218-muted-pdf-v4');
  const source=documentURL.href;
  const fontURL=new URL('./vendor/standard_fonts/',import.meta.url).href;
  const cMapURL=new URL('./vendor/cmaps/',import.meta.url).href;
