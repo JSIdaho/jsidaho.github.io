@@ -284,25 +284,37 @@ async function displayRedIncidents(scan){
    if(!response.ok)return;
    const metadata=await response.json(),items=metadata[requested];
    if(scan!==redScanId||!redDialog.open||!Array.isArray(items)||!items.length)return;
-   const heading=document.createElement('h2');heading.textContent='Related Security Incident';redIncidents.append(heading);
    for(const item of items){
-     const article=document.createElement('article'),title=document.createElement('h3'),date=document.createElement('p'),summary=document.createElement('p'),relevance=document.createElement('p');
-     title.textContent=item.title;date.className='red-incident-date';date.textContent=item.date;summary.textContent=item.summary;
-     const relevanceLabel=document.createElement('strong');relevanceLabel.textContent='Relevance to the policy: ';
+     const article=document.createElement('article');
+     article.className='answer-incident';
+     const heading=document.createElement('h3');heading.className='related-incident-heading';heading.textContent='Related security incident';
+     const date=document.createElement('p');date.className='incident-meta';date.textContent=[item.kind,item.date].filter(Boolean).join(' · ');
+     const title=document.createElement('h4');title.className='incident-title';title.textContent=item.title;
+     const summary=document.createElement('p');summary.className='incident-summary';summary.textContent=item.summary;
+     const relevance=document.createElement('p');relevance.className='incident-relevance';
+     const relevanceLabel=document.createElement('strong');relevanceLabel.textContent=item.policyRelevance?'Relevance to this exercise: ':'Relevance to the policy: ';
      relevance.append(relevanceLabel,document.createTextNode(item.relevance||''));
-     article.append(title,date,summary,relevance);
+     article.append(heading,date,title,summary,relevance);
      if(Array.isArray(item.references)&&item.references.length){
-       const label=document.createElement('h4');label.textContent='English Reference'+(item.references.length>1?'s':'');
-       const list=document.createElement('ul');list.className='red-incident-references';
+       const source=document.createElement('p');source.className='incident-source';
+       const label=document.createElement('strong');label.textContent='Source: ';source.append(label);
+       let count=0;
        for(const reference of item.references){
          let url;try{url=new URL(reference.url);}catch{continue;}
          if(url.protocol!=='https:')continue;
-         const li=document.createElement('li'),link=document.createElement('a');
-         link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent=reference.title;
-         li.append(link,document.createTextNode(' — '+[reference.publisher,reference.date].filter(Boolean).join(', ')));list.append(li);
+         const link=document.createElement('a');
+         link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.sourceLabel||reference.title;
+         if(count++)source.append(document.createTextNode(' · '));
+         source.append(link);
        }
-       if(list.children.length)article.append(label,list);
+       if(count)article.append(source);
      }
+     if(item.policyRelevance){
+       const note=document.createElement('p');note.className='policy-incident-relevance';
+       const label=document.createElement('strong');label.textContent='Relevance to the policy: ';
+       note.append(label,document.createTextNode(item.policyRelevance));article.append(note);
+     }
+     if(item.exerciseCaseId){const p=document.createElement('p'),a=document.createElement('a');a.href=new URL('../training/social-engineering-exercise.html?case='+encodeURIComponent(item.exerciseCaseId)+'&v=20261226-case-link',import.meta.url).href;a.textContent='Open related Phishing Exercise — '+(item.exerciseLabel||'Related question');a.target='_blank';a.rel='noopener noreferrer';p.append(a);article.append(p);}
      redIncidents.append(article);
    }
    redIncidents.hidden=false;
