@@ -29,7 +29,7 @@
     return () => controls.get(title)?.delete(sync);
   };
   const style = document.createElement('style');
-  style.textContent = '.card-audio-toggle{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;padding:5px;border:1px solid currentColor;border-radius:5px;background:transparent;color:inherit;opacity:.85;cursor:pointer;line-height:0}.card-audio-toggle:hover,.card-audio-toggle[aria-pressed="true"]{opacity:1}.card-audio-toggle:focus-visible{outline:2px solid #b59c69;outline-offset:2px}.card-audio-toggle svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.level-top .card-audio-toggle{margin-left:auto;color:#526579}.recent-updates li.has-audio-toggle{position:relative;padding-right:36px}.recent-updates li.has-audio-toggle>.card-audio-toggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);color:inherit}.capstone-audio-row{display:flex;justify-content:flex-end;margin-top:4px}.capstone-audio-row .card-audio-toggle{color:inherit}';
+  style.textContent = '.card-audio-toggle{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;padding:5px;border:1px solid currentColor;border-radius:5px;background:transparent;color:inherit;opacity:.85;cursor:pointer;line-height:0}.card-audio-toggle:hover,.card-audio-toggle[aria-pressed="true"]{opacity:1}.card-audio-toggle:focus-visible{outline:2px solid #b59c69;outline-offset:2px}.card-audio-toggle svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.level-top .card-audio-toggle{margin-left:auto;color:#526579}.recent-updates li.has-audio-toggle{position:relative;padding-right:36px}.recent-updates li.has-audio-toggle>.card-audio-toggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);color:inherit}.capstone-audio-row{display:flex;justify-content:flex-end;margin-top:4px} .capstone-audio-row .card-audio-toggle{color:inherit}.audio-master-header{position:relative}.site-master-audio{position:absolute;right:0;top:0;z-index:2;display:flex;align-items:center;gap:5px}.site-master-audio .card-audio-toggle{width:34px;height:34px}.site-master-audio .audio-label{font:600 11px/1.2 system-ui,sans-serif;color:inherit}@media(max-width:540px){.site-master-audio{position:static;justify-content:flex-end;margin-bottom:4px}}';
   document.head.append(style);
   const createToggle = (title, action=()=>{}) => {
     const b = document.createElement('button'); b.type='button'; b.className='card-audio-toggle';
@@ -44,6 +44,13 @@
     b.addEventListener('click', event => { event.preventDefault(); event.stopPropagation(); write(title, !read(title)); });
     return b;
   };
+  const header = document.querySelector('#home-view > header, main > header');
+  if (header) {
+    header.classList.add('audio-master-header');
+    const master = document.createElement('div'); master.className='site-master-audio';
+    const label = document.createElement('span'); label.className='audio-label'; label.textContent='All sound';
+    master.append(label, createToggle(masterTitle)); header.prepend(master);
+  }
   const isAudible = card => !!card?.querySelector('video') && !card.matches('.awareness-video-card:not([data-audio="true"]),[data-audio="false"]');
   const activeTitle = () => document.querySelector('#awareness-modal[open] h2')?.textContent.trim();
   const modalPlayer = document.querySelector('#awareness-modal video');
@@ -69,7 +76,7 @@
     }
   });
   for (const video of document.querySelectorAll('.capstone-video > video')) {
-    const title = masterTitle;
+    const title = video.getAttribute('aria-label') || 'Capstone overview';
     const row = document.createElement('div'); row.className='capstone-audio-row';
     row.append(createToggle(title, enabled => { if (enabled && video.volume===0) video.volume=1; video.muted=!enabled; }));
     video.after(row);
