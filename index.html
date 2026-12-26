@@ -448,7 +448,10 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
   const sources = [["category-1.html","Business Law"],["category-2.html","Services"],["category-3.html","Governance"],["category-4.html","Audit"],["category-5.html","Culture"],["category-6.html","Economics"],["category-6-education/index.html","Education"],["misc.html","Misc"]];
   const format = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'});
   const isToday = date => Number.isFinite(Date.parse(date)) && format.format(new Date(date)) === format.format(new Date());
-  const refreshTodayLabels = () => list.querySelectorAll('time').forEach(time => {time.hidden = !isToday(time.dateTime);});
+  const refreshTodayLabels = () => {
+    const first = list.firstElementChild;
+    list.querySelectorAll('time').forEach(time => {time.hidden = time.closest('li') !== first || !isToday(time.dateTime);});
+  };
   refreshTodayLabels();
   let lastDay = format.format(new Date());
   setInterval(() => {
@@ -477,10 +480,11 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
     for (const row of ordered) {
       const li = document.createElement('li'), link = document.createElement('a'), meta = document.createElement('span'), time = document.createElement('time'), title = document.createElement('span');
       link.href = row.href; meta.className='update-meta'; title.className='update-title';
-      time.dateTime = row.date; time.textContent = 'Today'; time.hidden = !isToday(row.date); title.textContent = row.title;
+      time.dateTime = row.date; time.textContent = 'Today'; time.hidden = true; title.textContent = row.title;
       meta.append(time, ' '+row.category); link.append(meta,title); li.append(link); fragment.append(li);
     }
     list.replaceChildren(fragment);
+    refreshTodayLabels();
   }
   const sameSitePath = (href,page) => {
     try {const url=new URL(href,new URL(page,location.href));return url.origin===location.origin?decodeURIComponent(url.pathname).replace(/^\//,''):null;}catch(_){return null;}
