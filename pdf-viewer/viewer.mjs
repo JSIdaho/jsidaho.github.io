@@ -294,7 +294,7 @@ function schedule(){
 function regulationScaleLimit(initial){
  const reading=$('reading'),width=reading.getBoundingClientRect().width;
  const maxWidth=Math.max(...slots.map(s=>s.original.width));
- if(isThreeCmTrial){
+ if(isFourCmTrial){
    const style=getComputedStyle(reading);
    const gutter=(parseFloat(style.paddingLeft)||0)+(parseFloat(style.paddingRight)||0);
    return Math.max(.01,(width-gutter)/maxWidth);
@@ -311,7 +311,7 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(isRegulationDocument){
    const limit=regulationScaleLimit(fitWidth);
-   scale=fitWidth?(isThreeCmTrial?limit:Math.min(defaultView?1.23:2,limit)):Math.min(scale,limit);
+   scale=fitWidth?(isFourCmTrial?limit:Math.min(defaultView?1.23:2,limit)):Math.min(scale,limit);
    $('reading').scrollLeft=0;
  }else if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
@@ -349,8 +349,8 @@ const redUpdateDocuments=new Set(["category-3-governance/GOV_AI_Acceptable_Use_P
 const isRegulationDocument=redUpdateDocuments.has(requested)||[...redUpdateDocuments].some(path=>requested===path.replace(/_EN\.pdf$/,'_JP.pdf')||requested===path.replace(/_EN\.pdf$/,'_JA.pdf')||requested===path.replace(/_EN\.pdf$/,'.pdf'));
 if(isRegulationDocument)document.body.classList.add('regulation-reader');
 // Trial the exact requested screen gutters on only this one English policy.
-const isThreeCmTrial=requested===policyCoverPath;
-if(isThreeCmTrial)document.body.classList.add('regulation-3cm-trial');
+const isFourCmTrial=requested===policyCoverPath;
+if(isFourCmTrial)document.body.classList.add('regulation-4cm-trial');
 const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
 let redScanId=0,redResults=null;
 const redIncidents=$('red-update-incidents');
