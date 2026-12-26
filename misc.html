@@ -232,7 +232,10 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
     dialog.showModal();
     document.body.classList.add('awareness-modal-open');
     player.load();
-    player.play().catch(() => { /* Native controls remain available if autoplay is restricted. */ });
+    // Opening the player never starts playback. The viewer chooses sound, then Play.
+    player.autoplay = false;
+    player.removeAttribute('autoplay');
+    player.pause();
   }
 
   function closeVideo() {
@@ -299,7 +302,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
     trigger.type = 'button';
     trigger.className = 'awareness-video-trigger';
     if (preview.hasAttribute('aria-busy')) { trigger.disabled = true; trigger.title = 'Loading video…'; }
-    trigger.setAttribute('aria-label', 'Play ' + title + ' in enlarged player');
+    trigger.setAttribute('aria-label', 'Open ' + title + ' in enlarged player');
     trigger.setAttribute('aria-haspopup', 'dialog');
     trigger.setAttribute('aria-controls', dialog.id);
     const icon = document.createElement('span');
@@ -336,4 +339,4 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
   });
 })();
 </script>
-<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script><script src="assets/card-audio.js?v=20261226-player-audio"></script></body></html>
+<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script><script src="assets/card-audio.js?v=20261226-manual-video"></script></body></html>
