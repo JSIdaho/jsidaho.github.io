@@ -1,5 +1,4 @@
 import * as pdfjs from './vendor/pdf.min.mjs';
-import {createPartRange} from './raster-parts.mjs?v=20261218-hires-v2';
 const highResolutionDocuments=Object.freeze({"category-2-itil/ITIL_14_ITIL_2011_47_Case_Studies.pdf":{"length":42499816,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-02.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-03.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-04.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-05.bin","size":8000000},{"path":"pdf-viewer/raster-parts/ITIL_14_ITIL_2011_47_Case_Studies/part-06.bin","size":2499816}],"sizes":[[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572],[720,572]]},"category-4-cybersecurity-audit/CA_05_PCI_DSS_Security_Policy_Study_JS.pdf":{"length":15707174,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/CA_05_PCI_DSS_Security_Policy_Study_JS/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CA_05_PCI_DSS_Security_Policy_Study_JS/part-02.bin","size":7707174}],"sizes":[[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89],[595.28,875.89]]},"category-5-culture/CUL_Henry_James_Cultural_Comparison_JS.pdf":{"length":25163075,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-02.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-03.bin","size":8000000},{"path":"pdf-viewer/raster-parts/CUL_Henry_James_Cultural_Comparison_JS/part-04.bin","size":1163075}],"sizes":[[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826],[612,826]]},"category-6-economics/EC_03_Global_Supply_Chain_Privacy_JS.pdf":{"length":79683399,"chunkSize":8000000,"parts":[{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-01.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-02.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-03.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-04.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-05.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-06.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-07.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-08.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-09.bin","size":8000000},{"path":"pdf-viewer/raster-parts/EC_03_Global_Supply_Chain_Privacy_JS/part-10.bin","size":7683399}],"sizes":[[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[595.2756,875.8898],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756],[841.8898,629.2756]]}});
 pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdf.worker.min.mjs', import.meta.url).href;
 const folders = Object.freeze({
@@ -29,9 +28,9 @@ function addPolicyCoverNew(slot){
  if(requested!==policyCoverPath||slot.number!==1)return;
  const badge=document.createElement('span');
  badge.className='policy-cover-new';
- badge.textContent='NEW';
+ badge.textContent='REVISED';
  badge.style.fontSize=(slot.viewport.width*.024)+'px';
- slot.node.append(badge);
+ slot.node.querySelector('.page-surface')?.append(badge);
  refreshPolicyCoverNew();
 }
 if(requested===policyCoverPath){
@@ -171,6 +170,40 @@ function normalizeRegulationBody(canvas){
  }
  ctx.putImageData(im,0,0);
 }
+
+// Crop only verified near-white horizontal margins on the display canvas.
+// Keep all original pixels, page height, link coordinates and aspect ratio.
+function horizontalCrop(canvas, protectedRects=[]){
+ const w=canvas.width,h=canvas.height,limit=Math.floor(w*.24);
+ const ctx=canvas.getContext('2d');
+ if(limit<2||!h)return [0,0];
+ const blank=(x0,x1,reverse)=>{
+   const data=ctx.getImageData(x0,0,x1-x0,h).data,sw=x1-x0;
+   for(let j=0;j<sw;j++){
+     const x=reverse?sw-1-j:j;
+     for(let y=0;y<h;y++){
+       const i=(y*sw+x)*4;
+       if(data[i]<250||data[i+1]<250||data[i+2]<250)return j;
+     }
+   }
+   return sw;
+ };
+ let left=blank(0,limit,false),right=blank(w-limit,w,true);
+ for(const [a,b] of protectedRects){
+   left=Math.min(left,Math.max(0,Math.floor(a*w)));
+   right=Math.min(right,Math.max(0,Math.floor((1-b)*w)));
+ }
+ // A generous equal safety margin around detected content, with no vertical crop.
+ const pad=Math.ceil(w*.035);
+ return [Math.max(0,left-pad)/w,Math.max(0,right-pad)/w];
+}
+function applyHorizontalCrop(slot,inner,canvas,rects){
+ try{slot.crop=horizontalCrop(canvas,rects);}catch{slot.crop=[0,0];}
+ const [left,right]=slot.crop, width=slot.viewport.width;
+ slot.node.style.width=(width*(1-left-right))+'px';
+ inner.style.left=(-width*left)+'px';
+}
+
 async function draw(slot){
  const marker={slot,version,task:null};active=marker;
  let canvas;
@@ -186,7 +219,9 @@ async function draw(slot){
    const vp=slot.viewport;
    const ratio=Math.min(3,Math.max(2,devicePixelRatio||1),Math.sqrt(16000000/(vp.width*vp.height)));
    canvas.width=Math.ceil(vp.width*ratio);canvas.height=Math.ceil(vp.height*ratio);
-   slot.node.replaceChildren(canvas,links);
+   const surface=document.createElement('div');surface.className='page-surface';
+   Object.assign(surface.style,{width:vp.width+'px',height:vp.height+'px',left:-(slot.crop?.[0]||0)*vp.width+'px'});
+   surface.append(canvas,links);slot.node.replaceChildren(surface);
    marker.task=slot.page.render({canvasContext:canvas.getContext('2d',{alpha:false}),viewport:vp,transform:ratio===1?null:[ratio,0,0,ratio,0,0]});
    await marker.task.promise;
    if(marker.version!==version||active!==marker)return;
@@ -194,6 +229,7 @@ async function draw(slot){
    normalizeRegulationBody(canvas);
    const annotations=await slot.page.getAnnotations({intent:'display'});
    if(marker.version!==version||active!==marker)return;
+   const protectedRects=[];
    for(const annotation of annotations){
      if(annotation.subtype!=='Link'||!Array.isArray(annotation.rect))continue;
      const link=annotation.url?safeLink(annotation.url):null;
@@ -204,6 +240,7 @@ async function draw(slot){
      el.setAttribute('aria-label',annotation.title||annotation.contents||'Document link');
      const [x1,y1,x2,y2]=vp.convertToViewportRectangle(annotation.rect);
      Object.assign(el.style,{left:Math.min(x1,x2)+'px',top:Math.min(y1,y2)+'px',width:Math.abs(x2-x1)+'px',height:Math.abs(y2-y1)+'px'});
+     protectedRects.push([Math.min(x1,x2)/vp.width,Math.max(x1,x2)/vp.width]);
      if(link){const destination=new URL(link);if(destination.origin===base.origin){
        const target=relativeToBase(destination);
        const label=target===''||target==='index.html'?'Back to Home':/^category-[1-6]\.html$|^category-6-education\/index\.html$/.test(target||'')?'Back to Category':null;
@@ -213,6 +250,9 @@ async function draw(slot){
      links.append(el);
    }
    addPolicyCoverNew(slot);
+   const badge=surface.querySelector('.policy-cover-new');
+   if(badge&&!badge.hidden)protectedRects.push([badge.offsetLeft/vp.width,(badge.offsetLeft+badge.offsetWidth)/vp.width]);
+   applyHorizontalCrop(slot,surface,canvas,protectedRects);
    slot.rendered=true;slot.node.setAttribute('aria-busy','false');
  }catch(e){
    if(marker.version===version&&e.name!=='RenderingCancelledException'){
@@ -252,12 +292,16 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
-   const readingCap=redUpdateDocuments.has(requested)?1.60:1.28;
-   scale=Math.min(defaultView?readingCap:2,Math.max(.15,($('reading').clientWidth-28)/maxWidth));
+   const available=Math.max(1,$('reading').clientWidth-28);
+   const desktop=available>=850;
+   const wide=slots.some(s=>s.original.width>s.original.height*1.08);
+   const fit=Math.max(.15,available/maxWidth);
+   // Denser landscape tables need larger text on desktop; Fit width remains available.
+   scale=defaultView?Math.min(wide?2.4:1.80,fit*(desktop&&wide?1.25:1)):Math.min(2,fit);
  }
  for(const slot of slots){
    slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};
-   slot.node.style.width=slot.viewport.width+'px';
+   slot.node.style.width=(slot.viewport.width*(1-(slot.crop?.[0]||0)-(slot.crop?.[1]||0)))+'px';
    slot.node.style.height=slot.viewport.height+'px';
    clearSlot(slot);
  }
@@ -403,6 +447,7 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
    const failure=Promise.withResolvers();
    let task;
    try{
+     const {createPartRange}=await import('./raster-parts.mjs?v=20261218-hires-v2');
      const transport=createPartRange(pdfjs,spec,async(part,signal)=>{
        const url=new URL(part.path,base);url.searchParams.set('v','20261218-hires-v2');
        const response=await fetch(url,{signal,credentials:'same-origin'});
