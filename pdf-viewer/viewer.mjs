@@ -171,6 +171,47 @@ function normalizeRegulationBody(canvas){
  ctx.putImageData(im,0,0);
 }
 
+
+// The rasterized ITIL case-study template contains a narrow gray rule near its
+// right edge. Only repair this document, and only where a long existing rule
+// can be identified from the rendered page. Preserve all non-white content.
+function restoreCaseStudyEdgeRule(canvas){
+ if(requested!=='category-2-itil/ITIL_14_ITIL_2011_47_Case_Studies.pdf')return;
+ const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
+ const x0=Math.floor(w*.978),x1=Math.ceil(w*.990),span=x1-x0;
+ const strip=ctx.getImageData(x0,0,span,h),p=strip.data;
+ const top=Math.round(h*.28),bottom=Math.round(h*.88),n=bottom-top;
+ const offset=(x,y)=>(y*span+x)*4;
+ const isRule=(i)=>{const r=p[i],g=p[i+1],b=p[i+2];return Math.max(r,g,b)-Math.min(r,g,b)<=18&&Math.max(r,g,b)<248&&Math.min(r,g,b)>65;};
+ const scores=new Array(span).fill(0);
+ for(let x=0;x<span;x++)for(let y=top;y<bottom;y++)if(isRule(offset(x,y)))scores[x]++;
+ const peak=Math.max(...scores),center=scores.indexOf(peak);
+ if(peak<n*.78)return;
+ let left=center,right=center;
+ while(left>0&&scores[left-1]>n*.68)left--;
+ while(right+1<span&&scores[right+1]>n*.68)right++;
+ // Reject a wide region (e.g. a diagram rather than a page-edge rule).
+ if(right-left+1>Math.max(7,Math.ceil(w*.005)))return;
+ const colors=[];
+ for(let x=left;x<=right;x++){
+   const rs=[],gs=[],bs=[];
+   for(let y=top;y<bottom;y++){const i=offset(x,y);if(isRule(i)){rs.push(p[i]);gs.push(p[i+1]);bs.push(p[i+2]);}}
+   const median=a=>a.sort((a,b)=>a-b)[Math.floor(a.length/2)];
+   colors.push([median(rs),median(gs),median(bs)]);
+ }
+ // Start below the navigation buttons, aligned with the left template rule.
+ // If the original lower rule extends through the footer, keep that extent.
+ let end=Math.round(h*.96);
+ for(let y=h-1;y>=Math.round(h*.92);y--){if(isRule(offset(center,y))){end=y;break;}}
+ for(let y=Math.round(h*.065);y<=end;y++){
+   for(let x=left;x<=right;x++){
+     const i=offset(x,y),c=colors[x-left];
+     if(Math.min(p[i],p[i+1],p[i+2])>=248){p[i]=c[0];p[i+1]=c[1];p[i+2]=c[2];}
+   }
+ }
+ ctx.putImageData(strip,x0,0);
+}
+
 // Preserve the complete PDF page, including faint lines and edge annotations.
 async function draw(slot){
  const marker={slot,version,task:null};active=marker;
@@ -195,6 +236,7 @@ async function draw(slot){
    if(marker.version!==version||active!==marker)return;
    // Normalize text color only on the reading canvas; the update scan stays red.
    normalizeRegulationBody(canvas);
+   restoreCaseStudyEdgeRule(canvas);
    const annotations=await slot.page.getAnnotations({intent:'display'});
    if(marker.version!==version||active!==marker)return;
    for(const annotation of annotations){
@@ -261,7 +303,7 @@ function layout(keepPage=true){
    const gutters=(parseFloat(style.paddingLeft)||0)+(parseFloat(style.paddingRight)||0);
    const available=Math.max(1,reading.clientWidth-gutters-2);
    const fit=available/maxWidth;
-   // Default to 123% only while both 10% gutters can remain visible.
+   // Default to 123% only while the configured gutters can remain visible.
    scale=Math.min(defaultView?1.23:2,fit);
    reading.scrollLeft=0;
  }
@@ -286,6 +328,7 @@ $('zoom-out').addEventListener('click',()=>zoom(.8));
 $('fit').addEventListener('click',()=>{defaultView=false;fitWidth=true;layout();});
 
 const redUpdateDocuments=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
+if(redUpdateDocuments.has(requested))document.body.classList.add('regulation-reader');
 const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
 let redScanId=0,redResults=null;
 const redIncidents=$('red-update-incidents');
