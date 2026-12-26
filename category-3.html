@@ -156,7 +156,7 @@ function addAction(parent, label, url, download=false) {
     const pdfUrl=new URL(url,location.href);
     const reader=new URL('pdf-viewer/index.html',location.href);
     reader.searchParams.set('file',folder+'/'+decodeURIComponent(pdfUrl.pathname.split('/').pop()));
-    reader.searchParams.set('v',/\/GOV_.*_(?:Policy|Procedure)_JS(?:_EN|_JP|_JA)?\.pdf$/.test(pdfUrl.pathname)?'20261226-precise-regulation-gutters-v2':'20261218-muted-pdf-v4');
+    reader.searchParams.set('v',pdfUrl.pathname.endsWith('/GOV_Cybersecurity_Policy_JS_EN.pdf')?'20261226-cybersecurity-trial-3cm':/\/GOV_.*_(?:Policy|Procedure)_JS(?:_EN|_JP|_JA)?\.pdf$/.test(pdfUrl.pathname)?'20261226-precise-regulation-gutters-v2':'20261218-muted-pdf-v4');
     reader.hash=pdfUrl.hash||'#page=1';url=reader.href;
   }
   const a=document.createElement('a'); a.href=url; a.textContent=label;
