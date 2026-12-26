@@ -97,7 +97,7 @@ for(const event of ['contextmenu','copy','cut','selectstart','dragstart'])docume
 document.addEventListener('keydown',e=>{
  if((e.ctrlKey||e.metaKey)&&['p','s','c','x','a'].includes(e.key.toLowerCase())){e.preventDefault();e.stopPropagation();}
 },true);
-let pdf=null,current=1,scale=1.28,fitWidth=true,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
+let pdf=null,current=1,scale=1.23,fitWidth=false,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
 const pageFromHash=()=>Number(new URLSearchParams(location.hash.slice(1)).get('page'))||1;
 const clamp=page=>Math.min(pdf.numPages,Math.max(1,Math.trunc(Number(page)||1)));
 const headerBottom=()=>document.querySelector('header').getBoundingClientRect().bottom;
@@ -393,7 +393,8 @@ function displayRedResults(results){
    const entry=document.createElement('section'),head=document.createElement('div'),label=document.createElement('strong'),goButton=document.createElement('button');
    entry.className='red-update-entry';head.className='red-update-head';label.textContent='Page '+item.page;goButton.type='button';goButton.textContent='Go to page';
    goButton.addEventListener('click',()=>{redDialog.close();go(item.page,item.fraction);});
-   head.append(label,goButton);entry.append(head,item.canvas);redList.append(entry);
+   const preview=document.createElement('div');preview.className='red-update-preview';preview.append(item.canvas);
+   head.append(label,goButton);entry.append(head,preview);redList.append(entry);
  }
  displayRedIncidents(redScanId);
 }
@@ -415,7 +416,7 @@ async function showRedUpdates(){
        const right=Math.min(canvas.width,region.right+pad+1),bottom=Math.min(canvas.height,region.bottom+pad+1);
        const crop=document.createElement('canvas');crop.width=right-x;crop.height=bottom-y;
        crop.getContext('2d',{alpha:false}).drawImage(canvas,x,y,crop.width,crop.height,0,0,crop.width,crop.height);
-       crop.style.width=Math.min(100,100*crop.width/canvas.width)+'%';crop.style.maxWidth=Math.ceil(crop.width/scanScale*1.28)+'px';crop.style.height='auto';
+       crop.style.width=Math.ceil(crop.width/scanScale*1.70)+'px';crop.style.height='auto';
        crop.setAttribute('aria-label','Red-text update on page '+n);
        results.push({page:n,fraction:Math.max(0,(y-8)/canvas.height),canvas:crop});
      }
