@@ -1,0 +1,104 @@
+/* Shared per-video audio preferences for video cards, Latest Updates and homepage. */
+(() => {
+  'use strict';
+  const prefix = 'portfolio:audio:';
+  const masterTitle = 'All site audio';
+  const masterKey = prefix + masterTitle;
+  const memory = new Map();
+  const controls = new Map();
+  const keyFor = title => prefix + title.trim();
+  const read = title => {
+    try { const value = localStorage.getItem(keyFor(title)); if (value !== null) return value === 'on'; } catch (_) {}
+    if (memory.has(title)) return memory.get(title) === true;
+    if (title !== masterTitle) return read(masterTitle);
+    return false;
+  };
+  const write = (title, enabled) => {
+    if (title === masterTitle) {
+      memory.clear();
+      try { for (let i=localStorage.length-1;i>=0;i--) {const k=localStorage.key(i); if(k?.startsWith(prefix)&&k!==masterKey)localStorage.removeItem(k);} } catch (_) {}
+    }
+    memory.set(title, enabled);
+    try { localStorage.setItem(keyFor(title), enabled ? 'on' : 'off'); } catch (_) {}
+    if (title===masterTitle) { for(const [name, listeners] of controls) for(const sync of listeners) sync(read(name)); }
+    else for (const sync of controls.get(title) || []) sync(enabled);
+  };
+  const register = (title, sync) => {
+    if (!controls.has(title)) controls.set(title, new Set());
+    controls.get(title).add(sync); sync(read(title));
+    return () => controls.get(title)?.delete(sync);
+  };
+  const style = document.createElement('style');
+  style.textContent = '.card-audio-toggle{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;padding:5px;border:1px solid currentColor;border-radius:5px;background:transparent;color:inherit;opacity:.85;cursor:pointer;line-height:0}.card-audio-toggle:hover,.card-audio-toggle[aria-pressed="true"]{opacity:1}.card-audio-toggle:focus-visible{outline:2px solid #b59c69;outline-offset:2px}.card-audio-toggle svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.level-top .card-audio-toggle{margin-left:auto;color:#526579}.recent-updates li.has-audio-toggle{position:relative;padding-right:36px}.recent-updates li.has-audio-toggle>.card-audio-toggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);color:inherit}.capstone-audio-row{display:flex;justify-content:flex-end;margin-top:4px}.capstone-audio-row .card-audio-toggle{color:inherit}';
+  document.head.append(style);
+  const createToggle = (title, action=()=>{}) => {
+    const b = document.createElement('button'); b.type='button'; b.className='card-audio-toggle';
+    const reflect = enabled => {
+      b.setAttribute('aria-pressed', String(enabled));
+      b.setAttribute('aria-label', (enabled?'Turn audio off: ':'Turn audio on: ') + title);
+      b.title = enabled ? 'Sound on — click to mute' : 'Sound off — click to unmute';
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>' + (enabled ? '<path d="M15 9a4 4 0 0 1 0 6M18 5a9 9 0 0 1 0 14"/>' : '<path d="m16 9 5 6m0-6-5 6"/>') + '</svg>';
+      action(enabled);
+    };
+    b.audioUnregister = register(title, reflect);
+    b.addEventListener('click', event => { event.preventDefault(); event.stopPropagation(); write(title, !read(title)); });
+    return b;
+  };
+  const isAudible = card => !!card?.querySelector('video') && !card.matches('.awareness-video-card:not([data-audio="true"]),[data-audio="false"]');
+  const activeTitle = () => document.querySelector('#awareness-modal[open] h2')?.textContent.trim();
+  const modalPlayer = document.querySelector('#awareness-modal video');
+  for (const card of document.querySelectorAll('.level-card')) {
+    if (!isAudible(card)) continue;
+    const video = card.querySelector('video'), top = card.querySelector('.level-top'), title = card.querySelector('h2')?.textContent.trim();
+    if (!title || !top) continue;
+    const query = new URLSearchParams(location.search);
+    if (query.get('video') === title && ['on','off'].includes(query.get('sound'))) write(title, query.get('sound')==='on');
+    top.append(createToggle(title, enabled => {
+      video.muted = !enabled;
+      if (modalPlayer && activeTitle() === title) {
+        if (enabled && modalPlayer.volume === 0) modalPlayer.volume = 1;
+        modalPlayer.muted = !enabled;
+      }
+    }));
+  }
+  if (modalPlayer) modalPlayer.addEventListener('volumechange', () => {
+    const title = activeTitle();
+    if (title && controls.has(title)) {
+      const enabled = !modalPlayer.muted && modalPlayer.volume > 0;
+      if (read(title) !== enabled) write(title, enabled);
+    }
+  });
+  for (const video of document.querySelectorAll('.capstone-video > video')) {
+    const title = masterTitle;
+    const row = document.createElement('div'); row.className='capstone-audio-row';
+    row.append(createToggle(title, enabled => { if (enabled && video.volume===0) video.volume=1; video.muted=!enabled; }));
+    video.after(row);
+    video.addEventListener('volumechange', () => { const enabled=!video.muted && video.volume>0; if(read(title)!==enabled)write(title,enabled); });
+  }
+  const latest=document.querySelector('#recent-updates-list');
+  if (latest) {
+    let active=[];
+    const decorate = () => {
+      for (const button of active) button.audioUnregister?.();
+      active=[];
+      for (const li of latest.children) {
+        const link=li.querySelector('a[href]'); if (!link) continue;
+        const url=new URL(link.href,location.href), title=url.searchParams.get('video');
+        if (!title || title==='Ransomware Training') continue;
+        li.classList.add('has-audio-toggle');
+        li.querySelector('.card-audio-toggle')?.remove();
+        const button=createToggle(title, enabled=>{url.searchParams.set('sound',enabled?'on':'off');link.href=url.href;});
+        li.append(button); active.push(button);
+      }
+    };
+    decorate();
+    new MutationObserver(decorate).observe(latest,{childList:true});
+  }
+  addEventListener('storage', event => {
+    if (!event.key?.startsWith(prefix)) return;
+    const title = event.key.slice(prefix.length);
+    if (event.newValue===null) memory.delete(title); else memory.set(title,event.newValue==='on');
+    if(title===masterTitle) {for(const [name,listeners] of controls)for(const sync of listeners)sync(read(name));}
+    else for (const sync of controls.get(title) || []) sync(read(title));
+  });
+})();
