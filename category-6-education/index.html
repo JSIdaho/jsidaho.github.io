@@ -182,10 +182,22 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
  .awareness-modal[open] video,.awareness-modal[open] video.study-tour-portrait,.awareness-modal.compact-vlog[open] video{position:static;inset:auto;flex:1 1 0;min-height:0;width:100%;height:100%;max-width:100%;max-height:100%;aspect-ratio:auto;object-fit:contain;margin:0}
 }
 
+
+.native-video-link{display:block;position:relative;z-index:4;align-self:center;text-align:center;color:#d8c49d;font-size:13px;margin:6px auto 10px;padding:6px 10px;text-decoration:underline;flex:none}.native-video-link[hidden]{display:none}
+/* Mobile landscape: preserve the picture and use the available wide screen. */
+@media (orientation:landscape) and (max-height:600px) and (pointer:coarse) {
+ .awareness-modal[open]:not(.portrait-video-modal){position:fixed;inset:0;width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;min-height:0;margin:0;box-sizing:border-box;padding:calc(env(safe-area-inset-top,0px) + 58px) calc(env(safe-area-inset-right,0px) + 8px) calc(env(safe-area-inset-bottom,0px) + 5px) calc(env(safe-area-inset-left,0px) + 8px);border:0;border-radius:0;background:#000;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+ .awareness-modal[open]:not(.portrait-video-modal) video{position:static;inset:auto;display:block;flex:0 0 auto;width:100%;height:calc(100vh - 63px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));height:calc(100dvh - 63px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));max-width:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;margin:0 auto;background:#000}
+ .awareness-modal[open]:not(.portrait-video-modal) .awareness-modal-head{position:absolute;inset:0 0 auto;z-index:3;margin:0;padding:0;height:0;background:transparent;pointer-events:none}
+ .awareness-modal[open]:not(.portrait-video-modal) .awareness-modal-close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 8px);right:calc(env(safe-area-inset-right,0px) + 8px);width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.60);color:white;pointer-events:auto}
+ .awareness-modal[open]:not(.portrait-video-modal) .modal-audio-row{position:absolute;top:calc(env(safe-area-inset-top,0px) + 8px);left:calc(env(safe-area-inset-left,0px) + 8px);right:calc(env(safe-area-inset-right,0px) + 57px);z-index:4;justify-content:flex-start;align-items:center;flex-wrap:wrap;margin:0;pointer-events:none}
+ .awareness-modal[open]:not(.portrait-video-modal) .modal-audio-row>*{pointer-events:auto}
+ .awareness-modal[open]:not(.portrait-video-modal) .native-video-link{position:absolute;top:calc(env(safe-area-inset-top,0px) + 11px);right:calc(env(safe-area-inset-right,0px) + 57px);z-index:5;margin:0;padding:7px 5px;font-size:12px}
+}
 </style><link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><div class="category-home-row"><a class="home" href="../index.html">Back to Home</a></div></header><section class="exercise-levels" aria-label="Education levels">
   <div class="education-column education-videos" role="group" aria-label="Videos, newest first">
     
-    <article class="level-card fde-video-card" data-education-updated="2026-12-26T22:49:14Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">151 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">AI Training 1 - Responsible AI</button></h2><p class="level-description">An illustrative business scenario: one FDE, supported by three AI agents, delivers a customized application with human review and customer acceptance.</p><video preload="none" playsinline data-lazy-fde="true" poster="../assets/content-previews/fde-business-risk-newyear-20261225.jpg" aria-label="AI Training 1 - Responsible AI" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-ios-src="../training/video-direct/fde-responsible-ai-20261227-jessy.mp4" data-direct-always="true">Your browser does not support video playback.</video></article>
+    <article class="level-card fde-video-card" data-education-updated="2026-12-26T22:49:14Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">151 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">AI Training 1 - Responsible AI</button></h2><p class="level-description">An illustrative business scenario: one FDE, supported by three AI agents, delivers a customized application with human review and customer acceptance.</p><video preload="none" playsinline data-lazy-fde="true" poster="../assets/content-previews/fde-business-risk-newyear-20261225.jpg" aria-label="AI Training 1 - Responsible AI" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-ios-src="../training/video-direct/fde-responsible-ai-20261227-quality.mp4" data-direct-always="true">Your browser does not support video playback.</video></article>
     <article class="level-card awareness-video-card" data-education-updated="2026-12-21T14:21:36Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">40 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">Ransomware Training</button></h2><p class="level-description">Learn how to isolate a ransomware-infected computer, preserve evidence, and contact the Service Desk.</p><video poster="../assets/content-previews/ransomware.jpg" controls preload="none" playsinline aria-label="Ransomware Training" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-video-parts="../training/video-parts/awareness-video-1-device-removed.part-01.mp4,../training/video-parts/awareness-video-1-device-removed.part-02.mp4,../training/video-parts/awareness-video-1-device-removed.part-03.mp4,../training/video-parts/awareness-video-1-device-removed.part-04.mp4,../training/video-parts/awareness-video-1-device-removed.part-05.mp4,../training/video-parts/awareness-video-1-device-removed.part-06.mp4,../training/video-parts/awareness-video-1-device-removed.part-07.mp4,../training/video-parts/awareness-video-1-device-removed.part-08.mp4,../training/video-parts/awareness-video-1-device-removed.part-09.mp4,../training/video-parts/awareness-video-1-device-removed.part-10.mp4" data-ios-src="../training/video-direct/awareness-video-1-device-removed.mp4" data-direct-always="true">Your browser does not support video playback.</video></article>
   </div>
   <div class="education-column education-practice" role="group" aria-label="Exercises and quizzes, newest first">
@@ -203,7 +215,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
     <button type="button" class="awareness-modal-close" aria-label="Close video" autofocus>×</button>
   </div>
   <button type="button" class="video-category-top">Back to Category Top</button>
-  <video controls playsinline webkit-playsinline preload="metadata" aria-labelledby="awareness-modal-title"></video><p class="playback-status" hidden role="status"></p>
+  <a class="native-video-link" hidden target="_blank" rel="noopener">for Smartphone</a><video controls playsinline webkit-playsinline preload="metadata" aria-labelledby="awareness-modal-title"></video><p class="playback-status" hidden role="status"></p>
 </dialog>
 <script>
 // Reassemble an audio-only revision from the original video bytes and the verified audio patch.
@@ -274,6 +286,7 @@ loadChunkedVideos();
   const dialog = document.getElementById('awareness-modal');
   if (!dialog || typeof dialog.showModal !== 'function') return;
   const player = dialog.querySelector('video');
+  const nativeLink = dialog.querySelector('.native-video-link');
   const heading = dialog.querySelector('h2');
   const closeButton = dialog.querySelector('button');
   let opener = null;
@@ -323,6 +336,7 @@ loadChunkedVideos();
     }
     if (dialog.open || (!directSrc && preview.dataset.videoParts && !preview.getAttribute('src'))) return;
     player.classList.toggle('study-tour-portrait', Boolean(preview.dataset.studyTourParts));
+    dialog.classList.toggle('portrait-video-modal', Boolean(preview.dataset.studyTourParts));
     opener = trigger;
     heading.textContent = title;
     if(status)status.hidden=true;
@@ -333,6 +347,8 @@ loadChunkedVideos();
     player.setAttribute('webkit-playsinline','');
     player.replaceChildren();
     const src = directSrc || preview.getAttribute('src');
+    const fallbackSrc = preview.dataset.iosSrc || (src && !src.startsWith('blob:') ? src : null);
+    if(nativeLink){nativeLink.hidden=!fallbackSrc;if(fallbackSrc)nativeLink.href=fallbackSrc;else nativeLink.removeAttribute('href');}
     if (src) player.setAttribute('src', src);
     else player.removeAttribute('src');
     for (const media of preview.querySelectorAll('source, track')) player.append(media.cloneNode(true));
