@@ -171,39 +171,7 @@ function normalizeRegulationBody(canvas){
  ctx.putImageData(im,0,0);
 }
 
-// Crop only verified near-white horizontal margins on the display canvas.
-// Keep all original pixels, page height, link coordinates and aspect ratio.
-function horizontalCrop(canvas, protectedRects=[]){
- const w=canvas.width,h=canvas.height,limit=Math.floor(w*.24);
- const ctx=canvas.getContext('2d');
- if(limit<2||!h)return [0,0];
- const blank=(x0,x1,reverse)=>{
-   const data=ctx.getImageData(x0,0,x1-x0,h).data,sw=x1-x0;
-   for(let j=0;j<sw;j++){
-     const x=reverse?sw-1-j:j;
-     for(let y=0;y<h;y++){
-       const i=(y*sw+x)*4;
-       if(data[i]<250||data[i+1]<250||data[i+2]<250)return j;
-     }
-   }
-   return sw;
- };
- let left=blank(0,limit,false),right=blank(w-limit,w,true);
- for(const [a,b] of protectedRects){
-   left=Math.min(left,Math.max(0,Math.floor(a*w)));
-   right=Math.min(right,Math.max(0,Math.floor((1-b)*w)));
- }
- // A generous equal safety margin around detected content, with no vertical crop.
- const pad=Math.ceil(w*.055);
- return [Math.max(0,left-pad)/w,Math.max(0,right-pad)/w];
-}
-function applyHorizontalCrop(slot,inner,canvas,rects){
- try{slot.crop=horizontalCrop(canvas,rects);}catch{slot.crop=[0,0];}
- const [left,right]=slot.crop, width=slot.viewport.width;
- slot.node.style.width=(width*(1-left-right))+'px';
- inner.style.left=(-width*left)+'px';
-}
-
+// Preserve the complete PDF page, including faint lines and edge annotations.
 async function draw(slot){
  const marker={slot,version,task:null};active=marker;
  let canvas;
@@ -220,7 +188,7 @@ async function draw(slot){
    const ratio=Math.min(3,Math.max(2,devicePixelRatio||1),Math.sqrt(16000000/(vp.width*vp.height)));
    canvas.width=Math.ceil(vp.width*ratio);canvas.height=Math.ceil(vp.height*ratio);
    const surface=document.createElement('div');surface.className='page-surface';
-   Object.assign(surface.style,{width:vp.width+'px',height:vp.height+'px',left:-(slot.crop?.[0]||0)*vp.width+'px'});
+   Object.assign(surface.style,{width:vp.width+'px',height:vp.height+'px',left:'0px'});
    surface.append(canvas,links);slot.node.replaceChildren(surface);
    marker.task=slot.page.render({canvasContext:canvas.getContext('2d',{alpha:false}),viewport:vp,transform:ratio===1?null:[ratio,0,0,ratio,0,0]});
    await marker.task.promise;
@@ -229,7 +197,6 @@ async function draw(slot){
    normalizeRegulationBody(canvas);
    const annotations=await slot.page.getAnnotations({intent:'display'});
    if(marker.version!==version||active!==marker)return;
-   const protectedRects=[];
    for(const annotation of annotations){
      if(annotation.subtype!=='Link'||!Array.isArray(annotation.rect))continue;
      const link=annotation.url?safeLink(annotation.url):null;
@@ -240,7 +207,6 @@ async function draw(slot){
      el.setAttribute('aria-label',annotation.title||annotation.contents||'Document link');
      const [x1,y1,x2,y2]=vp.convertToViewportRectangle(annotation.rect);
      Object.assign(el.style,{left:Math.min(x1,x2)+'px',top:Math.min(y1,y2)+'px',width:Math.abs(x2-x1)+'px',height:Math.abs(y2-y1)+'px'});
-     protectedRects.push([Math.min(x1,x2)/vp.width,Math.max(x1,x2)/vp.width]);
      if(link){const destination=new URL(link);if(destination.origin===base.origin){
        const target=relativeToBase(destination);
        const label=target===''||target==='index.html'?'Back to Home':/^category-[1-6]\.html$|^category-6-education\/index\.html$/.test(target||'')?'Back to Category':null;
@@ -250,9 +216,6 @@ async function draw(slot){
      links.append(el);
    }
    addPolicyCoverNew(slot);
-   const badge=surface.querySelector('.policy-cover-new');
-   if(badge&&!badge.hidden)protectedRects.push([badge.offsetLeft/vp.width,(badge.offsetLeft+badge.offsetWidth)/vp.width]);
-   applyHorizontalCrop(slot,surface,canvas,protectedRects);
    slot.rendered=true;slot.node.setAttribute('aria-busy','false');
  }catch(e){
    if(marker.version===version&&e.name!=='RenderingCancelledException'){
@@ -304,7 +267,7 @@ function layout(keepPage=true){
  }
  for(const slot of slots){
    slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};
-   slot.node.style.width=(slot.viewport.width*(1-(slot.crop?.[0]||0)-(slot.crop?.[1]||0)))+'px';
+   slot.node.style.width=slot.viewport.width+'px';
    slot.node.style.height=slot.viewport.height+'px';
    clearSlot(slot);
  }
