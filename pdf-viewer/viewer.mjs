@@ -295,7 +295,7 @@ function regulationScaleLimit(initial){
  const width=$('reading').getBoundingClientRect().width;
  const maxWidth=Math.max(...slots.map(s=>s.original.width));
  const narrow=matchMedia('(max-width:700px)').matches;
- const fraction=initial?(narrow ? .76 : .50):(narrow ? .84 : .60);
+ const fraction=initial?(narrow ? .76 : .60):(narrow ? .84 : .60);
  return Math.max(.01,(Math.floor(width*fraction)-2)/maxWidth);
 }
 function layout(keepPage=true){
