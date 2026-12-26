@@ -8,6 +8,7 @@
 <style>
 *{box-sizing:border-box} :root{color-scheme:light}
 html:has(body.regulation-reader){scrollbar-gutter:stable}
+html:has(body.regulation-reader.regulation-4cm-trial){scrollbar-gutter:stable both-edges}
 body{margin:0;background:#e8e9e5;color:#263142;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 header{position:sticky;top:0;z-index:5;background:#fafaf8;border-bottom:1px solid #c5c9be;padding:10px 16px}
 .toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
@@ -73,6 +74,6 @@ body.regulation-reader #red-updates-list,body.regulation-reader #red-update-inci
 <div id="pages" aria-label="Document pages"></div>
 </main>
 <dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
-<script type="module" src="./viewer.mjs?v=20261226-cybersecurity-trial-4cm"></script>
+<script type="module" src="./viewer.mjs?v=20261226-cybersecurity-balanced-4cm"></script>
 </body>
 </html>
