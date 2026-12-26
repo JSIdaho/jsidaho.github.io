@@ -97,7 +97,7 @@
       };
       playButton.addEventListener('click', () => {
         if (!modal.open) return;
-        if (modalPlayer.paused || modalPlayer.ended) modalPlayer.play().catch(syncPlayback);
+        if (modalPlayer.paused || modalPlayer.ended) modalPlayer.play().catch(()=>{syncPlayback();modalPlayer.dispatchEvent(new Event('portfolio-play-error'));});
         else modalPlayer.pause();
       });
       for (const event of ['play','pause','ended','emptied']) modalPlayer.addEventListener(event,syncPlayback);

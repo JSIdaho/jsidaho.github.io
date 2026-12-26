@@ -173,11 +173,20 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 .document-thumbnail.content-captured img,.exercise-thumbnail.content-captured img{width:100%;height:100%;object-fit:cover;display:block}
 .document-thumbnail iframe,.exercise-thumbnail iframe{pointer-events:none}
 .level-description{max-width:none!important}
+
+/* iPhone: keep the inline native player inside the dialog's visible safe area. */
+.playback-status{margin:8px 0 0;color:#f4f1eb;font-size:13px;line-height:1.4;text-align:center}
+.playback-status a{color:#d8c49d}
+@media(max-width:760px),(max-width:1024px) and (max-height:500px) and (pointer:coarse){
+ .awareness-modal[open]{display:flex;flex-direction:column;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 62px) 8px calc(env(safe-area-inset-bottom,0px) + 12px);min-height:0}
+ .awareness-modal[open] video,.awareness-modal[open] video.study-tour-portrait,.awareness-modal.compact-vlog[open] video{position:static;inset:auto;flex:1 1 0;min-height:0;width:100%;height:100%;max-width:100%;max-height:100%;aspect-ratio:auto;object-fit:contain;margin:0}
+}
+
 </style><link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><div class="category-home-row"><a class="home" href="../index.html">Back to Home</a></div></header><section class="exercise-levels" aria-label="Education levels">
   <div class="education-column education-videos" role="group" aria-label="Videos, newest first">
     
-    <article class="level-card fde-video-card" data-education-updated="2026-12-26T01:31:00Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">159 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">AI Training 1 - Responsible AI</button></h2><p class="level-description">An illustrative business scenario: one FDE, supported by three AI agents, delivers a customized application with human review and customer acceptance.</p><video preload="none" playsinline data-lazy-fde="true" poster="../assets/content-previews/fde-business-risk-newyear-20261225.jpg" aria-label="AI Training 1 - Responsible AI" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-video-parts="../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-00.mp4,../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-01.mp4,../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-02.mp4,../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-03.mp4">Your browser does not support video playback.</video></article>
-    <article class="level-card awareness-video-card" data-education-updated="2026-12-21T14:21:36Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">40 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">Ransomware Training</button></h2><p class="level-description">Learn how to isolate a ransomware-infected computer, preserve evidence, and contact the Service Desk.</p><video poster="../assets/content-previews/ransomware.jpg" controls preload="metadata" playsinline aria-busy="true" aria-label="Ransomware Training" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-video-parts="../training/video-parts/awareness-video-1-device-removed.part-01.mp4,../training/video-parts/awareness-video-1-device-removed.part-02.mp4,../training/video-parts/awareness-video-1-device-removed.part-03.mp4,../training/video-parts/awareness-video-1-device-removed.part-04.mp4,../training/video-parts/awareness-video-1-device-removed.part-05.mp4,../training/video-parts/awareness-video-1-device-removed.part-06.mp4,../training/video-parts/awareness-video-1-device-removed.part-07.mp4,../training/video-parts/awareness-video-1-device-removed.part-08.mp4,../training/video-parts/awareness-video-1-device-removed.part-09.mp4,../training/video-parts/awareness-video-1-device-removed.part-10.mp4">Your browser does not support video playback.</video></article>
+    <article class="level-card fde-video-card" data-education-updated="2026-12-26T01:31:00Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">159 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">AI Training 1 - Responsible AI</button></h2><p class="level-description">An illustrative business scenario: one FDE, supported by three AI agents, delivers a customized application with human review and customer acceptance.</p><video preload="none" playsinline data-lazy-fde="true" poster="../assets/content-previews/fde-business-risk-newyear-20261225.jpg" aria-label="AI Training 1 - Responsible AI" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-video-parts="../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-00.mp4,../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-01.mp4,../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-02.mp4,../training/video-parts/fde-responsible-ai-20261226-tools-aligned.part-03.mp4" data-ios-src="../training/video-direct/fde-responsible-ai-20261226-tools-aligned-ios.mp4">Your browser does not support video playback.</video></article>
+    <article class="level-card awareness-video-card" data-education-updated="2026-12-21T14:21:36Z"><div class="level-top"><span class="type-label">VIDEO</span><span class="availability">40 sec · English</span></div><h2><button type="button" class="training-title-link video-title-trigger" aria-haspopup="dialog" aria-controls="awareness-modal">Ransomware Training</button></h2><p class="level-description">Learn how to isolate a ransomware-infected computer, preserve evidence, and contact the Service Desk.</p><video poster="../assets/content-previews/ransomware.jpg" controls preload="none" playsinline aria-label="Ransomware Training" style="width:100%;max-width:128px;align-self:flex-start;border-radius:4px;background:#101c31;aspect-ratio:16/9" data-video-parts="../training/video-parts/awareness-video-1-device-removed.part-01.mp4,../training/video-parts/awareness-video-1-device-removed.part-02.mp4,../training/video-parts/awareness-video-1-device-removed.part-03.mp4,../training/video-parts/awareness-video-1-device-removed.part-04.mp4,../training/video-parts/awareness-video-1-device-removed.part-05.mp4,../training/video-parts/awareness-video-1-device-removed.part-06.mp4,../training/video-parts/awareness-video-1-device-removed.part-07.mp4,../training/video-parts/awareness-video-1-device-removed.part-08.mp4,../training/video-parts/awareness-video-1-device-removed.part-09.mp4,../training/video-parts/awareness-video-1-device-removed.part-10.mp4" data-ios-src="../training/video-direct/awareness-video-1-device-removed.mp4" data-direct-always="true">Your browser does not support video playback.</video></article>
   </div>
   <div class="education-column education-practice" role="group" aria-label="Exercises and quizzes, newest first">
     <article class="level-card social-engineering-card" data-education-updated="2026-12-26T21:59:55Z"><div class="level-top"><span class="type-label">EXERCISE</span><span class="availability">27 questions</span><span class="media-updated social-engineering-updated">DAILY AUTO UPDATE</span></div><h2><a class="training-title-link" href="../training/social-engineering-exercise.html?v=20261227-moldyroost">Social Engineering Training</a></h2><p class="level-description">Recognize social engineering attacks, including AI-enabled deception, phishing, impersonation, and unsafe requests.</p><a class="exercise-thumbnail" href="../training/social-engineering-exercise.html?v=20261227-moldyroost" aria-label="Open Social Engineering Training" data-content-html="../training/social-engineering-exercise.html" data-capture-selector="#exercise-view"><div class="thumb-phone" aria-hidden="true">Messages<span>Sign-in request</span><span>Approve?</span></div><div class="thumb-window" aria-hidden="true"><div class="thumb-header">AI service</div><strong>Usage limit reached</strong><div class="thumb-row"></div><div class="thumb-row short"></div><div class="thumb-link"></div></div></a></article>
@@ -194,7 +203,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
     <button type="button" class="awareness-modal-close" aria-label="Close video" autofocus>×</button>
   </div>
   <button type="button" class="video-category-top">Back to Category Top</button>
-  <video controls playsinline preload="metadata" aria-labelledby="awareness-modal-title"></video>
+  <video controls playsinline webkit-playsinline preload="metadata" aria-labelledby="awareness-modal-title"></video><p class="playback-status" hidden role="status"></p>
 </dialog>
 <script>
 // Reassemble an audio-only revision from the original video bytes and the verified audio patch.
@@ -231,9 +240,13 @@ async function assembleAudioRevision(buffers, patchBuffers) {
   return result;
 }
 
+const appleMobile=/iPad|iPhone|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function directVideoSource(preview){return preview.dataset.iosSrc&&(appleMobile||preview.hasAttribute('data-direct-always'))?preview.dataset.iosSrc:null;}
+
 async function loadChunkedVideos() {
   const videos = document.querySelectorAll('video[data-video-parts]:not([data-lazy-fde])');
   for (const video of videos) {
+    if (directVideoSource(video)) { video.removeAttribute("aria-busy"); continue; }
     try {
       const parts = video.dataset.videoParts.split(',');
       const buffers = await Promise.all(parts.map(url => fetch(url).then(response => {
@@ -264,11 +277,17 @@ loadChunkedVideos();
   const heading = dialog.querySelector('h2');
   const closeButton = dialog.querySelector('button');
   let opener = null;
+  const status = dialog.querySelector('.playback-status');
+  const playbackFailed=()=>{if(!dialog.open||!status)return;status.replaceChildren(document.createTextNode('Video could not start. '));const src=player.getAttribute('src');if(src&&!src.startsWith('blob:')){const link=document.createElement('a');link.href=src;link.target='_blank';link.rel='noopener';link.textContent='Open video directly';status.append(link);}else status.append('Please close the player and try again.');status.hidden=false;};
+  player.addEventListener('error',playbackFailed);
+  player.addEventListener('portfolio-play-error',playbackFailed);
+  player.addEventListener('playing',()=>{if(status)status.hidden=true;});
 
   async function openVideo(preview, trigger, title) {
     if (dialog.open || trigger.disabled) return;
+    const directSrc = directVideoSource(preview);
     const lazyParts = preview.dataset.studyTourParts || (preview.hasAttribute('data-lazy-fde') ? preview.dataset.videoParts : null);
-    if (lazyParts && !preview.getAttribute('src')) {
+    if (!directSrc && lazyParts && !preview.getAttribute('src')) {
       const icon = trigger.querySelector('.video-play-icon');
       trigger.disabled = true;
       trigger.setAttribute('aria-busy', 'true');
@@ -302,12 +321,18 @@ loadChunkedVideos();
         trigger.removeAttribute('aria-busy');
       }
     }
-    if (dialog.open || (preview.dataset.videoParts && !preview.getAttribute('src'))) return;
+    if (dialog.open || (!directSrc && preview.dataset.videoParts && !preview.getAttribute('src'))) return;
     player.classList.toggle('study-tour-portrait', Boolean(preview.dataset.studyTourParts));
     opener = trigger;
     heading.textContent = title;
+    if(status)status.hidden=true;
+    player.pause();
+    player.autoplay=false;
+    player.removeAttribute('autoplay');
+    player.setAttribute('playsinline','');
+    player.setAttribute('webkit-playsinline','');
     player.replaceChildren();
-    const src = preview.getAttribute('src');
+    const src = directSrc || preview.getAttribute('src');
     if (src) player.setAttribute('src', src);
     else player.removeAttribute('src');
     for (const media of preview.querySelectorAll('source, track')) player.append(media.cloneNode(true));
@@ -319,10 +344,7 @@ loadChunkedVideos();
     dialog.showModal();
     document.body.classList.add('awareness-modal-open');
     player.load();
-    // Opening the player never starts playback. The viewer chooses sound, then Play.
-    player.autoplay = false;
-    player.removeAttribute('autoplay');
-    player.pause();
+    // Opening never starts playback. Sound can be selected before pressing Play.
   }
 
   function closeVideo() {
@@ -431,6 +453,7 @@ loadChunkedVideos();
     const top=card.querySelector('.level-top');if(!top)return;
     let badge=top.querySelector('[data-recent-badge]');
     if(card.classList.contains('social-engineering-card')){if(badge)badge.remove();return;}
+    if(card.classList.contains('social-engineering-card')){if(badge)badge.remove();return;}
     if(!badge){badge=document.createElement('span');badge.className='media-new';badge.dataset.recentBadge='true';badge.textContent='NEW';top.append(badge);}
     const age=Date.now()-Date.parse(card.dataset.educationUpdated||'');
     badge.hidden=!Number.isFinite(age)||age<0||age>recentWindow;
@@ -494,4 +517,4 @@ loadChunkedVideos();
   for(const card of cards) observer.observe(card,{attributes:true,attributeFilter:['data-education-updated']});
 })();
 </script>
-<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script><script src="../assets/card-audio.js?v=20261226-manual-video"></script></body></html>
+<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script><script src="../assets/card-audio.js?v=20261227-ios"></script></body></html>
