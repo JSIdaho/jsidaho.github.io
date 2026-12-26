@@ -292,8 +292,13 @@ function schedule(){
 }
 // Use the reading area's real width, not padding-dependent intrinsic sizes.
 function regulationScaleLimit(initial){
- const width=$('reading').getBoundingClientRect().width;
+ const reading=$('reading'),width=reading.getBoundingClientRect().width;
  const maxWidth=Math.max(...slots.map(s=>s.original.width));
+ if(isThreeCmTrial){
+   const style=getComputedStyle(reading);
+   const gutter=(parseFloat(style.paddingLeft)||0)+(parseFloat(style.paddingRight)||0);
+   return Math.max(.01,(width-gutter)/maxWidth);
+ }
  const narrow=matchMedia('(max-width:700px)').matches;
  const fraction=initial?(narrow ? .76 : .60):(narrow ? .84 : .60);
  return Math.max(.01,(Math.floor(width*fraction)-2)/maxWidth);
@@ -306,7 +311,7 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(isRegulationDocument){
    const limit=regulationScaleLimit(fitWidth);
-   scale=fitWidth?Math.min(defaultView?1.23:2,limit):Math.min(scale,limit);
+   scale=fitWidth?(isThreeCmTrial?limit:Math.min(defaultView?1.23:2,limit)):Math.min(scale,limit);
    $('reading').scrollLeft=0;
  }else if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
@@ -343,6 +348,9 @@ $('fit').addEventListener('click',()=>{defaultView=false;fitWidth=true;layout();
 const redUpdateDocuments=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
 const isRegulationDocument=redUpdateDocuments.has(requested)||[...redUpdateDocuments].some(path=>requested===path.replace(/_EN\.pdf$/,'_JP.pdf')||requested===path.replace(/_EN\.pdf$/,'_JA.pdf')||requested===path.replace(/_EN\.pdf$/,'.pdf'));
 if(isRegulationDocument)document.body.classList.add('regulation-reader');
+// Trial the exact requested screen gutters on only this one English policy.
+const isThreeCmTrial=requested===policyCoverPath;
+if(isThreeCmTrial)document.body.classList.add('regulation-3cm-trial');
 const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
 let redScanId=0,redResults=null;
 const redIncidents=$('red-update-incidents');
