@@ -1,10 +1,10 @@
 {
   "category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf": [
     {
-      "title": "1Password — fraudulent recruitment assessment",
-      "date": "Incident: November 2026 · Root-cause report: 17 December 2026",
-      "summary": "A developer's personal computer was compromised after a fraudulent recruitment coding exercise. The attacker reached a corporate device through an existing remote connection, stole a GitHub credential, obtained private source code and introduced malicious code into a production backend service. Some U.S. customer account records were downloaded; 1Password reported finding no evidence of access to vault data.",
-      "relevance": "Remote access into corporate devices was already prohibited by company policy, but a technical block was absent. Following the incident, 1Password implemented technical enforcement. This illustrates why the prohibition in 4S4 must be enforced rather than relying on policy alone.",
+      "title": "1Password — fraudulent coding interview",
+      "date": "November 2026 (disclosed December 17, 2026)",
+      "summary": "A fake recruitment assessment compromised a developer’s device. 1Password reported unauthorized access to source code, deployment of malicious backend code and exposure of some U.S. account records; its investigation found no evidence that vault data was taken.",
+      "relevance": "The real incident demonstrates why recruitment assignments must never be executed on an unapproved work device or a device connected to corporate resources.",
       "references": [
         {
           "title": "November 2026 security incident: Root cause and remediation",
@@ -12,7 +12,12 @@
           "date": "17 December 2026",
           "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
         }
-      ]
+      ],
+      "kind": "Confirmed incident",
+      "policyRelevance": "Remote access into corporate devices was already prohibited by company policy, but a technical block was absent. Following the incident, 1Password implemented technical enforcement. This illustrates why the prohibition in 4S4 must be enforced rather than relying on policy alone.",
+      "sourceLabel": "1Password incident report",
+      "exerciseCaseId": "fake-job-interview-coding-test",
+      "exerciseLabel": "Technical interview assessment"
     }
   ]
 }
