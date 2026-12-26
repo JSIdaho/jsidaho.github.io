@@ -467,6 +467,8 @@ let pending=false;const schedule=()=>{if(!pending){pending=true;requestAnimation
   // Set/update this cutoff only after the excluded publication completes.
   const excludedThrough = {};
   const showInLatest = row => {
+    // Keep this specific VLOG available on Misc, but permanently out of homepage updates.
+    if (row.category === 'Misc' && (row.title === 'Tokyo, JAPAN — Chestnut Cream Cake with Rum' || /^training\/video-parts\/tokyo-japan-vlog-20261226(?:[.-]|$)/i.test(row.path || ''))) return false;
     const cutoff = Date.parse(excludedThrough[row.category+' / '+row.title] || '');
     return !Number.isFinite(cutoff) || stamp(row)>cutoff;
   };
