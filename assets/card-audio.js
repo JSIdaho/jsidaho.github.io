@@ -6,8 +6,11 @@
   const masterKey = prefix + masterTitle;
   const memory = new Map();
   const controls = new Map();
+  const homepage = !!document.querySelector('#home-view');
   const keyFor = title => prefix + title.trim();
   const read = title => {
+    // Every homepage visit starts muted; only explicit user actions change this page's state.
+    if (homepage) return memory.has(title) ? memory.get(title) === true : title !== masterTitle ? read(masterTitle) : false;
     try { const value = localStorage.getItem(keyFor(title)); if (value !== null) return value === 'on'; } catch (_) {}
     if (memory.has(title)) return memory.get(title) === true;
     if (title !== masterTitle) return read(masterTitle);
@@ -137,6 +140,9 @@
     decorate();
     new MutationObserver(decorate).observe(latest,{childList:true});
   }
+  addEventListener('pageshow', event => {
+    if (homepage && event.persisted) { memory.clear(); for (const [name,listeners] of controls) for (const sync of listeners) sync(read(name)); }
+  });
   addEventListener('storage', event => {
     if (!event.key?.startsWith(prefix)) return;
     const title = event.key.slice(prefix.length);
