@@ -97,7 +97,7 @@ for(const event of ['contextmenu','copy','cut','selectstart','dragstart'])docume
 document.addEventListener('keydown',e=>{
  if((e.ctrlKey||e.metaKey)&&['p','s','c','x','a'].includes(e.key.toLowerCase())){e.preventDefault();e.stopPropagation();}
 },true);
-let pdf=null,current=1,scale=1.23,fitWidth=false,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
+let pdf=null,current=1,scale=1.23,fitWidth=true,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
 const pageFromHash=()=>Number(new URLSearchParams(location.hash.slice(1)).get('page'))||1;
 const clamp=page=>Math.min(pdf.numPages,Math.max(1,Math.trunc(Number(page)||1)));
 const headerBottom=()=>document.querySelector('header').getBoundingClientRect().bottom;
@@ -297,9 +297,10 @@ function layout(keepPage=true){
    const reading=$('reading'),style=getComputedStyle(reading);
    const gutters=(parseFloat(style.paddingLeft)||0)+(parseFloat(style.paddingRight)||0);
    const available=Math.max(1,reading.clientWidth-gutters-2);
-   const wide=slots.some(s=>s.original.width>s.original.height*1.08);
    const fit=available/maxWidth;
-   scale=Math.min(defaultView?(wide?2.4:1.80):2,fit);
+   // Default to 123% only while both 10% gutters can remain visible.
+   scale=Math.min(defaultView?1.23:2,fit);
+   reading.scrollLeft=0;
  }
  for(const slot of slots){
    slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};

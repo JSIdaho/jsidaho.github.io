@@ -18,7 +18,7 @@ input{width:65px;text-align:center}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #657a38;outline-offset:2px}
 #status{min-height:20px;font-size:12px;color:#526055;text-align:center;padding-top:5px}
 main{padding-block:18px;padding-inline:10%;overflow:auto;min-height:70vh}
-#pages{display:flex;flex-direction:column;align-items:center;gap:18px;min-width:max-content}
+#pages{display:flex;flex-direction:column;align-items:center;gap:18px;width:max-content;min-width:100%}
 .pdf-page{position:relative;background:#fff;box-shadow:0 2px 12px #0002;flex:none;overflow:hidden}
 .page-surface{position:absolute;top:0;left:0}
 .pdf-page[aria-busy="true"]{background:#fff}
@@ -30,8 +30,8 @@ canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none
 .page-links a:hover,.page-links button:hover{background:#a9bd5128}
 .page-links a:focus-visible,.page-links button:focus-visible{outline:2px solid #657a38;outline-offset:0}
 #red-updates{color:#b42318;font-weight:650}#red-updates[hidden]{display:none}
-#red-updates-dialog{width:min(1100px,calc(100% - 24px));max-height:85vh;border:1px solid #a5aa9d;border-radius:6px;background:#fafaf8;color:#263142;padding:18px}
-#red-updates-dialog::backdrop{background:#0009}.red-update-dialog-head,.red-update-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.red-update-dialog-head{position:sticky;top:-18px;background:#fafaf8;padding:6px 0;z-index:2}.red-update-dialog-head h2{font-size:20px;margin:0;color:#b42318}.red-update-entry{border-top:1px solid #d7d9d1;padding:12px 0}.red-update-head{margin-bottom:8px;font-size:16px}.red-update-preview{max-width:100%;overflow-x:auto}.red-update-entry canvas{display:block;max-width:none;height:auto;background:white;pointer-events:none}
+#red-updates-dialog{width:min(1400px,calc(100% - 24px));max-height:85vh;border:1px solid #a5aa9d;border-radius:6px;background:#fafaf8;color:#263142;padding:18px}
+#red-updates-dialog::backdrop{background:#0009}.red-update-dialog-head,.red-update-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.red-update-dialog-head{position:sticky;top:-18px;background:#fafaf8;padding:6px 0;z-index:2}.red-update-dialog-head h2{font-size:20px;margin:0;color:#b42318}.red-update-entry{border-top:1px solid #d7d9d1;padding:12px 0}.red-update-head{margin-bottom:8px;font-size:16px}.red-update-preview{max-width:100%;overflow-x:auto}.red-update-entry canvas{display:block;margin-inline:auto;max-width:none;height:auto;background:white;pointer-events:none}
 #red-updates-list,#red-update-incidents{margin-inline:10%;min-width:0}
 #red-update-incidents{margin-top:16px}#red-update-incidents[hidden]{display:none}
 .answer-incident{background:#fff;border:1px solid #cbdbe6;border-left:4px solid #597a92;border-radius:7px;padding:17px 18px;margin:0 0 24px;color:#26394a;overflow-wrap:anywhere}
@@ -67,6 +67,6 @@ canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none
 <div id="pages" aria-label="Document pages"></div>
 </main>
 <dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
-<script type="module" src="./viewer.mjs?v=20261226-initial-zoom-123-readable-updates"></script>
+<script type="module" src="./viewer.mjs?v=20261226-centered-fit-123"></script>
 </body>
 </html>
