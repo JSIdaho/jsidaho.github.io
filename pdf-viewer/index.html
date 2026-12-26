@@ -31,8 +31,17 @@ canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none
 #red-updates{color:#b42318;font-weight:650}#red-updates[hidden]{display:none}
 #red-updates-dialog{width:min(850px,calc(100% - 24px));max-height:85vh;border:1px solid #a5aa9d;border-radius:6px;background:#fafaf8;color:#263142;padding:18px}
 #red-updates-dialog::backdrop{background:#0009}.red-update-dialog-head,.red-update-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.red-update-dialog-head{position:sticky;top:-18px;background:#fafaf8;padding:6px 0;z-index:2}.red-update-dialog-head h2{font-size:20px;margin:0;color:#b42318}.red-update-entry{border-top:1px solid #d7d9d1;padding:12px 0}.red-update-head{margin-bottom:8px;font-size:16px}.red-update-entry canvas{max-width:100%;height:auto;background:white;pointer-events:none}
-#red-update-incidents{border-top:1px solid #d7d9d1;margin-top:4px;padding:16px 0 0;font-size:16px;line-height:1.55}#red-update-incidents[hidden]{display:none}
-#red-update-incidents h2{font-size:20px;color:#263142;margin:0 0 10px}#red-update-incidents h3{font-size:18px;margin:4px 0}#red-update-incidents h4{font-size:16px;margin:12px 0 4px}#red-update-incidents p{margin:6px 0 10px}.red-incident-date{color:#526055;font-size:14px}.red-incident-references{margin:0;padding-left:20px}.red-incident-references a{color:#365c76;text-decoration:underline;overflow-wrap:anywhere}
+#red-update-incidents{margin-top:16px}#red-update-incidents[hidden]{display:none}
+.answer-incident{background:#fff;border:1px solid #cbdbe6;border-left:4px solid #597a92;border-radius:7px;padding:17px 18px;margin:0 0 24px;color:#26394a;overflow-wrap:anywhere}
+.answer-incident[hidden]{display:none}
+.related-incident-heading{font-size:15px;font-weight:700;color:#244961;margin:0 0 9px}
+.incident-meta{font-size:12px;line-height:1.5;color:#5c6a75;margin:0 0 5px}
+.incident-title{font-size:16px;font-weight:700;line-height:1.4;margin:0 0 9px;color:#26394a}
+.answer-incident .incident-summary,.answer-incident .incident-relevance{font-size:14px;line-height:1.6;margin:0 0 10px}
+.answer-incident .incident-source{font-size:13px;line-height:1.5;margin:0}
+.incident-source a{color:#245d80;text-decoration:underline;text-underline-offset:2px}
+.incident-source a:focus-visible{outline:2px solid #245d80;outline-offset:3px}
+.policy-incident-relevance{border-top:1px solid #cbdbe6;margin:12px 0 0;padding-top:12px;font-size:14px;line-height:1.6}
 @media print {html,body{height:0!important;overflow:hidden!important;background:#fff!important}body>*{display:none!important}}
 </style>
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script></head>
@@ -56,6 +65,6 @@ canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none
 <div id="pages" aria-label="Document pages"></div>
 </main>
 <dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
-<script type="module" src="./viewer.mjs?v=20261226-red-incident-v2"></script>
+<script type="module" src="./viewer.mjs?v=20261226-case-link"></script>
 </body>
 </html>
