@@ -232,7 +232,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
   closeButton.addEventListener('click', closeVideo);
   dialog.querySelector('.video-category-top').addEventListener('click',()=>{
     opener=null;
-    const url=new URL(location.href);url.searchParams.delete('video');url.hash='';
+    const url=new URL(location.href);url.searchParams.delete('video');url.searchParams.delete('sound');url.hash='';
     history.replaceState(history.state,'',url);
     closeVideo();
     requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({top:0,behavior:'instant'})));
@@ -327,4 +327,4 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
   });
 })();
 </script>
-<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script><script src="assets/card-audio.js?v=20261226-master-last-action"></script></body></html>
+<script type="module" src="/assets/content-capture.mjs?v=20261224-actual-content"></script><script src="assets/card-audio.js?v=20261226-player-audio"></script></body></html>
