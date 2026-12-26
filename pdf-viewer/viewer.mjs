@@ -314,7 +314,7 @@ async function displayRedIncidents(scan){
        const label=document.createElement('strong');label.textContent='Relevance to the policy: ';
        note.append(label,document.createTextNode(item.policyRelevance));article.append(note);
      }
-     if(item.exerciseCaseId){const p=document.createElement('p'),a=document.createElement('a');a.href=new URL('../training/social-engineering-exercise.html?case='+encodeURIComponent(item.exerciseCaseId)+'&v=20261226-case-link',import.meta.url).href;a.textContent='Open related Phishing Exercise — '+(item.exerciseLabel||'Related question');a.target='_blank';a.rel='noopener noreferrer';p.append(a);article.append(p);}
+     if(item.exerciseCaseId){const p=document.createElement('p'),a=document.createElement('a');p.className='exercise-incident-link';a.href=new URL('../training/social-engineering-exercise.html?case='+encodeURIComponent(item.exerciseCaseId)+'&v=20261226-case-link',import.meta.url).href;a.textContent='Open related Phishing Exercise — '+(item.exerciseLabel||'Related question');a.target='_blank';a.rel='noopener noreferrer';p.append(a);article.append(p);}
      redIncidents.append(article);
    }
    redIncidents.hidden=false;
@@ -349,7 +349,7 @@ async function showRedUpdates(){
        const right=Math.min(canvas.width,region.right+pad+1),bottom=Math.min(canvas.height,region.bottom+pad+1);
        const crop=document.createElement('canvas');crop.width=right-x;crop.height=bottom-y;
        crop.getContext('2d',{alpha:false}).drawImage(canvas,x,y,crop.width,crop.height,0,0,crop.width,crop.height);
-       crop.style.width=Math.min(100,115*crop.width/canvas.width)+'%';crop.style.height='auto';
+       crop.style.width=Math.min(100,180*crop.width/canvas.width)+'%';crop.style.height='auto';
        crop.setAttribute('aria-label','Red-text update on page '+n);
        results.push({page:n,fraction:Math.max(0,(y-8)/canvas.height),canvas:crop});
      }
