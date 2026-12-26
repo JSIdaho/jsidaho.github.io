@@ -17,8 +17,7 @@ a.control{text-decoration:none;display:inline-flex;align-items:center}
 input{width:65px;text-align:center}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #657a38;outline-offset:2px}
 #status{min-height:20px;font-size:12px;color:#526055;text-align:center;padding-top:5px}
-main{padding-block:18px;padding-inline:clamp(20px,5vw,80px);overflow:auto;min-height:70vh}
-@media(max-width:600px){main{padding-inline:clamp(12px,4vw,24px)}}
+main{padding-block:18px;padding-inline:10%;overflow:auto;min-height:70vh}
 #pages{display:flex;flex-direction:column;align-items:center;gap:18px;min-width:max-content}
 .pdf-page{position:relative;background:#fff;box-shadow:0 2px 12px #0002;flex:none;overflow:hidden}
 .page-surface{position:absolute;top:0;left:0}
@@ -67,6 +66,6 @@ canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none
 <div id="pages" aria-label="Document pages"></div>
 </main>
 <dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
-<script type="module" src="./viewer.mjs?v=20261226-centered-reading-gutters"></script>
+<script type="module" src="./viewer.mjs?v=20261226-centered-reading-gutters-10"></script>
 </body>
 </html>
