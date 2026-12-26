@@ -278,6 +278,11 @@ html.christmas-season .seasonal-tree-stars span.tree-sparkle::before,html.christ
 .home-mochi-decor .mochi-group,.home-mochi-decor .sheep-group{display:flex;width:100%;justify-content:space-evenly;align-items:center}
 #home-view .home-updates-layout .home-mochi-decor span.mochi-seven:nth-child(n){position:relative;left:auto;top:auto;bottom:auto;transform:rotate(var(--motif-angle))!important}
 #home-view .home-updates-layout .home-mochi-decor span.sheep-motif:nth-child(n){position:relative;left:auto;top:auto;bottom:auto;transform:none!important;flex-shrink:1}}
+
+/* No crescent moon; sheep face both directions. */
+.decoration-zone .night-moon{display:none!important}
+#home-view .home-updates-layout .home-mochi-decor .sheep-group span.sheep-motif:nth-child(2),#home-view .home-updates-layout .home-mochi-decor .sheep-group span.sheep-motif:nth-child(3){transform:translateX(-50%) scaleX(-1)}
+@media(max-width:1100px){#home-view .home-updates-layout .home-mochi-decor .sheep-group span.sheep-motif:nth-child(2),#home-view .home-updates-layout .home-mochi-decor .sheep-group span.sheep-motif:nth-child(3){transform:scaleX(-1)!important}}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script></head>
