@@ -107,6 +107,7 @@ function updateControls(){
  $('number').max=pdf.numPages;$('total').textContent='/ '+pdf.numPages;
  $('previous').disabled=current<=1;$('next').disabled=current>=pdf.numPages;
  for(const id of ['number','zoom-in','zoom-out','fit'])$(id).disabled=false;
+ if(isRegulationDocument&&slots.length){$('zoom-in').disabled=scale>=regulationScaleLimit(false)-.001;}
 }
 function setCurrent(page){
  current=clamp(page);updateControls();
@@ -289,13 +290,25 @@ function schedule(){
    if(candidate)draw(candidate.slot);
  });
 }
+// Use the reading area's real width, not padding-dependent intrinsic sizes.
+function regulationScaleLimit(initial){
+ const width=$('reading').getBoundingClientRect().width;
+ const maxWidth=Math.max(...slots.map(s=>s.original.width));
+ const narrow=matchMedia('(max-width:700px)').matches;
+ const fraction=initial?(narrow ? .76 : .50):(narrow ? .84 : .60);
+ return Math.max(.01,(Math.floor(width*fraction)-2)/maxWidth);
+}
 function layout(keepPage=true){
  if(!pdf||!slots.length)return;
  const previous=slots[current-1],r=previous?.node.getBoundingClientRect();
  const fraction=keepPage&&layoutReady&&r?.height?Math.max(0,Math.min(.99,(headerBottom()+12-r.top)/r.height)):0;
  const target=current;
  layoutReady=false;version++;cancelActive();
- if(fitWidth){
+ if(isRegulationDocument){
+   const limit=regulationScaleLimit(fitWidth);
+   scale=fitWidth?Math.min(defaultView?1.23:2,limit):Math.min(scale,limit);
+   $('reading').scrollLeft=0;
+ }else if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
    // Reserve identical left/right gutters and fit the complete paper within them.
    // Explicit zoom remains the only mode that can require horizontal scrolling.
@@ -318,7 +331,7 @@ function layout(keepPage=true){
  scrollToSlot(slots[target-1],fraction);schedule();
 }
 function reportError(error){console.error(error);$('status').textContent='Unable to display this document. Please return to the category page.';for(const id of controls)$(id).disabled=true;}
-function zoom(factor){if(!pdf)return;fitWidth=false;scale=Math.max(.15,Math.min(4,scale*factor));layout();}
+function zoom(factor){if(!pdf)return;fitWidth=false;scale=Math.max(.15,Math.min(4,scale*factor));if(isRegulationDocument)scale=Math.min(scale,regulationScaleLimit(false));layout();}
 $('previous').addEventListener('click',()=>go(current-1));
 $('next').addEventListener('click',()=>go(current+1));
 $('number').addEventListener('change',()=>go($('number').value));
@@ -328,7 +341,8 @@ $('zoom-out').addEventListener('click',()=>zoom(.8));
 $('fit').addEventListener('click',()=>{defaultView=false;fitWidth=true;layout();});
 
 const redUpdateDocuments=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
-if(redUpdateDocuments.has(requested))document.body.classList.add('regulation-reader');
+const isRegulationDocument=redUpdateDocuments.has(requested)||[...redUpdateDocuments].some(path=>requested===path.replace(/_EN\.pdf$/,'_JP.pdf')||requested===path.replace(/_EN\.pdf$/,'_JA.pdf')||requested===path.replace(/_EN\.pdf$/,'.pdf'));
+if(isRegulationDocument)document.body.classList.add('regulation-reader');
 const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
 let redScanId=0,redResults=null;
 const redIncidents=$('red-update-incidents');
@@ -438,7 +452,7 @@ redDialog.addEventListener('close',()=>{redScanId++;});
 
 window.addEventListener('scroll',schedule,{passive:true});
 window.addEventListener('hashchange',()=>go(pageFromHash()));
-let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth)layout();else schedule();},200);});
+let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth||isRegulationDocument)layout();else schedule();},200);});
 (async()=>{
  if(!valid(requested))throw new Error('Invalid document');
  const [folder,name]=requested.split('/');
