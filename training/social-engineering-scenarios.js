@@ -1,6 +1,74 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "moldyroost-mobile-ad-impersonation",
+    "newSince": "2026-12-26T21:59:55Z",
+    "sourceVideoUrl": "https://www.youtube.com/watch?v=QHH7KqjjXXg",
+    "sourceVideoPublished": "2026-12-26",
+    "channel": "social",
+    "category": [
+      "Social media · Mobile malvertising",
+      "Social media · Mobile malvertising"
+    ],
+    "label": [
+      "Sponsored travel offer on a work iPhone",
+      "Sponsored travel offer on a work iPhone"
+    ],
+    "subject": [
+      "Sponsored travel offer",
+      "Sponsored travel offer"
+    ],
+    "name": [
+      "Example Travel Deals",
+      "Example Travel Deals"
+    ],
+    "email": "travel-offers.example.test",
+    "replyTo": "",
+    "time": "09:15",
+    "phishing": true,
+    "body": [
+      [
+        "While browsing a social media feed on your company-managed iPhone, you see a sponsored travel advertisement that appears to use the name of a familiar booking service.",
+        "While browsing a social media feed on your company-managed iPhone, you see a sponsored travel advertisement that appears to use the name of a familiar booking service."
+      ],
+      [
+        "The destination is unfamiliar. You need to arrange a business trip, but this offer is not listed in your approved corporate travel portal.",
+        "The destination is unfamiliar. You need to arrange a business trip, but this offer is not listed in your approved corporate travel portal."
+      ]
+    ],
+    "cta": [
+      "View travel offer",
+      "View travel offer"
+    ],
+    "url": "https://travel-offers.example.test/offer",
+    "kind": "elementary",
+    "signature": [
+      "",
+      ""
+    ],
+    "previewTitle": "Sponsored offer — destination preview",
+    "previewLines": [
+      "This is a fictional destination preview, not an opened website. Opening an unverified advertisement on a vulnerable phone could be unsafe even without entering any information."
+    ],
+    "confirmLabel": "Open advertised page (simulation)",
+    "alert": "Possible mobile device compromise! — Simulation",
+    "explain": [
+      "Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise.",
+      "Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "MoldyRoost — malicious advertising targeting iPhones",
+      "date": "May 12–November 17, 2026 (observed); November 20, 2026 (published)",
+      "kind": "Observed cyberattack campaign",
+      "summary": "Confiant documented a malvertising campaign using deceptive advertisements, including imitations of established brands, to lead users to pages capable of compromising vulnerable iPhones. Japan was among the targeted markets. The Japanese Bankers Association issued a broader smartphone malware and phishing advisory on December 21, 2026; neither that warning nor the campaign report establishes a link to particular unauthorized bank transfers in Japan.",
+      "relevance": "The fictional sponsored offer illustrates how brand impersonation and a plausible advertisement can lure a user to a dangerous page. A vulnerable phone may be compromised by loading such a page without entering credentials. The exercise does not recreate the actual advertisement or exploit.",
+      "sourceLabel": "Confiant — MoldyRoost primary threat research",
+      "sourceUrl": "https://blog.confiant.com/p/moldyroost-a-malvertising-machine"
+    },
+    "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/"
+  },
+  {
     "id": "fake-job-interview-coding-test",
     "newSince": "2026-12-23T11:11:25Z",
     "category": [
