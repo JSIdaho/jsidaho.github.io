@@ -154,6 +154,23 @@ function clearSlot(slot){
 function cancelActive(){
  if(active?.task){try{active.task.cancel();}catch{}}
 }
+// Sample internal regulations are displayed in a larger reading view. The
+// original colored amendment markup is retained for the separate Updates panel.
+function normalizeRegulationBody(canvas){
+ if(!redUpdateDocuments.has(requested))return;
+ const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
+ const im=ctx.getImageData(0,0,w,h),p=im.data;
+ for(let i=0;i<p.length;i+=4){
+   const r=p[i],g=p[i+1],b=p[i+2];
+   // Red ink (including antialiased edges), not green/gold/blue chapter headings,
+   // pale table fills, or decorative orange rules.
+   if(r-g>=10&&r-b>=10&&Math.abs(g-b)<=34&&g<=245){
+     const gray=Math.max(0,Math.min(255,Math.round(255-(255-Math.min(g,b))*1.06)));
+     p[i]=p[i+1]=p[i+2]=gray;
+   }
+ }
+ ctx.putImageData(im,0,0);
+}
 async function draw(slot){
  const marker={slot,version,task:null};active=marker;
  let canvas;
@@ -173,6 +190,8 @@ async function draw(slot){
    marker.task=slot.page.render({canvasContext:canvas.getContext('2d',{alpha:false}),viewport:vp,transform:ratio===1?null:[ratio,0,0,ratio,0,0]});
    await marker.task.promise;
    if(marker.version!==version||active!==marker)return;
+   // Normalize text color only on the reading canvas; the update scan stays red.
+   normalizeRegulationBody(canvas);
    const annotations=await slot.page.getAnnotations({intent:'display'});
    if(marker.version!==version||active!==marker)return;
    for(const annotation of annotations){
@@ -233,7 +252,8 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
-   scale=Math.min(defaultView?1.28:2,Math.max(.15,($('reading').clientWidth-28)/maxWidth));
+   const readingCap=redUpdateDocuments.has(requested)?1.60:1.28;
+   scale=Math.min(defaultView?readingCap:2,Math.max(.15,($('reading').clientWidth-28)/maxWidth));
  }
  for(const slot of slots){
    slot.viewport=slot.page?slot.page.getViewport({scale}):{width:slot.original.width*scale,height:slot.original.height*scale};
@@ -349,7 +369,7 @@ async function showRedUpdates(){
        const right=Math.min(canvas.width,region.right+pad+1),bottom=Math.min(canvas.height,region.bottom+pad+1);
        const crop=document.createElement('canvas');crop.width=right-x;crop.height=bottom-y;
        crop.getContext('2d',{alpha:false}).drawImage(canvas,x,y,crop.width,crop.height,0,0,crop.width,crop.height);
-       crop.style.width=Math.min(100,180*crop.width/canvas.width)+'%';crop.style.height='auto';
+       crop.style.width=Math.min(100,100*crop.width/canvas.width)+'%';crop.style.maxWidth=Math.ceil(crop.width/scanScale*1.28)+'px';crop.style.height='auto';
        crop.setAttribute('aria-label','Red-text update on page '+n);
        results.push({page:n,fraction:Math.max(0,(y-8)/canvas.height),canvas:crop});
      }
