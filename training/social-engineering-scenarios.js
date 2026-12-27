@@ -1,6 +1,74 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "kimsuky-interview-brief-shortcut",
+    "newSince": "2026-12-27T22:04:29Z",
+    "sourceVideoUrl": "https://www.youtube.com/watch?v=lvvogsSHtvk",
+    "sourceVideoPublished": "2026-12-28",
+    "category": [
+      "Email · Targeted phishing",
+      "Email · Targeted phishing"
+    ],
+    "label": [
+      "Unexpected interview request",
+      "Unexpected interview request"
+    ],
+    "subject": [
+      "Interview request — briefing materials",
+      "Interview request — briefing materials"
+    ],
+    "name": [
+      "Mizunoki Policy Review — Editorial Desk",
+      "Mizunoki Policy Review — Editorial Desk"
+    ],
+    "email": "editorial@mizunoki-policyreview.jp",
+    "replyTo": "editorial@mizunoki-policyreview.jp",
+    "time": "10:15",
+    "phishing": true,
+    "body": [
+      [
+        "We would like to interview you for our upcoming feature.",
+        "We would like to interview you for our upcoming feature."
+      ],
+      [
+        "The briefing materials and proposed questions are available in the shared folder.",
+        "The briefing materials and proposed questions are available in the shared folder."
+      ]
+    ],
+    "cta": [
+      "View briefing materials",
+      "View briefing materials"
+    ],
+    "url": "https://share.mizunoki-policyreview.jp/brief",
+    "kind": "elementary",
+    "signature": [
+      "Editorial Desk | Mizunoki Policy Review",
+      "Editorial Desk | Mizunoki Policy Review"
+    ],
+    "previewTitle": "Shared briefing materials",
+    "previewLines": [
+      "Interview_Brief.zip",
+      "File in compressed folder: Interview_Brief.pdf.lnk — Windows shortcut"
+    ],
+    "confirmLabel": "Open briefing file (simulation)",
+    "alert": "Possible unauthorized remote access! — Simulation",
+    "explain": [
+      "Report the unsolicited request to the Service Desk and verify the sender through a separately known contact. A file ending in .lnk is a Windows shortcut, not a PDF document, even if it looks like one. Do not download or run it. If you already opened the file, disconnect the device from networks if safe to do so, preserve evidence and immediately contact the Service Desk. No file was downloaded or executed in this exercise.",
+      "Report the unsolicited request to the Service Desk and verify the sender through a separately known contact. A file ending in .lnk is a Windows shortcut, not a PDF document, even if it looks like one. Do not download or run it. If you already opened the file, disconnect the device from networks if safe to do so, preserve evidence and immediately contact the Service Desk. No file was downloaded or executed in this exercise."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "Kimsuky — spear-phishing targeting Japanese organizations",
+      "date": "October 2026 (observed); December 8, 2026 (published)",
+      "kind": "Observed cyberattack campaign",
+      "location": "Japan",
+      "summary": "JPCERT/CC observed targeted emails with spoofed senders and links to cloud-hosted archives. The archives contained shortcuts disguised with PDF icons; executing a shortcut could install malware and enable unauthorized remote access. The report does not identify individual victims.",
+      "relevance": "This fictional interview invitation demonstrates how a deceptive sender and apparently routine briefing documents can lure a recipient into opening a dangerous shortcut. The fictional message does not reproduce actual attack infrastructure.",
+      "sourceLabel": "JPCERT/CC — Attack activity by Kimsuky observed in 2026 (Japanese)",
+      "sourceUrl": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html"
+    }
+  },
+  {
     "id": "medical-notice-executable",
     "newSince": "2026-12-27T08:19:19Z",
     "category": [
