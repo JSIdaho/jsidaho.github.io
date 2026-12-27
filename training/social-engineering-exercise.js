@@ -69,7 +69,7 @@
  }
  // Only visual elements that communicate the actual scenario; no unrelated illustrations.
  const visualEvidence={
-  'fake-job-interview-coding-test':{tone:'indigo',icon:'▤',title:'Technical interview assessment',subtitle:'Aobane Systems · Software engineering interview',rows:[['Assignment','Project files & sample data'],['Included','Setup instructions'],['Requested device','Company PC']],note:'Prepare for the live coding interview.'},
+  'fake-job-interview-coding-test':{tone:'indigo',icon:'▤',title:'Technical interview assessment',subtitle:'Aoi Systems · Software engineering interview',rows:[['Assignment','Project files & sample data'],['Included','Setup instructions'],['Requested device','Company PC']],note:'Prepare for the live coding interview.'},
   'delivery':{tone:'amber',icon:'▣',title:'Parcel on hold',subtitle:'Delivery notification',rows:[['Delivery status','On hold'],['Delivery fee','Outstanding'],['Next step','Arrange redelivery']]},
   'mobile-roaming-overdue':{tone:'blue',icon:'▮',title:'Mobile account notice',subtitle:'Billing',rows:[['Payment status','Overdue'],['Service suspension','Today unless paid'],['Affected services','Telephone · International roaming']],note:'Complete payment to continue service.'},
   'instagram':{tone:'berry',icon:'▧',title:'Workplace photo feature',subtitle:'Industry event organizer · Social media',rows:[['Participation','Verification required'],['Requested photo','Employee access badge']]},
