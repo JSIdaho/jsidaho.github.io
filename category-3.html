@@ -165,6 +165,9 @@ function addAction(parent, label, url, download=false) {
 }
 // Sort by actual material revision, not by the date the category page was deployed.
 const materialDates = {"GOV_BIA_Template_JS.xlsx":"2026-12-13T05:37:42Z","GOV_01_BCP_and_Risk_Management.pdf":"2026-12-18T04:38:49Z","GOV_13_PRINCE2_Project_Methodology.pdf":"2026-12-18T04:38:49Z","GOV_05_Six_Sigma_DMADV.pdf":"2026-12-18T04:38:49Z","GOV_AI_Acceptable_Use_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Training_and_Awareness_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Third_Party_Management_Procedure_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Internal_Audit_Procedure_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf":"2026-12-18T04:38:49Z","GOV_Cybersecurity_Policy_JS_EN.pdf":"2026-12-25T23:12:49Z","GOV_Risk_Governance_Policy_JS_EN.pdf":"2026-12-18T04:38:49Z"};
+// Recorded only by a successful, substantive AUTO UPDATE. Never infer from Git history or manual edits.
+const autoRevisionDates = {};
+const autoRevisionDate = doc => Date.parse(autoRevisionDates[doc.file] || '') || 0;
 const materialDate = doc => Date.parse(materialDates[doc.file] || '') || 0;
 function sortMaterials() { const isTemplate=d=>/template/i.test(d.title)||/template/i.test(d.file); documents.sort((a,b)=>Number(isTemplate(b))-Number(isTemplate(a))||materialDate(b)-materialDate(a)); }
 async function refreshMaterialOrder() {
@@ -195,7 +198,7 @@ async function refreshMaterialOrder() {
   if (before!==documents.map(doc=>doc.file+':'+materialDate(doc)).join('|')) render();
 }
 sortMaterials();
-setInterval(()=>{for(const mark of document.querySelectorAll('[data-material-updated]')){const age=Date.now()-Number(mark.dataset.materialUpdated);mark.hidden=age<0||age>5*86400000;}},60000);
+setInterval(()=>{for(const mark of document.querySelectorAll('[data-material-updated]')){const age=Date.now()-Number(mark.dataset.materialUpdated);mark.hidden=age<0||age>=5*86400000;}},60000);
 const materialDescriptions = {"BL_04":"Overview of Japan’s personal information protection requirements under the April 2022 APPI edition.","ITIL_14":"Forty-seven business case studies applying ITIL 2011 practices in English and Japanese.","ITIL_04":"A reference mapping of ITIL v3 processes.","ITIL_02":"A Japanese business hotel case study illustrating ITIL 4 service management.","GOV_BIA":"A worksheet for assessing business impacts and recovery priorities.","GOV_01_BCP":"Business continuity planning and risk management concepts and practices.","GOV_13":"An overview of the PRINCE2 project management methodology.","GOV_05":"An overview of the Define, Measure, Analyze, Design and Verify methodology.","GOV_AI":"A sample policy for responsible and acceptable AI use.","GOV_Training":"A sample policy for employee training and awareness.","GOV_Third":"A sample procedure for managing third-party relationships.","GOV_Internal":"A sample procedure for planning and conducting internal audits.","GOV_Business":"A sample procedure for continuity planning and incident response.","GOV_Cybersecurity":"A sample cybersecurity policy for integrated development.","GOV_Risk":"A sample policy for risk governance and oversight.","CA_02":"A comparison of the 2024 and 2014 editions of JIS Q 27002.","CA_03":"A study of NIST SP 800-171 Revision 3.","CA_06":"A comparison of the 2022 and 2013 versions of ISO/IEC 27001.","CA_10":"A mapping of FISC and PCI DSS requirements.","CA_12":"A cross-reference between ISMS, cloud, PIMS and PCI DSS requirements.","CA_05":"A study of security policy in the PCI DSS context.","ITIL_07":"Notes for auditing a service management system.","ITIL_09":"A mapping of ISO/IEC 20000 and PCI DSS requirements.","GOV_01_BCMS":"A business continuity management system audit report.","GOV_11":"A cross-reference between BCMS and PCI DSS.","CUL_":"A cultural comparison through Henry James’s artist literature, commercialisation and copyright law.","EC_03":"An examination of privacy in global supply chains."};
 function render() {
   list.replaceChildren();
@@ -207,7 +210,7 @@ function render() {
     const top=document.createElement('div');top.className='item-top';
     const type=document.createElement('span');type.className='type';type.textContent=doc.file.split('.').pop().toUpperCase();top.append(type);
     if(/^Sample\b/i.test(doc.title)){const auto=document.createElement('span');auto.className='media-new auto-update';auto.textContent='AUTO UPDATE';top.append(auto);}
-    if(availableFiles.has(doc.file)){const mark=document.createElement('span');mark.className='media-new';mark.textContent=/^GOV_.*_(?:Policy|Procedure)_JS_EN\.pdf$/.test(doc.file)?'REVISED':'NEW';mark.dataset.materialUpdated=String(materialDate(doc));top.append(mark);const age=Date.now()-materialDate(doc);mark.hidden=age<0||age>5*86400000;}
+    if(availableFiles.has(doc.file)){const isAuto=/^Sample\b/i.test(doc.title);const isPolicy=/^GOV_.*_(?:Policy|Procedure)_JS_EN\.pdf$/.test(doc.file);const stamp=isAuto?autoRevisionDate(doc):materialDate(doc);if((isAuto&&stamp)||(!isAuto&&!isPolicy)){const mark=document.createElement('span');mark.className='media-new';mark.textContent=isAuto?'REVISED':'NEW';mark.dataset.materialUpdated=String(stamp);top.append(mark);const age=Date.now()-stamp;mark.hidden=!stamp||age<0||age>=5*86400000;}}
     const heading=document.createElement('h3');heading.textContent=doc.title;
     const actions=document.createElement('div');actions.className='actions';
     const url=folder+'/'+encodeURIComponent(resolvedFiles.get(doc.file) || doc.file);
