@@ -22,7 +22,7 @@
  function el(tag,cls,content){const x=document.createElement(tag);if(cls)x.className=cls;if(content!==undefined)x.textContent=content;return x;}
  function action(label,name,cls='secondary'){const b=el('button',cls,label);b.type='button';b.dataset.action=name;return b;}
  function callControl(label,name){const b=action('',name,'ios-call-control');const circle=el('span','ios-call-circle');circle.setAttribute('aria-hidden','true');const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');svg.setAttribute('viewBox','0 0 24 24');path.setAttribute('d',name==='unsafe-live'?'M12 3v18M3 12h18':'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.7 3.5a2 2 0 0 1-.6 2.1l-1.3 1.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.5.7a2 2 0 0 1 1.2 1.5Z');svg.append(path);circle.append(svg);b.append(circle,el('span','ios-call-label',label));return b;}
- function choose(i){if(i>answers.findIndex(x=>!x)&&!isFinished())return;current=i;$('exercise-view').hidden=false;$('answer-view').hidden=true;$('results-view').hidden=true;render();}
+ function choose(i){if(!Number.isInteger(i)||i<0||i>=cases.length)return;current=i;$('exercise-view').hidden=false;$('answer-view').hidden=true;$('results-view').hidden=true;render();}
  function showChecks(){const labels=[L(['Sender details','Sender details']),L(['Link / attachment details','Link / attachment details'])];$('checks').replaceChildren(...labels.map((s,i)=>el('li',checks[current].has(i)?'checked':'',s)));}
  function formatAddedDate(value){
   if(!value)return '';
@@ -48,7 +48,7 @@
 
   $('question-number').textContent=`Question ${current+1} of ${cases.length}`;
   $('progress-text').textContent=L([`${answers.filter(Boolean).length} / ${cases.length} questions completed`,`${answers.filter(Boolean).length} / ${cases.length} questions completed`]);$('progress-bar').style.width=(answers.filter(Boolean).length/cases.length*100)+'%';$('score').textContent=sum();
-  $('case-list').replaceChildren(...cases.map((item,i)=>{const b=el('button','case-button'+(i===current?' current':'')+(answers[i]?' done':''));b.dataset.case=String(i);b.append(el('span','case-number',answers[i]?'✓':String(i+1).padStart(2,'0')),el('span','',L(item.label)));b.disabled=!answers[i]&&i!==answers.findIndex(x=>!x);b.setAttribute('aria-current',i===current?'step':'false');return b;}));
+  $('case-list').replaceChildren(...cases.map((item,i)=>{const b=el('button','case-button'+(i===current?' current':'')+(answers[i]?' done':''));b.dataset.case=String(i);b.append(el('span','case-number',answers[i]?'✓':String(i+1).padStart(2,'0')),el('span','',L(item.label)));b.disabled=false;b.setAttribute('aria-current',i===current?'step':'false');return b;}));
   $('mail-subject').textContent=L(c.subject);$('mail-category').textContent=L(c.category);$('sender-name').textContent=L(c.name);$('sender-email').textContent=c.email;$('sender-avatar').textContent=L(c.name).slice(0,1);$('mail-time').textContent=c.time;$('mail-number').textContent=String(current+1).padStart(2,'0')+' / '+String(cases.length).padStart(2,'0');
   $('sender-details').replaceChildren();for(const [label,value] of (channel==='email'?[['From',c.email],['Reply-To',c.replyTo],['Known company domain','jsidaho.com']]:[['Contact',c.email]])){const p=el('p');p.append(el('strong','',label+' '),document.createTextNode(value));$('sender-details').append(p);} $('sender-details').hidden=!checks[current].has(0);$('details-toggle').setAttribute('aria-expanded',String(checks[current].has(0)));
   $('mail-body').replaceChildren(...c.body.map(p=>el('p','',L(p))));if(visualEvidence[c.id])$('mail-body').replaceChildren(renderVisualEvidence(c));$('mail-signature').textContent=L(c.signature);
@@ -67,7 +67,7 @@
   if(c.attachment){const b=action('','attachment','attachment');b.append(el('span','file-icon','▧'));const d=el('span','',c.attachment);d.append(el('small','',c.kind==='executable'?(c.attachment.toLowerCase().endsWith('.zip')?'Compressed folder · 248 KB':'Windows executable · 248 KB'):L(['Excel macro-enabled workbook · 38 KB','Excel macro-enabled workbook · 38 KB'])));b.append(d);area.append(b);}
   if(c.kind==='reply')area.append(action(L(['Reply','Reply']),'reply','reply-button'));
   document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a && !(c.kind==='executable' && b.dataset.action==='attachment'));showChecks();
-  $('feedback').hidden=!a;$('next').hidden=!a;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?L(['View results','View results']):T('next');
+  $('feedback').hidden=!a;$('next').hidden=false;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?'View results':'Next';
  }
  // Only visual elements that communicate the actual scenario; no unrelated illustrations.
  const visualEvidence={
