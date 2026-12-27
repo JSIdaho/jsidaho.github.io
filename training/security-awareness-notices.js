@@ -116,7 +116,7 @@ window.SECURITY_AWARENESS_NOTICES = [
         ],
         [
           "ID",
-          "My Number",
+          "My Number (Japan’s Social Security and Tax Number)",
           "About 9,000 people",
           "#efdca9"
         ],
