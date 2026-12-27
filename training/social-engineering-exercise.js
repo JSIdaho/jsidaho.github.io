@@ -23,7 +23,7 @@
   const date=new Date(value);
   if(!Number.isFinite(date.getTime()))return '';
   const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date).map(p=>[p.type,p.value]));
-  return `${parts.month}. ${parts.day}. ${parts.year} ${parts.hour}:${parts.minute} JST Added`;
+  return `${parts.month}. ${parts.day}. ${parts.year} ${parts.hour}:${parts.minute} JST Automatically added`;
  }
  function render(){
   const c=cases[current],a=answers[current];
