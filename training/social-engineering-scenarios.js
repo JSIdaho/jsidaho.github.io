@@ -132,11 +132,11 @@ window.EXERCISE_CASES = [
       "Next step: technical assessment for your application"
     ],
     "name": [
-      "Aobane Systems — Talent Acquisition",
-      "Aobane Systems — Talent Acquisition"
+      "Aoi Systems — Talent Acquisition",
+      "Aoi Systems — Talent Acquisition"
     ],
-    "email": "recruiter@careers.aobanesystems.com",
-    "replyTo": "recruiter@careers.aobanesystems.com",
+    "email": "recruiter@careers.aoisystems.com",
+    "replyTo": "recruiter@careers.aoisystems.com",
     "time": "09:00",
     "phishing": true,
     "body": [
@@ -153,11 +153,11 @@ window.EXERCISE_CASES = [
       "Download technical assessment",
       "Download technical assessment"
     ],
-    "url": "https://careers.aobanesystems.com/assessment",
+    "url": "https://careers.aoisystems.com/assessment",
     "kind": "elementary",
     "signature": [
-      "Aobane Systems | Talent Acquisition",
-      "Aobane Systems | Talent Acquisition"
+      "Aoi Systems | Talent Acquisition",
+      "Aoi Systems | Talent Acquisition"
     ],
     "previewTitle": "Technical assessment package — simulation",
     "previewLines": [
