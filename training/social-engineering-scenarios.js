@@ -25,11 +25,12 @@ window.EXERCISE_CASES = [
     "phishing": true,
     "body": [
       [
-        "Your medical expense statement is now available. Please review the attached notice.",
-        "Your medical expense statement is now available. Please review the attached notice."
+        "Your medical expense statement is now available. Please review the attached PDF file.",
+        "Your medical expense statement is now available. Please review the attached PDF file."
       ]
     ],
     "attachment": "Medical_Expense_Notice.exe",
+    "attachmentIcon": "pdf",
     "kind": "executable",
     "signature": [
       "Health Insurance Benefits Office",
