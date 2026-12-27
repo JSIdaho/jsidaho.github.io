@@ -94,7 +94,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Mynaportal — Potential My Number Data Leak",
     "country": "Japan",
     "published": "Dec. 25, 2026",
-    "eventDate": "Dec. 19, 2026 (unauthorized access detected)",
+    "eventDate": "Dec. 25, 2026 (public announcement)",
     "eventSortDate": "2026-12-19",
     "addedAt": "2026-12-27T10:31:59.948Z",
     "addedBy": "manual",
