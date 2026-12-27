@@ -194,6 +194,14 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
  .awareness-modal[open]:not(.portrait-video-modal) .modal-audio-row>*{pointer-events:auto}
  .awareness-modal[open]:not(.portrait-video-modal) .native-video-link{position:absolute;top:calc(env(safe-area-inset-top,0px) + 5px);right:calc(env(safe-area-inset-right,0px) + 62px);z-index:5;margin:0;padding:10px 16px;font-size:15px;min-height:48px;min-width:148px}
 }
+
+/* Three equal-width cards on desktop; retain tablet and phone layouts. */
+@media(min-width:1000px){
+ .exercise-levels{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;}
+ .education-mobile:not([hidden]){display:contents;}
+ .education-mobile>.level-card{grid-column:auto;min-width:0;}
+ .exercise-levels .level-top{row-gap:5px;}
+}
 </style><link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><div class="category-home-row"><a class="home" href="../index.html">Back to Home</a></div></header><section class="exercise-levels" aria-label="Education levels">
   <div class="education-column education-videos" role="group" aria-label="Videos, newest first">
     
@@ -205,7 +213,7 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
     <article class="level-card pci-quiz-card" data-education-updated="2026-12-18T02:18:08Z"><div class="level-top"><span class="type-label">QUIZ</span><span class="availability">36 questions</span></div><h2><a class="training-title-link" href="../training/pci-dss-numeric-quiz.html?v=20261218-2">PCI DSS 4.0.1 Training</a></h2><p class="level-description">Numerical requirements and frequencies.</p><a class="exercise-thumbnail pci-quiz-thumbnail" href="../training/pci-dss-numeric-quiz.html?v=20261218-2" aria-label="Open PCI DSS numerical requirements quiz" data-content-html="../training/pci-dss-numeric-quiz.html" data-capture-selector="#quiz"><span class="pci-card-icon" aria-hidden="true"></span><span aria-hidden="true">PCI</span></a></article>
     <article class="level-card security-awareness-card" data-education-updated="2026-12-27T04:36:50.841Z"><div class="level-top"><span class="type-label">NOTICE</span><span class="availability">1 notice</span><span class="media-updated" style="color:#1685b5">AUTO UPDATE</span></div><h2><a class="training-title-link" href="../training/security-awareness.html">Security Awareness</a></h2><p class="level-description">Security notices and practical precautions, prioritizing Japan.</p><a class="exercise-thumbnail" href="../training/security-awareness.html" aria-label="Open Security Awareness" data-content-html="../training/security-awareness.html" data-capture-selector=".notice"><div class="thumb-phone" aria-hidden="true">Bank app<span>Unsupported iOS</span><span>Verify safely</span></div><div class="thumb-window" aria-hidden="true"><div class="thumb-header">Security Awareness</div><strong>Mobile banking</strong><div class="thumb-row"></div><div class="thumb-row short"></div></div></a></article>
   </div>
-  <div class="education-column education-mobile" role="group" aria-label="Education materials, most recently added or updated first" hidden></div>
+  <div class="education-column education-mobile" role="group" aria-label="Education materials" hidden></div>
   <!-- Temporarily hidden: <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 3</span></div><h2>Intermediate</h2><p class="level-description">Investigate convincing impersonation and multi-step attacks.</p><div class="level-actions"><span>Under Construction</span></div></article> -->
   <!-- Temporarily hidden: <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 4</span></div><h2>Advanced</h2><p class="level-description">Respond to complex incidents and social-engineering attempts.</p><div class="level-actions"><span>Under Construction</span></div></article> -->
   <!-- Temporarily hidden: <article class="level-card pending"><div class="level-top"><span class="type-label">EXERCISE 5</span></div><h2>Expert</h2><p class="level-description">Evaluate subtle risks and make defensible security decisions.</p><div class="level-actions"><span>Under Construction</span></div></article> -->
@@ -509,6 +517,7 @@ loadChunkedVideos();
   const practiceCards = [...practice.querySelectorAll('.level-card')];
   const cards = [...videoCards, ...practiceCards];
   const narrow = matchMedia('(max-width:620px)');
+  const wide = matchMedia('(min-width:1000px)');
   const date = card => Date.parse(card.dataset.educationUpdated || '') || 0;
   const latest = list => {
     const ordered=[...list].sort((a,b)=>date(b)-date(a));
@@ -521,7 +530,13 @@ loadChunkedVideos();
     ordered.forEach((card,i)=>{const at=parent.children[i];if(at!==card)parent.insertBefore(card,at||null);});
   }
   function arrange() {
-    if (narrow.matches) {
+    if (wide.matches) {
+      const v=latest(videoCards), p=latest(practiceCards), ordered=[];
+      for(let i=0;i<Math.max(v.length,p.length);i++){if(v[i])ordered.push(v[i]);if(p[i])ordered.push(p[i]);}
+      mobile.hidden=false;
+      place(mobile,ordered);
+      videos.hidden=practice.hidden=true;
+    } else if (narrow.matches) {
       mobile.hidden=false;
       place(mobile,latest(cards));
       videos.hidden=practice.hidden=true;
@@ -534,6 +549,7 @@ loadChunkedVideos();
   }
   arrange();
   narrow.addEventListener('change', arrange);
+  wide.addEventListener('change', arrange);
   // Use the publication source's actual history for subsequent updates.
   const observer = new MutationObserver(records=>{
     if(records.some(record=>record.attributeName==='data-education-updated')) arrange();
