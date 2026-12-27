@@ -1,45 +1,21 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
-    "id": "sbc-medical-password-breach",
-    "title": "SBC Medical Group — Password Data Breach",
-    "country": "Japan",
-    "published": "Nov. 19, 2026",
-    "summary": "SBC (Shonan Beauty Clinic) confirmed a database breach on Nov. 16. Basic personal data of about 1.62 million people was affected, including passwords historically stored without encryption.",
-    "risk": "Stolen passwords may enable account takeover if reused elsewhere.",
-    "actions": [
-      "Change affected passwords, including reused passwords on other services.",
-      "Use unique passwords and enable MFA where available.",
-      "Report suspicious activity to the Service Desk."
-    ],
-    "breachDiagram": true,
-    "sources": [
-      {
-        "label": "SBC Medical Group — Official statement (Japanese)",
-        "url": "https://prtimes.com/main/html/rd/p/000000416.000097803.html"
-      },
-      {
-        "label": "ITmedia NEWS — Nov. 20, 2026 (Japanese)",
-        "url": "https://www.itmedia.co.jp/news/article/2611/20/2000003355/"
-      }
-    ]
-  },
-  {
     "id": "unsupported-ios-mobile-banking",
     "addedAt": "2026-12-27T04:36:50.841Z",
     "addedBy": "manual",
     "title": "Unsupported Mobile OS",
     "country": "Japan",
-    "published": "December 2026",
-    "summary": "Unsupported devices may lose banking app access. iPhone 7 cannot run iOS 16 or later.",
-    "risk": "Service disruption and credential exposure.",
+    "published": "Dec. 23, 2026",
+    "summary": "Unsupported devices may lose banking app access. iPhone 7 cannot run iOS 16 or later. On Dec. 23, Docomo SMTB Net Bank raised its minimum supported version to iOS 18.7.7.",
+    "risk": "Availability risk: Unsupported devices may lose access to banking services. At Docomo SMTB Net Bank, users who cannot complete the required app-based multi-factor authentication (MFA) cannot complete bank transfers that require it, even from a PC. The bank account itself is not suspended; bank-approved alternatives may be available.",
     "illustration": {
       "name": "Docomo SMTB Net Bank",
       "device": "Company-issued iPhone 7",
       "status": "App authentication unavailable",
-      "reason": "PC transfer blocked: app-based two-factor authentication required.",
+      "reason": "PC bank transfer blocked: required app-based multi-factor authentication (MFA) cannot be completed.",
       "warning": "Arrange an approved device replacement before support ends.",
-      "outcome": "Never bypass two-factor authentication.",
+      "outcome": "Never bypass multi-factor authentication.",
       "caption": "Illustration only."
     },
     "actions": [
@@ -63,6 +39,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Apple — iOS 16 compatible devices",
         "url": "https://support.apple.com/ja-jp/103267"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval",
+        "url": "https://www.netbk.co.jp/contents/lineup/smartauth-neo/deal-approval/"
       }
     ],
     "factsHeading": "Examples in Japan",
@@ -75,8 +55,32 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "name": "Docomo SMTB Net Bank",
         "value": "iOS 18.7.7 or later",
-        "date": "Below iOS 18: phased from Dec. 24; iOS 18–18.7.6: from Dec. 28, 2026",
-        "detail": "PC transfers requiring app-based two-factor authentication cannot be completed without the app."
+        "date": "Below iOS 18: phased from Dec. 24, 17:00 JST; iOS 18–18.7.6: from Dec. 28, 10:00 JST.",
+        "detail": "Smart Authentication NEO: without the registered app, transfers requiring app-based MFA cannot be completed, including on a PC."
+      }
+    ]
+  },
+  {
+    "id": "sbc-medical-password-breach",
+    "title": "SBC Medical Group — Password Data Breach",
+    "country": "Japan",
+    "published": "Nov. 19, 2026",
+    "summary": "SBC (Shonan Beauty Clinic) confirmed a database breach on Nov. 16. Basic personal data of about 1.62 million people was affected, including passwords historically stored without encryption.",
+    "risk": "Stolen passwords may enable account takeover if reused elsewhere.",
+    "actions": [
+      "Change affected passwords, including reused passwords on other services.",
+      "Use unique passwords and enable MFA where available.",
+      "Report suspicious activity to the Service Desk."
+    ],
+    "breachDiagram": true,
+    "sources": [
+      {
+        "label": "SBC Medical Group — Official statement (Japanese)",
+        "url": "https://prtimes.com/main/html/rd/p/000000416.000097803.html"
+      },
+      {
+        "label": "ITmedia NEWS — Nov. 20, 2026 (Japanese)",
+        "url": "https://www.itmedia.co.jp/news/article/2611/20/2000003355/"
       }
     ]
   }
