@@ -219,8 +219,8 @@ window.EXERCISE_CASES = [
     "url": "https://learning.sakuraba-learning.com/employee/login",
     "kind": "login",
     "signature": [
-      "Mika Tanaka | Human Resources, JSIdaho",
-      "Mika Tanaka | Human Resources, JSIdaho"
+      "Jessy Shinohara | Human Resources, JSIdaho",
+      "Jessy Shinohara | Human Resources, JSIdaho"
     ],
     "signaturePhoto": "employee-signature",
     "explain": [
