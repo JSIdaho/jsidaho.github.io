@@ -262,3 +262,8 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 .topbar>div:first-child{width:100%;min-width:0}
 .question-heading-row{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;width:100%}
 .scenario-added{margin:0 0 5px auto;color:#b91c1c;font-size:13px;line-height:1.4;font-weight:700;text-align:right;overflow-wrap:anywhere;letter-spacing:normal}
+
+.subject-row:has(.mail-urgency:not([hidden])){flex-wrap:wrap;row-gap:4px}.mail-urgency{flex-basis:100%;font-size:13px;font-weight:700;line-height:1.5;color:#b91c1c;overflow-wrap:anywhere}
+
+/* Distinguish the internal travel portal from the external paid advertisement. */
+.travel-portal-title{margin:-9px -9px 8px;padding:8px 9px;background:#e4edf5;border-bottom:1px solid #b9cbd6;border-radius:7px 7px 0 0;color:#173b59}.travel-feed{margin-top:20px;border-color:#b8c5ce}.travel-feed-header{flex-wrap:wrap;gap:6px}.travel-ad-label{background:#fff1d6;color:#804500;border:1px solid #d49a41;border-radius:4px;padding:3px 6px;font-size:10px;font-weight:800;letter-spacing:.35px}.travel-poster-copy .travel-poster-brand{font-size:14px;font-weight:800;letter-spacing:.15px;margin-bottom:3px}.travel-poster{height:140px}

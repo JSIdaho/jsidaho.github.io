@@ -71,8 +71,8 @@ window.EXERCISE_CASES = [
       "Sponsored travel offer"
     ],
     "name": [
-      "RakuRaku Travel",
-      "RakuRaku Travel"
+      "Raku Reku Travel",
+      "Raku Reku Travel"
     ],
     "email": "offers.rakurakutravel.com",
     "replyTo": "",
@@ -96,8 +96,8 @@ window.EXERCISE_CASES = [
     "confirmLabel": "Open advertised page (simulation)",
     "alert": "Possible mobile device compromise! — Simulation",
     "explain": [
-      "Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise.",
-      "Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise."
+      "The contracted agency is RakuRaku Travel, but the sponsored advertisement uses the lookalike name Raku Reku Travel. Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise.",
+      "The contracted agency is RakuRaku Travel, but the sponsored advertisement uses the lookalike name Raku Reku Travel. Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise."
     ],
     "clues": [],
     "relatedIncident": {
@@ -113,6 +113,7 @@ window.EXERCISE_CASES = [
     "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/",
     "travelVisual": {
       "agency": "RakuRaku Travel",
+      "advertiser": "Raku Reku Travel",
       "destination": "Tottori City",
       "company": "JSIdaho"
     },
@@ -867,6 +868,7 @@ window.EXERCISE_CASES = [
   },
   {
     "id": "remote-support",
+    "mailUrgency": "Urgent! · Reply required · Due: ASAP",
     "channel": "email",
     "category": [
       "Workplace interaction",

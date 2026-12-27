@@ -49,7 +49,7 @@
   $('question-number').textContent=`Question ${current+1} of ${cases.length}`;
   $('progress-text').textContent=L([`${answers.filter(Boolean).length} / ${cases.length} questions completed`,`${answers.filter(Boolean).length} / ${cases.length} questions completed`]);$('progress-bar').style.width=(answers.filter(Boolean).length/cases.length*100)+'%';$('score').textContent=sum();
   $('case-list').replaceChildren(...cases.map((item,i)=>{const b=el('button','case-button'+(i===current?' current':'')+(answers[i]?' done':''));b.dataset.case=String(i);b.append(el('span','case-number',answers[i]?'✓':String(i+1).padStart(2,'0')),el('span','',L(item.label)));b.disabled=false;b.setAttribute('aria-current',i===current?'step':'false');return b;}));
-  $('mail-subject').textContent=L(c.subject);$('mail-category').textContent=L(c.category);$('sender-name').textContent=L(c.name);$('sender-email').textContent=c.email;$('sender-avatar').textContent=L(c.name).slice(0,1);$('mail-time').textContent=c.time;$('mail-number').textContent=String(current+1).padStart(2,'0')+' / '+String(cases.length).padStart(2,'0');
+  $('mail-subject').textContent=L(c.subject);const urgency=$('mail-urgency');urgency.hidden=!c.mailUrgency;urgency.textContent=c.mailUrgency?'⚑ '+c.mailUrgency:'';$('mail-category').textContent=L(c.category);$('sender-name').textContent=L(c.name);$('sender-email').textContent=c.email;$('sender-avatar').textContent=L(c.name).slice(0,1);$('mail-time').textContent=c.time;$('mail-number').textContent=String(current+1).padStart(2,'0')+' / '+String(cases.length).padStart(2,'0');
   $('sender-details').replaceChildren();for(const [label,value] of (channel==='email'?[['From',c.email],['Reply-To',c.replyTo],['Known company domain','jsidaho.com']]:[['Contact',c.email]])){const p=el('p');p.append(el('strong','',label+' '),document.createTextNode(value));$('sender-details').append(p);} $('sender-details').hidden=!checks[current].has(0);$('details-toggle').setAttribute('aria-expanded',String(checks[current].has(0)));
   $('mail-body').replaceChildren(...c.body.map(p=>el('p','',L(p))));if(visualEvidence[c.id])$('mail-body').replaceChildren(renderVisualEvidence(c));$('mail-signature').textContent=L(c.signature);
   const area=$('mail-interactions');area.replaceChildren();
@@ -94,16 +94,16 @@
   const context=el('section','travel-context');
   const device=el('div','travel-device');device.append(el('span','travel-icon','▣'),el('strong','','Company-managed iPhone'));
   const portal=el('div','travel-portal');
-  const portalTitle=el('div','travel-portal-title');portalTitle.append(el('span','travel-icon','🏢'),el('strong','',v.company+' · Travel portal'));
+  const portalTitle=el('div','travel-portal-title');portalTitle.append(el('span','travel-icon','🏢'),el('strong','',v.company+' Intranet · Travel Portal'));
   const supplier=el('div','travel-supplier');const supplierInfo=el('div','');supplierInfo.append(el('small','','Contracted travel agency'),el('strong','',v.agency));supplier.append(el('span','travel-logo','R✈'),supplierInfo);
   const trip=el('div','travel-trip');trip.append(el('span','','💼 Business trip'),el('span','','📍 '+v.destination));
   const status=el('div','travel-portal-status');status.append(el('span','','Offer listing'),el('strong','','Not listed'));
   portal.append(portalTitle,supplier,trip,status);context.append(device,portal);
   const feed=el('section','travel-feed');
-  const feedTitle=el('div','travel-feed-header');feedTitle.append(el('strong','','Social Feed'),el('span','','⌕  ☰'));
+  const feedTitle=el('div','travel-feed-header');feedTitle.append(el('strong','','Social Media Feed'),el('span','travel-ad-label','ADVERTISEMENT'));
   const ad=el('article','travel-sponsored-ad');
-  const header=el('div','travel-ad-header');const brand=el('div','travel-ad-brand');brand.append(el('strong','',v.agency),el('small','','Sponsored · 🌐'));header.append(el('span','travel-logo','R✈'),brand,el('span','travel-ad-menu','···'));
-  const poster=el('div','travel-poster');const cloud=el('span','travel-cloud','☁');cloud.setAttribute('aria-hidden','true');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',v.destination),el('span','','Flight + Hotel'));poster.append(cloud,plane,copy);
+  const header=el('div','travel-ad-header');const brand=el('div','travel-ad-brand');brand.append(el('strong','',v.advertiser),el('small','','Sponsored · Paid advertisement'));header.append(el('span','travel-logo','R✈'),brand,el('span','travel-ad-menu','···'));
+  const poster=el('div','travel-poster');const cloud=el('span','travel-cloud','☁');cloud.setAttribute('aria-hidden','true');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('span','travel-poster-brand',v.advertiser),el('small','','BUSINESS TRAVEL'),el('strong','',v.destination),el('span','','Flight + Hotel'));poster.append(cloud,plane,copy);
   const offer=action(L(c.cta),'link','travel-offer-cta hover-url');offer.title='Destination: '+c.url;offer.dataset.destination=c.url;offer.setAttribute('aria-label',L(c.cta)+' — destination: '+c.url);
   const tools=el('div','travel-ad-tools');tools.append(action('Link details','inspect','inspect-link'));
   ad.append(header,poster,offer,tools);feed.append(feedTitle,ad);area.append(context,feed);
@@ -238,11 +238,11 @@ function showFeedback(a){
  }
  function showTravelBooking(c){
   opened[current]=true;checks[current].add(1);showChecks();
-  modal(c.travelVisual.agency,'elementary');
+  modal(c.travelVisual.advertiser,'elementary');
   const b=$('modal-body');b.replaceChildren();
   const browser=el('section','training-browser travel-browser');
-  const bar=el('div','training-browser-bar');bar.append(el('span','browser-tab','✈ '+c.travelVisual.agency),el('div','browser-address','🔒  '+c.url));
-  const site=el('div','travel-booking-site');const mast=el('div','travel-booking-mast');mast.append(el('span','travel-logo','R✈'),el('strong','',c.travelVisual.agency),el('span','','☰'));
+  const bar=el('div','training-browser-bar');bar.append(el('span','browser-tab','✈ '+c.travelVisual.advertiser),el('div','browser-address','🔒  '+c.url));
+  const site=el('div','travel-booking-site');const mast=el('div','travel-booking-mast');mast.append(el('span','travel-logo','R✈'),el('strong','',c.travelVisual.advertiser),el('span','','☰'));
   const hero=el('div','travel-poster');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',c.travelVisual.destination),el('span','','Flight + Hotel'));hero.append(plane,copy);
   const offer=el('div','travel-booking-offer');offer.append(el('strong','','Business travel package'),el('span','','✈  Round trip'),el('span','','▣  Hotel included'),action('Check availability','elementary-confirm','travel-offer-cta'));
   site.append(mast,hero,offer);browser.append(bar,site);b.append(browser,el('p','demo-note','Training simulation only. No external website is opened and no booking is made.'));
