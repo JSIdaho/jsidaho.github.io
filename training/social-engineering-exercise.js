@@ -24,26 +24,17 @@
   const channel=c.channel||'email', mobile=channel==='sms'||channel==='social', live=channel==='phone'||channel==='person';
   const instagram=c.id==='instagram-drive-by';
   if(instagram)document.querySelector('[data-i="report"]').textContent='Report suspicious link';else if(c.id==='web-popup')document.querySelector('[data-i="report"]').textContent='Report suspicious pop-up';
-  const panel=document.querySelector('.mail');panel.dataset.channel=channel;panel.dataset.scenario=c.travelVisual?'travel-ad':'';$('ios-status').hidden=!(mobile||channel==='phone');$('ios-time').textContent=c.time;
+  const panel=document.querySelector('.mail');panel.dataset.channel=channel;panel.dataset.scenario=c.travelVisual?'travel-ad':visualEvidence[c.id]?'evidence':'';$('ios-status').hidden=!(mobile||channel==='phone');$('ios-time').textContent=c.time;
   document.querySelector('[data-i="trainingMail"]').textContent=({email:'TRAINING EMAIL',sms:'SMS · MOBILE',social:'SOCIAL MEDIA · MOBILE',teams:'MICROSOFT TEAMS · CHAT',phone:'INCOMING CALL',person:'FACE-TO-FACE',web:'WEB · WEBSITE'})[channel];
   if(instagram)document.querySelector('[data-i="trainingMail"]').textContent='INSTAGRAM · PROFILE (SIMULATION)';
   $('recipient-text').hidden=channel!=='email';$('scenario-count').textContent=cases.length;$('max-score').textContent='/ '+cases.length;
 
   $('question-number').textContent=`Question ${current+1} of ${cases.length}`;
-  const added=$('question-added'), addedAt=Date.parse(c.newSince||'');
-  added.hidden=!Number.isFinite(addedAt);
-  added.textContent='';
-  added.removeAttribute('datetime');
-  if(!added.hidden){
-   const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',month:'short',day:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(addedAt)).map(p=>[p.type,p.value]));
-   added.dateTime=new Date(addedAt).toISOString();
-   added.textContent=`${parts.month}. ${parts.day}. ${parts.year} ${parts.hour}:${parts.minute} JST Added`;
-  }
   $('progress-text').textContent=L([`${answers.filter(Boolean).length} / ${cases.length} questions completed`,`${answers.filter(Boolean).length} / ${cases.length} questions completed`]);$('progress-bar').style.width=(answers.filter(Boolean).length/cases.length*100)+'%';$('score').textContent=sum();
   $('case-list').replaceChildren(...cases.map((item,i)=>{const b=el('button','case-button'+(i===current?' current':'')+(answers[i]?' done':''));b.dataset.case=String(i);b.append(el('span','case-number',answers[i]?'✓':String(i+1).padStart(2,'0')),el('span','',L(item.label)));b.disabled=!answers[i]&&i!==answers.findIndex(x=>!x);b.setAttribute('aria-current',i===current?'step':'false');return b;}));
   $('mail-subject').textContent=L(c.subject);$('mail-category').textContent=L(c.category);$('sender-name').textContent=L(c.name);$('sender-email').textContent=c.email;$('sender-avatar').textContent=L(c.name).slice(0,1);$('mail-time').textContent=c.time;$('mail-number').textContent=String(current+1).padStart(2,'0')+' / '+String(cases.length).padStart(2,'0');
   $('sender-details').replaceChildren();for(const [label,value] of (channel==='email'?[['From',c.email],['Reply-To',c.replyTo],['Known company domain','jsidaho.com']]:[['Contact',c.email]])){const p=el('p');p.append(el('strong','',label+' '),document.createTextNode(value));$('sender-details').append(p);} $('sender-details').hidden=!checks[current].has(0);$('details-toggle').setAttribute('aria-expanded',String(checks[current].has(0)));
-  $('mail-body').replaceChildren(...c.body.map(p=>el('p','',L(p))));$('mail-signature').textContent=L(c.signature);
+  $('mail-body').replaceChildren(...c.body.map(p=>el('p','',L(p))));if(visualEvidence[c.id])$('mail-body').replaceChildren(renderVisualEvidence(c));$('mail-signature').textContent=L(c.signature);
   const area=$('mail-interactions');area.replaceChildren();
   if(live){if(channel==='phone'){const row=el('div','phone-action-row');row.append(callControl('End call','verify'),callControl('Pick up the call','pick-up-call'));area.append(row);}else{const row=el('div','phone-action-row');row.append(action('Decline entry','verify','mail-cta'),action('Let them in','unsafe-live','mail-cta phone-pick-up'));area.append(row);}}
   if(c.travelVisual){renderTravelFeed(area,c);}else if(c.id==='web-popup'){renderWebPopup(area,c);}else if(c.id==='ai-usage-upgrade'){
@@ -60,6 +51,26 @@
   if(c.kind==='reply')area.append(action(L(['Reply','Reply']),'reply','reply-button'));
   document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a && !(c.kind==='executable' && b.dataset.action==='attachment'));showChecks();
   $('feedback').hidden=!a;$('next').hidden=!a;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?L(['View results','View results']):T('next');
+ }
+ // Only visual elements that communicate the actual scenario; no unrelated illustrations.
+ const visualEvidence={
+  'fake-job-interview-coding-test':{tone:'indigo',icon:'▤',title:'Technical interview assessment',subtitle:'Noveriq Systems · Software engineering interview',rows:[['Assignment','Project files & sample data'],['Included','Setup instructions'],['Requested device','Company PC']],note:'Prepare for the live coding interview.'},
+  'delivery':{tone:'amber',icon:'▣',title:'Parcel on hold',subtitle:'Delivery notification',rows:[['Delivery status','On hold'],['Delivery fee','Outstanding'],['Next step','Arrange redelivery']]},
+  'mobile-roaming-overdue':{tone:'blue',icon:'▮',title:'Mobile account notice',subtitle:'Billing',rows:[['Payment status','Overdue'],['Service suspension','Today unless paid'],['Affected services','Telephone · International roaming']],note:'Complete payment to continue service.'},
+  'instagram':{tone:'berry',icon:'▧',title:'Workplace photo feature',subtitle:'Industry event organizer · Social media',rows:[['Participation','Verification required'],['Requested photo','Employee access badge']]},
+  'quishing':{tone:'amber',icon:'▦',title:'Parcel confirmation',subtitle:'Delivery notification',rows:[['Delivery','Confirmation required'],['Method','Scan a QR code']]},
+  'mfa-fatigue':{tone:'blue',icon:'▣',title:'Sign-in approval request',subtitle:'Account security',rows:[['Approval request','Pending again'],['Your recent activity','No sign-in initiated']]},
+  'oauth-consent':{tone:'teal',icon:'▤',title:'New document app',subtitle:'External collaboration',rows:[['Purpose','Team document collaboration'],['Access request','Review proposed permissions']]},
+  'corporate-relief':{tone:'green',icon:'¥',title:'Relief payment',subtitle:'Following a publicly reported breach',amount:'USD 500',rows:[['Recipient','Affected company'],['Required for registration','Bank details']]},
+  'compromised-contact-form':{tone:'teal',icon:'▣',title:'Contact us',subtitle:'Veltrion Supply · Official website',rows:[['Contact form','Full name'],['','Email address'],['','Inquiry details']]},
+  'instagram-drive-by':{tone:'berry',icon:'▧',title:'Gallery updates',subtitle:'Public social-media profile',rows:[['Profile','Unfamiliar'],['Gallery','External photo collection']],note:'Viewed on a work device.'}
+ };
+ function renderVisualEvidence(c){
+   const v=visualEvidence[c.id], card=el('section','evidence-card evidence-'+v.tone);
+   const h=el('header','evidence-header');const title=el('div','evidence-title');title.append(el('strong','',v.title),el('small','',v.subtitle));const icon=el('span','evidence-icon',v.icon);icon.setAttribute('aria-hidden','true');h.append(icon,title);card.append(h);
+   if(v.amount)card.append(el('div','evidence-amount',v.amount));
+   const rows=el('div','evidence-rows');for(const [label,value] of v.rows){const row=el('div','evidence-row');if(label)row.append(el('span','',label));row.append(el('strong','',value));rows.append(row);}
+   card.append(rows);if(v.note)card.append(el('div','evidence-note',v.note));return card;
  }
  function renderTravelFeed(area,c){
   const v=c.travelVisual;
