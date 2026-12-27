@@ -15,7 +15,7 @@
   const channel=c.channel||'email', mobile=channel==='sms'||channel==='social', live=channel==='phone'||channel==='person';
   const instagram=c.id==='instagram-drive-by';
   if(instagram)document.querySelector('[data-i="report"]').textContent='Report suspicious link';else if(c.id==='web-popup')document.querySelector('[data-i="report"]').textContent='Report suspicious pop-up';
-  const panel=document.querySelector('.mail');panel.dataset.channel=channel;$('ios-status').hidden=!(mobile||channel==='phone');$('ios-time').textContent=c.time;
+  const panel=document.querySelector('.mail');panel.dataset.channel=channel;panel.dataset.scenario=c.travelVisual?'travel-ad':'';$('ios-status').hidden=!(mobile||channel==='phone');$('ios-time').textContent=c.time;
   document.querySelector('[data-i="trainingMail"]').textContent=({email:'TRAINING EMAIL',sms:'SMS · MOBILE',social:'SOCIAL MEDIA · MOBILE',teams:'MICROSOFT TEAMS · CHAT',phone:'INCOMING CALL',person:'FACE-TO-FACE',web:'WEB · WEBSITE'})[channel];
   if(instagram)document.querySelector('[data-i="trainingMail"]').textContent='INSTAGRAM · PROFILE (SIMULATION)';
   $('recipient-text').hidden=channel!=='email';$('scenario-count').textContent=cases.length;$('max-score').textContent='/ '+cases.length;
@@ -37,7 +37,7 @@
   $('mail-body').replaceChildren(...c.body.map(p=>el('p','',L(p))));$('mail-signature').textContent=L(c.signature);
   const area=$('mail-interactions');area.replaceChildren();
   if(live){if(channel==='phone'){const row=el('div','phone-action-row');row.append(callControl('End call','verify'),callControl('Pick up the call','pick-up-call'));area.append(row);}else{const row=el('div','phone-action-row');row.append(action('Decline entry','verify','mail-cta'),action('Let them in','unsafe-live','mail-cta phone-pick-up'));area.append(row);}}
-  if(c.id==='web-popup'){renderWebPopup(area,c);}else if(c.id==='ai-usage-upgrade'){
+  if(c.travelVisual){renderTravelFeed(area,c);}else if(c.id==='web-popup'){renderWebPopup(area,c);}else if(c.id==='ai-usage-upgrade'){
     const notification=el('section','ai-limit-notification');
     const badge=el('div','ai-limit-icon','✦');badge.setAttribute('aria-hidden','true');
     notification.append(badge,el('h3','','AI Usage Limit Reached'),...c.body.map(p=>el('p','',L(p))));
@@ -51,6 +51,26 @@
   if(c.kind==='reply')area.append(action(L(['Reply','Reply']),'reply','reply-button'));
   document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a && !(c.kind==='executable' && b.dataset.action==='attachment'));showChecks();
   $('feedback').hidden=!a;$('next').hidden=!a;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?L(['View results','View results']):T('next');
+ }
+ function renderTravelFeed(area,c){
+  const v=c.travelVisual;
+  const context=el('section','travel-context');
+  const device=el('div','travel-device');device.append(el('span','travel-icon','▣'),el('strong','','Company-managed iPhone'));
+  const portal=el('div','travel-portal');
+  const portalTitle=el('div','travel-portal-title');portalTitle.append(el('span','travel-icon','🏢'),el('strong','',v.company+' · Travel portal'));
+  const supplier=el('div','travel-supplier');const supplierInfo=el('div','');supplierInfo.append(el('small','','Contracted travel agency'),el('strong','',v.agency));supplier.append(el('span','travel-logo','A✈'),supplierInfo);
+  const trip=el('div','travel-trip');trip.append(el('span','','💼 Business trip'),el('span','','📍 '+v.destination));
+  const status=el('div','travel-portal-status');status.append(el('span','','Offer listing'),el('strong','','Not listed'));
+  portal.append(portalTitle,supplier,trip,status);context.append(device,portal);
+  const feed=el('section','travel-feed');
+  const feedTitle=el('div','travel-feed-header');feedTitle.append(el('strong','','Social Feed'),el('span','','⌕  ☰'));
+  const ad=el('article','travel-sponsored-ad');
+  const header=el('div','travel-ad-header');const brand=el('div','travel-ad-brand');brand.append(el('strong','',v.agency),el('small','','Sponsored · 🌐'));header.append(el('span','travel-logo','A✈'),brand,el('span','travel-ad-menu','···'));
+  const poster=el('div','travel-poster');const cloud=el('span','travel-cloud','☁');cloud.setAttribute('aria-hidden','true');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',v.destination),el('span','','Flight + Hotel'));poster.append(cloud,plane,copy);
+  const offer=action(L(c.cta),'link','travel-offer-cta hover-url');offer.title='Destination: '+c.url;offer.dataset.destination=c.url;offer.setAttribute('aria-label',L(c.cta)+' — destination: '+c.url);
+  const tools=el('div','travel-ad-tools');tools.append(action('Link details','inspect','inspect-link'));
+  ad.append(header,poster,offer,tools);feed.append(feedTitle,ad);area.append(context,feed);
+  if(checks[current].has(1))area.append(el('div','url-preview',c.url));
  }
  function renderWebPopup(area,c){
  const browser=el('section','training-browser');
@@ -90,7 +110,7 @@ function showFeedback(a){
    if(!incident){section.hidden=true;return;}
    const heading=el('h3','related-incident-heading','Related security incident');
    heading.id=headingId;
-   const meta=el('p','incident-meta',incident.kind+' · '+incident.date);
+   const meta=el('p','incident-meta',incident.kind+' · '+incident.date);const location=el('p','incident-location','Country / region: '+(incident.location||'Not disclosed'));
    const title=el('h4','incident-title',incident.title);
    const overview=el('p','incident-summary',incident.summary);
    const context=el('p','incident-relevance');
@@ -102,7 +122,7 @@ function showFeedback(a){
      link.href=incident.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
      source.append(link);
    }else source.append(document.createTextNode(incident.sourceLabel));
-   section.append(heading,meta,title,overview,context,source);
+   section.append(heading,meta,location,title,overview,context,source);
    section.hidden=false;
  }
  function showAnswer(){
