@@ -271,3 +271,6 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 .question-category-top{grid-column:1/-1;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:44px;padding:10px 12px;border:1px solid #7594af;border-radius:5px;background:#e9f1f7;color:#173b59;font-size:14px;font-weight:700;text-align:center;text-decoration:none}.question-category-top:hover{background:#dbe9f4;color:var(--navy)}.question-category-top:focus-visible{outline:3px solid #79b4fb;outline-offset:2px}.answer-category-top{margin-top:8px}.top-controls:empty{display:none}
 
 .travel-breakfast{margin:4px 0 0;overflow:hidden;border:1px solid #dce4e9;background:#fff;border-radius:8px}.travel-breakfast-photo{display:block;width:100%;height:auto;aspect-ratio:1000/563;object-fit:cover}.travel-breakfast figcaption{padding:9px 10px;color:#173b59;font-size:14px;font-weight:750;line-height:1.4}
+
+/* Static employee portrait in a simulated email signature. */
+.signature-employee-photo{display:block;width:64px;height:64px;object-fit:cover;border-radius:50%;margin:0 0 6px;animation:none!important;transition:none!important;}
