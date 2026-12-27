@@ -12,9 +12,9 @@ html:has(body.regulation-reader.regulation-4cm-trial){scrollbar-gutter:stable bo
 body{margin:0;background:#e8e9e5;color:#263142;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 header{position:sticky;top:0;z-index:5;background:#fafaf8;border-bottom:1px solid #c5c9be;padding:10px 16px}
 .toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
-#title{font-size:15px;font-weight:600;text-align:center;margin:0 0 8px;overflow-wrap:anywhere;padding-inline:145px}
+#title{font-size:15px;font-weight:600;text-align:center;margin:0 0 8px;overflow-wrap:anywhere;padding-inline:235px}
 .capstone-purpose{position:absolute;left:16px;top:12px;color:#69746f;font-size:10px;line-height:1.4;font-weight:500;white-space:nowrap}
-@media(max-width:700px){.capstone-purpose{position:static;display:block;margin-bottom:4px}#title{padding-inline:0}}
+@media(max-width:850px){.capstone-purpose{position:static;display:block;margin-bottom:4px}#title{padding-inline:0}}
 button,a.control,input{min-height:36px;border:1px solid #a5aa9d;border-radius:4px;background:#fff;color:#263142;font:inherit;padding:5px 10px}
 button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
 a.control{text-decoration:none;display:inline-flex;align-items:center}
@@ -29,7 +29,7 @@ main{padding-block:18px;padding-inline:20%;overflow:auto;min-height:70vh}
 canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none;-webkit-user-select:none}
 .page-links{position:absolute;inset:0;pointer-events:none}
 .document-status-labels{position:absolute;left:2%;top:1.5%;display:flex;align-items:center;gap:6px;font:700 10px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;pointer-events:none;user-select:none;z-index:2}
-.document-status-auto{color:#087da5}.document-status-recent{color:#b42318}
+.document-status-recent{color:#b42318}
 .document-status-labels[hidden],.document-status-labels [hidden]{display:none!important}
 .page-links a,.page-links button{position:absolute;pointer-events:auto;display:block;border:0;background:transparent;padding:0;min-height:0;border-radius:0}
 .page-links a:hover,.page-links button:hover{background:#a9bd5128}
@@ -59,7 +59,7 @@ body.regulation-reader #red-updates-list,body.regulation-reader #red-update-inci
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261227-unified-category"><script defer src="/assets/portfolio-nav.js?v=20261227-unified-category"></script><script defer src="/assets/portfolio-analytics.js?v=20261218-visits-nav"></script></head>
 <body>
 <header aria-label="Document controls">
-<span class="capstone-purpose">Capstone purpose only</span>
+<span class="capstone-purpose">For use in a graduate capstone project only</span>
 <h1 id="title">Document viewer</h1>
 <div class="toolbar">
 <a id="back" class="control" href="../index.html">Back to Category</a>
@@ -78,6 +78,6 @@ body.regulation-reader #red-updates-list,body.regulation-reader #red-update-inci
 <div id="pages" aria-label="Document pages"></div>
 </main>
 <dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
-<script type="module" src="./viewer.mjs?v=20261227-compact-document-status"></script>
+<script type="module" src="./viewer.mjs?v=20261227-capstone-viewer"></script>
 </body>
 </html>

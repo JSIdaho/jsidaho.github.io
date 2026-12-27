@@ -23,21 +23,18 @@ let documentStatus={auto:autoUpdatePDFs.has(requested),stamp:0};
 function refreshDocumentStatus(){
  const age=Date.now()-documentStatus.stamp;
  for(const badges of document.querySelectorAll('.document-status-labels')){
-   const auto=badges.querySelector('.document-status-auto');
    const updated=badges.querySelector('.document-status-recent');
-   auto.hidden=!documentStatus.auto;
    updated.textContent=documentStatus.auto?'REVISED':'NEW';
    updated.hidden=!(documentStatus.stamp>0&&age>=0&&age<statusWindow);
-   badges.hidden=auto.hidden&&updated.hidden;
+   badges.hidden=updated.hidden;
  }
 }
 function addDocumentStatus(slot){
  if(slot.number!==1)return;
  const badges=document.createElement('div');
  badges.className='document-status-labels';
- const auto=document.createElement('span');auto.className='document-status-auto';auto.textContent='AUTO UPDATE';
  const recent=document.createElement('span');recent.className='document-status-recent';
- badges.append(auto,recent);
+ badges.append(recent);
  slot.node.querySelector('.page-surface')?.append(badges);
  refreshDocumentStatus();
 }
