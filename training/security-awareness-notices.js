@@ -1,6 +1,29 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+  "id": "internet-facing-systems-review",
+  "title": "Internet-Facing Systems — Security Alert",
+  "country": "Japan",
+  "published": "October 2026; renewed guidance December 2026",
+  "summary": "IPA warned organizations to promptly review internet-facing applications and services, external services and retained data following unauthorized access and data leakage incidents.",
+  "risk": "Unauthorized access, data leakage and business disruption.",
+  "actions": [
+    "IT administrators: inventory internet-facing systems, review exposure and apply security updates through approved change management.",
+    "Review external service access and remove unnecessary privileges or obsolete accounts.",
+    "Review retained sensitive data and investigate unexpected access or configuration changes. Report anomalies to the Service Desk."
+  ],
+  "sources": [
+    {
+      "label": "Wakaru Security — October 12, 2026 briefing",
+      "url": "https://www.youtube.com/watch?v=31mTR3g1LFU"
+    },
+    {
+      "label": "IPA — year-end security precautions, December 17, 2026",
+      "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+    }
+  ]
+},
+  {
     "id": "unsupported-ios-mobile-banking",
     "addedAt": "2026-12-27T04:36:50.841Z",
     "addedBy": "manual",
