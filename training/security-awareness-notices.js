@@ -14,12 +14,12 @@ window.SECURITY_AWARENESS_NOTICES = [
       "device": "Company-issued iPhone 7",
       "status": "App authentication unavailable",
       "reason": "PC-only transfer unavailable: smartphone authentication required.",
-      "warning": "Contact the Service Desk for an approved device.",
+      "warning": "Arrange an approved device replacement before support ends.",
       "outcome": "Never bypass two-factor authentication.",
       "caption": "Illustration only."
     },
     "actions": [
-      "Contact the Service Desk for an approved device replacement.",
+      "Replace devices that cannot receive required software updates before support ends. For company-issued devices, contact the Service Desk early.",
       "Use only bank-approved authentication methods; never bypass two-factor authentication.",
       "If fraud is suspected, contact the bank and Service Desk immediately."
     ],
