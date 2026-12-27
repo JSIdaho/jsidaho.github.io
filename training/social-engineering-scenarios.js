@@ -56,7 +56,7 @@ window.EXERCISE_CASES = [
       "relevance": "The fictional sponsored offer illustrates how brand impersonation and a plausible advertisement can lure a user to a dangerous page. A vulnerable phone may be compromised by loading such a page without entering credentials. The exercise does not recreate the actual advertisement or exploit.",
       "sourceLabel": "Confiant — MoldyRoost primary threat research",
       "sourceUrl": "https://blog.confiant.com/p/moldyroost-a-malvertising-machine",
-      "location": "Global (including Japan)"
+      "location": "Japan and global"
     },
     "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/",
     "travelVisual": {
@@ -127,7 +127,7 @@ window.EXERCISE_CASES = [
       "relevance": "The real incident demonstrates why recruitment assignments must never be executed on an unapproved work device or a device connected to corporate resources.",
       "sourceLabel": "1Password incident report",
       "sourceUrl": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
-      "location": "United States (affected account records; intrusion location not disclosed)"
+      "location": "Canada and global"
     }
   },
   {
@@ -181,7 +181,7 @@ window.EXERCISE_CASES = [
       "relevance": "The training reminder in this exercise uses a different pretext but the same trust in HR communications. Confirm training in the known LMS.",
       "sourceLabel": "FBI — Building a Digital Defense Against PII (Part 2)",
       "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2",
-      "location": "United States (FBI advisory; individual incident locations not specified)"
+      "location": "United States"
     }
   },
   {
@@ -342,7 +342,7 @@ window.EXERCISE_CASES = [
       "relevance": "A caller claiming to be IT does not establish authority. Never disclose your login password; independently verify through the Service Desk.",
       "sourceLabel": "CISA / FBI joint advisory AA23-320A",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/2023-11/aa23-320a_scattered_spider_0.pdf",
-      "location": "United States (CISA/FBI advisory; other locations not specified)"
+      "location": "United States"
     }
   },
   {
@@ -524,7 +524,7 @@ window.EXERCISE_CASES = [
       "relevance": "The benefits-guide ZIP in this exercise is a fictional lure, analogous to the use of routine employment-related documents to lower suspicion.",
       "sourceLabel": "Microsoft Threat Intelligence",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/04/03/threat-actors-leverage-tax-season-to-deploy-tax-themed-phishing-campaigns/",
-      "location": "United States (tax-season themed campaign)"
+      "location": "United States"
     }
   },
   {
@@ -629,7 +629,7 @@ window.EXERCISE_CASES = [
       "relevance": "A real bank security team should not require you to read a one-time sign-in code to an unsolicited caller. Contact the bank independently.",
       "sourceLabel": "FBI — Account Takeover Fraud via Impersonation of Financial Institution Support",
       "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/account-takeover-fraud-via-impersonation-of-financial-institution-support",
-      "location": "United States (FBI advisory; individual incident locations not specified)"
+      "location": "United States"
     }
   },
   {
@@ -745,7 +745,7 @@ window.EXERCISE_CASES = [
       "relevance": "The fictional confidential report request has a similar objective. Independently verify unusual requests, especially when sensitive employee information is involved.",
       "sourceLabel": "FBI — Building a Digital Defense Against PII (Part 2)",
       "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2",
-      "location": "United States (FBI advisory; individual incident locations not specified)"
+      "location": "United States"
     }
   },
   {
@@ -808,7 +808,7 @@ window.EXERCISE_CASES = [
       "relevance": "Do not execute unfamiliar commands to access documents or complete website verification. The document in this exercise is fictional.",
       "sourceLabel": "Microsoft Threat Intelligence",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/",
-      "location": "Multiple countries (including United States, Canada, Portugal, Germany and Mexico)"
+      "location": "Global"
     }
   },
   {
@@ -870,7 +870,7 @@ window.EXERCISE_CASES = [
       "relevance": "Unsolicited remote assistance must be refused and independently verified with the official Service Desk.",
       "sourceLabel": "Microsoft Threat Intelligence",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/",
-      "location": "Country not disclosed in cited report"
+      "location": "Country not disclosed"
     }
   },
   {
@@ -931,7 +931,7 @@ window.EXERCISE_CASES = [
       "relevance": "The QR delivery notice in this exercise is a fictional variation. Use the carrier’s official app instead of scanning an unexpected code.",
       "sourceLabel": "FBI public service announcement I-073125-PSA",
       "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes",
-      "location": "United States (FBI advisory; individual incident locations not specified)"
+      "location": "United States"
     }
   },
   {
@@ -995,7 +995,7 @@ window.EXERCISE_CASES = [
       "relevance": "This incident illustrates MFA fatigue. Reject every approval you did not initiate and report it immediately.",
       "sourceLabel": "Uber security update filed with the SEC",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm",
-      "location": "United States (Uber; exact intrusion location not disclosed)"
+      "location": "United States and global"
     }
   },
   {
@@ -1058,7 +1058,7 @@ window.EXERCISE_CASES = [
       "relevance": "Even a legitimate-looking consent screen can be dangerous. Approve only authorized applications and the minimum permissions required.",
       "sourceLabel": "Microsoft Security Response Center",
       "sourceUrl": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process",
-      "location": "United Kingdom and Ireland (primary targets)"
+      "location": "United Kingdom and Ireland"
     }
   },
   {
@@ -1115,7 +1115,7 @@ window.EXERCISE_CASES = [
       "relevance": "This was a video-conference fraud rather than the voice-only phone call simulated here. Both illustrate why a recognizable face or voice must not replace an independent payment approval process.",
       "sourceLabel": "Hong Kong Government — Legislative Council reply",
       "sourceUrl": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm",
-      "location": "Hong Kong SAR, China"
+      "location": "United Kingdom and global"
     }
   },
   {
@@ -1177,7 +1177,7 @@ window.EXERCISE_CASES = [
       "relevance": "Professional details can make recruiter outreach convincing. Independently verify the recruiter and use the employer’s established application process.",
       "sourceLabel": "Australian Cyber Security Centre joint advisory",
       "sourceUrl": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals",
-      "location": "Global (including Japan, United States and Europe)"
+      "location": "Japan and global"
     }
   },
   {
@@ -1239,7 +1239,7 @@ window.EXERCISE_CASES = [
       "relevance": "The FTC warning relates to imitation compensation schemes; it does not establish that the fictional USD 500 corporate relief offer occurred. Confirm any relief request through trusted channels.",
       "sourceLabel": "FTC consumer alert",
       "sourceUrl": "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-beware-fake-settlement-websites",
-      "location": "United States"
+      "location": "United States and global"
     }
   },
   {
@@ -1302,7 +1302,7 @@ window.EXERCISE_CASES = [
       "relevance": "The exact AI usage-limit prompt and ransomware consequence in this exercise are fictional. Obtain upgrades only through the approved service.",
       "sourceLabel": "Meta Q1 2023 security reports",
       "sourceUrl": "https://about.fb.com/news/2023/05/metas-q1-2023-security-reports/",
-      "location": "Country not disclosed in cited report"
+      "location": "Country not disclosed"
     }
   },
   {
@@ -1364,7 +1364,7 @@ window.EXERCISE_CASES = [
       "relevance": "The real incident involved payment data, not this exercise’s fictional contact form. It illustrates that a familiar official domain is not sufficient proof that a form is safe.",
       "sourceLabel": "UK ICO penalty notice, October 16, 2020",
       "sourceUrl": "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf",
-      "location": "United Kingdom (affected airline; exact intrusion location not disclosed)"
+      "location": "United Kingdom and global"
     }
   },
   {
@@ -1423,7 +1423,7 @@ window.EXERCISE_CASES = [
       "relevance": "The related campaign demonstrates website exploitation without assuming that Instagram itself or all link clicks lead to infection. Browser updates and careful handling of unfamiliar links reduce risk.",
       "sourceLabel": "Google Threat Analysis Group",
       "sourceUrl": "https://blog.google/threat-analysis-group/analyzing-watering-hole-campaign-using-macos-exploits/",
-      "location": "Hong Kong SAR, China (targeted websites)"
+      "location": "Hong Kong SAR, China"
     }
   }
 ];
