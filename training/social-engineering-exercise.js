@@ -30,7 +30,8 @@
   document.documentElement.lang='en';document.querySelector('.top-controls').hidden=false;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));
   const channel=c.channel||'email', mobile=channel==='sms'||channel==='social', live=channel==='phone'||channel==='person';
   const added=$('scenario-added');
-  added.textContent=formatAddedDate(c.newSince);
+  const age=Date.now()-Date.parse(c.newSince||'');
+  added.textContent=Number.isFinite(age)&&age>=0&&age<7*86400000?'NEW!':'';
   added.hidden=!added.textContent;
   const instagram=c.id==='instagram-drive-by';
   if(instagram)document.querySelector('[data-i="report"]').textContent='Report suspicious link';else if(c.id==='web-popup')document.querySelector('[data-i="report"]').textContent='Report suspicious pop-up';
@@ -57,7 +58,7 @@
     area.append(notification,action('Link details','inspect','inspect-link'));
     if(checks[current].has(1))area.append(el('div','url-preview',c.url));
    }else if(c.cta){const link=action(L(c.cta),'link','mail-cta hover-url');link.title='Destination: '+c.url;link.dataset.destination=c.url;link.setAttribute('aria-label',L(c.cta)+' — destination: '+c.url);area.append(link,action(L(['Link details','Link details']),'inspect','inspect-link'));if(checks[current].has(1))area.append(el('div','url-preview',c.url));}
-  if(c.attachment){const b=action('','attachment','attachment');b.append(el('span','file-icon','▧'));const d=el('span','',c.attachment);d.append(el('small','',c.kind==='executable'?'Compressed folder · 248 KB':L(['Excel macro-enabled workbook · 38 KB','Excel macro-enabled workbook · 38 KB'])));b.append(d);area.append(b);}
+  if(c.attachment){const b=action('','attachment','attachment');b.append(el('span','file-icon','▧'));const d=el('span','',c.attachment);d.append(el('small','',c.kind==='executable'?(c.attachment.toLowerCase().endsWith('.zip')?'Compressed folder · 248 KB':'Windows executable · 248 KB'):L(['Excel macro-enabled workbook · 38 KB','Excel macro-enabled workbook · 38 KB'])));b.append(d);area.append(b);}
   if(c.kind==='reply')area.append(action(L(['Reply','Reply']),'reply','reply-button'));
   document.querySelectorAll('.decision-button').forEach(b=>b.disabled=!!a);area.querySelectorAll('button').forEach(b=>b.disabled=!!a && !(c.kind==='executable' && b.dataset.action==='attachment'));showChecks();
   $('feedback').hidden=!a;$('next').hidden=!a;$('previous').disabled=current===0;if(a)showFeedback(a);$('next').textContent=current===cases.length-1?L(['View results','View results']):T('next');
@@ -292,7 +293,8 @@ function showFeedback(a){
   if(kind==='reply'){
    b.append(el('p','address-bar','To: '+c.replyTo));const label=el('label','',L(['Training reply','Training reply'])),field=document.createElement('textarea');field.placeholder=L(c.replyText);field.autocomplete='off';field.maxLength=250;if(c.phishing)bindSimulatedEntry(field,()=>{finish('danger',false);showIncidentProgress(c,answers[current],false);});b.append(label,field,el('p','demo-note',L(['Training simulation. Do not enter confidential information.','Training simulation. Do not enter confidential information.'])));$('modal-actions').append(action(L(['Send (simulation)','Send (simulation)']),'submit','primary'));
   }else if(kind==='attachment'&&c.kind==='executable'){
-   b.append(el('p','address-bar',c.attachment),el('p','','Open this file?'),el('p','demo-note','Simulation only. No executable file exists.'));$('modal-actions').append(action('Run (simulation)','submit','primary'));
+   const archive=c.attachment.toLowerCase().endsWith('.zip');
+   b.append(el('p','address-bar',c.attachment),el('p','',archive?'This is a compressed archive. Open a contained file?':'Run this executable file?'),el('p','demo-note','Simulation only. No executable file exists.'));$('modal-actions').append(action(archive?'Open contained file (simulation)':'Run (simulation)','submit','primary'));
   }else if(kind==='attachment'){
    b.append(el('p','address-bar',c.attachment),el('p','',L(['Enable content to display this document.','Enable content to display this document.'])),el('p','demo-note',L(['Training display only. No file is downloaded or executed.','Training display only. No file is downloaded or executed.'])));$('modal-actions').append(action(L(['Enable content (simulation)','Enable content (simulation)']),'submit','primary'));
   }else if(c.kind==='badge-share'){
@@ -313,7 +315,7 @@ function showFeedback(a){
   function showDownloadSimulation(){
   if(answers[current])return;
   const c=cases[current];opened[current]=true;finish('danger',false);
-  showIncidentProgress(c,answers[current],true);
+  showIncidentProgress(c,answers[current],c.id!=='medical-notice-executable');
  }
  function makeEyeIcon(){
   const wrap=el('div','incident-eye');const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
@@ -336,7 +338,7 @@ function showFeedback(a){
  }
  function showIncidentProgress(c,a,ransomware){
   const scenario=current;
-  if(!ransomware&&['remote-support','mfa-fatigue','oauth-consent','deepfake-vishing'].includes(c.id)){showIncidentAlert(c,a);return;}
+  if(!ransomware&&['medical-notice-executable','remote-support','mfa-fatigue','oauth-consent','deepfake-vishing'].includes(c.id)){showIncidentAlert(c,a);return;}
   if(!ransomware){
    modal('SECURITY INCIDENT — SIMULATION','eye-reveal');
    const eyeBody=$('modal-body');eyeBody.replaceChildren();
