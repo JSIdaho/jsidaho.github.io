@@ -61,7 +61,7 @@ window.EXERCISE_CASES = [
     "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/",
     "travelVisual": {
       "agency": "Aveltri Travel",
-      "destination": "Harbor City",
+      "destination": "Tottori City",
       "company": "JSIdaho"
     }
   },
