@@ -22,7 +22,7 @@ window.EXERCISE_CASES = [
       "Aveltri Travel",
       "Aveltri Travel"
     ],
-    "email": "offers.aveltri-travel.test",
+    "email": "offers.aveltritravel.com",
     "replyTo": "",
     "time": "09:15",
     "phishing": true,
@@ -31,7 +31,7 @@ window.EXERCISE_CASES = [
       "View travel offer",
       "View travel offer"
     ],
-    "url": "https://offers.aveltri-travel.test/offer",
+    "url": "https://offers.aveltritravel.com/offer",
     "kind": "elementary",
     "signature": [
       "",
@@ -84,8 +84,8 @@ window.EXERCISE_CASES = [
       "Noveriq Systems — Talent Acquisition",
       "Noveriq Systems — Talent Acquisition"
     ],
-    "email": "recruiter@noveriq-careers.test",
-    "replyTo": "recruiter@noveriq-careers.test",
+    "email": "recruiter@careers.noveriqsystems.com",
+    "replyTo": "recruiter@careers.noveriqsystems.com",
     "time": "09:00",
     "phishing": true,
     "body": [
@@ -102,7 +102,7 @@ window.EXERCISE_CASES = [
       "Download technical assessment",
       "Download technical assessment"
     ],
-    "url": "https://noveriq-careers.test/assessment",
+    "url": "https://careers.noveriqsystems.com/assessment",
     "kind": "elementary",
     "signature": [
       "Noveriq Systems | Talent Acquisition",
@@ -162,7 +162,7 @@ window.EXERCISE_CASES = [
       "Open training portal",
       "Open training portal"
     ],
-    "url": "https://training-portal.test/employee/login",
+    "url": "https://learning.aldervia.com/employee/login",
     "kind": "login",
     "signature": [
       "Human Resources",
@@ -203,7 +203,7 @@ window.EXERCISE_CASES = [
       "Digital Work Review",
       "Digital Work Review"
     ],
-    "email": "news.digital-work.test",
+    "email": "news.digitalworkreview.com",
     "replyTo": "",
     "time": "10:07",
     "phishing": true,
@@ -222,7 +222,7 @@ window.EXERCISE_CASES = [
       "Download free report",
       "Download free report"
     ],
-    "url": "https://offers.digital-work.test/report",
+    "url": "https://insights.digitalworkreview.com/report",
     "explain": [
       "An unexpected advertisement may redirect you to a malicious page. Close it without clicking the promotion, and report suspicious activity to the service desk. If an incident occurs, follow your organization's incident reporting process. A click does not always cause infection; this scenario simulates a compromised device.",
       "An unexpected advertisement may redirect you to a malicious page. Close it without clicking the promotion, and report suspicious activity to the service desk. If an incident occurs, follow your organization's incident reporting process. A click does not always cause infection; this scenario simulates a compromised device."
@@ -401,7 +401,7 @@ window.EXERCISE_CASES = [
       "View destination (simulation)",
       "View destination (simulation)"
     ],
-    "url": "https://parcel-redelivery.test/payment",
+    "url": "https://delivery.kuravia-logistics.jp/payment",
     "relatedIncident": {
       "title": "Japan Post impersonation via SMS",
       "date": "Undated official warning",
@@ -465,7 +465,7 @@ window.EXERCISE_CASES = [
       "Review payment link (simulation)",
       "Review payment link (simulation)"
     ],
-    "url": "https://mobile-account-payment.test/overdue",
+    "url": "https://account.mavitel.jp/overdue",
     "relatedIncident": {
       "title": "NTT DOCOMO — fraudulent billing messages",
       "date": "October 2, 2021",
@@ -570,7 +570,7 @@ window.EXERCISE_CASES = [
       "Verify participation",
       "Verify participation"
     ],
-    "url": "https://event-verification.test/participate",
+    "url": "https://events.halvionmedia.jp/participate",
     "relatedIncident": {
       "title": "SSA impersonation using fake badge images",
       "date": "April 28, 2026",
@@ -728,7 +728,7 @@ window.EXERCISE_CASES = [
       "Review request",
       "Review request"
     ],
-    "url": "https://document-review.test/view",
+    "url": "https://docs.vestralink.com/view",
     "previewTitle": "Confidential document request",
     "previewLines": [
       "Requested file: Employee Report — fictional sample",
@@ -767,8 +767,8 @@ window.EXERCISE_CASES = [
       "Document Desk",
       "Document Desk"
     ],
-    "email": "notice@document-access.test",
-    "replyTo": "notice@document-access.test",
+    "email": "notice@files.noventiscloud.com",
+    "replyTo": "notice@files.noventiscloud.com",
     "time": "09:35",
     "phishing": true,
     "body": [
@@ -790,7 +790,7 @@ window.EXERCISE_CASES = [
       "Open document",
       "Open document"
     ],
-    "url": "https://document-access.test/sign-in",
+    "url": "https://files.noventiscloud.com/sign-in",
     "previewTitle": "Verification required",
     "previewLines": [
       "Human verification",
@@ -830,8 +830,8 @@ window.EXERCISE_CASES = [
       "IT Support (unverified)",
       "IT Support (unverified)"
     ],
-    "email": "helpdesk@support-review.test",
-    "replyTo": "helpdesk@support-review.test",
+    "email": "helpdesk@assist.merovatech.com",
+    "replyTo": "helpdesk@assist.merovatech.com",
     "time": "10:35",
     "phishing": true,
     "body": [
@@ -853,7 +853,7 @@ window.EXERCISE_CASES = [
       "Review remote session",
       "Review remote session"
     ],
-    "url": "https://support-review.test/session",
+    "url": "https://assist.merovatech.com/session",
     "previewTitle": "Remote assistance request",
     "previewLines": [
       "An unverified technician requests permission to view and control this computer.",
@@ -915,7 +915,7 @@ window.EXERCISE_CASES = [
       "View QR code",
       "View QR code"
     ],
-    "url": "https://parcel-review.test/redelivery/payment",
+    "url": "https://delivery.kuravia-logistics.jp/redelivery/payment",
     "previewTitle": "Parcel delivery QR code",
     "previewLines": [
       "Scan the QR code with your smartphone and open the destination."
@@ -976,7 +976,7 @@ window.EXERCISE_CASES = [
       "Review requests",
       "Review requests"
     ],
-    "url": "https://identity.test/approval",
+    "url": "https://signin.teravioncloud.com/approval",
     "previewTitle": "Unexpected sign-in requests",
     "previewLines": [
       "Request 1: pending",
@@ -1040,7 +1040,7 @@ window.EXERCISE_CASES = [
       "Review app permissions",
       "Review app permissions"
     ],
-    "url": "https://app-consent.test/authorize",
+    "url": "https://connect.orvanel.com/authorize",
     "previewTitle": "App permissions — mock consent",
     "previewLines": [
       "Requested permissions: Read email; Read files; Maintain access.",
@@ -1160,7 +1160,7 @@ window.EXERCISE_CASES = [
       "Review opportunity",
       "Review opportunity"
     ],
-    "url": "https://recruitment-review.test/application",
+    "url": "https://careers.novarelpartners.com/application",
     "previewTitle": "Recruitment portal — simulation",
     "previewLines": [
       "The unverified page requests account verification."
@@ -1199,8 +1199,8 @@ window.EXERCISE_CASES = [
       "Incident Relief Support",
       "Incident Relief Support"
     ],
-    "email": "support@relief.test",
-    "replyTo": "support@relief.test",
+    "email": "support@celvanta.org",
+    "replyTo": "support@celvanta.org",
     "time": "15:10",
     "phishing": true,
     "body": [
@@ -1222,7 +1222,7 @@ window.EXERCISE_CASES = [
       "Review payment registration",
       "Review payment registration"
     ],
-    "url": "https://relief-registration.test/register",
+    "url": "https://claims.celvanta.org/register",
     "previewTitle": "Corporate relief registration — simulation",
     "previewLines": [
       "Proposed relief payment: USD 500"
@@ -1261,8 +1261,8 @@ window.EXERCISE_CASES = [
       "Creative AI",
       "Creative AI"
     ],
-    "email": "creative-ai-upgrade.test",
-    "replyTo": "creative-ai-upgrade.test",
+    "email": "account.creativeai-studio.com",
+    "replyTo": "account.creativeai-studio.com",
     "time": "15:40",
     "phishing": true,
     "body": [
@@ -1288,7 +1288,7 @@ window.EXERCISE_CASES = [
       "Increase AI Limit",
       "Increase AI Limit"
     ],
-    "url": "https://creative-ai-upgrade.test/continue",
+    "url": "https://account.creativeai-studio.com/continue",
     "previewTitle": "AI usage limit reached",
     "previewLines": [],
     "confirmLabel": "",
@@ -1324,7 +1324,7 @@ window.EXERCISE_CASES = [
       "Veltrion Supply",
       "Veltrion Supply"
     ],
-    "email": "www.veltrion-supply.test/contact",
+    "email": "www.veltrionsupply.com/contact",
     "replyTo": "",
     "time": "16:05",
     "phishing": true,
@@ -1347,7 +1347,7 @@ window.EXERCISE_CASES = [
       "Open contact form",
       "Open contact form"
     ],
-    "url": "https://www.veltrion-supply.test/contact",
+    "url": "https://www.veltrionsupply.com/contact",
     "previewTitle": "Contact support — simulation",
     "previewLines": [
       "The site and URL look familiar. The form requests personal contact details."
@@ -1410,10 +1410,10 @@ window.EXERCISE_CASES = [
     ],
     "kind": "malware",
     "cta": [
-      "https://photo-updates.test/view",
-      "https://photo-updates.test/view"
+      "https://gallery.lunavellmedia.com/view",
+      "https://gallery.lunavellmedia.com/view"
     ],
-    "url": "https://photo-updates.test/view",
+    "url": "https://gallery.lunavellmedia.com/view",
     "clues": [],
     "relatedIncident": {
       "title": "Hong Kong watering-hole website attacks",
