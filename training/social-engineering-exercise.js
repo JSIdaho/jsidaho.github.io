@@ -18,10 +18,20 @@
  function callControl(label,name){const b=action('',name,'ios-call-control');const circle=el('span','ios-call-circle');circle.setAttribute('aria-hidden','true');const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');svg.setAttribute('viewBox','0 0 24 24');path.setAttribute('d',name==='unsafe-live'?'M12 3v18M3 12h18':'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.7 3.5a2 2 0 0 1-.6 2.1l-1.3 1.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.5.7a2 2 0 0 1 1.2 1.5Z');svg.append(path);circle.append(svg);b.append(circle,el('span','ios-call-label',label));return b;}
  function choose(i){if(i>answers.findIndex(x=>!x)&&!isFinished())return;current=i;$('exercise-view').hidden=false;$('answer-view').hidden=true;$('results-view').hidden=true;render();}
  function showChecks(){const labels=[L(['Sender details','Sender details']),L(['Link / attachment details','Link / attachment details'])];$('checks').replaceChildren(...labels.map((s,i)=>el('li',checks[current].has(i)?'checked':'',s)));}
+ function formatAddedDate(value){
+  if(!value)return '';
+  const date=new Date(value);
+  if(!Number.isFinite(date.getTime()))return '';
+  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date).map(p=>[p.type,p.value]));
+  return `${parts.month}. ${parts.day}. ${parts.year} ${parts.hour}:${parts.minute} JST Added`;
+ }
  function render(){
   const c=cases[current],a=answers[current];
   document.documentElement.lang='en';document.querySelector('.top-controls').hidden=false;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));
   const channel=c.channel||'email', mobile=channel==='sms'||channel==='social', live=channel==='phone'||channel==='person';
+  const added=$('scenario-added');
+  added.textContent=formatAddedDate(c.newSince);
+  added.hidden=!added.textContent;
   const instagram=c.id==='instagram-drive-by';
   if(instagram)document.querySelector('[data-i="report"]').textContent='Report suspicious link';else if(c.id==='web-popup')document.querySelector('[data-i="report"]').textContent='Report suspicious pop-up';
   const panel=document.querySelector('.mail');panel.dataset.channel=channel;panel.dataset.scenario=c.travelVisual?'travel-ad':visualEvidence[c.id]?'evidence':'';$('ios-status').hidden=!(mobile||channel==='phone');$('ios-time').textContent=c.time;
