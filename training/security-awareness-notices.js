@@ -5,7 +5,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Cloud Service Shutdown After a Cyberattack",
     "country": "Japan",
     "published": "Dec. 25, 2026",
-    "summary": "Following unauthorized access to its Onamae.com Desktop Cloud service, GMO Internet announced on Dec. 24 that the service would be permanently discontinued because safe restoration was not feasible. The Japan Times reported the decision on Dec. 25.",
+    "summary": "GMO Internet confirmed malicious software in customer environments on Oct. 20, 2026. Following the cyberattack on Onamae.com Desktop Cloud, the company permanently discontinued the service on Dec. 24 because safe restoration was not feasible. The Japan Times reported the decision on Dec. 25.",
     "risk": "Availability and business continuity: a cyberattack can permanently disrupt a cloud service and make customer data inaccessible, even after incident response work begins. Reliance on a single service provider can amplify operational disruption.",
     "actions": [
       "Maintain independent backups of critical business data and test restoration regularly.",
@@ -22,15 +22,20 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Onamae.com — Official service termination notice, Dec. 24, 2026 (Japanese)",
         "url": "https://www.onamae.com/news/article/11744/"
+      },
+      {
+        "label": "Onamae.com — Initial incident notice, Oct. 21, 2026 (Japanese)",
+        "url": "https://www.onamae.com/news/article/11584/"
       }
-    ]
+    ],
+    "eventDate": "Oct. 20, 2026 (incident detected)"
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
     "title": "Japan Post Bank — International Remittance Data Breach",
     "country": "Japan",
     "published": "Dec. 25, 2026",
-    "summary": "Japan Post Bank confirmed unauthorized access to its online international remittance service. Customer information was exposed, and the service was temporarily suspended on Dec. 24. As of Dec. 25, 379 senders and 360 recipients were confirmed affected; the investigation is ongoing.",
+    "summary": "Unauthorized access to Japan Post Bank's online international remittance service occurred on Dec. 20–21, 2026. The bank detected the incident on Dec. 24, suspended the service that day, and reported on Dec. 25 that 379 senders and 360 recipients were confirmed affected. The investigation is ongoing.",
     "risk": "Confidentiality and availability risks: exposed personal and banking details may be used for targeted phishing. The bank reported no unauthorized international transfers or impact on other banking services as of Dec. 25; app-based authentication is required for the affected service.",
     "actions": [
       "Do not open links or attachments in unsolicited emails or SMS claiming to be from the bank.",
@@ -48,7 +53,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
         "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
       }
-    ]
+    ],
+    "eventDate": "Dec. 20–21, 2026 (incident)"
   },
   {
     "id": "unsupported-ios-mobile-banking",
@@ -108,14 +114,15 @@ window.SECURITY_AWARENESS_NOTICES = [
         "date": "Below iOS 18: phased from Dec. 24, 17:00 JST; iOS 18–18.7.6: from Dec. 28, 10:00 JST.",
         "detail": "Smart Authentication NEO: without the registered app, transfers requiring app-based MFA cannot be completed, including on a PC."
       }
-    ]
+    ],
+    "eventDate": "Dec. 24, 2026 (phased enforcement began)"
   },
   {
     "id": "php-vulnerability-attacks-japan",
-    "title": "PHP — Confirmed Attacks and Security Updates",
+    "title": "PHP — Critical Vulnerabilities and Attacks in Japan",
     "country": "Japan",
     "published": "Dec. 18, 2026 (latest advisory; incidents in 2024)",
-    "summary": "In July 2024, IPA confirmed cyberattack damage in Japan involving PHP vulnerability CVE-2024-4577 and reported compromises across multiple domestic organizations. In October 2026, the Tokyo Metropolitan Government took preventive action against newly disclosed PHP vulnerabilities and reported no confirmed damage at that time. On Dec. 18, JPCERT/CC issued a further warning following new PHP security updates. The 2024 incidents are distinct from the 2026 advisories.",
+    "summary": "On Oct. 21, 2026, the PHP Group disclosed critical vulnerabilities (PHP2shell). Tokyo took preventive action, including patching and temporarily suspending some services; on Oct. 22 it reported no confirmed damage. JPCERT/CC issued a separate PHP update advisory on Dec. 18. Earlier, in July 2024, IPA had confirmed attacks exploiting a different PHP vulnerability (CVE-2024-4577) at multiple organizations in Japan.",
     "risk": "Vulnerable internet-facing PHP applications can allow unauthorized access, data exposure or service disruption. Installing security updates does not by itself establish that a previously exposed system was never compromised.",
     "actions": [
       "Inventory PHP installations, including bundled software and hosted services.",
@@ -126,8 +133,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       "steps": [
         [
           "⚠",
-          "PHP vulnerabilities",
-          "Confirmed attacks in Japan in 2024",
+          "Critical vulnerabilities",
+          "PHP2shell disclosed Oct. 21, 2026",
           "#eed0c8"
         ],
         [
@@ -139,7 +146,7 @@ window.SECURITY_AWARENESS_NOTICES = [
         [
           "✓",
           "Verify protection",
-          "Update supported software and investigate compromise",
+          "Update and investigate; attacks confirmed in 2024",
           "#c7e4d8"
         ]
       ],
@@ -152,6 +159,10 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.ipa.go.jp/security/security-alert/2024/alert_20240705.html"
       },
       {
+        "label": "JPCERT/CC — PHP2shell advisory, Oct. 22, 2026 (Japanese)",
+        "url": "https://www.jpcert.or.jp/at/2026/at260033.html"
+      },
+      {
         "label": "Tokyo Metropolitan Government — PHP response, Oct. 22, 2026 (Japanese)",
         "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026102215"
       },
@@ -159,14 +170,15 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "JPCERT/CC — PHP vulnerabilities, Dec. 18, 2026 (Japanese)",
         "url": "https://www.jpcert.or.jp/newsflash/2026121801.html"
       }
-    ]
+    ],
+    "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)"
   },
   {
     "id": "wordpress-hosting-wadax-japan",
     "title": "WordPress Hosting — Data Breach in Japan",
     "country": "Japan",
     "published": "Dec. 10, 2026",
-    "summary": "GMO GlobalSign Holdings disclosed unauthorized access to its WADAX managed WordPress hosting service. Malicious software was found on customer websites, and server administration weaknesses enabled unauthorized access to customer data. The announcement did not identify a specific WordPress vulnerability as the initial cause. Separately, JVN issued a WordPress plugin authorization advisory on Dec. 22.",
+    "summary": "GMO GlobalSign Holdings disclosed unauthorized access to its WADAX managed WordPress hosting service beginning on Dec. 3, 2026. Malicious software was found on customer websites, and server administration weaknesses enabled unauthorized access to customer data. The announcement did not identify a specific WordPress vulnerability as the initial cause. Separately, JVN issued a WordPress plugin authorization advisory on Dec. 22.",
     "risk": "Internet-facing websites, outdated plugins and weak server administration can put customer data and service availability at risk.",
     "actions": [
       "Keep WordPress core, themes and plugins on supported versions; remove unused components.",
@@ -206,7 +218,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
         "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
       }
-    ]
+    ],
+    "eventDate": "Dec. 3, 2026 (incident began)"
   },
   {
     "id": "tower-records-online-data-breach",
@@ -230,7 +243,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Impress Watch — Initial report (Japanese)",
         "url": "https://www.watch.impress.co.jp/docs/news/2158821.html"
       }
-    ]
+    ],
+    "eventDate": "Nov. 19, 2026 (incident detected)"
   },
   {
     "id": "claude-mythos-ai-cyber-risk-japan",
@@ -285,7 +299,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Anthropic — Cybersecurity evaluation incidents (English)",
         "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
       }
-    ]
+    ],
+    "eventDate": "July 2026 (evaluation incident)"
   },
   {
     "id": "apache-log4j-log4shell-japan",
@@ -332,14 +347,15 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "JPCERT/CC — Log4j alert (English)",
         "url": "https://www.jpcert.or.jp/english/at/2021/at210050.html"
       }
-    ]
+    ],
+    "eventDate": "Dec. 2021 (attacks observed)"
   },
   {
     "id": "apache-struts-2-japan-payment-breach",
     "title": "Apache Struts 2 — Payment Data Breach in Japan",
     "country": "Japan",
     "published": "Mar. 10, 2017 (historical case)",
-    "summary": "A 2017 Japanese government cybersecurity report records credit card information exposure at GMO Payment Gateway involving services operated on behalf of other organizations. The report attributes the incident to exploitation of a newly disclosed Apache Struts 2 vulnerability and also records subsequent attacks against other Japanese organizations.",
+    "summary": "GMO Payment Gateway's investigation found unauthorized access on Mar. 8–9, 2017, to payment services it operated on behalf of other organizations. The breach involved a newly disclosed Apache Struts 2 vulnerability and exposed payment-related data. A Japanese government report also records subsequent attacks against other domestic organizations.",
     "risk": "An exposed, vulnerable web application framework can lead to unauthorized access and sensitive payment data exposure. Outsourcing does not remove responsibility for oversight and timely remediation.",
     "actions": [
       "Maintain a software inventory and apply critical security updates promptly.",
@@ -378,8 +394,13 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "JPCERT/CC — Apache Struts 2 S2-045 advisory (Japanese)",
         "url": "https://www.jpcert.or.jp/at/2017/at170009.html"
+      },
+      {
+        "label": "GMO Payment Gateway — Investigation report, May 1, 2017 (Japanese)",
+        "url": "https://www.gmo-pg.com/news/pdf/170501_gmo_pg_ir-kaiji-02.pdf#page=10"
       }
-    ]
+    ],
+    "eventDate": "Mar. 8–9, 2017 (historical incident)"
   }
 ];
 (() => {
@@ -393,7 +414,7 @@ function remittanceDiagram(){const f=el('figure','figure');const panel=el('div',
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
 const notices=window.SECURITY_AWARENESS_NOTICES;
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');if(n.newUntil&&Date.now()<Date.parse(n.newUntil))meta.append(el('span','added','NEW!'));const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.published)headerCopy.append(el('p','published',n.published));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');if(n.newUntil&&Date.now()<Date.parse(n.newUntil))meta.append(el('span','added','NEW!'));const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.eventDate||n.published)headerCopy.append(el('p','published',n.eventDate||n.published));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
