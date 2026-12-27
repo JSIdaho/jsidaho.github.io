@@ -576,7 +576,8 @@ window.EXERCISE_CASES = [
       "sourceLabel": "SINEI / SecuSTATION — Official investigation report (Japanese)",
       "sourceUrl": "https://secu.jp/news/?p=592",
       "location": "Japan"
-    }
+    },
+    "revisedSince": "2026-12-27T08:19:19Z"
   },
   {
     "id": "instagram",
