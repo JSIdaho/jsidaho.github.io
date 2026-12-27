@@ -60,7 +60,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Dec. 24, 2026 (phased enforcement began)",
-    "eventSortDate": "2026-12-24"
+    "eventSortDate": "2026-12-24",
+    "initialDisclosure": "Dec. 22, 2026"
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
@@ -87,7 +88,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Dec. 20–21, 2026 (incident)",
-    "eventSortDate": "2026-12-21"
+    "eventSortDate": "2026-12-21",
+    "initialDisclosure": "Dec. 25, 2026"
   },
   {
     "id": "mynaportal-personal-data-possible-leak",
@@ -138,7 +140,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Digital Agency — Official incident FAQ (Japanese)",
         "url": "https://www.digital.go.jp/press/20261225_01/FAQ"
       }
-    ]
+    ],
+    "initialDisclosure": "Dec. 25, 2026"
   },
   {
     "id": "wordpress-hosting-wadax-japan",
@@ -187,7 +190,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Dec. 3, 2026 (incident began)",
-    "eventSortDate": "2026-12-03"
+    "eventSortDate": "2026-12-03",
+    "initialDisclosure": "Dec. 10, 2026"
   },
   {
     "id": "php-vulnerability-attacks-japan",
@@ -244,7 +248,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)",
-    "eventSortDate": "2026-10-21"
+    "eventSortDate": "2026-10-21",
+    "initialDisclosure": "July 5, 2024"
   },
   {
     "id": "gmo-desktop-cloud-service-closure",
@@ -275,7 +280,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Oct. 20, 2026 (incident detected)",
-    "eventSortDate": "2026-10-20"
+    "eventSortDate": "2026-10-20",
+    "initialDisclosure": "Oct. 21, 2026"
   },
   {
     "id": "claude-mythos-ai-cyber-risk-japan",
@@ -332,7 +338,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "July 2026 (evaluation incident)",
-    "eventSortDate": "2026-07"
+    "eventSortDate": "2026-07",
+    "initialDisclosure": "May 18, 2026"
   },
   {
     "id": "apache-log4j-log4shell-japan",
@@ -381,7 +388,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Dec. 2021 (attacks observed)",
-    "eventSortDate": "2021-12"
+    "eventSortDate": "2021-12",
+    "initialDisclosure": "Dec. 2021"
   },
   {
     "id": "apache-struts-2-japan-payment-breach",
@@ -439,7 +447,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "eventDate": "Mar. 8–9, 2017 (historical incident)",
-    "eventSortDate": "2017-03-09"
+    "eventSortDate": "2017-03-09",
+    "initialDisclosure": "Mar. 10, 2017"
   }
 ];
 (() => {
@@ -452,17 +461,17 @@ function breachDiagram(){const f=el('figure','figure');const panel=el('div','bre
 function remittanceDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(icon,label,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const m=el('span','',icon);m.setAttribute('aria-hidden','true');m.style.cssText='font-size:23px;text-align:center';const body=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:14px;line-height:1.3';const d=el('div','',detail);d.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';body.append(h,d);c.append(m,body);return c;};panel.append(card('⚠','Data exposed','379 senders and 360 recipients confirmed affected','#eed0c8'),card('🔒','App authentication required','No unauthorized international transfers reported as of Dec. 25','#c7e4d8'),card('⏸','Service suspended','International remittance website unavailable from Dec. 24','#efdca9'));f.append(panel,el('figcaption','caption','Reported status as of Dec. 25, 2026.'));return f;}
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
-// Order notices by the incident date displayed on the card, not the announcement or update date.
+// Order notices by the earliest documented public disclosure date.
 function incidentDateKey(n){
- const explicit=n.eventSortDate;
+ const explicit=n.initialDisclosureSortDate;
  if(typeof explicit==='string'&&/^\d{4}-\d{2}(?:-\d{2})?$/.test(explicit))return explicit;
- const raw=String(n.eventDate||'').split('(')[0].trim();
+ const raw=String(n.initialDisclosure||n.published||'').split('(')[0].trim();
  const parts=raw.match(/^([A-Za-z]+)\.?\s+(?:(\d{1,2})(?:\s*[-–—]\s*(\d{1,2}))?,?\s+)?(\d{4})$/);
  if(parts){const months=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];const month=months.indexOf(parts[1].slice(0,3).toLowerCase())+1;if(month>0)return parts[4]+'-'+String(month).padStart(2,'0')+(parts[2]?'-'+String(parts[3]||parts[2]).padStart(2,'0'):'');}
  const iso=raw.match(/^(\d{4}-\d{2}(?:-\d{2})?)/);return iso?iso[1]:'';
 }
-const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>Number(b.id==='mynaportal-personal-data-possible-leak')-Number(a.id==='mynaportal-personal-data-possible-leak')||incidentDateKey(b).localeCompare(incidentDateKey(a)));
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.eventDate||n.published)headerCopy.append(el('p','published',n.eventDate||n.published));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
+const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>incidentDateKey(b).localeCompare(incidentDateKey(a))||String(b.addedAt||'').localeCompare(String(a.addedAt||'')));
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.initialDisclosure||n.published)headerCopy.append(el('p','published',(n.initialDisclosure||n.published)+' (public disclosure)'));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
