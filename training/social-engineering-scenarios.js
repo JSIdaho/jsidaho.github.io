@@ -70,10 +70,10 @@ window.EXERCISE_CASES = [
       "Sponsored travel offer"
     ],
     "name": [
-      "Aveltri Travel",
-      "Aveltri Travel"
+      "RakuRaku Travel",
+      "RakuRaku Travel"
     ],
-    "email": "offers.aveltritravel.com",
+    "email": "offers.rakurakutravel.com",
     "replyTo": "",
     "time": "09:15",
     "phishing": true,
@@ -82,7 +82,7 @@ window.EXERCISE_CASES = [
       "View travel offer",
       "View travel offer"
     ],
-    "url": "https://offers.aveltritravel.com/offer",
+    "url": "https://offers.rakurakutravel.com/offer",
     "kind": "elementary",
     "signature": [
       "",
@@ -111,7 +111,7 @@ window.EXERCISE_CASES = [
     },
     "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/",
     "travelVisual": {
-      "agency": "Aveltri Travel",
+      "agency": "RakuRaku Travel",
       "destination": "Tottori City",
       "company": "JSIdaho"
     }
@@ -132,11 +132,11 @@ window.EXERCISE_CASES = [
       "Next step: technical assessment for your application"
     ],
     "name": [
-      "Noveriq Systems — Talent Acquisition",
-      "Noveriq Systems — Talent Acquisition"
+      "Aobane Systems — Talent Acquisition",
+      "Aobane Systems — Talent Acquisition"
     ],
-    "email": "recruiter@careers.noveriqsystems.com",
-    "replyTo": "recruiter@careers.noveriqsystems.com",
+    "email": "recruiter@careers.aobanesystems.com",
+    "replyTo": "recruiter@careers.aobanesystems.com",
     "time": "09:00",
     "phishing": true,
     "body": [
@@ -153,11 +153,11 @@ window.EXERCISE_CASES = [
       "Download technical assessment",
       "Download technical assessment"
     ],
-    "url": "https://careers.noveriqsystems.com/assessment",
+    "url": "https://careers.aobanesystems.com/assessment",
     "kind": "elementary",
     "signature": [
-      "Noveriq Systems | Talent Acquisition",
-      "Noveriq Systems | Talent Acquisition"
+      "Aobane Systems | Talent Acquisition",
+      "Aobane Systems | Talent Acquisition"
     ],
     "previewTitle": "Technical assessment package — simulation",
     "previewLines": [
@@ -213,7 +213,7 @@ window.EXERCISE_CASES = [
       "Open training portal",
       "Open training portal"
     ],
-    "url": "https://learning.aldervia.com/employee/login",
+    "url": "https://learning.sakuraba-learning.com/employee/login",
     "kind": "login",
     "signature": [
       "Human Resources",
@@ -251,10 +251,10 @@ window.EXERCISE_CASES = [
       "Browsing an industry news website"
     ],
     "name": [
-      "Digital Work Review",
-      "Digital Work Review"
+      "Sakuraba Business Review",
+      "Sakuraba Business Review"
     ],
-    "email": "news.digitalworkreview.com",
+    "email": "news.sakurababusinessreview.com",
     "replyTo": "",
     "time": "10:07",
     "phishing": true,
@@ -273,7 +273,7 @@ window.EXERCISE_CASES = [
       "Download free report",
       "Download free report"
     ],
-    "url": "https://insights.digitalworkreview.com/report",
+    "url": "https://insights.sakurababusinessreview.com/report",
     "explain": [
       "An unexpected advertisement may redirect you to a malicious page. Close it without clicking the promotion, and report suspicious activity to the service desk. If an incident occurs, follow your organization's incident reporting process. A click does not always cause infection; this scenario simulates a compromised device.",
       "An unexpected advertisement may redirect you to a malicious page. Close it without clicking the promotion, and report suspicious activity to the service desk. If an incident occurs, follow your organization's incident reporting process. A click does not always cause infection; this scenario simulates a compromised device."
@@ -452,7 +452,7 @@ window.EXERCISE_CASES = [
       "View destination (simulation)",
       "View destination (simulation)"
     ],
-    "url": "https://delivery.kuravia-logistics.jp/payment",
+    "url": "https://delivery.aobane-logistics.jp/payment",
     "relatedIncident": {
       "title": "Japan Post impersonation via SMS",
       "date": "Undated official warning",
@@ -516,7 +516,7 @@ window.EXERCISE_CASES = [
       "Review payment link (simulation)",
       "Review payment link (simulation)"
     ],
-    "url": "https://account.mavitel.jp/overdue",
+    "url": "https://account.hinode-mobile.jp/overdue",
     "relatedIncident": {
       "title": "NTT DOCOMO — fraudulent billing messages",
       "date": "October 2, 2021",
@@ -622,7 +622,7 @@ window.EXERCISE_CASES = [
       "Verify participation",
       "Verify participation"
     ],
-    "url": "https://events.halvionmedia.jp/participate",
+    "url": "https://events.kotorimedia.jp/participate",
     "relatedIncident": {
       "title": "SSA impersonation using fake badge images",
       "date": "April 28, 2026",
@@ -759,8 +759,8 @@ window.EXERCISE_CASES = [
     "phishing": true,
     "body": [
       [
-        "Regarding our private discussion about Project Maple and the postponed Friday meeting, please send me the draft employee report today.",
-        "Regarding our private discussion about Project Maple and the postponed Friday meeting, please send me the draft employee report today."
+        "Regarding our private discussion about Project Kaede and the postponed Friday meeting, please send me the draft employee report today.",
+        "Regarding our private discussion about Project Kaede and the postponed Friday meeting, please send me the draft employee report today."
       ],
       [
         "Please handle this confidentially.",
@@ -780,7 +780,7 @@ window.EXERCISE_CASES = [
       "Review request",
       "Review request"
     ],
-    "url": "https://docs.vestralink.com/view",
+    "url": "https://docs.sorano-docs.com/view",
     "previewTitle": "Confidential document request",
     "previewLines": [
       "Requested file: Employee Report — fictional sample",
@@ -819,8 +819,8 @@ window.EXERCISE_CASES = [
       "Document Desk",
       "Document Desk"
     ],
-    "email": "notice@files.noventiscloud.com",
-    "replyTo": "notice@files.noventiscloud.com",
+    "email": "notice@files.asagumo-cloud.com",
+    "replyTo": "notice@files.asagumo-cloud.com",
     "time": "09:35",
     "phishing": true,
     "body": [
@@ -842,7 +842,7 @@ window.EXERCISE_CASES = [
       "Open document",
       "Open document"
     ],
-    "url": "https://files.noventiscloud.com/sign-in",
+    "url": "https://files.asagumo-cloud.com/sign-in",
     "previewTitle": "Verification required",
     "previewLines": [
       "Human verification",
@@ -882,8 +882,8 @@ window.EXERCISE_CASES = [
       "IT Support (unverified)",
       "IT Support (unverified)"
     ],
-    "email": "helpdesk@assist.merovatech.com",
-    "replyTo": "helpdesk@assist.merovatech.com",
+    "email": "helpdesk@assist.shirasagi-tech.com",
+    "replyTo": "helpdesk@assist.shirasagi-tech.com",
     "time": "10:35",
     "phishing": true,
     "body": [
@@ -905,7 +905,7 @@ window.EXERCISE_CASES = [
       "Review remote session",
       "Review remote session"
     ],
-    "url": "https://assist.merovatech.com/session",
+    "url": "https://assist.shirasagi-tech.com/session",
     "previewTitle": "Remote assistance request",
     "previewLines": [
       "An unverified technician requests permission to view and control this computer.",
@@ -967,7 +967,7 @@ window.EXERCISE_CASES = [
       "View QR code",
       "View QR code"
     ],
-    "url": "https://delivery.kuravia-logistics.jp/redelivery/payment",
+    "url": "https://delivery.aobane-logistics.jp/redelivery/payment",
     "previewTitle": "Parcel delivery QR code",
     "previewLines": [
       "Scan the QR code with your smartphone and open the destination."
@@ -1028,7 +1028,7 @@ window.EXERCISE_CASES = [
       "Review requests",
       "Review requests"
     ],
-    "url": "https://signin.teravioncloud.com/approval",
+    "url": "https://signin.aobane-cloud.com/approval",
     "previewTitle": "Unexpected sign-in requests",
     "previewLines": [
       "Request 1: pending",
@@ -1092,7 +1092,7 @@ window.EXERCISE_CASES = [
       "Review app permissions",
       "Review app permissions"
     ],
-    "url": "https://connect.orvanel.com/authorize",
+    "url": "https://connect.tsubaki-connect.com/authorize",
     "previewTitle": "App permissions — mock consent",
     "previewLines": [
       "Requested permissions: Read email; Read files; Maintain access.",
@@ -1212,7 +1212,7 @@ window.EXERCISE_CASES = [
       "Review opportunity",
       "Review opportunity"
     ],
-    "url": "https://careers.novarelpartners.com/application",
+    "url": "https://careers.minato-career.com/application",
     "previewTitle": "Recruitment portal — simulation",
     "previewLines": [
       "The unverified page requests account verification."
@@ -1251,8 +1251,8 @@ window.EXERCISE_CASES = [
       "Incident Relief Support",
       "Incident Relief Support"
     ],
-    "email": "support@celvanta.org",
-    "replyTo": "support@celvanta.org",
+    "email": "support@musubi-support.org",
+    "replyTo": "support@musubi-support.org",
     "time": "15:10",
     "phishing": true,
     "body": [
@@ -1274,7 +1274,7 @@ window.EXERCISE_CASES = [
       "Review payment registration",
       "Review payment registration"
     ],
-    "url": "https://claims.celvanta.org/register",
+    "url": "https://claims.musubi-support.org/register",
     "previewTitle": "Corporate relief registration — simulation",
     "previewLines": [
       "Proposed relief payment: USD 500"
@@ -1310,11 +1310,11 @@ window.EXERCISE_CASES = [
       "AI usage limit reached"
     ],
     "name": [
-      "Creative AI",
-      "Creative AI"
+      "Miraiha AI",
+      "Miraiha AI"
     ],
-    "email": "account.creativeai-studio.com",
-    "replyTo": "account.creativeai-studio.com",
+    "email": "account.miraiha-ai.com",
+    "replyTo": "account.miraiha-ai.com",
     "time": "15:40",
     "phishing": true,
     "body": [
@@ -1340,7 +1340,7 @@ window.EXERCISE_CASES = [
       "Increase AI Limit",
       "Increase AI Limit"
     ],
-    "url": "https://account.creativeai-studio.com/continue",
+    "url": "https://account.miraiha-ai.com/continue",
     "previewTitle": "AI usage limit reached",
     "previewLines": [],
     "confirmLabel": "",
@@ -1373,10 +1373,10 @@ window.EXERCISE_CASES = [
       "Contact support through the company website"
     ],
     "name": [
-      "Veltrion Supply",
-      "Veltrion Supply"
+      "Kogane Supply",
+      "Kogane Supply"
     ],
-    "email": "www.veltrionsupply.com/contact",
+    "email": "www.koganesupply.com/contact",
     "replyTo": "",
     "time": "16:05",
     "phishing": true,
@@ -1399,7 +1399,7 @@ window.EXERCISE_CASES = [
       "Open contact form",
       "Open contact form"
     ],
-    "url": "https://www.veltrionsupply.com/contact",
+    "url": "https://www.koganesupply.com/contact",
     "previewTitle": "Contact support — simulation",
     "previewLines": [
       "The site and URL look familiar. The form requests personal contact details."
@@ -1462,10 +1462,10 @@ window.EXERCISE_CASES = [
     ],
     "kind": "malware",
     "cta": [
-      "https://gallery.lunavellmedia.com/view",
-      "https://gallery.lunavellmedia.com/view"
+      "https://gallery.tsukikage-media.com/view",
+      "https://gallery.tsukikage-media.com/view"
     ],
-    "url": "https://gallery.lunavellmedia.com/view",
+    "url": "https://gallery.tsukikage-media.com/view",
     "clues": [],
     "relatedIncident": {
       "title": "Hong Kong watering-hole website attacks",
