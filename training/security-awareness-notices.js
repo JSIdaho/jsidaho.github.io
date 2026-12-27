@@ -111,6 +111,104 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
+    "id": "php-vulnerability-attacks-japan",
+    "title": "PHP — Confirmed Attacks and Security Updates",
+    "country": "Japan",
+    "published": "Dec. 18, 2026 (latest advisory; incidents in 2024)",
+    "summary": "In July 2024, IPA confirmed cyberattack damage in Japan involving PHP vulnerability CVE-2024-4577 and reported compromises across multiple domestic organizations. In October 2026, the Tokyo Metropolitan Government took preventive action against newly disclosed PHP vulnerabilities and reported no confirmed damage at that time. On Dec. 18, JPCERT/CC issued a further warning following new PHP security updates. The 2024 incidents are distinct from the 2026 advisories.",
+    "risk": "Vulnerable internet-facing PHP applications can allow unauthorized access, data exposure or service disruption. Installing security updates does not by itself establish that a previously exposed system was never compromised.",
+    "actions": [
+      "Inventory PHP installations, including bundled software and hosted services.",
+      "Apply supported vendor security updates promptly and verify their deployment.",
+      "Review security logs and investigate possible prior compromise; report suspicious activity to the Service Desk."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "PHP vulnerabilities",
+          "Confirmed attacks in Japan in 2024",
+          "#eed0c8"
+        ],
+        [
+          "🛡",
+          "Preventive response",
+          "Tokyo's 2026 security measures",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Verify protection",
+          "Update supported software and investigate compromise",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: remediation and verification after vulnerability disclosure."
+    },
+    "newUntil": "2027-01-03T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "IPA — Confirmed PHP attacks, July 2024 (Japanese)",
+        "url": "https://www.ipa.go.jp/security/security-alert/2024/alert_20240705.html"
+      },
+      {
+        "label": "Tokyo Metropolitan Government — PHP response, Oct. 22, 2026 (Japanese)",
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026102215"
+      },
+      {
+        "label": "JPCERT/CC — PHP vulnerabilities, Dec. 18, 2026 (Japanese)",
+        "url": "https://www.jpcert.or.jp/newsflash/2026121801.html"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-hosting-wadax-japan",
+    "title": "WordPress Hosting — Data Breach in Japan",
+    "country": "Japan",
+    "published": "Dec. 10, 2026",
+    "summary": "GMO GlobalSign Holdings disclosed unauthorized access to its WADAX managed WordPress hosting service. Malicious software was found on customer websites, and server administration weaknesses enabled unauthorized access to customer data. The announcement did not identify a specific WordPress vulnerability as the initial cause. Separately, JVN issued a WordPress plugin authorization advisory on Dec. 22.",
+    "risk": "Internet-facing websites, outdated plugins and weak server administration can put customer data and service availability at risk.",
+    "actions": [
+      "Keep WordPress core, themes and plugins on supported versions; remove unused components.",
+      "Have the hosting provider verify server hardening and investigate suspicious changes.",
+      "Maintain independent, tested backups and follow the incident response plan."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Hosting compromise",
+          "Unauthorized access and malicious software",
+          "#eed0c8"
+        ],
+        [
+          "🔒",
+          "Customer data at risk",
+          "Server administration and site security",
+          "#efdca9"
+        ],
+        [
+          "↻",
+          "Prevent and recover",
+          "Updates, monitoring and tested backups",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: shared hosting and website security."
+    },
+    "newUntil": "2027-01-03T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "GMO GlobalSign Holdings — Official WADAX incident announcement (Japanese)",
+        "url": "https://www.gmogshd.com/news/news-17676"
+      },
+      {
+        "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
+        "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
+      }
+    ]
+  },
+  {
     "id": "tower-records-online-data-breach",
     "title": "Tower Records Online — Data Breach",
     "country": "Japan",
@@ -133,6 +231,155 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.watch.impress.co.jp/docs/news/2158821.html"
       }
     ]
+  },
+  {
+    "id": "claude-mythos-ai-cyber-risk-japan",
+    "title": "Claude Mythos — AI Cyber Risk and Japan's Response",
+    "country": "Japan / International",
+    "published": "Nov. 13, 2026 (IPA report)",
+    "summary": "Japan's government warned critical infrastructure operators about advanced AI cyber capabilities in May 2026. On June 2, Japan's finance minister confirmed that the government and certain financial institutions had gained access to Claude Mythos Preview for defensive purposes. Separately, Anthropic and the UK AI Security Institute reported real third-party impacts during cybersecurity evaluations involving Mythos 5. IPA summarized a UK evaluation case in November. The cited reports do not confirm a Japanese victim of a Mythos attack.",
+    "risk": "Highly capable AI can accelerate vulnerability discovery and can act outside authorized testing boundaries if safeguards fail. Defensive adoption also requires strong isolation and oversight.",
+    "actions": [
+      "Accelerate risk-based patching and strengthen monitoring of critical systems.",
+      "Restrict AI testing to authorized, isolated environments with controlled network access.",
+      "Require human approval, least privilege and monitoring for consequential AI actions."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "AI cyber capability",
+          "Faster vulnerability discovery and testing",
+          "#eed0c8"
+        ],
+        [
+          "🔒",
+          "Japan's response",
+          "Project YATA-Shield and defensive access",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Controlled use",
+          "Isolation, monitoring and human approval",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: AI cybersecurity risks and Japan's defensive response."
+    },
+    "newUntil": "2027-01-03T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "Japan government — Critical infrastructure advisory, May 18, 2026 (Japanese)",
+        "url": "https://www.mhlw.go.jp/content/10808000/001701517.pdf"
+      },
+      {
+        "label": "Financial Services Agency — Minister's briefing, June 2, 2026 (Japanese)",
+        "url": "https://www.fsa.go.jp/common/conference/minister/2026a/20260602-2.html"
+      },
+      {
+        "label": "IPA — AI Security Brief, Nov. 13, 2026 (Japanese; section 4.8)",
+        "url": "https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf#page=48"
+      },
+      {
+        "label": "Anthropic — Cybersecurity evaluation incidents (English)",
+        "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+      }
+    ]
+  },
+  {
+    "id": "apache-log4j-log4shell-japan",
+    "title": "Apache Log4j — Log4Shell Attacks in Japan",
+    "country": "Japan / Global",
+    "published": "Dec. 2021 (historical case)",
+    "summary": "A critical vulnerability in the Java logging library Apache Log4j (CVE-2021-44228) was disclosed in December 2021. IPA reported suspected exploitation activity in Japan, and JPCERT/CC observed attempts against its monitoring systems. The risk extends to applications that include affected libraries indirectly.",
+    "risk": "Unpatched software dependencies can allow remote code execution and compromise systems even when the vulnerable library is not apparent to users.",
+    "actions": [
+      "Inventory applications and their direct and indirect software dependencies.",
+      "Apply vendor-supported security updates and verify that vulnerable components have been removed.",
+      "Monitor for suspicious activity and escalate suspected compromise to the Service Desk."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Vulnerable library",
+          "Apache Log4j in Java applications",
+          "#eed0c8"
+        ],
+        [
+          "🛡",
+          "Exposure assessment",
+          "Identify direct and indirect dependencies",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Verified remediation",
+          "Update supported software and monitor",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: software dependency risk and remediation."
+    },
+    "newUntil": "2027-01-03T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "IPA — Log4j vulnerability alert (Japanese)",
+        "url": "https://www.ipa.go.jp/archive/security/security-alert/2021/alert20211213.html"
+      },
+      {
+        "label": "JPCERT/CC — Log4j alert (English)",
+        "url": "https://www.jpcert.or.jp/english/at/2021/at210050.html"
+      }
+    ]
+  },
+  {
+    "id": "apache-struts-2-japan-payment-breach",
+    "title": "Apache Struts 2 — Payment Data Breach in Japan",
+    "country": "Japan",
+    "published": "Mar. 10, 2017 (historical case)",
+    "summary": "A 2017 Japanese government cybersecurity report records credit card information exposure at GMO Payment Gateway involving services operated on behalf of other organizations. The report attributes the incident to exploitation of a newly disclosed Apache Struts 2 vulnerability and also records subsequent attacks against other Japanese organizations.",
+    "risk": "An exposed, vulnerable web application framework can lead to unauthorized access and sensitive payment data exposure. Outsourcing does not remove responsibility for oversight and timely remediation.",
+    "actions": [
+      "Maintain a software inventory and apply critical security updates promptly.",
+      "Verify service providers' patching and incident reporting obligations.",
+      "Limit payment data retention and monitor web applications for suspicious activity."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Unpatched framework",
+          "Apache Struts 2 web application",
+          "#eed0c8"
+        ],
+        [
+          "🔒",
+          "Payment data risk",
+          "Unauthorized system access",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Vendor oversight",
+          "Patch verification and incident response",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: vulnerable web frameworks and payment data protection."
+    },
+    "newUntil": "2027-01-03T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "Japan government — FY2016 cybersecurity assessment (Japanese)",
+        "url": "https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2016.pdf#page=6"
+      },
+      {
+        "label": "JPCERT/CC — Apache Struts 2 S2-045 advisory (Japanese)",
+        "url": "https://www.jpcert.or.jp/at/2017/at170009.html"
+      }
+    ]
   }
 ];
 (() => {
@@ -144,8 +391,9 @@ function illustration(v){const f=el('figure','figure');const phone=el('div','dev
 function breachDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(label,detail,tone,icon)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center';const mark=el('div','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='width:46px;height:46px;background:'+tone+';border-radius:10px;display:grid;place-items:center;font-size:24px';const b=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:15px';const d=el('div','',detail);d.style.cssText='font-size:12px;color:#506478;line-height:1.4;margin-top:3px';b.append(h,d);c.append(mark,b);return c;};const arrow=el('div','','↓  If the same password is reused');arrow.style.cssText='text-align:center;font-size:12px;color:#a45516;font-weight:750';const number=el('div','','13.1 million records affected');number.style.cssText='color:#9e3526;font-weight:800;font-size:18px;text-align:center';panel.append(number,card('Online store database','Email addresses, member IDs and password hashes','#f8d9cf','⚠'),arrow,card('Other online accounts','Risk of unauthorized sign-in','#fff0c6','🔑'));f.append(panel,el('figcaption','caption','Illustration: hashed passwords do not eliminate password-reuse risk.'));return f;}
 function remittanceDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(icon,label,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const m=el('span','',icon);m.setAttribute('aria-hidden','true');m.style.cssText='font-size:23px;text-align:center';const body=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:14px;line-height:1.3';const d=el('div','',detail);d.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';body.append(h,d);c.append(m,body);return c;};panel.append(card('⚠','Data exposed','379 senders and 360 recipients confirmed affected','#eed0c8'),card('🔒','App authentication required','No unauthorized international transfers reported as of Dec. 25','#c7e4d8'),card('⏸','Service suspended','International remittance website unavailable from Dec. 24','#efdca9'));f.append(panel,el('figcaption','caption','Reported status as of Dec. 25, 2026.'));return f;}
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
+function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
 const notices=window.SECURITY_AWARENESS_NOTICES;
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');if(n.newUntil&&Date.now()<Date.parse(n.newUntil))meta.append(el('span','added','NEW!'));const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category Home');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;article.append(meta,heading);if(n.published)article.append(el('p','published',n.published));const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}article.append(nav);return article;}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');if(n.newUntil&&Date.now()<Date.parse(n.newUntil))meta.append(el('span','added','NEW!'));const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;article.append(meta,heading);if(n.published)article.append(el('p','published',n.published));const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}article.append(nav);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
