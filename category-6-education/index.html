@@ -200,6 +200,8 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
  .exercise-levels{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;}
  .education-mobile:not([hidden]){display:contents;}
  .education-mobile>.level-card{grid-column:auto;min-width:0;}
+ .education-mobile>.pci-quiz-card{grid-column:3;grid-row:1;}
+ .education-mobile>.security-awareness-card{grid-column:3;grid-row:2;}
  .exercise-levels .level-top{row-gap:5px;}
 }
 </style><link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261218-muted-nav"><script defer src="/assets/portfolio-nav.js?v=20261218-visits-nav"></script><script defer src="/assets/portfolio-analytics.js?v=20261224-resource-cards"></script></head><body><main><header><svg class="title-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="m5 23 27-13 27 13-27 13Z"/><path d="M15 29v16q17 13 34 0V29M59 23v21M55 49h8"/></svg><h1>Education</h1><div class="category-home-row"><a class="home" href="../index.html">Back to Home</a></div></header><section class="exercise-levels" aria-label="Education levels">
@@ -533,6 +535,8 @@ loadChunkedVideos();
     if (wide.matches) {
       const v=latest(videoCards), p=latest(practiceCards), ordered=[];
       for(let i=0;i<Math.max(v.length,p.length);i++){if(v[i])ordered.push(v[i]);if(p[i])ordered.push(p[i]);}
+      const pci=ordered.find(card=>card.classList.contains('pci-quiz-card'));
+      if(pci){ordered.splice(ordered.indexOf(pci),1);ordered.splice(Math.min(2,ordered.length),0,pci);}
       mobile.hidden=false;
       place(mobile,ordered);
       videos.hidden=practice.hidden=true;
