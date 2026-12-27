@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "filename": "fde-responsible-ai-20261227-native-hd.mp4",
+      "size": 41106994,
+      "sha256": "d7d2fcfafc8f2e43b423b6d1e359e5a8de78e2f92c25bedf7ba41eed3daeaa6d",
+      "parts": [
+        "v2-part-0000.bin",
+        "v2-part-0001.bin",
+        "v2-part-0002.bin",
+        "v2-part-0003.bin",
+        "v2-part-0004.bin",
+        "v2-part-0005.bin",
+        "v2-part-0006.bin"
+      ],
+      "gitsha": "dde4f79bae1214f626dc51e06bfe42f76be30698"
+    },
+    {
+      "filename": "iso27001-lead-implementation-exam-tour-20261227-native-hd.mp4",
+      "size": 36606929,
+      "sha256": "f58bc2563d8cd744f1cd3911c1eff87af1747f6529cab313ee0f7bb9dc802841",
+      "parts": [
+        "v3-part-0000.bin",
+        "v3-part-0001.bin",
+        "v3-part-0002.bin",
+        "v3-part-0003.bin",
+        "v3-part-0004.bin",
+        "v3-part-0005.bin"
+      ],
+      "gitsha": "8012895b7686dd221c5241d6b71d421251a35b12"
+    }
+  ]
+}
