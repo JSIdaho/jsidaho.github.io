@@ -7,8 +7,10 @@
    let state=2166136261;for(const ch of day){state=Math.imul(state^ch.charCodeAt(0),16777619)>>>0;}
    const random=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return state/4294967296;};
    const timestamp=c=>Math.max(...[c.newSince,c.revisedSince].map(v=>Date.parse(v||'')).map(t=>Number.isFinite(t)?t:-Infinity));
-   const recent=source.filter(c=>Number.isFinite(timestamp(c))).sort((a,b)=>timestamp(b)-timestamp(a)).slice(0,3);
-   const priority=recent.length?recent:source.slice(0,1);
+   const pinned=source.filter(c=>Date.parse(c.pinnedFirstUntil||'')>now.getTime());
+   const recent=source.filter(c=>!pinned.includes(c)&&Number.isFinite(timestamp(c))).sort((a,b)=>timestamp(b)-timestamp(a));
+   const preferred=[...pinned,...recent].slice(0,3);
+   const priority=preferred.length?preferred:source.slice(0,1);
    const fixed=new Set(priority);const rest=source.filter(c=>!fixed.has(c));
    for(let i=rest.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]];}
    return [...priority,...rest];
