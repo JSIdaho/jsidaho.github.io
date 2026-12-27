@@ -74,7 +74,7 @@ window.EXERCISE_CASES = [
       "RakuReku Travel",
       "RakuReku Travel"
     ],
-    "email": "offers.rakurakutravel.com",
+    "email": "offers.rakurekutravel.com",
     "replyTo": "",
     "time": "09:15",
     "phishing": true,
@@ -83,7 +83,7 @@ window.EXERCISE_CASES = [
       "View travel offer",
       "View travel offer"
     ],
-    "url": "https://offers.rakurakutravel.com/offer",
+    "url": "https://offers.rakurekutravel.com/offer",
     "kind": "elementary",
     "signature": [
       "",
@@ -219,13 +219,12 @@ window.EXERCISE_CASES = [
     "url": "https://learning.sakuraba-learning.com/employee/login",
     "kind": "login",
     "signature": [
-      "Jessy Sonoda | FDE Department, JSIdaho",
-      "Jessy Sonoda | FDE Department, JSIdaho"
+      "Human Resources",
+      "Human Resources"
     ],
-    "signaturePhoto": "employee-signature",
     "explain": [
-      "A familiar employee’s photograph and name in an email signature can be copied and do not authenticate the sender. Check the actual sender’s domain, confirm the course directly in the official LMS, and report suspicious messages to the Service Desk.",
-      "A familiar employee’s photograph and name in an email signature can be copied and do not authenticate the sender. Check the actual sender’s domain, confirm the course directly in the official LMS, and report suspicious messages to the Service Desk."
+      "Check the sender’s domain and confirm the course in the official LMS.",
+      "Check the sender’s domain and confirm the course in the official LMS."
     ],
     "clues": [],
     "relatedIncident": {
@@ -713,8 +712,8 @@ window.EXERCISE_CASES = [
     "phishing": true,
     "body": [
       [
-        "You scan your access badge and open the office door. A person behind you calls out, “Excuse me, could you hold the door for me, please?”",
-        "You scan your access badge and open the office door. A person behind you calls out, “Excuse me, could you hold the door for me, please?”"
+        "You scan your access badge at the automatic office door. A person carrying several heavy boxes behind you calls out, “Excuse me, could you let me in, please?”",
+        "You scan your access badge at the automatic office door. A person carrying several heavy boxes behind you calls out, “Excuse me, could you let me in, please?”"
       ]
     ],
     "signature": [
@@ -884,8 +883,8 @@ window.EXERCISE_CASES = [
       "Urgent remote assistance request"
     ],
     "name": [
-      "IT Support (unverified)",
-      "IT Support (unverified)"
+      "Jessy Sonoda",
+      "Jessy Sonoda"
     ],
     "email": "helpdesk@assist.shirasagi-tech.com",
     "replyTo": "helpdesk@assist.shirasagi-tech.com",
@@ -898,12 +897,12 @@ window.EXERCISE_CASES = [
       ]
     ],
     "signature": [
-      "Technical Support",
-      "Technical Support"
+      "Jessy Sonoda | Service Desk, JSIdaho",
+      "Jessy Sonoda | Service Desk, JSIdaho"
     ],
     "explain": [
-      "Unsolicited requests for remote access can allow an attacker to control the device. Decline the request, report it, and contact IT through the official Service Desk.",
-      "Unsolicited requests for remote access can allow an attacker to control the device. Decline the request, report it, and contact IT through the official Service Desk."
+      "A familiar employee's photograph and name can be copied and do not authenticate an email. An unexpected remote-access request can expose your workstation to unauthorized control. Decline it, report it, and verify independently through the official Service Desk.",
+      "A familiar employee's photograph and name can be copied and do not authenticate an email. An unexpected remote-access request can expose your workstation to unauthorized control. Decline it, report it, and verify independently through the official Service Desk."
     ],
     "kind": "elementary",
     "cta": [
@@ -928,7 +927,8 @@ window.EXERCISE_CASES = [
       "sourceLabel": "Microsoft Threat Intelligence",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/",
       "location": "Country not disclosed"
-    }
+    },
+    "signaturePhoto": "employee-signature"
   },
   {
     "id": "quishing",

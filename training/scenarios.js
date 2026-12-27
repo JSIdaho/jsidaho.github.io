@@ -39,8 +39,8 @@ window.EXERCISE_CASES = [
       "Human Resources"
     ],
     "explain": [
-      "Check the sender’s domain and confirm the course in the official LMS.",
-      "Check the sender’s domain and confirm the course in the official LMS."
+      "Two issues: (1) The sender uses js1daho.com (digit 1), not the official jsidaho.com (letter i). (2) Opening the unfamiliar training-portal.test link before verifying it is unsafe. Check the course directly in the official LMS.",
+      "Two issues: (1) The sender uses js1daho.com (digit 1), not the official jsidaho.com (letter i). (2) Opening the unfamiliar training-portal.test link before verifying it is unsafe. Check the course directly in the official LMS."
     ],
     "clues": []
   },
@@ -151,52 +151,6 @@ window.EXERCISE_CASES = [
     "clues": []
   },
   {
-    "id": "international-scam-number",
-    "channel": "phone",
-    "category": [
-      "Phone call",
-      "Phone call"
-    ],
-    "label": [
-      "International-number scam call",
-      "International-number scam call"
-    ],
-    "subject": [
-      "Incoming phone call",
-      "Incoming phone call"
-    ],
-    "name": [
-      "Account verification service",
-      "Account verification service"
-    ],
-    "email": "+1 202-555-0147 (simulation)",
-    "replyTo": "+1 202-555-0147 (simulation)",
-    "time": "14:05",
-    "phishing": true,
-    "body": [
-      [
-        "An unexpected international number calls. An automated message says that your telephone service will stop in two hours unless you press 1 for verification.",
-        "An unexpected international number calls. An automated message says that your telephone service will stop in two hours unless you press 1 for verification."
-      ]
-    ],
-    "signature": [
-      "",
-      ""
-    ],
-    "explain": [
-      "In this scenario, the unexpected international caller ID and urgent request are clear warning signs. End the call. If you are concerned about the account, contact the organization using a number from its official website, app or bank card — never the number supplied by the caller.",
-      "In this scenario, the unexpected international caller ID and urgent request are clear warning signs. End the call. If you are concerned about the account, contact the organization using a number from its official website, app or bank card — never the number supplied by the caller."
-    ],
-    "kind": "elementary",
-    "previewTitle": "Automated account verification — simulation",
-    "previewLines": [
-      "The caller asks you to press 1 and provide a verification code to prevent telephone service from being stopped."
-    ],
-    "confirmLabel": "Press 1 (simulation)",
-    "alert": "Verification information exposed! — Simulation",
-    "clues": []
-  },
-  {
     "id": "code",
     "channel": "phone",
     "category": [
@@ -270,8 +224,8 @@ window.EXERCISE_CASES = [
       ""
     ],
     "explain": [
-      "Do not enter card details from an unsolicited payment request. Even a correct-looking sender domain is not conclusive: a legitimate sender account or website can be compromised. Check the delivery in the carrier’s official app or from a saved bookmark, then report the suspicious request.",
-      "Do not enter card details from an unsolicited payment request. Even a correct-looking sender domain is not conclusive: a legitimate sender account or website can be compromised. Check the delivery in the carrier’s official app or from a saved bookmark, then report the suspicious request."
+      "Check the delivery using the carrier’s official app or website.",
+      "Check the delivery using the carrier’s official app or website."
     ],
     "clues": [
       [
@@ -293,60 +247,6 @@ window.EXERCISE_CASES = [
       "View destination (simulation)"
     ],
     "url": "https://parcel-redelivery.test/payment"
-  },
-  {
-    "id": "mobile-roaming-overdue",
-    "channel": "sms",
-    "category": [
-      "SMS",
-      "SMS"
-    ],
-    "label": [
-      "Mobile account overdue text",
-      "Mobile account overdue text"
-    ],
-    "subject": [
-      "Text message",
-      "Text message"
-    ],
-    "name": [
-      "Mobile account service",
-      "Mobile account service"
-    ],
-    "email": "Unknown SMS sender (simulation)",
-    "replyTo": "Unknown SMS sender (simulation)",
-    "time": "14:35",
-    "phishing": true,
-    "body": [
-      [
-        "An SMS claims that your mobile phone bill is overdue and that your telephone service and international roaming will be stopped today unless you complete payment through the link.",
-        "An SMS claims that your mobile phone bill is overdue and that your telephone service and international roaming will be stopped today unless you complete payment through the link."
-      ]
-    ],
-    "signature": [
-      "",
-      ""
-    ],
-    "explain": [
-      "An urgent warning about telephone service or international roaming being stopped is designed to pressure you into acting. Do not use the link or enter payment details. Check the bill in your mobile carrier’s official app, through your paper bill, or with a telephone number you obtain independently, then report the suspicious SMS.",
-      "An urgent warning about telephone service or international roaming being stopped is designed to pressure you into acting. Do not use the link or enter payment details. Check the bill in your mobile carrier’s official app, through your paper bill, or with a telephone number you obtain independently, then report the suspicious SMS."
-    ],
-    "clues": [
-      [
-        "Unexpected urgent payment demand",
-        "Unexpected urgent payment demand"
-      ],
-      [
-        "Link sent by an unknown SMS sender",
-        "Link sent by an unknown SMS sender"
-      ]
-    ],
-    "kind": "payment",
-    "cta": [
-      "Review payment link (simulation)",
-      "Review payment link (simulation)"
-    ],
-    "url": "https://mobile-account-payment.test/overdue"
   },
   {
     "id": "purchase",
@@ -542,8 +442,8 @@ window.EXERCISE_CASES = [
     "phishing": true,
     "body": [
       [
-        "You scan your access badge and open the office door. A person behind you calls out, “Excuse me, could you hold the door for me, please?”",
-        "You scan your access badge and open the office door. A person behind you calls out, “Excuse me, could you hold the door for me, please?”"
+        "You scan your access badge at the automatic office door. A person carrying several heavy boxes behind you calls out, “Excuse me, could you let me in, please?”",
+        "You scan your access badge at the automatic office door. A person carrying several heavy boxes behind you calls out, “Excuse me, could you let me in, please?”"
       ]
     ],
     "signature": [
