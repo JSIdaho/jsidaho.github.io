@@ -114,7 +114,8 @@ window.EXERCISE_CASES = [
       "agency": "RakuRaku Travel",
       "destination": "Tottori City",
       "company": "JSIdaho"
-    }
+    },
+    "pinnedFirstUntil": "2027-01-03T08:27:15Z"
   },
   {
     "id": "fake-job-interview-coding-test",
