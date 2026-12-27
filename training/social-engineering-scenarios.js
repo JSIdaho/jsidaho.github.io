@@ -1,6 +1,57 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "medical-notice-executable",
+    "newSince": "2026-12-27T08:19:19Z",
+    "category": [
+      "Attachment · Executable file",
+      "Attachment · Executable file"
+    ],
+    "label": [
+      "Medical expense notice",
+      "Medical expense notice"
+    ],
+    "subject": [
+      "Medical expense notification",
+      "Medical expense notification"
+    ],
+    "name": [
+      "Health Insurance Benefits Office",
+      "Health Insurance Benefits Office"
+    ],
+    "email": "benefits@health-notice.example",
+    "replyTo": "benefits@health-notice.example",
+    "time": "10:05",
+    "phishing": true,
+    "body": [
+      [
+        "Your medical expense statement is now available. Please review the attached notice.",
+        "Your medical expense statement is now available. Please review the attached notice."
+      ]
+    ],
+    "attachment": "Medical_Expense_Notice.exe",
+    "kind": "executable",
+    "signature": [
+      "Health Insurance Benefits Office",
+      "Health Insurance Benefits Office"
+    ],
+    "explain": [
+      "An .exe file is a Windows executable, not a normal document. Even a familiar-looking sender or document icon does not establish safety. Do not run unexpected executable attachments. Report the message to the Service Desk and verify through an independently known contact.",
+      "An .exe file is a Windows executable, not a normal document. Even a familiar-looking sender or document icon does not establish safety. Do not run unexpected executable attachments. Report the message to the Service Desk and verify through an independently known contact."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "Health insurance notice impersonation — malicious executable attachment",
+      "date": "Guide published March 26, 2021 (incident date undisclosed)",
+      "kind": "Documented real incident",
+      "summary": "An employee at a company opened an attachment appearing to be a medical expense notice from its health insurance association. The attachment was an executable (.exe), disguised with a Word icon; a remote-control tool ran.",
+      "relevance": "This fictional email models the same risk: running an executable masquerading as a routine document. The Tokyo Metropolitan Government does not identify the affected company.",
+      "sourceLabel": "Tokyo Metropolitan Government — Cybersecurity Guidebook (Japanese)",
+      "sourceUrl": "https://www.cybersecurity.metro.tokyo.lg.jp/security/guidebook/194/index.html",
+      "location": "Japan"
+    }
+  },
+  {
     "id": "moldyroost-mobile-ad-impersonation",
     "newSince": "2026-12-26T21:59:55Z",
     "sourceVideoUrl": "https://www.youtube.com/watch?v=QHH7KqjjXXg",
@@ -512,19 +563,19 @@ window.EXERCISE_CASES = [
       ""
     ],
     "explain": [
-      "A compressed attachment may contain an executable file. The sender uses jsidaho-support.com rather than jsidaho.com. Verify unexpected documents through official channels before opening them.",
-      "A compressed attachment may contain an executable file. The sender uses jsidaho-support.com rather than jsidaho.com. Verify unexpected documents through official channels before opening them."
+      "A ZIP file is a compressed archive, not itself an executable. It may contain harmful files. The sender uses jsidaho-support.com rather than jsidaho.com. Do not open unexpected attachments; report the message to the Service Desk and verify through official channels.",
+      "A ZIP file is a compressed archive, not itself an executable. It may contain harmful files. The sender uses jsidaho-support.com rather than jsidaho.com. Do not open unexpected attachments; report the message to the Service Desk and verify through official channels."
     ],
     "clues": [],
     "relatedIncident": {
-      "title": "Tax-themed phishing and malicious attachments",
-      "date": "April 3, 2025",
-      "kind": "Observed cyberattack campaigns",
-      "summary": "Microsoft observed tax-themed phishing messages using malicious attachments and related links to obtain credentials or deliver harmful software.",
-      "relevance": "The benefits-guide ZIP in this exercise is a fictional lure, analogous to the use of routine employment-related documents to lower suspicion.",
-      "sourceLabel": "Microsoft Threat Intelligence",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/04/03/threat-actors-leverage-tax-season-to-deploy-tax-themed-phishing-campaigns/",
-      "location": "United States"
+      "title": "SINEI (新鋭株式会社) — Emotet infection via ZIP attachment",
+      "date": "October 22, 2020 (official report)",
+      "kind": "Confirmed malware infection",
+      "summary": "An employee opened a password-protected ZIP attachment in an email impersonating a business partner. The company confirmed Emotet infection of one employee computer and later detected suspicious emails sent in its name.",
+      "relevance": "The fictional benefits-guide ZIP illustrates the same risk of trusting a routine-looking compressed attachment. The ZIP archive itself is not an executable file.",
+      "sourceLabel": "SINEI / SecuSTATION — Official investigation report (Japanese)",
+      "sourceUrl": "https://secu.jp/news/?p=592",
+      "location": "Japan"
     }
   },
   {
