@@ -19,28 +19,19 @@ window.EXERCISE_CASES = [
       "Sponsored travel offer"
     ],
     "name": [
-      "Example Travel Deals",
-      "Example Travel Deals"
+      "Aveltri Travel",
+      "Aveltri Travel"
     ],
-    "email": "travel-offers.example.test",
+    "email": "offers.aveltri-travel.test",
     "replyTo": "",
     "time": "09:15",
     "phishing": true,
-    "body": [
-      [
-        "While browsing a social media feed on your company-managed iPhone, you see a sponsored travel advertisement that appears to use the name of a familiar booking service.",
-        "While browsing a social media feed on your company-managed iPhone, you see a sponsored travel advertisement that appears to use the name of a familiar booking service."
-      ],
-      [
-        "The destination is unfamiliar. You need to arrange a business trip, but this offer is not listed in your approved corporate travel portal.",
-        "The destination is unfamiliar. You need to arrange a business trip, but this offer is not listed in your approved corporate travel portal."
-      ]
-    ],
+    "body": [],
     "cta": [
       "View travel offer",
       "View travel offer"
     ],
-    "url": "https://travel-offers.example.test/offer",
+    "url": "https://offers.aveltri-travel.test/offer",
     "kind": "elementary",
     "signature": [
       "",
@@ -64,9 +55,15 @@ window.EXERCISE_CASES = [
       "summary": "Confiant documented a malvertising campaign using deceptive advertisements, including imitations of established brands, to lead users to pages capable of compromising vulnerable iPhones. Japan was among the targeted markets. The Japanese Bankers Association issued a broader smartphone malware and phishing advisory on December 21, 2026; neither that warning nor the campaign report establishes a link to particular unauthorized bank transfers in Japan.",
       "relevance": "The fictional sponsored offer illustrates how brand impersonation and a plausible advertisement can lure a user to a dangerous page. A vulnerable phone may be compromised by loading such a page without entering credentials. The exercise does not recreate the actual advertisement or exploit.",
       "sourceLabel": "Confiant — MoldyRoost primary threat research",
-      "sourceUrl": "https://blog.confiant.com/p/moldyroost-a-malvertising-machine"
+      "sourceUrl": "https://blog.confiant.com/p/moldyroost-a-malvertising-machine",
+      "location": "Global (including Japan)"
     },
-    "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/"
+    "additionalSourceUrl": "https://www.zenginkyo.or.jp/topic/detail/nid/22236/",
+    "travelVisual": {
+      "agency": "Aveltri Travel",
+      "destination": "Harbor City",
+      "company": "JSIdaho"
+    }
   },
   {
     "id": "fake-job-interview-coding-test",
@@ -84,11 +81,11 @@ window.EXERCISE_CASES = [
       "Next step: technical assessment for your application"
     ],
     "name": [
-      "Talent Acquisition / Recruiting",
-      "Talent Acquisition / Recruiting"
+      "Noveriq Systems — Talent Acquisition",
+      "Noveriq Systems — Talent Acquisition"
     ],
-    "email": "recruiter@careers-example.test",
-    "replyTo": "recruiter@careers-example.test",
+    "email": "recruiter@noveriq-careers.test",
+    "replyTo": "recruiter@noveriq-careers.test",
     "time": "09:00",
     "phishing": true,
     "body": [
@@ -105,11 +102,11 @@ window.EXERCISE_CASES = [
       "Download technical assessment",
       "Download technical assessment"
     ],
-    "url": "https://careers-example.test/assessment",
+    "url": "https://noveriq-careers.test/assessment",
     "kind": "elementary",
     "signature": [
-      "Talent Acquisition Team",
-      "Talent Acquisition Team"
+      "Noveriq Systems | Talent Acquisition",
+      "Noveriq Systems | Talent Acquisition"
     ],
     "previewTitle": "Technical assessment package — simulation",
     "previewLines": [
@@ -129,7 +126,8 @@ window.EXERCISE_CASES = [
       "summary": "A fake recruitment assessment compromised a developer’s device. 1Password reported unauthorized access to source code, deployment of malicious backend code and exposure of some U.S. account records; its investigation found no evidence that vault data was taken.",
       "relevance": "The real incident demonstrates why recruitment assignments must never be executed on an unapproved work device or a device connected to corporate resources.",
       "sourceLabel": "1Password incident report",
-      "sourceUrl": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+      "sourceUrl": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+      "location": "United States (affected account records; intrusion location not disclosed)"
     }
   },
   {
@@ -182,77 +180,8 @@ window.EXERCISE_CASES = [
       "summary": "The FBI described phishing messages impersonating HR and directing employees toward fraudulent self-service login pages in a scheme intended to steal employee and payroll information.",
       "relevance": "The training reminder in this exercise uses a different pretext but the same trust in HR communications. Confirm training in the known LMS.",
       "sourceLabel": "FBI — Building a Digital Defense Against PII (Part 2)",
-      "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2"
-    }
-  },
-  {
-    "id": "meeting",
-    "category": [
-      "Internal",
-      "Internal"
-    ],
-    "label": [
-      "Team meeting",
-      "Team meeting"
-    ],
-    "subject": [
-      "Tomorrow’s team meeting: agenda is on the portal",
-      "Tomorrow’s team meeting: agenda is on the portal"
-    ],
-    "name": [
-      "Yamada / Planning",
-      "Yamada / Planning"
-    ],
-    "email": "yamada@jsidaho.com",
-    "replyTo": "yamada@jsidaho.com",
-    "time": "09:34",
-    "phishing": false,
-    "body": [
-      [
-        "Hello, tomorrow’s 10:00 team meeting will be in our usual meeting room.",
-        "Hello, tomorrow’s 10:00 team meeting will be in our usual meeting room."
-      ],
-      [
-        "The agenda is on the internal portal. Please use your usual bookmark. There is no need to reply with a password or authentication code.",
-        "The agenda is on the internal portal. Please use your usual bookmark. There is no need to reply with a password or authentication code."
-      ]
-    ],
-    "cta": [
-      "Open internal portal",
-      "Open internal portal"
-    ],
-    "url": "https://portal.jsidaho.com/meetings",
-    "kind": "portal",
-    "signature": [
-      "Yamada | Planning",
-      "Yamada | Planning"
-    ],
-    "explain": [
-      "This is an expected internal notice. Use your usual company portal.",
-      "This is an expected internal notice. Use your usual company portal."
-    ],
-    "clues": [
-      [
-        "The message concerns a meeting you already expected.",
-        "The message concerns a meeting you already expected."
-      ],
-      [
-        "The sender and reply address match the internal domain.",
-        "The sender and reply address match the internal domain."
-      ],
-      [
-        "There is no request to send credentials or change your normal process.",
-        "There is no request to send credentials or change your normal process."
-      ]
-    ],
-    "relatedIncident": {
-      "title": "Fake calendar invitations",
-      "date": "September–October 2026",
-      "kind": "Contrast — observed phishing campaign",
-      "summary": "Check Point researchers observed campaigns using counterfeit meeting invitations to obtain Microsoft account credentials, with a rise in activity from September 25.",
-      "relevance": "This exercise’s meeting notice is legitimate. The real campaign illustrates why an unexpected invite or separate login request should be verified through the established calendar or portal.",
-      "sourceLabel": "Check Point research, October 15, 2026",
-      "sourceUrl": "https://blog.checkpoint.com/securing-user-and-access/fake-calendar-invites-target-thousands-of-organizations-in-microsoft-credential-phishing-campaign/"
+      "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2",
+      "location": "United States (FBI advisory; individual incident locations not specified)"
     }
   },
   {
@@ -304,9 +233,10 @@ window.EXERCISE_CASES = [
       "date": "December 2024 (reported March 6, 2025)",
       "kind": "Observed cyberattack campaign",
       "summary": "Microsoft identified malicious advertising redirects on streaming sites in a campaign targeting nearly one million devices globally for information theft.",
-      "relevance": "The example illustrates the danger of unexpected promotional content. The particular pop-up and simulated infection here are fictional.",
+      "relevance": "This scenario illustrates the danger of unexpected promotional content. The particular pop-up and simulated infection here are fictional.",
       "sourceLabel": "Microsoft Threat Intelligence",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/03/06/malvertising-campaign-leads-to-info-stealers-hosted-on-github/"
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/03/06/malvertising-campaign-leads-to-info-stealers-hosted-on-github/",
+      "location": "Global"
     }
   },
   {
@@ -361,7 +291,8 @@ window.EXERCISE_CASES = [
       "summary": "NTT DOCOMO reported suspicious automated calls claiming unpaid telephone charges or imminent service suspension.",
       "relevance": "Urgency and a claimed familiar organization are warning signs; use the carrier’s official contact channel instead. The number and exact timing in the exercise are fictional.",
       "sourceLabel": "NTT DOCOMO official warning",
-      "sourceUrl": "https://www.docomo.ne.jp/info/notice/page/230908_00_m.html"
+      "sourceUrl": "https://www.docomo.ne.jp/info/notice/page/230908_00_m.html",
+      "location": "Japan"
     }
   },
   {
@@ -410,7 +341,8 @@ window.EXERCISE_CASES = [
       "summary": "CISA and the FBI documented social engineering by Scattered Spider, including impersonation of company IT or helpdesk staff to obtain employee credentials and gain unauthorized access.",
       "relevance": "A caller claiming to be IT does not establish authority. Never disclose your login password; independently verify through the Service Desk.",
       "sourceLabel": "CISA / FBI joint advisory AA23-320A",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/2023-11/aa23-320a_scattered_spider_0.pdf"
+      "sourceUrl": "https://www.cisa.gov/sites/default/files/2023-11/aa23-320a_scattered_spider_0.pdf",
+      "location": "United States (CISA/FBI advisory; other locations not specified)"
     }
   },
   {
@@ -477,7 +409,8 @@ window.EXERCISE_CASES = [
       "summary": "Japan Post has reported fraudulent messages and websites impersonating parcel delivery services, including requests aimed at acquiring personal or payment information.",
       "relevance": "Verify a parcel through the carrier’s known website or app. The specific fictional delivery fee is not a reported incident amount.",
       "sourceLabel": "Japan Post Group official fraud alert",
-      "sourceUrl": "https://www.japanpost.jp/news/fraud-mail/"
+      "sourceUrl": "https://www.japanpost.jp/news/fraud-mail/",
+      "location": "Japan"
     }
   },
   {
@@ -540,60 +473,8 @@ window.EXERCISE_CASES = [
       "summary": "NTT DOCOMO reported phishing texts falsely claiming unpaid bills and confirmed unauthorized purchases made through its online shop after customers were deceived.",
       "relevance": "The scenario uses a similar unpaid-bill threat. Verify charges through the genuine carrier service rather than a message link; the roaming claim is fictional.",
       "sourceLabel": "NTT DOCOMO official incident notice",
-      "sourceUrl": "https://www.docomo.ne.jp/info/notice/page/211002_00.html"
-    }
-  },
-  {
-    "id": "purchase",
-    "channel": "teams",
-    "category": [
-      "Microsoft Teams",
-      "Microsoft Teams"
-    ],
-    "label": [
-      "Project team message",
-      "Project team message"
-    ],
-    "subject": [
-      "Project team chat",
-      "Project team chat"
-    ],
-    "name": [
-      "Sato / Procurement",
-      "Sato / Procurement"
-    ],
-    "email": "sato@jsidaho.com",
-    "replyTo": "sato@jsidaho.com",
-    "time": "11:42",
-    "phishing": false,
-    "body": [
-      [
-        "Hi, could you confirm receipt of the purchase reference PO-2026-204 for tomorrow’s meeting? It is the reference we discussed earlier in this project chat.",
-        "Hi, could you confirm receipt of the purchase reference PO-2026-204 for tomorrow’s meeting? It is the reference we discussed earlier in this project chat."
-      ]
-    ],
-    "kind": "reply",
-    "replyText": [
-      "Received purchase reference PO-2026-204.",
-      "Received purchase reference PO-2026-204."
-    ],
-    "signature": [
-      "",
-      ""
-    ],
-    "explain": [
-      "This expected Teams message requests only a non-sensitive acknowledgement.",
-      "This expected Teams message requests only a non-sensitive acknowledgement."
-    ],
-    "clues": [],
-    "relatedIncident": {
-      "title": "Midnight Blizzard — Microsoft Teams impersonation",
-      "date": "August 2, 2023",
-      "kind": "Contrast — observed phishing campaign",
-      "summary": "Microsoft reported targeted Teams messages from attackers posing as technical support or security personnel to manipulate authentication.",
-      "relevance": "The exercise’s expected purchase-reference acknowledgement is legitimate and does not request sensitive data. Unexpected identity or approval requests in the same chat medium still need verification.",
-      "sourceLabel": "Microsoft Threat Intelligence",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2023/08/02/midnight-blizzard-conducts-targeted-social-engineering-over-microsoft-teams/"
+      "sourceUrl": "https://www.docomo.ne.jp/info/notice/page/211002_00.html",
+      "location": "Japan"
     }
   },
   {
@@ -642,7 +523,8 @@ window.EXERCISE_CASES = [
       "summary": "Microsoft observed tax-themed phishing messages using malicious attachments and related links to obtain credentials or deliver harmful software.",
       "relevance": "The benefits-guide ZIP in this exercise is a fictional lure, analogous to the use of routine employment-related documents to lower suspicion.",
       "sourceLabel": "Microsoft Threat Intelligence",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/04/03/threat-actors-leverage-tax-season-to-deploy-tax-themed-phishing-campaigns/"
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/04/03/threat-actors-leverage-tax-season-to-deploy-tax-themed-phishing-campaigns/",
+      "location": "United States (tax-season themed campaign)"
     }
   },
   {
@@ -696,7 +578,8 @@ window.EXERCISE_CASES = [
       "summary": "The U.S. Social Security Administration OIG reported fraud involving real employee names, fabricated credential images and fraudulent social-media profiles.",
       "relevance": "Badge imagery and employee identity can facilitate impersonation. The advisory does not establish that an Instagram badge-photo request caused a physical breach; this exercise is a preventive simulation.",
       "sourceLabel": "SSA Office of Inspector General scam alert",
-      "sourceUrl": "https://oig.ssa.gov/scam-alerts/2026-04-28-new-wave-of-imposter-scams-criminals-using-real-ssa-employee-names-and-fake-badges/"
+      "sourceUrl": "https://oig.ssa.gov/scam-alerts/2026-04-28-new-wave-of-imposter-scams-criminals-using-real-ssa-employee-names-and-fake-badges/",
+      "location": "United States"
     }
   },
   {
@@ -745,7 +628,8 @@ window.EXERCISE_CASES = [
       "summary": "The FBI warned about criminals impersonating financial institution support personnel and obtaining authentication information, including one-time passcodes, to take over accounts.",
       "relevance": "A real bank security team should not require you to read a one-time sign-in code to an unsolicited caller. Contact the bank independently.",
       "sourceLabel": "FBI — Account Takeover Fraud via Impersonation of Financial Institution Support",
-      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/account-takeover-fraud-via-impersonation-of-financial-institution-support"
+      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/account-takeover-fraud-via-impersonation-of-financial-institution-support",
+      "location": "United States (FBI advisory; individual incident locations not specified)"
     }
   },
   {
@@ -794,7 +678,8 @@ window.EXERCISE_CASES = [
       "summary": "The U.S. Postal Service OIG documented gaps in facility access controls that allowed employees and unauthorized individuals to follow others through an access gate without independent verification.",
       "relevance": "The finding illustrates tailgating risk. The office-door encounter shown here is fictional; every entrant should be authorized individually.",
       "sourceLabel": "USPS OIG Report IT-AR-17-005",
-      "sourceUrl": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/IT-AR-17-005.pdf"
+      "sourceUrl": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/IT-AR-17-005.pdf",
+      "location": "United States"
     }
   },
   {
@@ -859,7 +744,8 @@ window.EXERCISE_CASES = [
       "summary": "The FBI described fraudsters impersonating corporate executives and persuading HR or finance staff to disclose employee personal information under plausible business pretexts.",
       "relevance": "The fictional confidential report request has a similar objective. Independently verify unusual requests, especially when sensitive employee information is involved.",
       "sourceLabel": "FBI — Building a Digital Defense Against PII (Part 2)",
-      "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2"
+      "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2",
+      "location": "United States (FBI advisory; individual incident locations not specified)"
     }
   },
   {
@@ -921,7 +807,8 @@ window.EXERCISE_CASES = [
       "summary": "Microsoft documented ClickFix campaigns using deceptive verification prompts, including fake CAPTCHA pages, to persuade users to perform unsafe actions that could lead to malware or unauthorized access.",
       "relevance": "Do not execute unfamiliar commands to access documents or complete website verification. The document in this exercise is fictional.",
       "sourceLabel": "Microsoft Threat Intelligence",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/"
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/",
+      "location": "Multiple countries (including United States, Canada, Portugal, Germany and Mexico)"
     }
   },
   {
@@ -982,7 +869,8 @@ window.EXERCISE_CASES = [
       "summary": "Microsoft observed attackers impersonating IT support and abusing remote-assistance software in attacks that led to malware and Black Basta ransomware.",
       "relevance": "Unsolicited remote assistance must be refused and independently verified with the official Service Desk.",
       "sourceLabel": "Microsoft Threat Intelligence",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/"
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/",
+      "location": "Country not disclosed in cited report"
     }
   },
   {
@@ -1042,7 +930,8 @@ window.EXERCISE_CASES = [
       "summary": "The FBI warned about unsolicited packages containing QR codes used to solicit personal or financial information or lead recipients toward unsafe downloads.",
       "relevance": "The QR delivery notice in this exercise is a fictional variation. Use the carrier’s official app instead of scanning an unexpected code.",
       "sourceLabel": "FBI public service announcement I-073125-PSA",
-      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes"
+      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes",
+      "location": "United States (FBI advisory; individual incident locations not specified)"
     }
   },
   {
@@ -1103,70 +992,10 @@ window.EXERCISE_CASES = [
       "date": "September 2022 (disclosed September 19)",
       "kind": "Confirmed incident",
       "summary": "Uber reported that an attacker used compromised contractor credentials and repeatedly triggered two-factor authentication requests. One request was accepted, allowing unauthorized access to internal tools.",
-      "relevance": "This is a real example of MFA fatigue. Reject every approval you did not initiate and report it immediately.",
+      "relevance": "This incident illustrates MFA fatigue. Reject every approval you did not initiate and report it immediately.",
       "sourceLabel": "Uber security update filed with the SEC",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm"
-    }
-  },
-  {
-    "id": "known-access",
-    "channel": "email",
-    "label": [
-      "Expected access notice",
-      "Expected access notice"
-    ],
-    "category": [
-      "Workplace interaction",
-      "Workplace interaction"
-    ],
-    "subject": [
-      "Access request you initiated",
-      "Access request you initiated"
-    ],
-    "name": [
-      "IT Operations",
-      "IT Operations"
-    ],
-    "email": "it@jsidaho.com",
-    "replyTo": "it@jsidaho.com",
-    "time": "12:10",
-    "phishing": false,
-    "body": [
-      [
-        "Your previously requested access to the approved internal training library is ready. Open it through the usual company portal.",
-        "Your previously requested access to the approved internal training library is ready. Open it through the usual company portal."
-      ]
-    ],
-    "signature": [
-      "",
-      ""
-    ],
-    "explain": [
-      "The notification matches your own request and uses an established internal route. Verify through the known portal.",
-      "The notification matches your own request and uses an established internal route. Verify through the known portal."
-    ],
-    "kind": "elementary",
-    "cta": [
-      "Review sample access notice",
-      "Review sample access notice"
-    ],
-    "url": "https://portal.jsidaho.com/training",
-    "previewTitle": "Approved internal resource",
-    "previewLines": [
-      "Resource: Training library",
-      "No new app consent, password or MFA approval is requested."
-    ],
-    "confirmLabel": "View sample resource",
-    "alert": "",
-    "clues": [],
-    "relatedIncident": {
-      "title": "Fraudulent application consent campaign",
-      "date": "December 2022 (reported January 31, 2023)",
-      "kind": "Contrast — confirmed campaign",
-      "summary": "Microsoft investigated malicious third-party OAuth applications impersonating trusted publishers. In affected organizations, granted permissions were used to obtain email data.",
-      "relevance": "The expected internal-library access notice in this exercise is legitimate. The real attack illustrates why an unexpected request for new app permissions must be reviewed separately.",
-      "sourceLabel": "Microsoft Security Response Center",
-      "sourceUrl": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process"
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm",
+      "location": "United States (Uber; exact intrusion location not disclosed)"
     }
   },
   {
@@ -1228,7 +1057,8 @@ window.EXERCISE_CASES = [
       "summary": "Microsoft found that fraudulent third-party applications exploited users’ trust in apparently verified publishers, obtaining consent and then using granted access to extract email.",
       "relevance": "Even a legitimate-looking consent screen can be dangerous. Approve only authorized applications and the minimum permissions required.",
       "sourceLabel": "Microsoft Security Response Center",
-      "sourceUrl": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process"
+      "sourceUrl": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process",
+      "location": "United Kingdom and Ireland (primary targets)"
     }
   },
   {
@@ -1284,7 +1114,8 @@ window.EXERCISE_CASES = [
       "summary": "Hong Kong authorities reported that a finance employee authorized transfers totaling about HK$200 million following a fabricated video conference impersonating a senior executive.",
       "relevance": "This was a video-conference fraud rather than the voice-only phone call simulated here. Both illustrate why a recognizable face or voice must not replace an independent payment approval process.",
       "sourceLabel": "Hong Kong Government — Legislative Council reply",
-      "sourceUrl": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm",
+      "location": "Hong Kong SAR, China"
     }
   },
   {
@@ -1345,7 +1176,8 @@ window.EXERCISE_CASES = [
       "summary": "Australia’s cyber security authority and partners documented fake job offers and interviews targeting IT professionals to obtain sensitive data and credentials and distribute malware.",
       "relevance": "Professional details can make recruiter outreach convincing. Independently verify the recruiter and use the employer’s established application process.",
       "sourceLabel": "Australian Cyber Security Centre joint advisory",
-      "sourceUrl": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals"
+      "sourceUrl": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals",
+      "location": "Global (including Japan, United States and Europe)"
     }
   },
   {
@@ -1406,7 +1238,8 @@ window.EXERCISE_CASES = [
       "summary": "Following the Equifax breach and settlement, the FTC warned that fraudulent websites could imitate the official claims process. Legitimate settlement benefits were real.",
       "relevance": "The FTC warning relates to imitation compensation schemes; it does not establish that the fictional USD 500 corporate relief offer occurred. Confirm any relief request through trusted channels.",
       "sourceLabel": "FTC consumer alert",
-      "sourceUrl": "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-beware-fake-settlement-websites"
+      "sourceUrl": "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-beware-fake-settlement-websites",
+      "location": "United States"
     }
   },
   {
@@ -1468,7 +1301,8 @@ window.EXERCISE_CASES = [
       "summary": "Meta reported malicious software families and browser extensions masquerading as ChatGPT or similar AI tools, attempting to compromise user accounts.",
       "relevance": "The exact AI usage-limit prompt and ransomware consequence in this exercise are fictional. Obtain upgrades only through the approved service.",
       "sourceLabel": "Meta Q1 2023 security reports",
-      "sourceUrl": "https://about.fb.com/news/2023/05/metas-q1-2023-security-reports/"
+      "sourceUrl": "https://about.fb.com/news/2023/05/metas-q1-2023-security-reports/",
+      "location": "Country not disclosed in cited report"
     }
   },
   {
@@ -1487,10 +1321,10 @@ window.EXERCISE_CASES = [
       "Contact support through the company website"
     ],
     "name": [
-      "Example Vendor website",
-      "Example Vendor website"
+      "Veltrion Supply",
+      "Veltrion Supply"
     ],
-    "email": "www.example-vendor.test/contact",
+    "email": "www.veltrion-supply.test/contact",
     "replyTo": "",
     "time": "16:05",
     "phishing": true,
@@ -1505,15 +1339,15 @@ window.EXERCISE_CASES = [
       ""
     ],
     "explain": [
-      "This simulated contact page represents a compromised page on an otherwise legitimate website. A familiar official domain and normal-looking page are not conclusive evidence that an input form is safe. Do not submit personal information when the request is unexpected or sensitive; verify the contact route separately, for example by using a known telephone number or an authenticated customer portal, and report the concern.",
-      "This simulated contact page represents a compromised page on an otherwise legitimate website. A familiar official domain and normal-looking page are not conclusive evidence that an input form is safe. Do not submit personal information when the request is unexpected or sensitive; verify the contact route separately, for example by using a known telephone number or an authenticated customer portal, and report the concern."
+      "This simulated contact page represents a compromised page on an otherwise legitimate website. A familiar official domain and normal-looking page are not conclusive evidence that an input form is safe. Do not submit personal information when the request is unexpected or sensitive; verify the contact route separately, such as by using a known telephone number or an authenticated customer portal, and report the concern.",
+      "This simulated contact page represents a compromised page on an otherwise legitimate website. A familiar official domain and normal-looking page are not conclusive evidence that an input form is safe. Do not submit personal information when the request is unexpected or sensitive; verify the contact route separately, such as by using a known telephone number or an authenticated customer portal, and report the concern."
     ],
     "kind": "elementary",
     "cta": [
       "Open contact form",
       "Open contact form"
     ],
-    "url": "https://www.example-vendor.test/contact",
+    "url": "https://www.veltrion-supply.test/contact",
     "previewTitle": "Contact support — simulation",
     "previewLines": [
       "The site and URL look familiar. The form requests personal contact details."
@@ -1529,7 +1363,8 @@ window.EXERCISE_CASES = [
       "summary": "The UK Information Commissioner documented unauthorized modification of code on the airline’s legitimate website to capture payment card data.",
       "relevance": "The real incident involved payment data, not this exercise’s fictional contact form. It illustrates that a familiar official domain is not sufficient proof that a form is safe.",
       "sourceLabel": "UK ICO penalty notice, October 16, 2020",
-      "sourceUrl": "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf"
+      "sourceUrl": "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf",
+      "location": "United Kingdom (affected airline; exact intrusion location not disclosed)"
     }
   },
   {
@@ -1587,7 +1422,8 @@ window.EXERCISE_CASES = [
       "summary": "Google’s Threat Analysis Group documented compromised websites carrying exploit code targeting vulnerable systems in a watering-hole campaign.",
       "relevance": "The related campaign demonstrates website exploitation without assuming that Instagram itself or all link clicks lead to infection. Browser updates and careful handling of unfamiliar links reduce risk.",
       "sourceLabel": "Google Threat Analysis Group",
-      "sourceUrl": "https://blog.google/threat-analysis-group/analyzing-watering-hole-campaign-using-macos-exploits/"
+      "sourceUrl": "https://blog.google/threat-analysis-group/analyzing-watering-hole-campaign-using-macos-exploits/",
+      "location": "Hong Kong SAR, China (targeted websites)"
     }
   }
 ];
