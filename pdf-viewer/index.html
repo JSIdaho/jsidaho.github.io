@@ -26,8 +26,9 @@ main{padding-block:18px;padding-inline:20%;overflow:auto;min-height:70vh}
 .pdf-page[aria-busy="true"]{background:#fff}
 canvas{display:block;width:100%;height:100%;pointer-events:none;user-select:none;-webkit-user-select:none}
 .page-links{position:absolute;inset:0;pointer-events:none}
-.policy-cover-new{position:absolute;left:70.5%;top:15.1%;transform:translateY(-50%);color:#b42318;font-family:Georgia,'Times New Roman',serif;font-weight:700;line-height:1;white-space:nowrap;pointer-events:none;user-select:none}
-.policy-cover-new[hidden]{display:none!important}
+.document-status-labels{position:absolute;left:2%;top:1.5%;display:flex;align-items:center;gap:6px;font:700 10px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;pointer-events:none;user-select:none;z-index:2}
+.document-status-auto{color:#087da5}.document-status-recent{color:#b42318}
+.document-status-labels[hidden],.document-status-labels [hidden]{display:none!important}
 .page-links a,.page-links button{position:absolute;pointer-events:auto;display:block;border:0;background:transparent;padding:0;min-height:0;border-radius:0}
 .page-links a:hover,.page-links button:hover{background:#a9bd5128}
 .page-links a:focus-visible,.page-links button:focus-visible{outline:2px solid #657a38;outline-offset:0}
@@ -74,6 +75,6 @@ body.regulation-reader #red-updates-list,body.regulation-reader #red-update-inci
 <div id="pages" aria-label="Document pages"></div>
 </main>
 <dialog id="red-updates-dialog" aria-labelledby="red-updates-title"><div class="red-update-dialog-head"><h2 id="red-updates-title">Updates</h2><button id="red-updates-close" type="button">Close</button></div><div id="red-updates-list" aria-live="polite"></div><section id="red-update-incidents" hidden></section></dialog>
-<script type="module" src="./viewer.mjs?v=20261226-cybersecurity-balanced-4cm"></script>
+<script type="module" src="./viewer.mjs?v=20261227-compact-document-status"></script>
 </body>
 </html>

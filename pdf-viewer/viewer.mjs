@@ -15,32 +15,50 @@ const $ = id => document.getElementById(id);
 const controls=['previous','number','next','zoom-in','zoom-out','fit'];
 const base=new URL('../',location.href);
 const requested = new URLSearchParams(location.search).get('file') || '';
-// Policy cover: display the temporary status outside the raster PDF so it can expire.
+// First-page update labels mirror category status; no PDF bytes are modified.
 const policyCoverPath='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf';
-const policyNewWindow=5*86400000;
-let policyUpdated=Date.parse('2026-12-25T23:12:49Z');
-function refreshPolicyCoverNew(){
- const age=Date.now()-policyUpdated;
- const visible=Number.isFinite(age)&&age>=0&&age<=policyNewWindow;
- for(const badge of document.querySelectorAll('.policy-cover-new'))badge.hidden=!visible;
+const autoUpdatePDFs=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
+const statusWindow=5*86400000;
+let documentStatus={auto:autoUpdatePDFs.has(requested),stamp:0};
+function refreshDocumentStatus(){
+ const age=Date.now()-documentStatus.stamp;
+ for(const badges of document.querySelectorAll('.document-status-labels')){
+   const auto=badges.querySelector('.document-status-auto');
+   const updated=badges.querySelector('.document-status-recent');
+   auto.hidden=!documentStatus.auto;
+   updated.textContent=documentStatus.auto?'REVISED':'NEW';
+   updated.hidden=!(documentStatus.stamp>0&&age>=0&&age<statusWindow);
+   badges.hidden=auto.hidden&&updated.hidden;
+ }
 }
-function addPolicyCoverNew(slot){
- if(requested!==policyCoverPath||slot.number!==1)return;
- const badge=document.createElement('span');
- badge.className='policy-cover-new';
- badge.textContent='REVISED';
- badge.style.fontSize=(slot.viewport.width*.024)+'px';
- slot.node.querySelector('.page-surface')?.append(badge);
- refreshPolicyCoverNew();
+function addDocumentStatus(slot){
+ if(slot.number!==1)return;
+ const badges=document.createElement('div');
+ badges.className='document-status-labels';
+ const auto=document.createElement('span');auto.className='document-status-auto';auto.textContent='AUTO UPDATE';
+ const recent=document.createElement('span');recent.className='document-status-recent';
+ badges.append(auto,recent);
+ slot.node.querySelector('.page-surface')?.append(badges);
+ refreshDocumentStatus();
 }
-if(requested===policyCoverPath){
- const endpoint=new URL('https://api.github.com/repos/JSIdaho/jsidaho.github.io/commits');
- endpoint.searchParams.set('path',policyCoverPath);endpoint.searchParams.set('per_page','1');
- fetch(endpoint,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(8000)})
-   .then(r=>r.ok?r.json():null)
-   .then(rows=>{const date=Date.parse(rows?.[0]?.commit?.committer?.date||'');if(Number.isFinite(date)&&date>policyUpdated){policyUpdated=date;refreshPolicyCoverNew();}})
-   .catch(()=>{});
- setInterval(refreshPolicyCoverNew,30000);
+function readCategoryMap(source,name){
+ const match=source.match(new RegExp('const\\s+'+name+'\\s*=\\s*(\\{[\\s\\S]*?\\})\\s*;'));
+ if(!match)return {};
+ try{return JSON.parse(match[1]);}catch{return {};}
+}
+async function loadDocumentStatus(){
+ const folder=requested.split('/')[0],filename=requested.split('/').pop();
+ const category=folders[folder];if(!category)return;
+ try{
+  const response=await fetch(new URL(category,base),{cache:'no-store',credentials:'same-origin'});
+  if(!response.ok)return;
+  const source=await response.text();
+  const records=source.match(/const documents\s*=\s*(\[[\s\S]*?\])\s*;/);
+  if(records){try{const item=JSON.parse(records[1]).find(d=>d.file===filename);if(item&&folder==='category-3-governance')documentStatus.auto=/^Sample\b/i.test(item.title);}catch{}}
+  const dates=readCategoryMap(source,documentStatus.auto?'autoRevisionDates':'materialDates');
+  documentStatus.stamp=Date.parse(dates[filename]||'')||0;
+  refreshDocumentStatus();
+ }catch{}
 }
 
 const allowedPDFs = new Set([
@@ -72,6 +90,7 @@ const allowedPDFs = new Set([
   "category-6-economics/EC_03_Global_Supply_Chain_Privacy_JS.pdf"
 ]);
 const valid = value => allowedPDFs.has(value);
+if(valid(requested)){loadDocumentStatus();setInterval(refreshDocumentStatus,30000);}
 const viewerURL = (file, hash='#page=1') => {
  const url=new URL('pdf-viewer/index.html',base);
  url.searchParams.set('file',file);url.searchParams.set('v','20261218-muted-pdf-v4');url.hash=hash;return url.href;
@@ -258,7 +277,7 @@ async function draw(slot){
      }}
      links.append(el);
    }
-   addPolicyCoverNew(slot);
+   addDocumentStatus(slot);
    slot.rendered=true;slot.node.setAttribute('aria-busy','false');
  }catch(e){
    if(marker.version===version&&e.name!=='RenderingCancelledException'){
