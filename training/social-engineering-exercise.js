@@ -69,7 +69,7 @@
  }
  // Only visual elements that communicate the actual scenario; no unrelated illustrations.
  const visualEvidence={
-  'fake-job-interview-coding-test':{tone:'indigo',icon:'▤',title:'Technical interview assessment',subtitle:'Noveriq Systems · Software engineering interview',rows:[['Assignment','Project files & sample data'],['Included','Setup instructions'],['Requested device','Company PC']],note:'Prepare for the live coding interview.'},
+  'fake-job-interview-coding-test':{tone:'indigo',icon:'▤',title:'Technical interview assessment',subtitle:'Aobane Systems · Software engineering interview',rows:[['Assignment','Project files & sample data'],['Included','Setup instructions'],['Requested device','Company PC']],note:'Prepare for the live coding interview.'},
   'delivery':{tone:'amber',icon:'▣',title:'Parcel on hold',subtitle:'Delivery notification',rows:[['Delivery status','On hold'],['Delivery fee','Outstanding'],['Next step','Arrange redelivery']]},
   'mobile-roaming-overdue':{tone:'blue',icon:'▮',title:'Mobile account notice',subtitle:'Billing',rows:[['Payment status','Overdue'],['Service suspension','Today unless paid'],['Affected services','Telephone · International roaming']],note:'Complete payment to continue service.'},
   'instagram':{tone:'berry',icon:'▧',title:'Workplace photo feature',subtitle:'Industry event organizer · Social media',rows:[['Participation','Verification required'],['Requested photo','Employee access badge']]},
@@ -77,7 +77,7 @@
   'mfa-fatigue':{tone:'blue',icon:'▣',title:'Sign-in approval request',subtitle:'Account security',rows:[['Approval request','Pending again'],['Your recent activity','No sign-in initiated']]},
   'oauth-consent':{tone:'teal',icon:'▤',title:'New document app',subtitle:'External collaboration',rows:[['Purpose','Team document collaboration'],['Access request','Review proposed permissions']]},
   'corporate-relief':{tone:'green',icon:'¥',title:'Relief payment',subtitle:'Following a publicly reported breach',amount:'USD 500',rows:[['Recipient','Affected company'],['Required for registration','Bank details']]},
-  'compromised-contact-form':{tone:'teal',icon:'▣',title:'Contact us',subtitle:'Veltrion Supply · Official website',rows:[['Contact form','Full name'],['','Email address'],['','Inquiry details']]},
+  'compromised-contact-form':{tone:'teal',icon:'▣',title:'Contact us',subtitle:'Kogane Supply · Official website',rows:[['Contact form','Full name'],['','Email address'],['','Inquiry details']]},
   'instagram-drive-by':{tone:'berry',icon:'▧',title:'Gallery updates',subtitle:'Public social-media profile',rows:[['Profile','Unfamiliar'],['Gallery','External photo collection']],note:'Viewed on a work device.'}
  };
  function renderVisualEvidence(c){
@@ -93,14 +93,14 @@
   const device=el('div','travel-device');device.append(el('span','travel-icon','▣'),el('strong','','Company-managed iPhone'));
   const portal=el('div','travel-portal');
   const portalTitle=el('div','travel-portal-title');portalTitle.append(el('span','travel-icon','🏢'),el('strong','',v.company+' · Travel portal'));
-  const supplier=el('div','travel-supplier');const supplierInfo=el('div','');supplierInfo.append(el('small','','Contracted travel agency'),el('strong','',v.agency));supplier.append(el('span','travel-logo','A✈'),supplierInfo);
+  const supplier=el('div','travel-supplier');const supplierInfo=el('div','');supplierInfo.append(el('small','','Contracted travel agency'),el('strong','',v.agency));supplier.append(el('span','travel-logo','R✈'),supplierInfo);
   const trip=el('div','travel-trip');trip.append(el('span','','💼 Business trip'),el('span','','📍 '+v.destination));
   const status=el('div','travel-portal-status');status.append(el('span','','Offer listing'),el('strong','','Not listed'));
   portal.append(portalTitle,supplier,trip,status);context.append(device,portal);
   const feed=el('section','travel-feed');
   const feedTitle=el('div','travel-feed-header');feedTitle.append(el('strong','','Social Feed'),el('span','','⌕  ☰'));
   const ad=el('article','travel-sponsored-ad');
-  const header=el('div','travel-ad-header');const brand=el('div','travel-ad-brand');brand.append(el('strong','',v.agency),el('small','','Sponsored · 🌐'));header.append(el('span','travel-logo','A✈'),brand,el('span','travel-ad-menu','···'));
+  const header=el('div','travel-ad-header');const brand=el('div','travel-ad-brand');brand.append(el('strong','',v.agency),el('small','','Sponsored · 🌐'));header.append(el('span','travel-logo','R✈'),brand,el('span','travel-ad-menu','···'));
   const poster=el('div','travel-poster');const cloud=el('span','travel-cloud','☁');cloud.setAttribute('aria-hidden','true');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',v.destination),el('span','','Flight + Hotel'));poster.append(cloud,plane,copy);
   const offer=action(L(c.cta),'link','travel-offer-cta hover-url');offer.title='Destination: '+c.url;offer.dataset.destination=c.url;offer.setAttribute('aria-label',L(c.cta)+' — destination: '+c.url);
   const tools=el('div','travel-ad-tools');tools.append(action('Link details','inspect','inspect-link'));
@@ -110,13 +110,13 @@
  function renderWebPopup(area,c){
  const browser=el('section','training-browser');
  const title=el('div','training-browser-bar');
- title.append(el('span','browser-tab','Digital Work Review'),el('div','browser-address','🔒  https://news.digitalworkreview.com/industry'));
+ title.append(el('span','browser-tab','Sakuraba Business Review'),el('div','browser-address','🔒  https://news.sakurababusinessreview.com/industry'));
  const page=el('div','training-browser-page');
  const article=el('div','browser-article');
- article.append(el('div','news-masthead','DIGITAL WORK REVIEW'),el('div','news-nav','BUSINESS   ·   TECHNOLOGY   ·   INSIGHTS'),el('h3','','How technology is changing the workplace'),el('p','news-date','Industry news  ·  December 2026'),el('div','news-illustration',''),el('p','','Organizations are investing in more connected workplaces, digital tools and employee skills.'));
+ article.append(el('div','news-masthead','SAKURABA BUSINESS REVIEW'),el('div','news-nav','BUSINESS   ·   TECHNOLOGY   ·   INSIGHTS'),el('h3','','How technology is changing the workplace'),el('p','news-date','Industry news  ·  December 2026'),el('div','news-illustration',''),el('p','','Organizations are investing in more connected workplaces, digital tools and employee skills.'));
  const overlay=el('div','browser-popup-overlay'),ad=el('div','browser-ad');
  const x=action('×','dismiss-web-popup','browser-popup-close');x.setAttribute('aria-label','Close pop-up');
- ad.append(x,el('div','ad-brand','DIGITAL FUTURES'),el('p','ad-eyebrow','SPECIAL REPORT'),el('h3','','The future of digital work'),el('p','','Explore the trends shaping your industry.'));
+ ad.append(x,el('div','ad-brand','MIRAI BUSINESS'),el('p','ad-eyebrow','SPECIAL REPORT'),el('h3','','The future of digital work'),el('p','','Explore the trends shaping your industry.'));
  const cta=action(L(c.cta),'link','browser-ad-cta');cta.title='Destination: '+c.url;
  ad.append(cta);overlay.append(ad);page.append(article,overlay);browser.append(title,page);area.append(browser);
 }
@@ -240,7 +240,7 @@ function showFeedback(a){
   const b=$('modal-body');b.replaceChildren();
   const browser=el('section','training-browser travel-browser');
   const bar=el('div','training-browser-bar');bar.append(el('span','browser-tab','✈ '+c.travelVisual.agency),el('div','browser-address','🔒  '+c.url));
-  const site=el('div','travel-booking-site');const mast=el('div','travel-booking-mast');mast.append(el('span','travel-logo','A✈'),el('strong','',c.travelVisual.agency),el('span','','☰'));
+  const site=el('div','travel-booking-site');const mast=el('div','travel-booking-mast');mast.append(el('span','travel-logo','R✈'),el('strong','',c.travelVisual.agency),el('span','','☰'));
   const hero=el('div','travel-poster');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',c.travelVisual.destination),el('span','','Flight + Hotel'));hero.append(plane,copy);
   const offer=el('div','travel-booking-offer');offer.append(el('strong','','Business travel package'),el('span','','✈  Round trip'),el('span','','▣  Hotel included'),action('Check availability','elementary-confirm','travel-offer-cta'));
   site.append(mast,hero,offer);browser.append(bar,site);b.append(browser,el('p','demo-note','Training simulation only. No external website is opened and no booking is made.'));
