@@ -37,8 +37,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://help.netbk.co.jp/faq_detail.html?id=8026"
       },
       {
-        "label": "Apple — iOS 16 compatible devices",
-        "url": "https://support.apple.com/ja-jp/103267"
+        "label": "Apple — iOS 16 compatible devices (English)",
+        "url": "https://support.apple.com/en-us/103267"
       },
       {
         "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval",
@@ -141,8 +141,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.digital.go.jp/press/20261225_01"
       },
       {
-        "label": "Digital Agency — Official incident FAQ (Japanese)",
-        "url": "https://www.digital.go.jp/press/20261225_01/FAQ"
+        "label": "Digital Agency — Official incident FAQ (English; agency-provided translation)",
+        "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
       }
     ],
     "initialDisclosure": "Dec. 25, 2026"
@@ -329,8 +329,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.mhlw.go.jp/content/10808000/001701517.pdf"
       },
       {
-        "label": "Financial Services Agency — Minister's briefing, June 2, 2026 (Japanese)",
-        "url": "https://www.fsa.go.jp/common/conference/minister/2026a/20260602-2.html"
+        "label": "Financial Services Agency — Minister's briefing, June 2, 2026 (English; provisional translation)",
+        "url": "https://www.fsa.go.jp/en/conference/minister/2026/20260602.html"
       },
       {
         "label": "IPA — AI Security Brief, Nov. 13, 2026 (Japanese; section 4.8)",
@@ -438,16 +438,16 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2016.pdf#page=6"
       },
       {
-        "label": "JPCERT/CC — Apache Struts 2 S2-045 advisory (Japanese)",
-        "url": "https://www.jpcert.or.jp/at/2017/at170009.html"
+        "label": "JPCERT/CC — Apache Struts 2 S2-045 advisory (English)",
+        "url": "https://www.jpcert.or.jp/english/at/2017/at170009.html"
       },
       {
-        "label": "GMO Payment Gateway — Investigation report, May 1, 2017 (Japanese)",
-        "url": "https://www.gmo-pg.com/news/pdf/170501_gmo_pg_ir-kaiji-02.pdf#page=10"
+        "label": "GMO Payment Gateway — Investigation report, May 1, 2017 (English)",
+        "url": "https://www.gmo-pg.com/news/pdf/20170501_gmopg_en.pdf#page=12"
       },
       {
-        "label": "IIJ — Internet Infrastructure Review Vol. 35, Table 2 (Japanese)",
-        "url": "https://www.iij.ad.jp/dev/report/iir/pdf/iir_vol35.pdf#page=21"
+        "label": "IIJ — Internet Infrastructure Review Vol. 35, Table 2 (English)",
+        "url": "https://www.iij.ad.jp/en/dev/iir/pdf/iir_vol35_infra_EN.pdf#page=18"
       }
     ],
     "eventDate": "Mar. 8–9, 2017 (historical incident)",
