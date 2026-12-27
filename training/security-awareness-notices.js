@@ -61,26 +61,26 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
-    "id": "sbc-medical-password-breach",
-    "title": "SBC Medical Group — Password Data Breach",
+    "id": "tower-records-online-data-breach",
+    "title": "Tower Records Online — Data Breach",
     "country": "Japan",
-    "published": "Nov. 19, 2026",
-    "summary": "SBC (Shonan Beauty Clinic) confirmed a database breach on Nov. 16. Basic personal data of about 1.62 million people was affected, including passwords historically stored without encryption.",
-    "risk": "Stolen passwords may enable account takeover if reused elsewhere.",
+    "published": "Nov. 30, 2026 (updated report)",
+    "summary": "Tower Records detected unauthorized access to its online store on Nov. 19. The reported scope rose to about 13.1 million records, including login data with password hashes and some former members’ information.",
+    "risk": "Weak or reused passwords may still put other accounts at risk.",
     "actions": [
-      "Change affected passwords, including reused passwords on other services.",
-      "Use unique passwords and enable MFA where available.",
-      "Report suspicious activity to the Service Desk."
+      "Change any reused passwords on other services.",
+      "Use a unique password and MFA where available.",
+      "Verify breach notifications via official channels."
     ],
     "breachDiagram": true,
     "sources": [
       {
-        "label": "SBC Medical Group — Official statement (Japanese)",
-        "url": "https://prtimes.com/main/html/rd/p/000000416.000097803.html"
+        "label": "Monthly Net Hanbai — Updated breach scope (Japanese)",
+        "url": "https://nethanbai.co.jp/archives/18331"
       },
       {
-        "label": "ITmedia NEWS — Nov. 20, 2026 (Japanese)",
-        "url": "https://www.itmedia.co.jp/news/article/2611/20/2000003355/"
+        "label": "Impress Watch — Initial report (Japanese)",
+        "url": "https://www.watch.impress.co.jp/docs/news/2158821.html"
       }
     ]
   }
@@ -91,7 +91,7 @@ const root=document.getElementById('notices');
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 function added(n){if(!n.addedAt)return '';const d=new Date(n.addedAt);if(!Number.isFinite(d.getTime()))return '';const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(v=>[v.type,v.value]));return p.month+'. '+p.day+'. '+p.year+' '+p.hour+':'+p.minute+' JST '+(n.addedBy==='automatic'?'Automatically added':'Manually added');}
 function illustration(v){const f=el('figure','figure');const phone=el('div','device');const status=el('div','device-status');const island=el('span','device-island');island.setAttribute('aria-hidden','true');const indicators=el('span','device-indicators');indicators.innerHTML='5G <svg viewBox="0 0 41 13" aria-hidden="true"><rect x="0" y="9" width="3" height="3" rx=".6"/><rect x="5" y="6" width="3" height="6" rx=".6"/><rect x="10" y="3" width="3" height="9" rx=".6"/><rect x="15" y="0" width="3" height="12" rx=".6"/><rect x="23" y="1" width="15" height="11" rx="2" fill="none" stroke="currentColor"/><rect x="25" y="3" width="11" height="7" rx="1"/><rect x="39" y="4" width="2" height="5" rx="1"/></svg>';status.append(el('span','','9:41'),island,indicators);const head=el('div','bank-head',v.name);const b=el('div','device-body');b.append(el('p','device-label',v.device));const box=el('div','device-box');box.append(el('strong','',v.status),el('p','',v.reason));const msg=el('div','device-message');msg.append(el('strong','','Security precaution'),el('p','',v.warning));b.append(box,msg,el('div','device-alert',v.outcome));phone.append(status,head,b,el('div','home-line'));f.append(phone,el('figcaption','caption',v.caption));return f;}
-function breachDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(label,detail,tone,icon)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center';const mark=el('div','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='width:46px;height:46px;background:'+tone+';border-radius:10px;display:grid;place-items:center;font-size:24px';const b=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:15px';const d=el('div','',detail);d.style.cssText='font-size:12px;color:#506478;line-height:1.4;margin-top:3px';b.append(h,d);c.append(mark,b);return c;};const arrow=el('div','','↓  If the same password is reused');arrow.style.cssText='text-align:center;font-size:12px;color:#a45516;font-weight:750';const number=el('div','','1.62 million people affected');number.style.cssText='color:#9e3526;font-weight:800;font-size:18px;text-align:center';panel.append(number,card('SBC database','Passwords stored without encryption','#f8d9cf','⚠'),arrow,card('Other online accounts','Risk of unauthorized sign-in','#fff0c6','🔑'));f.append(panel,el('figcaption','caption','Illustration: password reuse can extend the impact of a breach.'));return f;}
+function breachDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(label,detail,tone,icon)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center';const mark=el('div','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='width:46px;height:46px;background:'+tone+';border-radius:10px;display:grid;place-items:center;font-size:24px';const b=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:15px';const d=el('div','',detail);d.style.cssText='font-size:12px;color:#506478;line-height:1.4;margin-top:3px';b.append(h,d);c.append(mark,b);return c;};const arrow=el('div','','↓  If the same password is reused');arrow.style.cssText='text-align:center;font-size:12px;color:#a45516;font-weight:750';const number=el('div','','13.1 million records affected');number.style.cssText='color:#9e3526;font-weight:800;font-size:18px;text-align:center';panel.append(number,card('Online store database','Email addresses, member IDs and password hashes','#f8d9cf','⚠'),arrow,card('Other online accounts','Risk of unauthorized sign-in','#fff0c6','🔑'));f.append(panel,el('figcaption','caption','Illustration: hashed passwords do not eliminate password-reuse risk.'));return f;}
 function render(n){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));article.append(meta,el('h2','',n.title));if(n.published)article.append(el('p','published',n.published));const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.breachDiagram)grid.append(breachDiagram());else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
 root.replaceChildren(...window.SECURITY_AWARENESS_NOTICES.map(render));
 })();
