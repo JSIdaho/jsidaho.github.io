@@ -280,3 +280,5 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 
 /* Compact and balanced exercise navigation. */
 .question-navigation{gap:6px}.question-navigation button,.answer-navigation button{min-height:36px;padding:6px 10px;font-size:13px;line-height:1.25}.question-navigation a.question-category-top,.answer-card a.question-category-top{min-height:36px!important;padding:6px 10px!important;width:100%!important;font:400 12px/1.25 system-ui,sans-serif!important;border:1px solid #b9c2cb!important;border-radius:4px!important;background:#f5f6f7!important;color:#405267!important}.question-navigation a.question-category-top:hover,.answer-card a.question-category-top:hover{background:#e8edf1!important}.answer-navigation{gap:6px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.answer-navigation button{width:100%;min-width:0}
+
+.travel-scarcity-notice{display:block;padding:7px 12px;background:#fff1f0;color:#b42318;border-bottom:1px solid #f0c5bf;font-size:12px;font-weight:700;text-align:center;line-height:1.4}
