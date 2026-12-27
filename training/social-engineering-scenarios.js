@@ -219,12 +219,13 @@ window.EXERCISE_CASES = [
     "url": "https://learning.sakuraba-learning.com/employee/login",
     "kind": "login",
     "signature": [
-      "Human Resources",
-      "Human Resources"
+      "Mika Tanaka | Human Resources, JSIdaho",
+      "Mika Tanaka | Human Resources, JSIdaho"
     ],
+    "signaturePhoto": "employee-signature",
     "explain": [
-      "Check the sender’s domain and confirm the course in the official LMS.",
-      "Check the sender’s domain and confirm the course in the official LMS."
+      "A familiar employee’s photograph and name in an email signature can be copied and do not authenticate the sender. Check the actual sender’s domain, confirm the course directly in the official LMS, and report suspicious messages to the Service Desk.",
+      "A familiar employee’s photograph and name in an email signature can be copied and do not authenticate the sender. Check the actual sender’s domain, confirm the course directly in the official LMS, and report suspicious messages to the Service Desk."
     ],
     "clues": [],
     "relatedIncident": {
