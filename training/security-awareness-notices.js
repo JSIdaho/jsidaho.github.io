@@ -7,14 +7,14 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Mizuho Bank / Docomo SMTB Net Bank — older iOS",
     "country": "Japan",
     "published": "December 2026",
-    "summary": "Company-issued iPhone 7 cannot run iOS 16 or later.",
-    "risk": "Unofficial authentication workarounds may expose banking credentials and lead to unauthorized withdrawals. Older iOS alone does not cause withdrawals.",
+    "summary": "A company-issued iPhone 7 cannot run iOS 16 or later. A PC alone cannot complete a transfer when smartphone app authentication is required.",
+    "risk": "Loss of app authentication prevents transfers that require it. Unapproved workarounds may expose credentials.",
     "illustration": {
       "name": "Mobile banking",
       "device": "Company-issued iPhone 7",
-      "status": "Operating system not supported",
-      "reason": "App access or authentication may be unavailable.",
-      "warning": "Use an approved device.",
+      "status": "App authentication unavailable",
+      "reason": "PC-only transfer unavailable: smartphone authentication required.",
+      "warning": "Contact the Service Desk for an approved device.",
       "outcome": "Never bypass two-factor authentication.",
       "caption": "Illustration only."
     },
@@ -29,8 +29,12 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_info.html"
       },
       {
-        "label": "Docomo SMTB Net Bank — supported OS",
-        "url": "https://www.netbk.co.jp/contents/lineup/sp-app/os-version.html"
+        "label": "Docomo SMTB Net Bank — revised app support notice",
+        "url": "https://tneobank.netbk.co.jp/contents/company/info/2026/1222_006827.html"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — official recovery options",
+        "url": "https://help.netbk.co.jp/faq_detail.html?id=8026"
       },
       {
         "label": "Apple — iOS 16 compatible devices",
@@ -49,8 +53,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       },
       {
         "name": "Docomo SMTB Net Bank",
-        "value": "iOS 18 or later",
-        "date": "As of Dec. 25, 2026"
+        "value": "iOS 18.7.7 or later",
+        "date": "Below iOS 18: phased from Dec. 24, 2026; iOS 18–18.7.6: phased from Dec. 28"
       }
     ]
   }
