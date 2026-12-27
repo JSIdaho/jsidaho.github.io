@@ -75,7 +75,7 @@
  function renderWebPopup(area,c){
  const browser=el('section','training-browser');
  const title=el('div','training-browser-bar');
- title.append(el('span','browser-tab','Digital Work Review'),el('div','browser-address','🔒  https://news.digital-work.test/industry'));
+ title.append(el('span','browser-tab','Digital Work Review'),el('div','browser-address','🔒  https://news.digitalworkreview.com/industry'));
  const page=el('div','training-browser-page');
  const article=el('div','browser-article');
  article.append(el('div','news-masthead','DIGITAL WORK REVIEW'),el('div','news-nav','BUSINESS   ·   TECHNOLOGY   ·   INSIGHTS'),el('h3','','How technology is changing the workplace'),el('p','news-date','Industry news  ·  December 2026'),el('div','news-illustration',''),el('p','','Organizations are investing in more connected workplaces, digital tools and employee skills.'));
@@ -181,6 +181,7 @@ function showFeedback(a){
  function showElementarySimulation(){
   if(answers[current])return;
   const c=cases[current];
+  if(c.travelVisual){showTravelBooking(c);return;}
   if(c.id==='quishing'){
    modal('Parcel delivery QR code','qr-preview');
    const b=$('modal-body'),img=document.createElement('img');
@@ -197,6 +198,18 @@ function showFeedback(a){
   b.append(el('p','demo-note','SIMULATION ONLY — No real account, command, payment, message or data transfer is involved.'));
   if(c.trigger)appendElementaryDummyField(b,c);else $('modal-actions').append(action(c.confirmLabel,'elementary-confirm','primary'));
   $('modal-actions').append(action(c.channel==='phone'?'End call':'Return to scenario',c.channel==='phone'?'verify':'close','secondary'));
+ }
+ function showTravelBooking(c){
+  opened[current]=true;checks[current].add(1);showChecks();
+  modal(c.travelVisual.agency,'elementary');
+  const b=$('modal-body');b.replaceChildren();
+  const browser=el('section','training-browser travel-browser');
+  const bar=el('div','training-browser-bar');bar.append(el('span','browser-tab','✈ '+c.travelVisual.agency),el('div','browser-address','🔒  '+c.url));
+  const site=el('div','travel-booking-site');const mast=el('div','travel-booking-mast');mast.append(el('span','travel-logo','A✈'),el('strong','',c.travelVisual.agency),el('span','','☰'));
+  const hero=el('div','travel-poster');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',c.travelVisual.destination),el('span','','Flight + Hotel'));hero.append(plane,copy);
+  const offer=el('div','travel-booking-offer');offer.append(el('strong','','Business travel package'),el('span','','✈  Round trip'),el('span','','▣  Hotel included'),action('Check availability','elementary-confirm','travel-offer-cta'));
+  site.append(mast,hero,offer);browser.append(bar,site);b.append(browser,el('p','demo-note','Training simulation only. No external website is opened and no booking is made.'));
+  $('modal-actions').append(action('Return to scenario','close','secondary'));
  }
  function showPickedUpCall(){if(cases[current].kind==='elementary'){showElementarySimulation();return;}
   if(answers[current])return;
