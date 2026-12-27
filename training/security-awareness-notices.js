@@ -49,8 +49,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     "facts": [
       {
         "name": "Mizuho Bank",
-        "value": "iOS 16 or later",
-        "date": "Dec. 12, 2026"
+        "value": "iOS 18 or later",
+        "date": "From Dec. 25, 2026 (previous minimum iOS 16 from Dec. 12)."
       },
       {
         "name": "Docomo SMTB Net Bank",
@@ -61,7 +61,90 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "Dec. 24, 2026 (phased enforcement began)",
     "eventSortDate": "2026-12-24",
-    "initialDisclosure": "Dec. 22, 2026"
+    "initialDisclosure": "Dec. 22, 2026",
+    "followUps": [
+      {
+        "date": "2026-12-25",
+        "summary": "Correction to the earlier Mizuho example: its minimum supported iOS version increased from 16 to 18 from Dec. 25; browser banking remains available under bank-approved conditions. SMBC began ending app support below iOS 18 from Dec. 23; registered Safety Pass users on incompatible devices may also lose browser login. MUFG began restricting transfers and certain payments on devices below iOS 18 from Dec. 23, while inquiries remain available. Check each bank’s own requirements.",
+        "sources": [
+          {
+            "label": "Mizuho Bank — Updated app support notice",
+            "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_ios.html"
+          },
+          {
+            "label": "SMBC — App support notice",
+            "url": "https://www.smbc.co.jp/kojin/spaplli/directapp/news/support/20261221.html"
+          },
+          {
+            "label": "MUFG Bank — Transaction restrictions (Dec. 22 update)",
+            "url": "https://www.bk.mufg.jp/emeg/20_1875.html"
+          },
+          {
+            "label": "Japan Cyber Watch — Bank app restrictions (English, updated Dec. 27)",
+            "url": "https://japancyberwatch.com/articles/japan-megabanks-cut-off-iphones-below-ios-18-2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2nd-street-checkout-payment-data-breach",
+    "addedAt": "2026-12-27T22:07:12Z",
+    "addedBy": "automatic",
+    "title": "2nd STREET — Payment Data in System Logs",
+    "country": "Japan",
+    "eventDate": "Dec. 21, 2026 (unauthorized access confirmed)",
+    "eventSortDate": "2026-12-21",
+    "published": "Dec. 25, 2026",
+    "initialDisclosure": "Dec. 23, 2026",
+    "summary": "2nd RETAILING confirmed unauthorized access to the 2nd STREET online store on Dec. 21. Its Dec. 25 disclosure identified 54,059 affected checkout records entered from June 22 to Dec. 21, including full card numbers, expiry dates, security codes and contact details. Checkout data had been recorded in system logs for six months. The investigation continues.",
+    "risk": "Exposed card data can enable payment fraud. PCI DSS Requirement 3.3.1.2 prohibits retaining card security codes after authorization, even if encrypted.",
+    "actions": [
+      "Affected customers: contact your card issuer for replacement and review transactions.",
+      "Organizations: prevent sensitive payment data from entering logs and test logging controls with test data.",
+      "Review retention and securely remove prohibited data under incident response procedures."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Checkout data retained",
+          "Card details entered into system logs",
+          "#eed0c8"
+        ],
+        [
+          "🔒",
+          "54,059 records exposed",
+          "Full card numbers and security codes",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Prevention",
+          "Exclude sensitive data from logs",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: payment-data minimization and logging controls."
+    },
+    "sources": [
+      {
+        "label": "2nd RETAILING — Official Dec. 25 disclosure (English translation; TDnet distribution)",
+        "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
+      },
+      {
+        "label": "2nd RETAILING — Official Dec. 25 disclosure (Japanese original; TDnet distribution)",
+        "url": "https://tdnet-pdf.kabutan.jp/20261225/140120261225503545.pdf"
+      },
+      {
+        "label": "Japan Cyber Watch — Dec. 25, 2026 (English)",
+        "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026"
+      },
+      {
+        "label": "PCI SSC — Card verification codes and PCI DSS Requirement 3.3.1.2 (English)",
+        "url": "https://www.pcisecuritystandards.org/faqs/1319/"
+      }
+    ]
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
@@ -96,7 +179,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Mynaportal — Potential My Number Data Leak",
     "country": "Japan",
     "published": "Dec. 25, 2026",
-    "eventDate": "Dec. 25, 2026 (public announcement)",
+    "eventDate": "Dec. 19, 2026 (detected)",
     "eventSortDate": "2026-12-19",
     "addedAt": "2026-12-27T10:31:59.948Z",
     "addedBy": "manual",
@@ -143,6 +226,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Digital Agency — Official incident FAQ (English; agency-provided translation)",
         "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
+      },
+      {
+        "label": "The Japan Times — Dec. 25, 2026 (English)",
+        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
       }
     ],
     "initialDisclosure": "Dec. 25, 2026"
@@ -195,7 +282,23 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "Dec. 3, 2026 (incident began)",
     "eventSortDate": "2026-12-03",
-    "initialDisclosure": "Dec. 10, 2026"
+    "initialDisclosure": "Dec. 10, 2026",
+    "followUps": [
+      {
+        "date": "2026-12-22",
+        "summary": "The provider’s third notice covers recovery prospects, alternative hosting environments and provision of existing customer data. The company had not confirmed impact on other group services, including electronic authentication. Customers should follow the provider’s recovery instructions; the update does not establish full restoration.",
+        "sources": [
+          {
+            "label": "GMO GlobalSign Holdings — Dec. 22 update",
+            "url": "https://www.gmogshd.com/news/news-17676"
+          },
+          {
+            "label": "WADAX — Incident recovery notice",
+            "url": "https://www.wadax.ne.jp/news/detail.html?no=94147"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "php-vulnerability-attacks-japan",
@@ -272,7 +375,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "sources": [
       {
         "label": "The Japan Times — Dec. 25, 2026 (English)",
-        "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/"
+        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/gmo-cloud-service-shutdown/"
       },
       {
         "label": "Onamae.com — Official service termination notice, Dec. 24, 2026 (Japanese)",
@@ -465,17 +568,26 @@ function breachDiagram(){const f=el('figure','figure');const panel=el('div','bre
 function remittanceDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(icon,label,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const m=el('span','',icon);m.setAttribute('aria-hidden','true');m.style.cssText='font-size:23px;text-align:center';const body=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:14px;line-height:1.3';const d=el('div','',detail);d.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';body.append(h,d);c.append(m,body);return c;};panel.append(card('⚠','Data exposed','379 senders and 360 recipients confirmed affected','#eed0c8'),card('🔒','App authentication required','No unauthorized international transfers reported as of Dec. 25','#c7e4d8'),card('⏸','Service suspended','International remittance website unavailable from Dec. 24','#efdca9'));f.append(panel,el('figcaption','caption','Reported status as of Dec. 25, 2026.'));return f;}
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
-// Order notices by the earliest documented public disclosure date.
+// Order by documented incident date, detection date, or actual support-change date.
 function incidentDateKey(n){
- const explicit=n.initialDisclosureSortDate;
- if(typeof explicit==='string'&&/^\d{4}-\d{2}(?:-\d{2})?$/.test(explicit))return explicit;
- const raw=String(n.initialDisclosure||n.published||'').split('(')[0].trim();
- const parts=raw.match(/^([A-Za-z]+)\.?\s+(?:(\d{1,2})(?:\s*[-–—]\s*(\d{1,2}))?,?\s+)?(\d{4})$/);
- if(parts){const months=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];const month=months.indexOf(parts[1].slice(0,3).toLowerCase())+1;if(month>0)return parts[4]+'-'+String(month).padStart(2,'0')+(parts[2]?'-'+String(parts[3]||parts[2]).padStart(2,'0'):'');}
- const iso=raw.match(/^(\d{4}-\d{2}(?:-\d{2})?)/);return iso?iso[1]:'';
+ const date=String(n.eventSortDate||'');
+ return /^\d{4}-\d{2}(?:-\d{2})?$/.test(date)?date:'';
 }
-const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>incidentDateKey(b).localeCompare(incidentDateKey(a))||String(b.addedAt||'').localeCompare(String(a.addedAt||'')));
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.initialDisclosure||n.published)headerCopy.append(el('p','published',(n.initialDisclosure||n.published)+' (public disclosure)'));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
+const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>incidentDateKey(b).localeCompare(incidentDateKey(a)));
+function appendFollowUps(article,n){
+ if(!Array.isArray(n.followUps)||!n.followUps.length)return;
+ const area=el('section','follow-up-area');area.append(el('h3','','Follow-up Updates'));
+ for(const update of [...n.followUps].sort((a,b)=>String(b.date).localeCompare(String(a.date)))){
+  const item=el('div','follow-up-item');
+  const date=new Date(String(update.date)+'T00:00:00Z');
+  const label=Number.isFinite(date.getTime())?new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(date):String(update.date||'');
+  item.append(el('strong','follow-up-date',label),el('p','',update.summary));
+  if(update.sources?.length){const links=el('ul','source-list');for(const src of update.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}item.append(links);}
+  area.append(item);
+ }
+ article.append(area);
+}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.eventDate)headerCopy.append(el('p','published',n.eventDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
