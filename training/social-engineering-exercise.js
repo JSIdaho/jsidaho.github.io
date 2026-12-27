@@ -1,13 +1,17 @@
 (() => {
  'use strict';
- // Daily JST order; the latest added question stays first, and an active session keeps its order.
+ // Daily JST order; the three most recently added or revised questions come first; the session keeps its order.
  function dailyCases(source,now=new Date()){
    if(source.length<2)return source.slice();
    const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
    let state=2166136261;for(const ch of day){state=Math.imul(state^ch.charCodeAt(0),16777619)>>>0;}
    const random=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return state/4294967296;};
-   const rest=source.slice(1);for(let i=rest.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]];}
-   return [source[0],...rest];
+   const timestamp=c=>Math.max(...[c.newSince,c.revisedSince].map(v=>Date.parse(v||'')).map(t=>Number.isFinite(t)?t:-Infinity));
+   const recent=source.filter(c=>Number.isFinite(timestamp(c))).sort((a,b)=>timestamp(b)-timestamp(a)).slice(0,3);
+   const priority=recent.length?recent:source.slice(0,1);
+   const fixed=new Set(priority);const rest=source.filter(c=>!fixed.has(c));
+   for(let i=rest.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]];}
+   return [...priority,...rest];
  }
  const cases=dailyCases(window.EXERCISE_CASES), $=id=>document.getElementById(id), dialog=$('modal');
  const text={workspace:['YOUR WORKSPACE','YOUR WORKSPACE'],inbox:['Inbox','Inbox'],results:['Results','Results'],scenarios:['SCENARIOS','SCENARIOS'],help:['How to play & about','How to play & about'],back:['Back to Category','Back to Category'],title:['Look beyond the message.','Look beyond the message.'],prototype:['Prototype','Prototype'],mission:['YOUR MISSION','YOUR MISSION'],missionText:['Assess each interaction and decide what to do next.','Assess each interaction and decide what to do next.'],how:['How to play','How to play'],score:['SCORE','SCORE'],trainingMail:['TRAINING MAIL','TRAINING MAIL'],to:['To: ','To: '],details:['Details','Details'],simulation:['All interactions are simulated. No real messages, calls or submissions occur.','All interactions are simulated. No real messages, calls or submissions occur.'],decision:['YOUR NEXT MOVE','YOUR NEXT MOVE'],whatDo:['What would you do?','What would you do?'],decisionHint:['Inspect the sender and destination before deciding.','Inspect the sender and destination before deciding.'],report:['Report phishing','Report phishing'],reportHint:['Notify your organization’s security team','Notify your organization’s security team'],verify:['Verify independently','Verify independently'],verifyHint:['Use a known number or internal channel','Use a known number or internal channel'],trusted:['Use the known portal','Use the known portal'],trustedHint:['Open your saved bookmark','Open your saved bookmark'],checks:['YOUR INVESTIGATION','YOUR INVESTIGATION'],next:['Next question','Next question'],footer:['Pause before you act. That is your first security control.','Pause before you act. That is your first security control.']};
