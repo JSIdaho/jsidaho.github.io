@@ -219,8 +219,8 @@ window.EXERCISE_CASES = [
     "url": "https://learning.sakuraba-learning.com/employee/login",
     "kind": "login",
     "signature": [
-      "Jessy Shinohara | Human Resources, JSIdaho",
-      "Jessy Shinohara | Human Resources, JSIdaho"
+      "Jessy Sonoda | FDE Department, JSIdaho",
+      "Jessy Sonoda | FDE Department, JSIdaho"
     ],
     "signaturePhoto": "employee-signature",
     "explain": [
