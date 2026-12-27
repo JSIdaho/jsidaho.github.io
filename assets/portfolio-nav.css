@@ -3,3 +3,4 @@ a.portfolio-back:hover,button.portfolio-back:hover{background:#e8edf1!important;
 a.portfolio-back:focus-visible,button.portfolio-back:focus-visible{outline:2px solid #8194a8!important;outline-offset:2px!important}
 .pdf-page .page-links a.portfolio-back-overlay{min-height:0!important;min-width:0!important;padding:0 2px!important;font-size:var(--portfolio-back-size,11px)!important;border-radius:3px!important;overflow:hidden!important;white-space:nowrap!important;outline-offset:0!important;background:#f5f6f7!important;color:#405267!important;border-color:#b9c2cb!important}
 .pdf-page .page-links a.portfolio-back-overlay:hover{background:#e8edf1!important}
+.question-category-top.portfolio-back{width:auto!important;justify-self:center;align-self:center;margin-inline:auto!important}
