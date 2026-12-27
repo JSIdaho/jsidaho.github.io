@@ -39,10 +39,6 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Apple — iOS 16 compatible devices",
         "url": "https://support.apple.com/ja-jp/103267"
-      },
-      {
-        "label": "Japanese Bankers Association — phishing prevention",
-        "url": "https://www.zenginkyo.or.jp/hanzai/15300"
       }
     ],
     "factsHeading": "Examples in Japan",
