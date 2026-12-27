@@ -1,4 +1,4 @@
-/* Public visit counters. No form values, credentials, or query strings are collected. */
+/* Private analytics tracking; no public counter display. No form values, credentials, or query strings are collected. */
 (() => {
 'use strict';
 if(window.__jsPortfolioAnalytics)return;window.__jsPortfolioAnalytics=true;
@@ -19,10 +19,6 @@ function resource(link){
  if(/\.(pptx?|xlsx)$/i.test(url.pathname))return {key:'file-open:'+decode(url.pathname),link,kind:'download'};
  return null;
 }
-async function readCount(key){if(!cache.has(key))cache.set(key,(async()=>{try{const r=await fetch(endpoint+'/counter/'+encodeURIComponent(key)+'.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(8000)});if(!r.ok)return null;const n=(await r.json()).count;return typeof n==='string'||typeof n==='number'?String(n):null}catch{return null}})());return cache.get(key)}
-function display(counter,key,label){counter.textContent=label+': —';counter.title='Visits reported by GoatCounter. Counts can be delayed, and browsers that block analytics may not be included.';readCount(key).then(n=>{if(n!==null)counter.textContent=label+': '+n;else counter.title+=' The public count is not available yet.'})}
-function showPageCount(){if(document.getElementById('page-user-count'))return;const c=document.createElement('p');c.id='page-user-count';c.style.cssText='text-align:center;font-size:12px;font-weight:400;line-height:1.5;margin:8px 0;color:var(--muted,#596373)';const header=current.pathname==='/pdf-viewer/index.html'?document.querySelector('header'):null,main=document.querySelector('main')||document.body,footer=main.querySelector('footer')||document.querySelector('footer');(header||footer||main).append(c);display(c,pagePath,'Visitors')}
-function decorate(){document.querySelectorAll('#document-list .item').forEach(card=>{if(card.querySelector('.file-open-count'))return;const item=Array.from(card.querySelectorAll('a')).map(resource).find(Boolean),top=card.querySelector('.item-top');if(!item||!top)return;const c=document.createElement('span');c.className='file-open-count';c.style.cssText='font-size:12px;color:var(--muted,#596373);font-weight:400';top.append(c);display(c,item.key,item.kind==='download'?'Opens':'Visitors')})}
 document.addEventListener('click',event=>{if(event.button!==0)return;const link=event.target.closest?.('a'),item=resource(link);if(!item||!link.closest('#document-list'))return;if(item.kind==='download')send({path:item.key,title:link.closest('.item')?.querySelector('h3')?.textContent||'',event:true,no_session:true,referrer:''})});
 
 /* Education cards: track actual opens/plays, not page impressions. */
@@ -45,10 +41,7 @@ function decorateEducation(){
   if(!top)continue;
   const key='education-view:'+id,item={key,title};
   entries.set(card,item);
-  const c=document.createElement('span');
-  c.className='education-view-count';
-  c.style.cssText='font-size:12px;color:var(--muted,#596373);font-weight:400;white-space:nowrap;margin-left:auto';
-  top.append(c);display(c,key,'Viewers');
+
   card.querySelector('video')?.addEventListener('playing',()=>track(item));
   if(!card.querySelector('video')){
    card.querySelectorAll('a[href]').forEach(a=>{a.addEventListener('click',()=>track(item));a.addEventListener('auxclick',e=>{if(e.button===1)track(item)})});
@@ -64,5 +57,5 @@ function decorateEducation(){
 }
 decorateEducation();
 
-showPageCount();const list=document.getElementById('document-list');if(list){new MutationObserver(decorate).observe(list,{childList:true});decorate()}
+
 })();
