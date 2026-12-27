@@ -1,62 +1,6 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
-    "id": "gmo-desktop-cloud-service-closure",
-    "title": "Cloud Service Shutdown After a Cyberattack",
-    "country": "Japan",
-    "published": "Dec. 25, 2026",
-    "summary": "GMO Internet confirmed malicious software in customer environments on Oct. 20, 2026. Following the cyberattack on Onamae.com Desktop Cloud, the company permanently discontinued the service on Dec. 24 because safe restoration was not feasible. The Japan Times reported the decision on Dec. 25.",
-    "risk": "Availability and business continuity: a cyberattack can permanently disrupt a cloud service and make customer data inaccessible, even after incident response work begins. Reliance on a single service provider can amplify operational disruption.",
-    "actions": [
-      "Maintain independent backups of critical business data and test restoration regularly.",
-      "Establish a documented cloud provider exit strategy and alternative service arrangements.",
-      "Report service interruptions to the Service Desk and use only approved replacement services."
-    ],
-    "cloudClosureDiagram": true,
-    "newUntil": "2027-01-01T00:00:00+09:00",
-    "sources": [
-      {
-        "label": "The Japan Times — Dec. 25, 2026 (English)",
-        "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/"
-      },
-      {
-        "label": "Onamae.com — Official service termination notice, Dec. 24, 2026 (Japanese)",
-        "url": "https://www.onamae.com/news/article/11744/"
-      },
-      {
-        "label": "Onamae.com — Initial incident notice, Oct. 21, 2026 (Japanese)",
-        "url": "https://www.onamae.com/news/article/11584/"
-      }
-    ],
-    "eventDate": "Oct. 20, 2026 (incident detected)"
-  },
-  {
-    "id": "japan-post-bank-remittance-data-breach",
-    "title": "Japan Post Bank — International Remittance Data Breach",
-    "country": "Japan",
-    "published": "Dec. 25, 2026",
-    "summary": "Unauthorized access to Japan Post Bank's online international remittance service occurred on Dec. 20–21, 2026. The bank detected the incident on Dec. 24, suspended the service that day, and reported on Dec. 25 that 379 senders and 360 recipients were confirmed affected. The investigation is ongoing.",
-    "risk": "Confidentiality and availability risks: exposed personal and banking details may be used for targeted phishing. The bank reported no unauthorized international transfers or impact on other banking services as of Dec. 25; app-based authentication is required for the affected service.",
-    "actions": [
-      "Do not open links or attachments in unsolicited emails or SMS claiming to be from the bank.",
-      "Check account activity through official banking channels and report suspicious transactions immediately.",
-      "Follow official service updates and use only bank-approved authentication methods."
-    ],
-    "remittanceDiagram": true,
-    "newUntil": "2027-01-01T00:00:00+09:00",
-    "sources": [
-      {
-        "label": "Japan Post Bank — Official announcement, Dec. 25, 2026 (Japanese)",
-        "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
-      },
-      {
-        "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
-        "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
-      }
-    ],
-    "eventDate": "Dec. 20–21, 2026 (incident)"
-  },
-  {
     "id": "unsupported-ios-mobile-banking",
     "addedAt": "2026-12-27T04:36:50.841Z",
     "addedBy": "manual",
@@ -115,7 +59,135 @@ window.SECURITY_AWARENESS_NOTICES = [
         "detail": "Smart Authentication NEO: without the registered app, transfers requiring app-based MFA cannot be completed, including on a PC."
       }
     ],
-    "eventDate": "Dec. 24, 2026 (phased enforcement began)"
+    "eventDate": "Dec. 24, 2026 (phased enforcement began)",
+    "eventSortDate": "2026-12-24"
+  },
+  {
+    "id": "japan-post-bank-remittance-data-breach",
+    "title": "Japan Post Bank — International Remittance Data Breach",
+    "country": "Japan",
+    "published": "Dec. 25, 2026",
+    "summary": "Unauthorized access to Japan Post Bank's online international remittance service occurred on Dec. 20–21, 2026. The bank detected the incident on Dec. 24, suspended the service that day, and reported on Dec. 25 that 379 senders and 360 recipients were confirmed affected. The investigation is ongoing.",
+    "risk": "Confidentiality and availability risks: exposed personal and banking details may be used for targeted phishing. The bank reported no unauthorized international transfers or impact on other banking services as of Dec. 25; app-based authentication is required for the affected service.",
+    "actions": [
+      "Do not open links or attachments in unsolicited emails or SMS claiming to be from the bank.",
+      "Check account activity through official banking channels and report suspicious transactions immediately.",
+      "Follow official service updates and use only bank-approved authentication methods."
+    ],
+    "remittanceDiagram": true,
+    "newUntil": "2027-01-01T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "Japan Post Bank — Official announcement, Dec. 25, 2026 (Japanese)",
+        "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+      },
+      {
+        "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
+        "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+      }
+    ],
+    "eventDate": "Dec. 20–21, 2026 (incident)",
+    "eventSortDate": "2026-12-21"
+  },
+  {
+    "id": "mynaportal-personal-data-possible-leak",
+    "title": "Mynaportal — Potential My Number Data Leak",
+    "country": "Japan",
+    "published": "Dec. 25, 2026",
+    "eventDate": "Dec. 19, 2026 (unauthorized access detected)",
+    "eventSortDate": "2026-12-19",
+    "addedAt": "2026-12-27T10:31:59.948Z",
+    "addedBy": "manual",
+    "newUntil": "2027-01-03T10:31:59.948Z",
+    "summary": "Japan's Digital Agency detected unauthorized access on Dec. 19 to electronic application systems accessible through Mynaportal and the corporate establishment one-stop service. On Dec. 25, it reported potential exposure of personal information for approximately 300,000 people, including My Number for 9,000 and bank account numbers for 11,000. The cause and affected individuals remain under investigation.",
+    "risk": "The data may enable targeted phishing and impersonation. A My Number alone does not provide access to tax or pension information. No related misuse had been confirmed as of the official announcement.",
+    "actions": [
+      "Verify notices independently through official government channels; do not open unexpected links or attachments.",
+      "Never disclose passwords, PINs or bank details in response to unsolicited messages.",
+      "Use municipal counters or postal procedures while affected services remain suspended."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Potentially affected",
+          "About 300,000 people",
+          "#eed0c8"
+        ],
+        [
+          "ID",
+          "My Number",
+          "About 9,000 people",
+          "#efdca9"
+        ],
+        [
+          "🏦",
+          "Bank account numbers",
+          "About 11,000 people",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Potential exposure reported by the Digital Agency on Dec. 25, 2026; figures may change."
+    },
+    "sources": [
+      {
+        "label": "Digital Agency — Official announcement, Dec. 25, 2026 (Japanese)",
+        "url": "https://www.digital.go.jp/press/20261225_01"
+      },
+      {
+        "label": "Digital Agency — Official incident FAQ (Japanese)",
+        "url": "https://www.digital.go.jp/press/20261225_01/FAQ"
+      }
+    ]
+  },
+  {
+    "id": "wordpress-hosting-wadax-japan",
+    "title": "WordPress Hosting — Data Breach in Japan",
+    "country": "Japan",
+    "published": "Dec. 10, 2026",
+    "summary": "GMO GlobalSign Holdings disclosed unauthorized access to its WADAX managed WordPress hosting service beginning on Dec. 3, 2026. Malicious software was found on customer websites, and server administration weaknesses enabled unauthorized access to customer data. The announcement did not identify a specific WordPress vulnerability as the initial cause. Separately, JVN issued a WordPress plugin authorization advisory on Dec. 22.",
+    "risk": "Internet-facing websites, outdated plugins and weak server administration can put customer data and service availability at risk.",
+    "actions": [
+      "Keep WordPress core, themes and plugins on supported versions; remove unused components.",
+      "Have the hosting provider verify server hardening and investigate suspicious changes.",
+      "Maintain independent, tested backups and follow the incident response plan."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Hosting compromise",
+          "Unauthorized access and malicious software",
+          "#eed0c8"
+        ],
+        [
+          "🔒",
+          "Customer data at risk",
+          "Server administration and site security",
+          "#efdca9"
+        ],
+        [
+          "↻",
+          "Prevent and recover",
+          "Updates, monitoring and tested backups",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: shared hosting and website security."
+    },
+    "newUntil": "2027-01-03T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "GMO GlobalSign Holdings — Official WADAX incident announcement (Japanese)",
+        "url": "https://www.gmogshd.com/news/news-17676"
+      },
+      {
+        "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
+        "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
+      }
+    ],
+    "eventDate": "Dec. 3, 2026 (incident began)",
+    "eventSortDate": "2026-12-03"
   },
   {
     "id": "php-vulnerability-attacks-japan",
@@ -171,80 +243,39 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.jpcert.or.jp/newsflash/2026121801.html"
       }
     ],
-    "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)"
+    "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)",
+    "eventSortDate": "2026-10-21"
   },
   {
-    "id": "wordpress-hosting-wadax-japan",
-    "title": "WordPress Hosting — Data Breach in Japan",
+    "id": "gmo-desktop-cloud-service-closure",
+    "title": "Cloud Service Shutdown After a Cyberattack",
     "country": "Japan",
-    "published": "Dec. 10, 2026",
-    "summary": "GMO GlobalSign Holdings disclosed unauthorized access to its WADAX managed WordPress hosting service beginning on Dec. 3, 2026. Malicious software was found on customer websites, and server administration weaknesses enabled unauthorized access to customer data. The announcement did not identify a specific WordPress vulnerability as the initial cause. Separately, JVN issued a WordPress plugin authorization advisory on Dec. 22.",
-    "risk": "Internet-facing websites, outdated plugins and weak server administration can put customer data and service availability at risk.",
+    "published": "Dec. 25, 2026",
+    "summary": "GMO Internet confirmed malicious software in customer environments on Oct. 20, 2026. Following the cyberattack on Onamae.com Desktop Cloud, the company permanently discontinued the service on Dec. 24 because safe restoration was not feasible. The Japan Times reported the decision on Dec. 25.",
+    "risk": "Availability and business continuity: a cyberattack can permanently disrupt a cloud service and make customer data inaccessible, even after incident response work begins. Reliance on a single service provider can amplify operational disruption.",
     "actions": [
-      "Keep WordPress core, themes and plugins on supported versions; remove unused components.",
-      "Have the hosting provider verify server hardening and investigate suspicious changes.",
-      "Maintain independent, tested backups and follow the incident response plan."
+      "Maintain independent backups of critical business data and test restoration regularly.",
+      "Establish a documented cloud provider exit strategy and alternative service arrangements.",
+      "Report service interruptions to the Service Desk and use only approved replacement services."
     ],
-    "securityDiagram": {
-      "steps": [
-        [
-          "⚠",
-          "Hosting compromise",
-          "Unauthorized access and malicious software",
-          "#eed0c8"
-        ],
-        [
-          "🔒",
-          "Customer data at risk",
-          "Server administration and site security",
-          "#efdca9"
-        ],
-        [
-          "↻",
-          "Prevent and recover",
-          "Updates, monitoring and tested backups",
-          "#c7e4d8"
-        ]
-      ],
-      "caption": "Illustration: shared hosting and website security."
-    },
-    "newUntil": "2027-01-03T00:00:00+09:00",
+    "cloudClosureDiagram": true,
+    "newUntil": "2027-01-01T00:00:00+09:00",
     "sources": [
       {
-        "label": "GMO GlobalSign Holdings — Official WADAX incident announcement (Japanese)",
-        "url": "https://www.gmogshd.com/news/news-17676"
+        "label": "The Japan Times — Dec. 25, 2026 (English)",
+        "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/"
       },
       {
-        "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
-        "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
-      }
-    ],
-    "eventDate": "Dec. 3, 2026 (incident began)"
-  },
-  {
-    "id": "tower-records-online-data-breach",
-    "title": "Tower Records Online — Data Breach",
-    "country": "Japan",
-    "published": "Nov. 30, 2026 (updated report)",
-    "summary": "Tower Records detected unauthorized access to its online store on Nov. 19. The reported scope rose to about 13.1 million records, including login data with password hashes and some former members’ information.",
-    "risk": "Weak or reused passwords may still put other accounts at risk.",
-    "actions": [
-      "Change any reused passwords on other services.",
-      "Use a unique password and MFA where available.",
-      "Verify breach notifications via official channels."
-    ],
-    "breachDiagram": true,
-    "sources": [
-      {
-        "label": "Monthly Net Hanbai — Updated breach scope (Japanese)",
-        "url": "https://nethanbai.co.jp/archives/18331"
+        "label": "Onamae.com — Official service termination notice, Dec. 24, 2026 (Japanese)",
+        "url": "https://www.onamae.com/news/article/11744/"
       },
       {
-        "label": "Impress Watch — Initial report (Japanese)",
-        "url": "https://www.watch.impress.co.jp/docs/news/2158821.html"
+        "label": "Onamae.com — Initial incident notice, Oct. 21, 2026 (Japanese)",
+        "url": "https://www.onamae.com/news/article/11584/"
       }
     ],
-    "eventDate": "Nov. 19, 2026 (incident detected)"
+    "eventDate": "Oct. 20, 2026 (incident detected)",
+    "eventSortDate": "2026-10-20"
   },
   {
     "id": "claude-mythos-ai-cyber-risk-japan",
@@ -300,7 +331,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
       }
     ],
-    "eventDate": "July 2026 (evaluation incident)"
+    "eventDate": "July 2026 (evaluation incident)",
+    "eventSortDate": "2026-07"
   },
   {
     "id": "apache-log4j-log4shell-japan",
@@ -348,7 +380,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.jpcert.or.jp/english/at/2021/at210050.html"
       }
     ],
-    "eventDate": "Dec. 2021 (attacks observed)"
+    "eventDate": "Dec. 2021 (attacks observed)",
+    "eventSortDate": "2021-12"
   },
   {
     "id": "apache-struts-2-japan-payment-breach",
@@ -400,7 +433,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.gmo-pg.com/news/pdf/170501_gmo_pg_ir-kaiji-02.pdf#page=10"
       }
     ],
-    "eventDate": "Mar. 8–9, 2017 (historical incident)"
+    "eventDate": "Mar. 8–9, 2017 (historical incident)",
+    "eventSortDate": "2017-03-09"
   }
 ];
 (() => {
@@ -413,7 +447,16 @@ function breachDiagram(){const f=el('figure','figure');const panel=el('div','bre
 function remittanceDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(icon,label,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const m=el('span','',icon);m.setAttribute('aria-hidden','true');m.style.cssText='font-size:23px;text-align:center';const body=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:14px;line-height:1.3';const d=el('div','',detail);d.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';body.append(h,d);c.append(m,body);return c;};panel.append(card('⚠','Data exposed','379 senders and 360 recipients confirmed affected','#eed0c8'),card('🔒','App authentication required','No unauthorized international transfers reported as of Dec. 25','#c7e4d8'),card('⏸','Service suspended','International remittance website unavailable from Dec. 24','#efdca9'));f.append(panel,el('figcaption','caption','Reported status as of Dec. 25, 2026.'));return f;}
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
-const notices=window.SECURITY_AWARENESS_NOTICES;
+// Order notices by the incident date displayed on the card, not the announcement or update date.
+function incidentDateKey(n){
+ const explicit=n.eventSortDate;
+ if(typeof explicit==='string'&&/^\d{4}-\d{2}(?:-\d{2})?$/.test(explicit))return explicit;
+ const raw=String(n.eventDate||'').split('(')[0].trim();
+ const parts=raw.match(/^([A-Za-z]+)\.?\s+(?:(\d{1,2})(?:\s*[-–—]\s*(\d{1,2}))?,?\s+)?(\d{4})$/);
+ if(parts){const months=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];const month=months.indexOf(parts[1].slice(0,3).toLowerCase())+1;if(month>0)return parts[4]+'-'+String(month).padStart(2,'0')+(parts[2]?'-'+String(parts[3]||parts[2]).padStart(2,'0'):'');}
+ const iso=raw.match(/^(\d{4}-\d{2}(?:-\d{2})?)/);return iso?iso[1]:'';
+}
+const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>incidentDateKey(b).localeCompare(incidentDateKey(a)));
 function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const controls=el('div','notice-nav-controls');if(n.newUntil&&Date.now()<Date.parse(n.newUntil))meta.append(el('span','added','NEW!'));const prev=el('button','notice-nav-button','‹ Previous');prev.type='button';prev.disabled=i===0;prev.dataset.direction='previous';prev.addEventListener('click',()=>showNotice(i-1,'previous',true));const next=el('button','notice-nav-button','Next ›');next.type='button';next.disabled=i===notices.length-1;next.dataset.direction='next';next.addEventListener('click',()=>showNotice(i+1,'next',true));controls.append(prev,next);const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(controls,home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);if(n.eventDate||n.published)headerCopy.append(el('p','published',n.eventDate||n.published));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);if(n.cloudClosureDiagram)grid.append(cloudClosureDiagram());else if(n.remittanceDiagram)grid.append(remittanceDiagram());else if(n.breachDiagram)grid.append(breachDiagram());else if(n.securityDiagram)grid.append(securityTopicDiagram(n.securityDiagram));else if(n.illustration)grid.append(illustration(n.illustration));else grid.style.gridTemplateColumns='1fr';article.append(grid);if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
