@@ -388,10 +388,11 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Apache Struts 2 — Payment Data Breach in Japan",
     "country": "Japan",
     "published": "Mar. 10, 2017 (historical case)",
-    "summary": "GMO Payment Gateway's investigation found unauthorized access on Mar. 8–9, 2017, to payment services it operated on behalf of other organizations. The breach involved a newly disclosed Apache Struts 2 vulnerability and exposed payment-related data. A Japanese government report also records subsequent attacks against other domestic organizations.",
+    "summary": "GMO Payment Gateway's investigation found unauthorized access on Mar. 8–9, 2017, to payment services it operated on behalf of other organizations. The breach involved a newly disclosed Apache Struts 2 vulnerability and exposed payment-related data. A Japanese government report also records subsequent attacks against other domestic organizations. Was this a zero-day attack? GMO-PG's investigation records disclosure of the vulnerability (CVE-2017-5638) on Mar. 6 and attacks on Mar. 8–9. In that sense, it can be considered an attack exploiting an already disclosed vulnerability rather than a true zero-day. However, IIJ reports that the official patched release became publicly available on Mar. 8, after the first recorded attack; the opportunity to patch was therefore extremely limited.",
     "risk": "An exposed, vulnerable web application framework can lead to unauthorized access and sensitive payment data exposure. Outsourcing does not remove responsibility for oversight and timely remediation.",
     "actions": [
       "Maintain a software inventory and apply critical security updates promptly.",
+      "Monitor upstream security advisories directly and use compensating controls such as a WAF when a patch is not yet available.",
       "Verify service providers' patching and incident reporting obligations.",
       "Limit payment data retention and monitor web applications for suspicious activity."
     ],
@@ -431,6 +432,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "GMO Payment Gateway — Investigation report, May 1, 2017 (Japanese)",
         "url": "https://www.gmo-pg.com/news/pdf/170501_gmo_pg_ir-kaiji-02.pdf#page=10"
+      },
+      {
+        "label": "IIJ — Internet Infrastructure Review Vol. 35, Table 2 (Japanese)",
+        "url": "https://www.iij.ad.jp/dev/report/iir/pdf/iir_vol35.pdf#page=21"
       }
     ],
     "eventDate": "Mar. 8–9, 2017 (historical incident)",
