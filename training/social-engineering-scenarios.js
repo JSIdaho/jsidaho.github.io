@@ -1310,11 +1310,11 @@ window.EXERCISE_CASES = [
       "AI usage limit reached"
     ],
     "name": [
-      "Miraiha AI",
-      "Miraiha AI"
+      "Mirai AI",
+      "Mirai AI"
     ],
-    "email": "account.miraiha-ai.com",
-    "replyTo": "account.miraiha-ai.com",
+    "email": "account.mirai-ai.com",
+    "replyTo": "account.mirai-ai.com",
     "time": "15:40",
     "phishing": true,
     "body": [
@@ -1340,7 +1340,7 @@ window.EXERCISE_CASES = [
       "Increase AI Limit",
       "Increase AI Limit"
     ],
-    "url": "https://account.miraiha-ai.com/continue",
+    "url": "https://account.mirai-ai.com/continue",
     "previewTitle": "AI usage limit reached",
     "previewLines": [],
     "confirmLabel": "",
