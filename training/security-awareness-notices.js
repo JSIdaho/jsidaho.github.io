@@ -218,10 +218,6 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.digital.go.jp/en/press/20261225_01"
       },
       {
-        "label": "Digital Agency — Official announcement, Dec. 25, 2026 (Japanese)",
-        "url": "https://www.digital.go.jp/press/20261225_01"
-      },
-      {
         "label": "Digital Agency — Official incident FAQ (English; agency-provided translation)",
         "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
       },
