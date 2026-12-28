@@ -268,7 +268,30 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Zao Town — official impersonation warning (Japanese)",
         "url": "https://town.zao.miyagi.jp/news/shinchaku_zaoumachi/20261222.html"
       }
-    ]
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "✉",
+          "Impersonation email",
+          "A message appears to come from an executive or organization leader",
+          "#eed0c8"
+        ],
+        [
+          "💬",
+          "Move to LINE",
+          "The recipient is asked to create a group and send its invitation QR code",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Verify independently",
+          "Confirm via an approved channel before sharing invitations or approving payments",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: executive impersonation and unauthorized messaging requests."
+    }
   },
   {
     "id": "wordpress-hosting-wadax-japan",
