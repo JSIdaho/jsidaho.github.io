@@ -64,6 +64,24 @@ window.SECURITY_AWARENESS_NOTICES = [
     "initialDisclosure": "Dec. 22, 2026",
     "followUps": [
       {
+        "date": "2026-12-28",
+        "summary": "Japan Post Bank announced that its passbook and authentication apps would phase out iOS versions below 18.7.7 from Dec. 28. Browser transfers remain possible with a separate bank-issued token, which may take about one month to obtain. Resona Group scheduled the same minimum for its personal app from 07:00 JST and business app from 17:00 JST on Dec. 28. Customers should update or arrange supported alternatives before needing access.",
+        "sources": [
+          {
+            "label": "Japan Post Bank — support change effective Dec. 28 (Japanese)",
+            "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002654.html"
+          },
+          {
+            "label": "Resona Group — personal app support change (Japanese)",
+            "url": "https://www.resonabank.co.jp/kojin/gochui/detail/261222/"
+          },
+          {
+            "label": "Resona Group — business app support change (Japanese)",
+            "url": "https://www.resonabank.co.jp/hojin/gochui/detail/261223/"
+          }
+        ]
+      },
+      {
         "date": "2026-12-25",
         "summary": "Correction to the earlier Mizuho example: its minimum supported iOS version increased from 16 to 18 from Dec. 25; browser banking remains available under bank-approved conditions. SMBC began ending app support below iOS 18 from Dec. 23; registered Safety Pass users on incompatible devices may also lose browser login. MUFG began restricting transfers and certain payments on devices below iOS 18 from Dec. 23, while inquiries remain available. Check each bank’s own requirements.",
         "sources": [
@@ -227,8 +245,39 @@ window.SECURITY_AWARENESS_NOTICES = [
     "initialDisclosure": "Dec. 25, 2026"
   },
   {
+    "id": "kfc-japan-analytics-data-exposure",
+    "addedAt": "2026-12-28T08:04:42Z",
+    "addedBy": "automatic",
+    "title": "KFC Japan — Possible Data Exposure",
+    "country": "Japan",
+    "eventDate": "Dec. 18, 2026 (unauthorized access)",
+    "eventSortDate": "2026-12-18",
+    "published": "Dec. 23, 2026",
+    "initialDisclosure": "Dec. 23, 2026",
+    "summary": "KFC Japan reported on Dec. 23 that a third-party cloud analytics service was accessed without authorization on Dec. 18, detected on Dec. 19. The investigation covers up to 17.45 million app members; this is not a confirmed number of affected people. Names, contact details, and prepaid KFC Card numbers and PINs may have been exposed. Credit card numbers and app passwords were not held. Some prepaid card functions were suspended.",
+    "risk": "Exposed prepaid card credentials could enable unauthorized spending, while personal details could support convincing impersonation messages.",
+    "actions": [
+      "Monitor your prepaid card activity and report unfamiliar use via KFC’s official customer service.",
+      "Do not share PINs or follow unsolicited links claiming to offer compensation.",
+      "Organizations should minimize sensitive data in third-party analytics services and restrict and monitor access."
+    ],
+    "sources": [
+      {
+        "label": "KFC Japan — official incident notice (Dec. 23, Japanese)",
+        "url": "https://japan.kfc.co.jp/news_release/8208"
+      },
+      {
+        "label": "Japan Cyber Watch — KFC Japan analytics breach (Dec. 24, English)",
+        "url": "https://japancyberwatch.com/articles/kfc-japan-app-data-analytics-service-prepaid-card-pins-2026"
+      }
+    ]
+  },
+  {
     "id": "fake-executive-line-invitation",
-    "relatedExercise": {"id":"fake-executive-line-invitation","label":"LINE group invitation"},
+    "relatedExercise": {
+      "id": "fake-executive-line-invitation",
+      "label": "LINE group invitation"
+    },
     "addedAt": "2026-12-28T05:42:39.220Z",
     "addedBy": "manual",
     "title": "Fake Executive — LINE Group Invitation",
@@ -612,12 +661,8 @@ function breachDiagram(){const f=el('figure','figure');const panel=el('div','bre
 function remittanceDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(icon,label,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const m=el('span','',icon);m.setAttribute('aria-hidden','true');m.style.cssText='font-size:23px;text-align:center';const body=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:14px;line-height:1.3';const d=el('div','',detail);d.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';body.append(h,d);c.append(m,body);return c;};panel.append(card('⚠','Data exposed','379 senders and 360 recipients confirmed affected','#eed0c8'),card('🔒','App authentication required','No unauthorized international transfers reported as of Dec. 25','#c7e4d8'),card('⏸','Service suspended','International remittance website unavailable from Dec. 24','#efdca9'));f.append(panel,el('figcaption','caption','Reported status as of Dec. 25, 2026.'));return f;}
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
-// Order by earliest documented official publication date (not occurrence or detection).
-function publicationDateKey(n){
- const date=Date.parse(String(n.initialDisclosure||n.published||'').replace(/\s*\([^)]*\)\s*$/,''));
- return Number.isFinite(date)?new Date(date).toISOString().slice(0,10):'';
-}
-const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>publicationDateKey(b).localeCompare(publicationDateKey(a)));
+// Order by verified event date, preserving the precision recorded in eventSortDate.
+const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.eventSortDate||'').localeCompare(String(a.eventSortDate||'')));
 function appendFollowUps(article,n){
  if(!Array.isArray(n.followUps)||!n.followUps.length)return;
  const area=el('section','follow-up-area');area.append(el('h3','','Follow-up Updates'));
@@ -632,8 +677,9 @@ function appendFollowUps(article,n){
  article.append(area);
 }
 const articleIllustrations=new Map([["unsupported-ios-mobile-banking","Smartphone with security update warning"],["2nd-street-checkout-payment-data-breach","Credit card and exposed system log"],["japan-post-bank-remittance-data-breach","Bank transfer and data protection"],["mynaportal-personal-data-possible-leak","Identity card and protective shield"],["fake-executive-line-invitation","Fraudulent chat invitation on a smartphone"],["wordpress-hosting-wadax-japan","Compromised website and broken shield"],["php-vulnerability-attacks-japan","Web server and software vulnerability warning"],["gmo-desktop-cloud-service-closure","Disconnected cloud service"],["claude-mythos-ai-cyber-risk-japan","AI processor and cybersecurity shield"],["apache-log4j-log4shell-japan","Software dependency and vulnerability warning"],["apache-struts-2-japan-payment-breach","Online payment application and broken lock"]].map(([id,label],index)=>[id,{label,index}]));
+articleIllustrations.set('kfc-japan-analytics-data-exposure',{label:'Prepaid card and exposed data',index:1});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.initialDisclosure||n.published)headerCopy.append(el('p','published','Published: '+(n.initialDisclosure||n.published)));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.eventDate)headerCopy.append(el('p','published','Event date: '+n.eventDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
