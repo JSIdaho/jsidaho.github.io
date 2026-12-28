@@ -65,7 +65,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-28",
-        "summary": "Japan Post Bank announced that its passbook and authentication apps would phase out iOS versions below 18.7.7 from Dec. 28. Browser transfers remain possible with a separate bank-issued token, which may take about one month to obtain. Resona Group scheduled the same minimum for its personal app from 07:00 JST and business app from 17:00 JST on Dec. 28. Customers should update or arrange supported alternatives before needing access.",
+        "summary": "Japan Post Bank announced that its passbook and authentication apps would phase out iOS versions below 18.7.7 from Dec. 28. Browser transfers remain possible with a separate bank-issued token, which may take about one month to obtain. Resona Group scheduled the same minimum for its personal app from 07:00 JST and business app from 17:00 JST on Dec. 28. Customers should update or arrange supported alternatives before needing access. au Jibun Bank released app version 500.02.02 on Dec. 28 with a minimum of iOS 18.7.7. Its phased restriction also covers its FX and toto apps, but not Android. PC internet banking remains available, although some transactions may be restricted by existing authentication or lock settings; use the bank’s approved recovery procedures.",
         "sources": [
           {
             "label": "Japan Post Bank — support change effective Dec. 28 (Japanese)",
@@ -78,6 +78,14 @@ window.SECURITY_AWARENESS_NOTICES = [
           {
             "label": "Resona Group — business app support change (Japanese)",
             "url": "https://www.resonabank.co.jp/hojin/gochui/detail/261223/"
+          },
+          {
+            "label": "au Jibun Bank — iPhone app update (Dec. 28, Japanese)",
+            "url": "https://www.jibunbank.co.jp/announcement/2026/1228_02.html?cid=topinfo"
+          },
+          {
+            "label": "au Jibun Bank — App restrictions, updated Dec. 28 (Japanese)",
+            "url": "https://spw.prod-ao.allocation.jibunbank.co.jp/announcement/important/detail/a75675532314f9d5fd73154536d3a59a075bed43ec2bd7ca76d935e919ed1344/index.html?lang=ja"
           }
         ]
       },
@@ -242,7 +250,23 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
       }
     ],
-    "initialDisclosure": "Dec. 25, 2026"
+    "initialDisclosure": "Dec. 25, 2026",
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The Digital Agency’s updated notice states that its My Number inquiry line will operate from 09:30 to 17:30 JST during Dec. 29–Jan. 3, but individual exposure cannot yet be confirmed. The agency aims for restoration as early as possible in January. The Foreign Ministry confirmed that domestic online passport applications remain suspended; urgent applicants can submit paper forms at passport counters, while existing applicants can check collection status through Passken.",
+        "sources": [
+          {
+            "label": "Digital Agency — Dec. 28 incident update (Japanese)",
+            "url": "https://www.digital.go.jp/press/20261225_01"
+          },
+          {
+            "label": "Ministry of Foreign Affairs — Passport service update (Dec. 28, Japanese)",
+            "url": "https://www.mofa.go.jp/mofaj/toko/passport/index.html"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "kfc-japan-analytics-data-exposure",
@@ -269,6 +293,38 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Japan Cyber Watch — KFC Japan analytics breach (Dec. 24, English)",
         "url": "https://japancyberwatch.com/articles/kfc-japan-app-data-analytics-service-prepaid-card-pins-2026"
+      }
+    ]
+  },
+  {
+    "id": "japan-year-end-cybersecurity-advisory-2026",
+    "addedAt": "2026-12-28T20:06:38Z",
+    "addedBy": "automatic",
+    "title": "Year-End Holiday — Cybersecurity Precautions",
+    "country": "Japan",
+    "eventDate": "Dec. 17, 2026 (joint advisory issued)",
+    "eventSortDate": "2026-12-17",
+    "published": "Dec. 17, 2026 (official advisory); Dec. 23, 2026 (report)",
+    "initialDisclosure": "Dec. 17, 2026",
+    "summary": "Japan’s Information-technology Promotion Agency (IPA) and National Cybersecurity Office (NCO) issued joint holiday security guidance on Dec. 17 following repeated data breaches. On Dec. 25, the Prime Minister instructed ministries to reconfirm holiday response arrangements and urge organizations to review safeguards and report suspicious activity. This is a preventive advisory, not a new incident.",
+    "risk": "Reduced staffing can delay detection and response. Newly disclosed vulnerabilities, exposed systems and excessive access permissions can contribute to data loss or service disruption.",
+    "actions": [
+      "Confirm emergency contacts, backup personnel and incident escalation arrangements, including service providers.",
+      "Review internet-facing assets and apply urgent patches or mitigations. Management may temporarily suspend nonessential systems if risks cannot be managed.",
+      "Monitor alerts and logs, minimize unnecessary data retention and report suspicious activity promptly to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "The Japan Times — Holiday cybersecurity precautions (Dec. 23, English)",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japan-new-years-cyberattacks-businesses/"
+      },
+      {
+        "label": "IPA / NCO — Joint year-end holiday advisory (Dec. 17, Japanese)",
+        "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+      },
+      {
+        "label": "Prime Minister’s Office — Cybersecurity Strategic Headquarters (Dec. 25, English)",
+        "url": "https://japan.kantei.go.jp/105/actions/202612/25security.html"
       }
     ]
   },
@@ -678,6 +734,7 @@ function appendFollowUps(article,n){
 }
 const articleIllustrations=new Map([["unsupported-ios-mobile-banking","Smartphone with security update warning"],["2nd-street-checkout-payment-data-breach","Credit card and exposed system log"],["japan-post-bank-remittance-data-breach","Bank transfer and data protection"],["mynaportal-personal-data-possible-leak","Identity card and protective shield"],["fake-executive-line-invitation","Fraudulent chat invitation on a smartphone"],["wordpress-hosting-wadax-japan","Compromised website and broken shield"],["php-vulnerability-attacks-japan","Web server and software vulnerability warning"],["gmo-desktop-cloud-service-closure","Disconnected cloud service"],["claude-mythos-ai-cyber-risk-japan","AI processor and cybersecurity shield"],["apache-log4j-log4shell-japan","Software dependency and vulnerability warning"],["apache-struts-2-japan-payment-breach","Online payment application and broken lock"]].map(([id,label],index)=>[id,{label,index}]));
 articleIllustrations.set('kfc-japan-analytics-data-exposure',{label:'Prepaid card and exposed data',index:1});
+articleIllustrations.set('japan-year-end-cybersecurity-advisory-2026',{label:'Internet-facing system security warning',index:6});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.eventDate)headerCopy.append(el('p','published','Event date: '+n.eventDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
