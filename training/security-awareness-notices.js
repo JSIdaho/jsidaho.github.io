@@ -137,16 +137,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
       },
       {
-        "label": "2nd RETAILING — Official Dec. 25 disclosure (Japanese original; TDnet distribution)",
-        "url": "https://tdnet-pdf.kabutan.jp/20261225/140120261225503545.pdf"
-      },
-      {
         "label": "Japan Cyber Watch — Dec. 25, 2026 (English)",
         "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026"
-      },
-      {
-        "label": "PCI SSC — Card verification codes and PCI DSS Requirement 3.3.1.2 (English)",
-        "url": "https://www.pcisecuritystandards.org/faqs/1319/"
       }
     ]
   },
