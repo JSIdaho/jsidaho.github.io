@@ -47,7 +47,7 @@ window.EXERCISE_CASES = [
       "K. Morita | Executive Office, Aoi Systems"
     ],
     "kind": "reply",
-    "alert": "Unauthorized participant invited! — Simulation",
+    "alert": "Unauthorized participant invited!",
     "explain": [
       "Report the request to the Service Desk. Do not create an unapproved group or send its invitation QR code or link. Verify the request through a known company contact. Use approved communication channels and follow payment authorization procedures.",
       "Report the request to the Service Desk. Do not create an unapproved group or send its invitation QR code or link. Verify the request through a known company contact. Use approved communication channels and follow payment authorization procedures."
@@ -115,8 +115,8 @@ window.EXERCISE_CASES = [
       "Interview_Brief.zip",
       "File in compressed folder: Interview_Brief.pdf.lnk — Windows shortcut"
     ],
-    "confirmLabel": "Open briefing file (simulation)",
-    "alert": "Possible unauthorized remote access! — Simulation",
+    "confirmLabel": "Open briefing file",
+    "alert": "Possible unauthorized remote access!",
     "explain": [
       "Report the unsolicited request to the Service Desk and verify the sender through a separately known contact. A file ending in .lnk is a Windows shortcut, not a PDF document, even if it looks like one. Do not download or run it. If you already opened the file, disconnect the device from networks if safe to do so, preserve evidence and immediately contact the Service Desk. No file was downloaded or executed in this exercise.",
       "Report the unsolicited request to the Service Desk and verify the sender through a separately known contact. A file ending in .lnk is a Windows shortcut, not a PDF document, even if it looks like one. Do not download or run it. If you already opened the file, disconnect the device from networks if safe to do so, preserve evidence and immediately contact the Service Desk. No file was downloaded or executed in this exercise."
@@ -224,13 +224,13 @@ window.EXERCISE_CASES = [
     ],
     "previewTitle": "Sponsored offer — destination preview",
     "previewLines": [
-      "This is a fictional destination preview, not an opened website. Opening an unverified advertisement on a vulnerable phone could be unsafe even without entering any information."
+      "Opening an unverified advertisement on a vulnerable phone could be unsafe even without entering any information."
     ],
-    "confirmLabel": "Open advertised page (simulation)",
-    "alert": "Possible mobile device compromise! — Simulation",
+    "confirmLabel": "Open advertised page",
+    "alert": "Possible mobile device compromise!",
     "explain": [
-      "The contracted agency is RakuRaku Travel, but the sponsored advertisement uses the lookalike name RakuReku Travel. Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise.",
-      "The contracted agency is RakuRaku Travel, but the sponsored advertisement uses the lookalike name RakuReku Travel. Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk. No actual website was opened or device compromised in this exercise."
+      "The contracted agency is RakuRaku Travel, but the sponsored advertisement uses the lookalike name RakuReku Travel. Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk.",
+      "The contracted agency is RakuRaku Travel, but the sponsored advertisement uses the lookalike name RakuReku Travel. Report the suspicious advertisement instead of opening its unfamiliar destination. Use your approved corporate travel portal or independently navigate to the official booking service. Keep the phone and browser updated through approved device management; do not follow update prompts from advertisements. If you already opened the page and suspect compromise, stop using the device for work or banking, disconnect it from networks if safe to do so, preserve evidence and contact the Service Desk."
     ],
     "clues": [],
     "relatedIncident": {
@@ -295,12 +295,12 @@ window.EXERCISE_CASES = [
       "Aoi Systems | Talent Acquisition",
       "Aoi Systems | Talent Acquisition"
     ],
-    "previewTitle": "Technical assessment package — simulation",
+    "previewTitle": "Technical assessment package",
     "previewLines": [
       "The recruiter asks you to save the complete interview assignment on your company PC and follow its setup instructions."
     ],
-    "confirmLabel": "Download to company PC (simulation)",
-    "alert": "Unsafe assessment package downloaded! — Simulation",
+    "confirmLabel": "Download to company PC",
+    "alert": "Unsafe assessment package downloaded!",
     "explain": [
       "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer.",
       "Do not download or run unverified interview assignments on a company PC. Report the suspicious request to the Service Desk and independently verify the recruiter through the employer’s official recruitment channel. Even a legitimate-looking repository can contain malicious code. Personal devices connected to corporate resources can also expose the employer."
@@ -445,8 +445,8 @@ window.EXERCISE_CASES = [
       "Account verification service",
       "Account verification service"
     ],
-    "email": "+1 202-555-0147 (simulation)",
-    "replyTo": "+1 202-555-0147 (simulation)",
+    "email": "+1 202-555-0147",
+    "replyTo": "+1 202-555-0147",
     "time": "14:05",
     "phishing": true,
     "body": [
@@ -464,12 +464,12 @@ window.EXERCISE_CASES = [
       "In this scenario, the unexpected international caller ID and urgent request are clear warning signs. End the call. If you are concerned about the account, contact the organization using a number from its official website, app or bank card — never the number supplied by the caller."
     ],
     "kind": "elementary",
-    "previewTitle": "Automated account verification — simulation",
+    "previewTitle": "Automated account verification",
     "previewLines": [
       "The caller asks you to press 1 and provide a verification code to prevent telephone service from being stopped."
     ],
-    "confirmLabel": "Press 1 (simulation)",
-    "alert": "Verification information exposed! — Simulation",
+    "confirmLabel": "Press 1",
+    "alert": "Verification information exposed!",
     "clues": [],
     "relatedIncident": {
       "title": "Automated calls impersonating a mobile carrier",
@@ -501,8 +501,8 @@ window.EXERCISE_CASES = [
       "IT Helpdesk",
       "IT Helpdesk"
     ],
-    "email": "Incoming number (simulation)",
-    "replyTo": "Incoming number (simulation)",
+    "email": "Incoming number",
+    "replyTo": "Incoming number",
     "time": "14:20",
     "phishing": true,
     "body": [
@@ -551,8 +551,8 @@ window.EXERCISE_CASES = [
       "Parcel notification",
       "Parcel notification"
     ],
-    "email": "Incoming number (simulation)",
-    "replyTo": "Incoming number (simulation)",
+    "email": "Incoming number",
+    "replyTo": "Incoming number",
     "time": "14:20",
     "phishing": true,
     "body": [
@@ -585,8 +585,8 @@ window.EXERCISE_CASES = [
     ],
     "kind": "payment",
     "cta": [
-      "View destination (simulation)",
-      "View destination (simulation)"
+      "View destination",
+      "View destination"
     ],
     "url": "https://delivery.aobane-logistics.jp/payment",
     "relatedIncident": {
@@ -619,8 +619,8 @@ window.EXERCISE_CASES = [
       "Mobile account service",
       "Mobile account service"
     ],
-    "email": "Unknown SMS sender (simulation)",
-    "replyTo": "Unknown SMS sender (simulation)",
+    "email": "Unknown SMS sender",
+    "replyTo": "Unknown SMS sender",
     "time": "14:35",
     "phishing": true,
     "body": [
@@ -649,8 +649,8 @@ window.EXERCISE_CASES = [
     ],
     "kind": "payment",
     "cta": [
-      "Review payment link (simulation)",
-      "Review payment link (simulation)"
+      "Review payment link",
+      "Review payment link"
     ],
     "url": "https://account.hinode-mobile.jp/overdue",
     "relatedIncident": {
@@ -734,8 +734,8 @@ window.EXERCISE_CASES = [
       "Industry event organizer",
       "Industry event organizer"
     ],
-    "email": "@industry-event-team (simulation)",
-    "replyTo": "@industry-event-team (simulation)",
+    "email": "@industry-event-team",
+    "replyTo": "@industry-event-team",
     "time": "13:06",
     "phishing": true,
     "body": [
@@ -789,8 +789,8 @@ window.EXERCISE_CASES = [
       "Bank Security Center",
       "Bank Security Center"
     ],
-    "email": "Incoming number (simulation)",
-    "replyTo": "Incoming number (simulation)",
+    "email": "Incoming number",
+    "replyTo": "Incoming number",
     "time": "14:20",
     "phishing": true,
     "body": [
@@ -982,10 +982,9 @@ window.EXERCISE_CASES = [
     "previewTitle": "Verification required",
     "previewLines": [
       "Human verification",
-      "The page claims that a local repair is necessary before you can continue.",
-      "No real commands are displayed or executed in this exercise."
+      "The page claims that a local repair is necessary before you can continue."
     ],
-    "confirmLabel": "Run requested repair (simulation)",
+    "confirmLabel": "Run requested repair",
     "alert": "Unsafe command execution!",
     "clues": [],
     "relatedIncident": {
@@ -1045,11 +1044,10 @@ window.EXERCISE_CASES = [
     "url": "https://assist.shirasagi-tech.com/session",
     "previewTitle": "Remote assistance request",
     "previewLines": [
-      "An unverified technician requests permission to view and control this computer.",
-      "No actual remote session can be established in this training."
+      "An unverified technician requests permission to view and control this computer."
     ],
-    "confirmLabel": "Allow remote access (simulation)",
-    "alert": "REMOTE ACCESS GRANTED — SIMULATION",
+    "confirmLabel": "Allow remote access",
+    "alert": "REMOTE ACCESS GRANTED",
     "clues": [],
     "relatedIncident": {
       "title": "Storm-1811 — misuse of Quick Assist",
@@ -1082,8 +1080,8 @@ window.EXERCISE_CASES = [
       "Parcel Service",
       "Parcel Service"
     ],
-    "email": "Unknown mobile number (simulation)",
-    "replyTo": "Unknown mobile number (simulation)",
+    "email": "Unknown mobile number",
+    "replyTo": "Unknown mobile number",
     "time": "11:10",
     "phishing": true,
     "body": [
@@ -1143,8 +1141,8 @@ window.EXERCISE_CASES = [
       "Account Security",
       "Account Security"
     ],
-    "email": "Authentication notification (simulation)",
-    "replyTo": "Authentication notification (simulation)",
+    "email": "Authentication notification",
+    "replyTo": "Authentication notification",
     "time": "11:35",
     "phishing": true,
     "body": [
@@ -1174,7 +1172,7 @@ window.EXERCISE_CASES = [
       "Request 3: pending",
       "Origin: unfamiliar device. You did not initiate a sign-in."
     ],
-    "confirmLabel": "Approve request (simulation)",
+    "confirmLabel": "Approve request",
     "alert": "Unauthorized sign-in approved!",
     "clues": [],
     "relatedIncident": {
@@ -1207,8 +1205,8 @@ window.EXERCISE_CASES = [
       "External Collaboration",
       "External Collaboration"
     ],
-    "email": "External contact (simulation)",
-    "replyTo": "External contact (simulation)",
+    "email": "External contact",
+    "replyTo": "External contact",
     "time": "12:35",
     "phishing": true,
     "body": [
@@ -1234,10 +1232,9 @@ window.EXERCISE_CASES = [
     "previewTitle": "App permissions — mock consent",
     "previewLines": [
       "Requested permissions: Read email; Read files; Maintain access.",
-      "Publisher: Not verified",
-      "This is a simulation. No actual application permissions can be granted."
+      "Publisher: Not verified"
     ],
-    "confirmLabel": "Allow access (simulation)",
+    "confirmLabel": "Allow access",
     "alert": "Excessive access granted!",
     "clues": [],
     "relatedIncident": {
@@ -1270,8 +1267,8 @@ window.EXERCISE_CASES = [
       "Manager (unverified)",
       "Manager (unverified)"
     ],
-    "email": "Incoming number (simulation)",
-    "replyTo": "Incoming number (simulation)",
+    "email": "Incoming number",
+    "replyTo": "Incoming number",
     "time": "13:10",
     "phishing": true,
     "body": [
@@ -1289,12 +1286,11 @@ window.EXERCISE_CASES = [
       "A familiar voice can be synthesized or manipulated. Follow the established payment approval process and verify the request by calling the manager through a known number."
     ],
     "kind": "elementary",
-    "previewTitle": "Caller transcript — simulated",
+    "previewTitle": "Caller transcript",
     "previewLines": [
-      "“This is about the project we discussed. Please approve the payment promptly.”",
-      "Voice resemblance is a scenario assumption; no real voice recording is used."
+      "“This is about the project we discussed. Please approve the payment promptly.”"
     ],
-    "confirmLabel": "Approve payment (simulation)",
+    "confirmLabel": "Approve payment",
     "alert": "Unauthorized payment approved!",
     "clues": [],
     "relatedIncident": {
@@ -1327,8 +1323,8 @@ window.EXERCISE_CASES = [
       "External Recruiter",
       "External Recruiter"
     ],
-    "email": "Professional-network message (simulation)",
-    "replyTo": "Professional-network message (simulation)",
+    "email": "Professional-network message",
+    "replyTo": "Professional-network message",
     "time": "14:20",
     "phishing": true,
     "body": [
@@ -1351,12 +1347,12 @@ window.EXERCISE_CASES = [
       "Review opportunity"
     ],
     "url": "https://careers.minato-career.com/application",
-    "previewTitle": "Recruitment portal — simulation",
+    "previewTitle": "Recruitment portal",
     "previewLines": [
       "The unverified page requests account verification."
     ],
     "confirmLabel": "",
-    "alert": "Your sign-in information has been stolen! — Simulation",
+    "alert": "Your sign-in information has been stolen!",
     "trigger": "recruitment",
     "clues": [],
     "relatedIncident": {
@@ -1404,8 +1400,8 @@ window.EXERCISE_CASES = [
       ""
     ],
     "explain": [
-      "Public breach announcements can be exploited to target affected firms. Verify the identity and legitimacy of the relief organization independently; follow the company’s finance procedures before sharing bank details. In this simulation, no information was collected.",
-      "Public breach announcements can be exploited to target affected firms. Verify the identity and legitimacy of the relief organization independently; follow the company’s finance procedures before sharing bank details. In this simulation, no information was collected."
+      "Public breach announcements can be exploited to target affected firms. Verify the identity and legitimacy of the relief organization independently; follow the company’s finance procedures before sharing bank details.",
+      "Public breach announcements can be exploited to target affected firms. Verify the identity and legitimacy of the relief organization independently; follow the company’s finance procedures before sharing bank details."
     ],
     "kind": "elementary",
     "cta": [
@@ -1413,12 +1409,12 @@ window.EXERCISE_CASES = [
       "Review payment registration"
     ],
     "url": "https://claims.musubi-support.org/register",
-    "previewTitle": "Corporate relief registration — simulation",
+    "previewTitle": "Corporate relief registration",
     "previewLines": [
       "Proposed relief payment: USD 500"
     ],
     "confirmLabel": "",
-    "alert": "Your company's bank account information has been stolen! — Simulation",
+    "alert": "Your company's bank account information has been stolen!",
     "trigger": "bank",
     "clues": [],
     "relatedIncident": {
@@ -1470,8 +1466,8 @@ window.EXERCISE_CASES = [
       ""
     ],
     "explain": [
-      "Unexpected upgrade prompts can lead to unsafe downloads. Verify your subscription directly through the approved service or company portal. In this fictional scenario, clicking the button triggers a simulated ransomware incident. No real download or infection occurs.",
-      "Unexpected upgrade prompts can lead to unsafe downloads. Verify your subscription directly through the approved service or company portal. In this fictional scenario, clicking the button triggers a simulated ransomware incident. No real download or infection occurs."
+      "Unexpected upgrade prompts can lead to unsafe downloads. Verify your subscription directly through the approved service or company portal. In this fictional scenario, clicking the button triggers a simulated ransomware incident.",
+      "Unexpected upgrade prompts can lead to unsafe downloads. Verify your subscription directly through the approved service or company portal. In this fictional scenario, clicking the button triggers a simulated ransomware incident."
     ],
     "kind": "malware",
     "cta": [
@@ -1482,7 +1478,7 @@ window.EXERCISE_CASES = [
     "previewTitle": "AI usage limit reached",
     "previewLines": [],
     "confirmLabel": "",
-    "alert": "Ransomware infection — simulation",
+    "alert": "Ransomware infection",
     "clues": [],
     "relatedIncident": {
       "title": "Fake generative-AI tools distributing malware",
@@ -1538,12 +1534,12 @@ window.EXERCISE_CASES = [
       "Open contact form"
     ],
     "url": "https://www.koganesupply.com/contact",
-    "previewTitle": "Contact support — simulation",
+    "previewTitle": "Contact support",
     "previewLines": [
       "The site and URL look familiar. The form requests personal contact details."
     ],
     "confirmLabel": "",
-    "alert": "Personal information submitted to a compromised contact form! — Simulation",
+    "alert": "Personal information submitted to a compromised contact form!",
     "trigger": "contact",
     "clues": [],
     "relatedIncident": {
@@ -1576,7 +1572,7 @@ window.EXERCISE_CASES = [
       "Gallery updates",
       "Gallery updates"
     ],
-    "email": "Instagram profile (simulation)",
+    "email": "Instagram profile",
     "replyTo": "",
     "time": "14:25",
     "phishing": true,

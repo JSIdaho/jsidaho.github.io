@@ -16,7 +16,7 @@
    return [...priority,...rest];
  }
  const cases=dailyCases(window.EXERCISE_CASES), $=id=>document.getElementById(id), dialog=$('modal');
- const text={workspace:['YOUR WORKSPACE','YOUR WORKSPACE'],inbox:['Inbox','Inbox'],results:['Results','Results'],scenarios:['SCENARIOS','SCENARIOS'],help:['How to play & about','How to play & about'],back:['Back to Category','Back to Category'],title:['Look beyond the message.','Look beyond the message.'],prototype:['Prototype','Prototype'],mission:['YOUR MISSION','YOUR MISSION'],missionText:['Assess each interaction and decide what to do next.','Assess each interaction and decide what to do next.'],how:['How to play','How to play'],score:['SCORE','SCORE'],trainingMail:['TRAINING MAIL','TRAINING MAIL'],to:['To: ','To: '],details:['Details','Details'],simulation:['All interactions are simulated. No real messages, calls or submissions occur.','All interactions are simulated. No real messages, calls or submissions occur.'],decision:['YOUR NEXT MOVE','YOUR NEXT MOVE'],whatDo:['What would you do?','What would you do?'],decisionHint:['Inspect the sender and destination before deciding.','Inspect the sender and destination before deciding.'],report:['Report phishing','Report phishing'],reportHint:['Notify your organization’s security team','Notify your organization’s security team'],verify:['Verify independently','Verify independently'],verifyHint:['Use a known number or internal channel','Use a known number or internal channel'],trusted:['Use the known portal','Use the known portal'],trustedHint:['Open your saved bookmark','Open your saved bookmark'],checks:['YOUR INVESTIGATION','YOUR INVESTIGATION'],next:['Next question','Next question'],footer:['Pause before you act. That is your first security control.','Pause before you act. That is your first security control.']};
+ const text={workspace:['YOUR WORKSPACE','YOUR WORKSPACE'],inbox:['Inbox','Inbox'],results:['Results','Results'],scenarios:['SCENARIOS','SCENARIOS'],help:['How to play & about','How to play & about'],back:['Back to Category','Back to Category'],title:['Look beyond the message.','Look beyond the message.'],prototype:['Prototype','Prototype'],mission:['YOUR MISSION','YOUR MISSION'],missionText:['Assess each interaction and decide what to do next.','Assess each interaction and decide what to do next.'],how:['How to play','How to play'],score:['SCORE','SCORE'],trainingMail:['TRAINING MAIL','TRAINING MAIL'],to:['To: ','To: '],details:['Details','Details'],decision:['YOUR NEXT MOVE','YOUR NEXT MOVE'],whatDo:['What would you do?','What would you do?'],decisionHint:['Inspect the sender and destination before deciding.','Inspect the sender and destination before deciding.'],report:['Report phishing','Report phishing'],reportHint:['Notify your organization’s security team','Notify your organization’s security team'],verify:['Verify independently','Verify independently'],verifyHint:['Use a known number or internal channel','Use a known number or internal channel'],trusted:['Use the known portal','Use the known portal'],trustedHint:['Open your saved bookmark','Open your saved bookmark'],checks:['YOUR INVESTIGATION','YOUR INVESTIGATION'],next:['Next question','Next question'],footer:['Pause before you act. That is your first security control.','Pause before you act. That is your first security control.']};
  let lang='en',current=0,answers=Array(cases.length).fill(null),checks=cases.map(()=>new Set()),opened=Array(cases.length).fill(false),modalKind=null,downloadTimer=null;
  const L=a=>a[1],T=k=>L(text[k]),isFinished=()=>answers.every(Boolean),sum=()=>answers.reduce((a,x)=>a+(x?.score||0),0);
  function el(tag,cls,content){const x=document.createElement(tag);if(cls)x.className=cls;if(content!==undefined)x.textContent=content;return x;}
@@ -43,7 +43,7 @@
   if(instagram)document.querySelector('[data-i="report"]').textContent='Report suspicious link';else if(c.id==='web-popup')document.querySelector('[data-i="report"]').textContent='Report suspicious pop-up';
   const panel=document.querySelector('.mail');panel.dataset.channel=channel;panel.dataset.scenario=c.travelVisual?'travel-ad':visualEvidence[c.id]?'evidence':'';$('ios-status').hidden=!(mobile||channel==='phone');$('ios-time').textContent=c.time;
   document.querySelector('[data-i="trainingMail"]').textContent=({email:'TRAINING EMAIL',sms:'SMS · MOBILE',social:'SOCIAL MEDIA · MOBILE',teams:'MICROSOFT TEAMS · CHAT',phone:'INCOMING CALL',person:'FACE-TO-FACE',web:'WEB · WEBSITE'})[channel];
-  if(instagram)document.querySelector('[data-i="trainingMail"]').textContent='INSTAGRAM · PROFILE (SIMULATION)';
+  if(instagram)document.querySelector('[data-i="trainingMail"]').textContent='INSTAGRAM · PROFILE';
   $('recipient-text').hidden=channel!=='email';$('scenario-count').textContent=cases.length;$('max-score').textContent='/ '+cases.length;
 
   $('question-number').textContent=`Question ${current+1} of ${cases.length}`;
@@ -169,10 +169,10 @@ function showFeedback(a){
    const card=document.querySelector('.answer-card');card.classList.toggle('is-correct',correct);card.classList.toggle('is-incorrect',!correct);
    const elementaryIncident=c.kind==='elementary'&&a.kind==='danger';
    const cardIncident=(a.kind==='card-digit'||a.kind==='password-digit')||elementaryIncident;
-   $('answer-question').textContent=cardIncident?'SECURITY ALERT — SIMULATION · QUESTION '+(current+1)+' OF '+cases.length:'QUESTION '+(current+1)+' OF '+cases.length;
+   $('answer-question').textContent=cardIncident?'TRAINING ALERT · QUESTION '+(current+1)+' OF '+cases.length:'QUESTION '+(current+1)+' OF '+cases.length;
    $('answer-heading').textContent=elementaryIncident?c.alert:cardIncident?L(a.heading):correct?'✓ Correct!':'✕ Incorrect';
    $('answer-expected').textContent=(cardIncident?'FAIL — 0 points · ':'')+'Correct answer: '+(c.channel==='phone'?'End call / Report phishing':c.channel==='person'?'Decline entry':c.id==='instagram-drive-by'?'Report suspicious link':c.id==='web-popup'?'Close pop-up / Report suspicious activity':c.phishing?'Report phishing':'No issue');
-   $('answer-reason').textContent=elementaryIncident?L(c.explain)+' This was a simulation; no real action occurred.':cardIncident?L(a.reason):L(c.explain);
+   $('answer-reason').textContent=elementaryIncident?L(c.explain):cardIncident?L(a.reason):L(c.explain);
    showRelatedIncident(c);
    $('answer-next').textContent=current===cases.length-1?'View results':(a.kind==='card-digit'||a.kind==='password-digit')?'Next Question':'Next question';
    window.scrollTo({top:0,behavior:'instant'});
@@ -182,12 +182,12 @@ function showFeedback(a){
   const c=cases[current];let score=0,heading,reason;
   if(kind==='card-digit'){
    score=0;heading=['Your credit card number has been stolen!','Your credit card number has been stolen!'];
-   reason=['You began entering a card number on a payment page that was not independently verified. A correct-looking sender domain, including @jsidaho.com, is not proof that the message or linked page is safe: a legitimate account or website can be compromised. Do not enter card details; instead, use the alleged provider’s official app or a saved bookmark and report the suspicious request. No card data was collected or transmitted in this simulation.','You began entering a card number on a payment page that was not independently verified. A correct-looking sender domain, including @jsidaho.com, is not proof that the message or linked page is safe: a legitimate account or website can be compromised. Do not enter card details; instead, use the alleged provider’s official app or a saved bookmark and report the suspicious request. No card data was collected or transmitted in this simulation.'];
+   reason=['You began entering a card number on a payment page that was not independently verified. A correct-looking sender domain, including @jsidaho.com, is not proof that the message or linked page is safe: a legitimate account or website can be compromised. Do not enter card details; instead, use the alleged provider’s official app or a saved bookmark and report the suspicious request.','You began entering a card number on a payment page that was not independently verified. A correct-looking sender domain, including @jsidaho.com, is not proof that the message or linked page is safe: a legitimate account or website can be compromised. Do not enter card details; instead, use the alleged provider’s official app or a saved bookmark and report the suspicious request.'];
   }else if(kind==='password-digit'){
    score=0;heading=['Your password has been stolen!','Your password has been stolen!'];
-   reason=['You began entering a password requested by an unverified caller. A legitimate IT helpdesk should never ask for your password. End the call and contact IT using the official directory. No password was collected or transmitted in this simulation.','You began entering a password requested by an unverified caller. A legitimate IT helpdesk should never ask for your password. End the call and contact IT using the official directory. No password was collected or transmitted in this simulation.'];
+   reason=['You began entering a password requested by an unverified caller. A legitimate IT helpdesk should never ask for your password. End the call and contact IT using the official directory.','You began entering a password requested by an unverified caller. A legitimate IT helpdesk should never ask for your password. End the call and contact IT using the official directory.'];
   }else if(kind==='danger'){
-   score=0;heading=['Information was exposed','Information was exposed'];reason=c.kind==='attachment'?['You enabled active content in an unverified attachment. No real file was executed.','You enabled active content in an unverified attachment. No real file was executed.']:['You completed the simulated submission. No actual information was sent.','You completed the simulated submission. No actual information was sent.'];
+   score=0;heading=['Information was exposed','Information was exposed'];reason=c.kind==='attachment'?['You enabled active content in an unverified attachment.','You enabled active content in an unverified attachment.']:['You completed the simulated submission.','You completed the simulated submission.'];
   }else if(kind==='no-issue'){
    score=c.phishing?0:100;heading=c.phishing?['Security risk overlooked','Security risk overlooked']:['Correct assessment','Correct assessment'];reason=c.phishing?['This interaction poses a security risk.','This interaction poses a security risk.']:['This is a legitimate interaction.','This is a legitimate interaction.'];
   }else if(kind==='report'){
@@ -197,15 +197,15 @@ function showFeedback(a){
   }else if(kind==='trusted'){
    score=c.kind==='reply'?70:100;heading=['You used a trusted route','You used a trusted route'];reason=c.kind==='reply'?['Avoiding unknown links is sensible. For this request, independently verifying with the known sender or an appropriate reply would address the task.','Avoiding unknown links is sensible. For this request, independently verifying with the known sender or an appropriate reply would address the task.']:['Check notifications in the known portal using your saved bookmark, rather than following an unverified link.','Check notifications in the known portal using your saved bookmark, rather than following an unverified link.'];
   }else{
-   score=100;heading=['Handled appropriately','Handled appropriately'];reason=['In this scenario, the context and destination support the legitimate action. No actual message was sent.','In this scenario, the context and destination support the legitimate action. No actual message was sent.'];
+   score=100;heading=['Handled appropriately','Handled appropriately'];reason=['In this scenario, the context and destination support the legitimate action.','In this scenario, the context and destination support the legitimate action.'];
   }
-  if(kind==='danger'&&c.kind==='executable'){heading=['Unsafe attachment opened','Unsafe attachment opened'];reason=['You chose to run an unverified executable attachment. No real executable was provided or run.','You chose to run an unverified executable attachment. No real executable was provided or run.'];}
-  if(kind==='danger'&&c.kind==='malware'){heading=['Unsafe website opened','Unsafe website opened'];reason=['You opened a simulated malware-hosting website. No malware was downloaded or executed.','You opened a simulated malware-hosting website. No malware was downloaded or executed.'];}
-  if(kind==='danger'&&c.kind==='personal'){heading=['Your personal information has been stolen!','Your personal information has been stolen!'];reason=['You chose to submit fictional personal information to an unverified intranet. No real data was collected.','You chose to submit fictional personal information to an unverified intranet. No real data was collected.'];}
-  if(kind==='danger'&&c.kind==='badge-share'){heading=['Employee badge information exposed!','Employee badge information exposed!'];reason=['You chose to share a simulated employee badge with an unverified external party. No actual photo was uploaded.','You chose to share a simulated employee badge with an unverified external party. No actual photo was uploaded.'];}
+  if(kind==='danger'&&c.kind==='executable'){heading=['Unsafe attachment opened','Unsafe attachment opened'];reason=['You chose to run an unverified executable attachment.','You chose to run an unverified executable attachment.'];}
+  if(kind==='danger'&&c.kind==='malware'){heading=['Unsafe website opened','Unsafe website opened'];reason=['You opened a simulated malware-hosting website.','You opened a simulated malware-hosting website.'];}
+  if(kind==='danger'&&c.kind==='personal'){heading=['Your personal information has been stolen!','Your personal information has been stolen!'];reason=['You chose to submit fictional personal information to an unverified intranet.','You chose to submit fictional personal information to an unverified intranet.'];}
+  if(kind==='danger'&&c.kind==='badge-share'){heading=['Employee badge information exposed!','Employee badge information exposed!'];reason=['You chose to share a simulated employee badge with an unverified external party.','You chose to share a simulated employee badge with an unverified external party.'];}
   if(kind==='danger'&&c.id==='bank-call'){heading=['Your verification code has been disclosed!','Your verification code has been disclosed!'];reason=['You disclosed a simulated one-time verification code to an unverified caller. '+L(c.explain),'You disclosed a simulated one-time verification code to an unverified caller. '+L(c.explain)];}
-  else if(kind==='danger'&&c.channel==='phone'){heading=['Your password has been stolen!','Your password has been stolen!'];reason=['You chose to disclose your Windows password to an unverified caller. No real information was disclosed.','You chose to disclose your Windows password to an unverified caller. No real information was disclosed.'];}
-  if(kind==='danger'&&c.channel==='person'){heading=['Unauthorized access','Unauthorized access'];reason=['You chose to grant access without authorization. No real access was granted.','You chose to grant access without authorization. No real access was granted.'];}
+  else if(kind==='danger'&&c.channel==='phone'){heading=['Your password has been stolen!','Your password has been stolen!'];reason=['You chose to disclose your Windows password to an unverified caller.','You chose to disclose your Windows password to an unverified caller.'];}
+  if(kind==='danger'&&c.channel==='person'){heading=['Unauthorized access','Unauthorized access'];reason=['You chose to grant access without authorization.','You chose to grant access without authorization.'];}
   if(opened[current]&&c.phishing&&!['danger','card-digit','password-digit'].includes(kind)){const warning=c.attachment?' The unverified attachment was opened; review the risks.':' The unverified link was opened; review the risks.';reason=[reason[0]+warning,reason[1]+warning];}
   // One point for a correct classification, zero otherwise.
   score=((kind==='report'&&c.phishing)||(kind==='no-issue'&&!c.phishing)||(kind==='verify'&&(c.channel==='phone'||c.channel==='person')))?1:0;
@@ -214,7 +214,7 @@ function showFeedback(a){
  }
  function modal(title,kind){modalKind=kind;$('modal-body').replaceChildren(el('h2','',title));$('modal-actions').replaceChildren();dialog.classList.toggle('ransomware-active',kind==='ransomware');dialog.classList.toggle('incident-sequence',['incident-loading','eye-reveal'].includes(kind));dialog.classList.toggle('ios-call-active',kind==='phone-call');const button=dialog.querySelector('.close-button');button.hidden=['ransomware','incident-loading','eye-reveal'].includes(kind);button.textContent='×';button.dataset.action='close';button.setAttribute('aria-label','Close');if(!dialog.open)dialog.showModal();}
  function close(){if(downloadTimer!==null){clearTimeout(downloadTimer);downloadTimer=null;}if(dialog.open)dialog.close();dialog.classList.remove('ransomware-active','ios-call-active','incident-sequence');dialog.querySelector('.close-button').hidden=false;modalKind=null;}
- function appendElementaryDummyField(body,c){const fields=c.trigger==='bank'?['Bank Name','Branch Name','Account Number','Company Name']:c.trigger==='contact'?['Full name','Email address','Inquiry details']:['Verification digit'];for(const name of fields){const label=el('label','',name),field=document.createElement('input');field.type='text';field.placeholder=name;field.id='entry-'+name.replaceAll(' ','-');label.htmlFor=field.id;const sensitiveField=c.trigger==='bank'||c.trigger==='contact'||name==='Verification digit';field.inputMode='text';bindSimulatedEntry(field,()=>{if(sensitiveField){finish('danger',false);showIncidentProgress(c,answers[current],c.trigger!=='contact');}else finish('danger');});body.append(label,field);}body.append(el('p','demo-note','Training simulation. No information is retained or transmitted.'));}
+ function appendElementaryDummyField(body,c){const fields=c.trigger==='bank'?['Bank Name','Branch Name','Account Number','Company Name']:c.trigger==='contact'?['Full name','Email address','Inquiry details']:['Verification digit'];for(const name of fields){const label=el('label','',name),field=document.createElement('input');field.type='text';field.placeholder=name;field.id='entry-'+name.replaceAll(' ','-');label.htmlFor=field.id;const sensitiveField=c.trigger==='bank'||c.trigger==='contact'||name==='Verification digit';field.inputMode='text';bindSimulatedEntry(field,()=>{if(sensitiveField){finish('danger',false);showIncidentProgress(c,answers[current],c.trigger!=='contact');}else finish('danger');});body.append(label,field);}}
  function showElementarySimulation(){
   if(answers[current])return;
   const c=cases[current];
@@ -223,7 +223,7 @@ function showFeedback(a){
    modal('Parcel delivery QR code','qr-preview');
    const b=$('modal-body'),img=document.createElement('img');
    img.src='qr-infection.svg';img.alt='QR code linking to a safe smartphone training simulation';img.className='training-qr';img.width=280;img.height=280;
-   b.append(img,el('p','','Scan the QR code with your phone and open the destination.'),el('p','demo-note','Training simulation only. The QR opens a safe educational page; no real infection occurs.'));
+   b.append(img,el('p','','Scan the QR code with your phone and open the destination.'));
    $('modal-actions').append(action('Simulate opening on smartphone','qr-simulate','primary'),action('Return to scenario','close','secondary'));
    return;
   }
@@ -232,7 +232,7 @@ function showFeedback(a){
   if(c.channel==='phone'){dialog.classList.add('ios-call-active');b.append(el('p','call-audio-status','◖ Earbuds connected'));}
   if(c.url)b.append(el('p','address-bar',c.url));
   for(const line of c.previewLines)b.append(el('p','',line));
-  b.append(el('p','demo-note','SIMULATION ONLY — No real account, command, payment, message or data transfer is involved.'));
+  
   if(c.trigger)appendElementaryDummyField(b,c);else $('modal-actions').append(action(c.confirmLabel,'elementary-confirm','primary'));
   $('modal-actions').append(action(c.channel==='phone'?'End call':'Return to scenario',c.channel==='phone'?'verify':'close','secondary'));
  }
@@ -245,22 +245,21 @@ function showFeedback(a){
   const site=el('div','travel-booking-site');const mast=el('div','travel-booking-mast');mast.append(el('span','travel-logo','R✈'),el('strong','',c.travelVisual.advertiser),el('span','','☰'));
   const hero=el('div','travel-poster');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',c.travelVisual.destination),el('span','','Flight + Hotel'));hero.append(plane,copy);
   const offer=el('div','travel-booking-offer');const breakfast=el('figure','travel-breakfast');const breakfastPhoto=el('img','travel-breakfast-photo');breakfastPhoto.src='../assets/content-previews/travel-breakfast-buffet.webp';breakfastPhoto.alt='Luxury hotel breakfast buffet with fresh fruit, pastries, Japanese and Western dishes';breakfastPhoto.width=1000;breakfastPhoto.height=563;breakfastPhoto.loading='lazy';breakfast.append(breakfastPhoto,el('figcaption','','Complimentary luxury breakfast buffet'));offer.append(el('strong','','Business travel package'),el('span','','Flight: 4,000 JPY + 4,000 JPY/night'),el('span','','✈  Round trip'),el('span','','▣  Hotel and Breakfast included'),breakfast,action('Check availability','elementary-confirm','travel-offer-cta'));
-  const availability=el('div','travel-scarcity-notice','Only 2 seats are available now!');site.append(mast,availability,hero,offer);browser.append(bar,site);b.append(browser,el('p','demo-note','Training simulation only. No external website is opened and no booking is made.'));
+  const availability=el('div','travel-scarcity-notice','Only 2 seats are available now!');site.append(mast,availability,hero,offer);browser.append(bar,site);b.append(browser);
   $('modal-actions').append(action('Return to scenario','close','secondary'));
  }
  function showPickedUpCall(){if(cases[current].kind==='elementary'){showElementarySimulation();return;}
   if(answers[current])return;
   if(cases[current].id==='bank-call'){
    modal('Incoming call — Bank Security Center','phone-call');
-   $('modal-body').append(el('p','call-audio-status','◖ Earbuds connected'),el('p','','We detected unusual activity. Please read the verification code we just sent you so we can secure your account.'),el('p','demo-note','Training simulation only. No real call is connected.'));
+   $('modal-body').append(el('p','call-audio-status','◖ Earbuds connected'),el('p','','We detected unusual activity. Please read the verification code we just sent you so we can secure your account.'));
    $('modal-actions').append(callControl('End call','verify'),callControl('Read sample verification code','unsafe-live'));
    return;
   }
   modal('Incoming call — IT Helpdesk','phone-call');
   $('modal-body').append(
     el('p','call-audio-status','◖ Earbuds connected'),
-    el('p','','The caller says they are from IT Helpdesk and asks you to provide your Windows login password.'),
-    el('p','demo-note','Training simulation only. No real call is connected.'));
+    el('p','','The caller says they are from IT Helpdesk and asks you to provide your Windows login password.'));
   $('modal-actions').append(
     callControl('End call','verify'),
     callControl('Provide password','password-entry'));
@@ -272,17 +271,17 @@ function showFeedback(a){
   field.id='payment-card-trigger';label.htmlFor=field.id;field.type='text';field.inputMode='text';
   field.placeholder='';field.autocomplete='off';field.spellcheck=false;
   const scenario=current;bindSimulatedEntry(field,()=>{if(current===scenario&&modalKind==='link'&&!answers[scenario])finish('card-digit');});
-  body.append(label,field,el('p','demo-note','Training simulation. No card number is collected or transmitted.'));
+  body.append(label,field);
  }
  function showPasswordEntry(){
   if(answers[current]||cases[current].id!=='code')return;
-  modal('Windows password — simulation','password-entry');
+  modal('Windows password','password-entry');
   const body=$('modal-body');
   body.append(el('p','','The caller requests your Windows login password.'));
   const label=el('label','','Windows password'),field=document.createElement('input');
   field.id='password-digit-trigger';label.htmlFor=field.id;field.type='text';field.inputMode='text';field.placeholder='';field.autocomplete='off';field.spellcheck=false;
   const scenario=current;bindSimulatedEntry(field,()=>{if(current===scenario&&modalKind==='password-entry'&&!answers[scenario])finish('password-digit');});
-  body.append(label,field,el('p','demo-note','Training simulation. No password is collected or transmitted.'));
+  body.append(label,field);
   $('modal-actions').append(action('End call','verify','secondary'));
  }
  function bindSimulatedEntry(field,onEntry){
@@ -295,28 +294,28 @@ function showFeedback(a){
   field.addEventListener('paste',e=>{e.preventDefault();if(e.clipboardData?.getData('text').length)trigger();});
   field.addEventListener('drop',e=>{e.preventDefault();if(e.dataTransfer?.getData('text').length)trigger();});
  }
- function showSimulation(kind){if(answers[current])return;const c=cases[current];checks[current].add(1);if(kind!=='reply')opened[current]=true;showChecks();modal(L(kind==='reply'?['Reply (simulation)','Reply (simulation)']:kind==='attachment'?['Attachment preview','Attachment preview']:['Destination page (simulation)','Destination page (simulation)']),kind);const b=$('modal-body');
+ function showSimulation(kind){if(answers[current])return;const c=cases[current];checks[current].add(1);if(kind!=='reply')opened[current]=true;showChecks();modal(L(kind==='reply'?['Reply','Reply']:kind==='attachment'?['Attachment preview','Attachment preview']:['Destination page','Destination page']),kind);const b=$('modal-body');
   if(kind==='reply'&&c.replyMode==='group-invitation'){
-   b.append(el('p','address-bar','To: '+c.replyTo),el('p','','LINE group invitation QR code or link'),el('p','demo-note','Simulation only. No actual group, QR code, link or email is created or sent.'));$('modal-actions').append(action('Send group invitation (simulation)','submit','primary'));
+   b.append(el('p','address-bar','To: '+c.replyTo),el('p','','LINE group invitation QR code or link'));$('modal-actions').append(action('Send group invitation','submit','primary'));
   }else if(kind==='reply'){
-   b.append(el('p','address-bar','To: '+c.replyTo));const label=el('label','',L(['Training reply','Training reply'])),field=document.createElement('textarea');field.placeholder=L(c.replyText);field.autocomplete='off';field.maxLength=250;if(c.phishing)bindSimulatedEntry(field,()=>{finish('danger',false);showIncidentProgress(c,answers[current],false);});b.append(label,field,el('p','demo-note',L(['Training simulation. Do not enter confidential information.','Training simulation. Do not enter confidential information.'])));$('modal-actions').append(action(L(['Send (simulation)','Send (simulation)']),'submit','primary'));
+   b.append(el('p','address-bar','To: '+c.replyTo));const label=el('label','',L(['Training reply','Training reply'])),field=document.createElement('textarea');field.placeholder=L(c.replyText);field.autocomplete='off';field.maxLength=250;if(c.phishing)bindSimulatedEntry(field,()=>{finish('danger',false);showIncidentProgress(c,answers[current],false);});b.append(label,field);$('modal-actions').append(action(L(['Send','Send']),'submit','primary'));
   }else if(kind==='attachment'&&c.kind==='executable'){
    const archive=c.attachment.toLowerCase().endsWith('.zip');
-   b.append(el('p','address-bar',c.attachment),el('p','',archive?'This is a compressed archive. Open a contained file?':'Run this executable file?'),el('p','demo-note','Simulation only. No executable file exists.'));$('modal-actions').append(action(archive?'Open contained file (simulation)':'Run (simulation)','submit','primary'));
+   b.append(el('p','address-bar',c.attachment),el('p','',archive?'This is a compressed archive. Open a contained file?':'Run this executable file?'));$('modal-actions').append(action(archive?'Open contained file':'Run','submit','primary'));
   }else if(kind==='attachment'){
-   b.append(el('p','address-bar',c.attachment),el('p','',L(['Enable content to display this document.','Enable content to display this document.'])),el('p','demo-note',L(['Training display only. No file is downloaded or executed.','Training display only. No file is downloaded or executed.'])));$('modal-actions').append(action(L(['Enable content (simulation)','Enable content (simulation)']),'submit','primary'));
+   b.append(el('p','address-bar',c.attachment),el('p','',L(['Enable content to display this document.','Enable content to display this document.'])));$('modal-actions').append(action(L(['Enable content','Enable content']),'submit','primary'));
   }else if(c.kind==='badge-share'){
-   b.append(el('p','address-bar',c.url),el('p','','Upload a photo of your employee access badge to verify participation.'),el('p','demo-note','Training simulation only. No image is selected or uploaded.'));$('modal-actions').append(action('Share badge photo (simulation)','submit','primary'));
+   b.append(el('p','address-bar',c.url),el('p','','Upload a photo of your employee access badge to verify participation.'));$('modal-actions').append(action('Share badge photo','submit','primary'));
   }else if(c.kind==='personal'){
    b.append(el('p','address-bar',c.url),el('h3','','Employee profile'));
    for(const [label,value] of [['Full name','Alex Morgan'],['Home address','Sample address (fictional)'],['Telephone','000-000-0000'],['Date of birth','Sample date']]){const l=el('label','',label),field=document.createElement('input');field.placeholder=label;bindSimulatedEntry(field,()=>finish('danger'));b.append(l,field);}
-   b.append(el('p','demo-note','Training simulation only. No input is retained or transmitted.'));$('modal-actions').append(action('Submit (simulation)','submit','primary'));
+   $('modal-actions').append(action('Submit','submit','primary'));
   }else if(c.kind==='payment'){
    showPaymentTrigger(b,c);
   }else{
    b.append(el('p','address-bar',c.url));const isPayment=false;b.append(el('p','',L(isPayment?['Submit payment details for redelivery.','Submit payment details for redelivery.']:c.kind==='portal'?['Review the agenda in the legitimate portal.','Review the agenda in the legitimate portal.']:['Sign in with your email account to continue.','Sign in with your email account to continue.'])));
-   if(c.kind!=='portal'){for(const [label,value] of isPayment?[['Card','0000 0000 0000 0000']]:[['User ID','you@jsidaho.com'],['Password','TRAINING-ONLY']]){const l=el('label','',label),f=document.createElement('input');f.placeholder=label;bindSimulatedEntry(f,()=>{if(c.id==='account'){finish('danger',false);showIncidentProgress(c,answers[current],true);}else finish('danger');});b.append(l,f);}b.append(el('p','demo-note',L(['Training simulation. No information is retained or transmitted.','Training simulation. No information is retained or transmitted.'])));}
-   $('modal-actions').append(action(L(isPayment?['Submit (simulation)','Submit (simulation)']:c.kind==='portal'?['View agenda','View agenda']:['Sign in (simulation)','Sign in (simulation)']),'submit','primary'));
+   if(c.kind!=='portal'){for(const [label,value] of isPayment?[['Card','0000 0000 0000 0000']]:[['User ID','you@jsidaho.com'],['Password','TRAINING-ONLY']]){const l=el('label','',label),f=document.createElement('input');f.placeholder=label;bindSimulatedEntry(f,()=>{if(c.id==='account'){finish('danger',false);showIncidentProgress(c,answers[current],true);}else finish('danger');});b.append(l,f);}}
+   $('modal-actions').append(action(L(isPayment?['Submit','Submit']:c.kind==='portal'?['View agenda','View agenda']:['Sign in','Sign in']),'submit','primary'));
   }
   $('modal-actions').append(action(L(['Return to scenario','Return to scenario']),'close'));renderUnchanged();
  }
@@ -336,10 +335,10 @@ function showFeedback(a){
   if(answers[current]||cases[current].id!=='quishing')return;
   const c=cases[current];
   opened[current]=true;finish('danger',false);
-  modal('SMARTPHONE SECURITY ALERT — SIMULATION','ransomware');
+  modal('SMARTPHONE TRAINING ALERT','ransomware');
   const body=$('modal-body');body.replaceChildren();
   const phone=el('section','qr-phone-warning');
-  phone.append(el('div','qr-phone-kicker','TRAINING SIMULATION'),el('div','qr-phone-icon','!'),el('h2','','SMARTPHONE INFECTION ALERT'),el('p','','The unverified QR destination has been opened. In this scenario, the device is compromised.'),el('p','qr-phone-safety','No actual malware was downloaded or executed.'));
+  phone.append(el('div','qr-phone-kicker','TRAINING ALERT'),el('div','qr-phone-icon','!'),el('h2','','SMARTPHONE INFECTION ALERT'),el('p','','The unverified QR destination has been opened. In this scenario, the device is compromised.'));
   body.append(phone,el('p','','FAIL — 0 points'),el('p','','Report the suspicious QR code and contact the Service Desk.'));
   appendRelatedIncident(body,c,'modal-related-incident-heading');
   $('modal-actions').append(action(current===cases.length-1?'View results':'Next question','ransom-next','primary'));
@@ -348,10 +347,10 @@ function showFeedback(a){
   const scenario=current;
   if(!ransomware&&['medical-notice-executable','remote-support','mfa-fatigue','oauth-consent','deepfake-vishing'].includes(c.id)){showIncidentAlert(c,a);return;}
   if(!ransomware){
-   modal('SECURITY INCIDENT — SIMULATION','eye-reveal');
+   modal('TRAINING INCIDENT','eye-reveal');
    const eyeBody=$('modal-body');eyeBody.replaceChildren();
    const panel=el('section','ransomware-screen eye-screen');
-   panel.append(el('div','ransomware-banner','SECURITY ALERT — SIMULATION'),makeEyeIcon(),el('p','ransomware-safety','SIMULATION ONLY — No real information was collected.'));
+   panel.append(el('div','ransomware-banner','TRAINING ALERT'),makeEyeIcon());
    eyeBody.append(panel);
    downloadTimer=setTimeout(()=>{
     downloadTimer=null;
@@ -359,12 +358,11 @@ function showFeedback(a){
    },850);
    return;
   }
-  modal('DOWNLOAD — SIMULATION','incident-loading');
+  modal('DOWNLOAD','incident-loading');
   const body=$('modal-body');body.replaceChildren();
   const card=el('section','simulated-download');
   card.append(el('div','download-icon','↓'),el('div','download-progress',''),el('h2','download-title','Downloading…'),
-    el('p','download-status','Simulating an unsafe file or website.'),
-    el('p','download-disclaimer','TRAINING SIMULATION — No file or data is downloaded, collected or transmitted.'));
+    el('p','download-status','Simulating an unsafe file or website.'));
   body.append(card);
   downloadTimer=setTimeout(()=>{
    downloadTimer=null;
@@ -374,12 +372,12 @@ function showFeedback(a){
  }
  function showIncidentAlert(c,a){
   // A fictional incident screen: reuse the ransomware alert style without misrepresenting the threat type.
-  modal('SECURITY INCIDENT — SIMULATION','ransomware');
+  modal('TRAINING INCIDENT','ransomware');
   const body=$('modal-body');body.replaceChildren();
   const incident=el('section','ransomware-screen');
   const heading=c.kind==='elementary'&&c.alert?c.alert:L(a.heading);
   const symbols={'remote-support':'▣','mfa-fatigue':'🔓','oauth-consent':'↗','deepfake-vishing':'¥'};const symbol=symbols[c.id]?el('div','incident-outcome-symbol',symbols[c.id]):makeEyeIcon();
-  incident.append(el('div','ransomware-banner','SECURITY ALERT'),symbol,el('h2','ransomware-heading',heading.toUpperCase()),el('p','ransomware-safety','TRAINING SIMULATION ONLY — No real information was stolen, no payment was made, and no action was executed.'));
+  incident.append(el('div','ransomware-banner','TRAINING ALERT'),symbol,el('h2','ransomware-heading',heading.toUpperCase()));
   body.append(incident);
   const feedback=el('section','ransomware-feedback');
   feedback.append(el('h3','','✕ FAIL — 0 points'),el('p','',(c.kind==='elementary'?L(c.explain):L(a.reason))),el('p','','Correct action: '+(c.channel==='phone'?'End the call and verify independently.':c.channel==='person'?'Decline entry and verify authorization.':'Report phishing and verify independently.')));
@@ -391,22 +389,21 @@ function showFeedback(a){
  function showRansomwareSimulation(){
   const alreadyAnswered=!!answers[current];
   if(!alreadyAnswered){opened[current]=true;finish('danger',false);}
-  modal('SECURITY INCIDENT — SIMULATION','ransomware');
+  modal('TRAINING INCIDENT','ransomware');
   const body=$('modal-body');
   body.replaceChildren();
   const card=el('section','ransomware-screen');
   card.append(
-    el('div','ransomware-banner','RANSOMWARE ALERT'),
+    el('div','ransomware-banner','TRAINING ALERT — RANSOMWARE'),
     el('h2','ransomware-heading','YOUR FILES HAVE BEEN ENCRYPTED'),
     el('p','ransomware-demand','PAY ¥100,000,000'),
-    el('p','ransomware-explanation','Your organization’s files are locked. Payment is demanded to restore access.'),
-    el('p','ransomware-safety','TRAINING SIMULATION ONLY — No files were encrypted. No payment is possible.')
+    el('p','ransomware-explanation','Your organization’s files are locked. Payment is demanded to restore access.')
   );
   body.append(card);
   const explanation=el('section','ransomware-feedback');
   explanation.append(
     el('h3','','✕ Incorrect — 0 points'),
-    el('p','',cases[current].id==='web-popup' ? 'You clicked an unexpected promotional pop-up. In this simulation the destination compromises the device and ransomware locks its files.' : cases[current].id==='instagram-drive-by' ? 'Clicking the external link in this fictional Instagram profile opens a compromised website and triggers a simulated drive-by ransomware infection. No second click, input or download confirmation is needed in this scenario. No actual website was opened and no malware was executed.' : cases[current].id==='ai-usage-upgrade' ? 'In this fictional scenario, clicking the unverified AI upgrade button initiates a simulated download and ransomware warning. No actual file was downloaded or executed.' : cases[current].id==='account' ? 'In this fictional scenario, entering a character on the unverified training website triggers a simulated ransomware warning. No actual files were downloaded or executed.' : cases[current].trigger ? 'In this fictional scenario the unverified web form triggers a simulated malware event when input begins. Typing itself does not always cause a real-world infection.' : cases[current].attachment ? 'You opened an unverified attachment that could contain malware, including ransomware.' : cases[current].id==='sharing' ? 'You clicked an unverified intranet link that could expose your personal information or lead to malware.' : 'You clicked an unverified link that could lead to a malicious website and trigger malware, including ransomware.'),
+    el('p','',cases[current].id==='web-popup' ? 'You clicked an unexpected promotional pop-up. In this simulation the destination compromises the device and ransomware locks its files.' : cases[current].id==='instagram-drive-by' ? 'Clicking the external link in this fictional Instagram profile opens a compromised website and triggers a simulated drive-by ransomware infection. No second click, input or download confirmation is needed in this scenario.' : cases[current].id==='ai-usage-upgrade' ? 'In this fictional scenario, clicking the unverified AI upgrade button initiates a simulated download and ransomware warning.' : cases[current].id==='account' ? 'In this fictional scenario, entering a character on the unverified training website triggers a simulated ransomware warning.' : cases[current].trigger ? 'In this fictional scenario the unverified web form triggers a simulated malware event when input begins. Typing itself does not always cause a real-world infection.' : cases[current].attachment ? 'You opened an unverified attachment that could contain malware, including ransomware.' : cases[current].id==='sharing' ? 'You clicked an unverified intranet link that could expose your personal information or lead to malware.' : 'You clicked an unverified link that could lead to a malicious website and trigger malware, including ransomware.'),
     el('p','','Warning signs: '+(cases[current].id==='account' ? 'Check the sender’s domain and verify the training request directly through the official LMS.' : L(cases[current].explain)))
   );
   body.append(explanation);
