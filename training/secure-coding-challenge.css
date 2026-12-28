@@ -12,3 +12,13 @@
 .level-choice:disabled{background:#e9edf0;border-color:#d6dde2;color:#6c7a85;opacity:.58;cursor:not-allowed;box-shadow:none}.level-choice:disabled span{color:#667580}
 
 .level-switcher{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,142px));gap:8px;margin-top:20px}.level-choice{min-width:0;min-height:52px;padding:6px 10px;gap:1px;border-radius:6px}.level-choice strong{font-size:14px;line-height:1.3}.level-choice span{font-size:11px;line-height:1.3}.level-choice:disabled{opacity:1;background:#e9edf0;border-color:#d8dfe3;color:#75828c}.level-choice:disabled span{color:#74808b}@media(max-width:480px){.level-switcher{grid-template-columns:repeat(2,minmax(0,142px))}.level-choice{min-height:50px;padding:5px 9px}}
+
+.level-video-panel{margin-top:22px;max-width:760px;background:white;border:1px solid var(--line);border-radius:8px;padding:16px}.level-video-panel h2{font-size:19px;margin:0 0 12px}.level-video-panel video{display:block;width:100%;height:auto;background:#102b3c;border-radius:6px}.level-video-panel .button{margin-top:12px}
+
+#completion-video-panel{margin:16px 0 20px;padding:12px}#completion-video-panel h3{margin:0 0 10px}
+
+/* Compact level navigation */
+.level-switcher{grid-template-columns:repeat(auto-fill,minmax(108px,116px));gap:6px;margin-top:14px}.level-choice{min-height:44px;padding:4px 8px;gap:0;border-radius:5px}.level-choice strong{font-size:13px}.level-choice span{font-size:10px;line-height:1.25}@media(max-width:480px){.level-switcher{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}.level-choice{min-height:44px;padding:4px 6px}}
+.goal-panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-top:18px}.goal-panel h2{font-size:16px;margin:0 0 3px}.goal-panel p,.level-goal{font-size:14px;margin:0;color:var(--muted)}.level-goal{margin:0 0 12px}
+
+.learning-roadmap{margin:12px 0;border:1px solid var(--line);border-radius:6px;padding:8px 12px;background:#fff}.learning-roadmap summary{cursor:pointer;font-weight:650;font-size:14px}.learning-roadmap ol{padding-left:20px;margin:9px 0 5px;list-style:none;font-size:13px;color:var(--muted)}.learning-roadmap li{padding:5px 0}.learning-roadmap p{font-size:12px;color:var(--muted);margin:5px 0}
