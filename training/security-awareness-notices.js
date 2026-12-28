@@ -144,7 +144,6 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
-    "relatedExercise": {"id":"bank-call","label":"Bank security call"},
     "title": "Japan Post Bank — International Remittance Data Breach",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -173,7 +172,6 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mynaportal-personal-data-possible-leak",
-    "relatedExercise": {"id":"corporate-relief","label":"Breach relief payment"},
     "title": "Mynaportal — Potential My Number Data Leak",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -282,7 +280,6 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "wordpress-hosting-wadax-japan",
-    "relatedExercise": {"id":"compromised-contact-form","label":"Official contact form"},
     "title": "WordPress Hosting — Data Breach in Japan",
     "country": "Japan",
     "published": "Dec. 10, 2026",
