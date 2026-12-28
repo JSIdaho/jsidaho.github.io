@@ -319,6 +319,12 @@ function regulationScaleLimit(initial){
  const fraction=initial?(narrow ? .76 : .60):(narrow ? .84 : .60);
  return Math.max(.01,(Math.floor(width*fraction)-2)/maxWidth);
 }
+// Center oversized pages in the horizontal scrollport, retaining access to both edges.
+function centerReading(){
+ if(isRegulationDocument)return;
+ const reading=$('reading');
+ reading.scrollLeft=Math.max(0,(reading.scrollWidth-reading.clientWidth)/2);
+}
 function layout(keepPage=true){
  if(!pdf||!slots.length)return;
  const previous=slots[current-1],r=previous?.node.getBoundingClientRect();
@@ -333,9 +339,8 @@ function layout(keepPage=true){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
    // Reserve identical left/right gutters and fit the complete paper within them.
    // Explicit zoom remains the only mode that can require horizontal scrolling.
-   const reading=$('reading'),style=getComputedStyle(reading);
-   const gutters=(parseFloat(style.paddingLeft)||0)+(parseFloat(style.paddingRight)||0);
-   const available=Math.max(1,reading.clientWidth-gutters-2);
+   const reading=$('reading');
+   const available=Math.max(1,reading.clientWidth*.60-2);
    const fit=available/maxWidth;
    // Default to 123% only while the configured gutters can remain visible.
    scale=Math.min(defaultView?1.23:2,fit);
@@ -347,6 +352,7 @@ function layout(keepPage=true){
    slot.node.style.height=slot.viewport.height+'px';
    clearSlot(slot);
  }
+ centerReading();
  layoutReady=true;updateControls();
  $('status').textContent='View only · '+Math.round(scale*100)+'%';
  scrollToSlot(slots[target-1],fraction);schedule();
@@ -476,7 +482,7 @@ redDialog.addEventListener('close',()=>{redScanId++;});
 
 window.addEventListener('scroll',schedule,{passive:true});
 window.addEventListener('hashchange',()=>go(pageFromHash()));
-let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth||isRegulationDocument)layout();else schedule();},200);});
+let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(fitWidth||isRegulationDocument)layout();else{centerReading();schedule();}},200);});
 (async()=>{
  if(!valid(requested))throw new Error('Invalid document');
  const [folder,name]=requested.split('/');
