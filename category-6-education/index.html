@@ -146,6 +146,8 @@ header a.home{display:table;margin:12px auto 0}
 .level-card h2 .training-title-link:hover:not(:disabled){text-decoration:underline;text-underline-offset:3px}
 .level-card h2 .training-title-link:focus-visible{outline:2px solid #b59c69;outline-offset:4px;border-radius:2px}
 .level-card h2 .training-title-link:disabled{cursor:wait}
+/* The wrapped Python exam title must remain clickable across both lines. */
+.secure-coding-card h2 .training-title-link{display:block;width:100%;min-height:1.5em}
 
 /* Playback dialog: keep the accessible title, hide it visually. */
 .awareness-modal .awareness-modal-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
