@@ -60,8 +60,8 @@ window.EXERCISE_CASES = [
       "location": "Japan",
       "summary": "The Sendai High School alumni association reported a loss of JPY 3.2 million after an impersonator obtained a LINE group invitation QR code by email and then instructed the victim to transfer money. Tome City also confirmed emails purporting to be its mayor and asking recipients to create a group and reply with a QR code or invitation link.",
       "relevance": "This fictional corporate scenario teaches employees to avoid unapproved communication channels and independently verify executive requests before granting access or authorizing payments.",
-      "sourceLabel": "TBC / TBS NEWS DIG — direct reporting on Sendai High School alumni association",
-      "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3169683?display=1"
+      "sourceLabel": "Tome City — official impersonation email warning and example (Japanese)",
+      "sourceUrl": "https://www.city.tome.miyagi.jp/koshitu/kurashi/anzen/bouhan/caution_phishing_mail.html"
     },
     "replyMode": "group-invitation"
   },
