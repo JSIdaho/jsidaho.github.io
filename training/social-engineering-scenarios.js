@@ -1,6 +1,73 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "fake-executive-line-invitation",
+    "newSince": "2026-12-28T05:42:39.220Z",
+    "channel": "email",
+    "category": [
+      "Email · Executive impersonation",
+      "Email · Executive impersonation"
+    ],
+    "label": [
+      "LINE group invitation",
+      "LINE group invitation"
+    ],
+    "subject": [
+      "New group for business communications",
+      "New group for business communications"
+    ],
+    "name": [
+      "K. Morita | Executive Office",
+      "K. Morita | Executive Office"
+    ],
+    "email": "k.morita@aoi-systems-office.jp",
+    "replyTo": "k.morita@aoi-systems-office.jp",
+    "time": "09:40",
+    "phishing": true,
+    "body": [
+      [
+        "Please create a LINE group for our department’s business communications.",
+        "Please create a LINE group for our department’s business communications."
+      ],
+      [
+        "Send me the group invitation QR code so I can join. Please do not use the usual company chat for this request.",
+        "Send me the group invitation QR code so I can join. Please do not use the usual company chat for this request."
+      ]
+    ],
+    "signature": [
+      "K. Morita | Executive Office, Aoi Systems",
+      "K. Morita | Executive Office, Aoi Systems"
+    ],
+    "cta": [
+      "Review invitation request",
+      "Review invitation request"
+    ],
+    "url": "https://aoi-office.example/group",
+    "kind": "elementary",
+    "previewTitle": "Group invitation request — simulation",
+    "previewLines": [
+      "An unverified sender requests access to a group outside the approved company communication channel.",
+      "No actual LINE account, group or QR code is created."
+    ],
+    "confirmLabel": "Share group invitation (simulation)",
+    "alert": "Unauthorized participant invited! — Simulation",
+    "explain": [
+      "Report the request to the Service Desk. Do not create an unapproved group or share an invitation QR code. Verify the sender through a known company contact and follow approved communication and payment authorization procedures. Never authorize payments based solely on a chat message.",
+      "Report the request to the Service Desk. Do not create an unapproved group or share an invitation QR code. Verify the sender through a known company contact and follow approved communication and payment authorization procedures. Never authorize payments based solely on a chat message."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "Japan — executive impersonation via LINE group invitations",
+      "date": "December 10, 2026 (Sendai case); December 19, 2026 (reported); December 22, 2026 (municipal alert)",
+      "kind": "Confirmed fraud incident and observed impersonation campaign",
+      "location": "Japan",
+      "summary": "The Sendai High School alumni association reported a loss of JPY 3.2 million after an impersonator moved a business request to LINE and induced unauthorized transfers. Tome City in Miyagi also reported fraudulent emails using the mayor’s name and requesting LINE group invitations.",
+      "relevance": "This fictional corporate scenario teaches employees to avoid unapproved communication channels and independently verify executive requests before granting access or authorizing payments.",
+      "sourceLabel": "TBC / TBS NEWS DIG — direct reporting on Sendai High School alumni association",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3169683?display=1"
+    }
+  },
+  {
     "id": "kimsuky-interview-brief-shortcut",
     "newSince": "2026-12-27T22:04:29Z",
     "sourceVideoUrl": "https://www.youtube.com/watch?v=lvvogsSHtvk",

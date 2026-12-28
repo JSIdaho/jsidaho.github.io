@@ -239,6 +239,38 @@ window.SECURITY_AWARENESS_NOTICES = [
     "initialDisclosure": "Dec. 25, 2026"
   },
   {
+    "id": "fake-executive-line-invitation",
+    "addedAt": "2026-12-28T05:42:39.220Z",
+    "addedBy": "manual",
+    "title": "Fake Executive — LINE Group Invitation",
+    "country": "Japan",
+    "published": "Dec. 19, 2026 (first report identified); Dec. 22, 2026 (official municipal notice); Dec. 23, 2026 (follow-up reporting)",
+    "initialDisclosure": "Dec. 19, 2026",
+    "eventDate": "Dec. 10, 2026 (Sendai fraud case)",
+    "eventSortDate": "2026-12-10",
+    "summary": "In Miyagi Prefecture, impersonation emails have used the names of mayors and other organization leaders to request LINE group invitations. The Sendai High School alumni association reported losing JPY 3.2 million after a fraudulent request moved to LINE. Tome City and Zao Town confirmed receiving similar impersonation messages.",
+    "risk": "An unverified invitation can move business communications to an unauthorized channel, enabling impersonation, unauthorized access to communications and fraudulent transfers. A familiar display name is not proof of identity.",
+    "actions": [
+      "Do not create an unauthorized business group or share invitation QR codes or links with unverified senders.",
+      "Verify unusual requests using a known telephone number or approved internal channel; follow established payment approval procedures.",
+      "Do not send money based solely on chat instructions. Report suspected impersonation immediately to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "TBC / TBS NEWS DIG — Sendai High School alumni association case (Japanese)",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3169683?display=1"
+      },
+      {
+        "label": "Tome City — official impersonation email notice (Japanese)",
+        "url": "https://www.city.tome.miyagi.jp/koshitu/kurashi/anzen/bouhan/caution_phishing_mail.html"
+      },
+      {
+        "label": "Zao Town — official impersonation warning (Japanese)",
+        "url": "https://town.zao.miyagi.jp/news/shinchaku_zaoumachi/20261222.html"
+      }
+    ]
+  },
+  {
     "id": "wordpress-hosting-wadax-japan",
     "title": "WordPress Hosting — Data Breach in Japan",
     "country": "Japan",
