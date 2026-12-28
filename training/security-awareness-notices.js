@@ -475,8 +475,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.onamae.com/news/article/11744/"
       },
       {
-        "label": "Onamae.com — Initial incident notice, Oct. 21, 2026 (Japanese)",
-        "url": "https://www.onamae.com/news/article/11584/"
+        "label": "GMO Internet — Initial incident notice, Oct. 21, 2026 (English)",
+        "url": "https://internet.gmo/en/news/article/246"
       }
     ],
     "eventDate": "Oct. 20, 2026 (incident detected)",
