@@ -296,7 +296,9 @@ function showFeedback(a){
   field.addEventListener('drop',e=>{e.preventDefault();if(e.dataTransfer?.getData('text').length)trigger();});
  }
  function showSimulation(kind){if(answers[current])return;const c=cases[current];checks[current].add(1);if(kind!=='reply')opened[current]=true;showChecks();modal(L(kind==='reply'?['Reply (simulation)','Reply (simulation)']:kind==='attachment'?['Attachment preview','Attachment preview']:['Destination page (simulation)','Destination page (simulation)']),kind);const b=$('modal-body');
-  if(kind==='reply'){
+  if(kind==='reply'&&c.replyMode==='group-invitation'){
+   b.append(el('p','address-bar','To: '+c.replyTo),el('p','','LINE group invitation QR code or link'),el('p','demo-note','Simulation only. No actual group, QR code, link or email is created or sent.'));$('modal-actions').append(action('Send group invitation (simulation)','submit','primary'));
+  }else if(kind==='reply'){
    b.append(el('p','address-bar','To: '+c.replyTo));const label=el('label','',L(['Training reply','Training reply'])),field=document.createElement('textarea');field.placeholder=L(c.replyText);field.autocomplete='off';field.maxLength=250;if(c.phishing)bindSimulatedEntry(field,()=>{finish('danger',false);showIncidentProgress(c,answers[current],false);});b.append(label,field,el('p','demo-note',L(['Training simulation. Do not enter confidential information.','Training simulation. Do not enter confidential information.'])));$('modal-actions').append(action(L(['Send (simulation)','Send (simulation)']),'submit','primary'));
   }else if(kind==='attachment'&&c.kind==='executable'){
    const archive=c.attachment.toLowerCase().endsWith('.zip');

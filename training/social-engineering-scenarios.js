@@ -26,34 +26,31 @@ window.EXERCISE_CASES = [
     "phishing": true,
     "body": [
       [
-        "Please create a LINE group for our department’s business communications.",
-        "Please create a LINE group for our department’s business communications."
+        "I'd like to use LINE for our future work communications, so please create a new LINE group.",
+        "I'd like to use LINE for our future work communications, so please create a new LINE group."
       ],
       [
-        "Send me the group invitation QR code so I can join. Please do not use the usual company chat for this request.",
-        "Send me the group invitation QR code so I can join. Please do not use the usual company chat for this request."
+        "For now, please make sure you are the only member of the group.",
+        "For now, please make sure you are the only member of the group."
+      ],
+      [
+        "Once the group is created, reply to this email with the invitation QR code or invitation link.",
+        "Once the group is created, reply to this email with the invitation QR code or invitation link."
+      ],
+      [
+        "I will invite the other members individually later.",
+        "I will invite the other members individually later."
       ]
     ],
     "signature": [
       "K. Morita | Executive Office, Aoi Systems",
       "K. Morita | Executive Office, Aoi Systems"
     ],
-    "cta": [
-      "Review invitation request",
-      "Review invitation request"
-    ],
-    "url": "https://aoi-office.example/group",
-    "kind": "elementary",
-    "previewTitle": "Group invitation request — simulation",
-    "previewLines": [
-      "An unverified sender requests access to a group outside the approved company communication channel.",
-      "No actual LINE account, group or QR code is created."
-    ],
-    "confirmLabel": "Share group invitation (simulation)",
+    "kind": "reply",
     "alert": "Unauthorized participant invited! — Simulation",
     "explain": [
-      "Report the request to the Service Desk. Do not create an unapproved group or share an invitation QR code. Verify the sender through a known company contact and follow approved communication and payment authorization procedures. Never authorize payments based solely on a chat message.",
-      "Report the request to the Service Desk. Do not create an unapproved group or share an invitation QR code. Verify the sender through a known company contact and follow approved communication and payment authorization procedures. Never authorize payments based solely on a chat message."
+      "Report the request to the Service Desk. Do not create an unapproved group or send its invitation QR code or link. Verify the request through a known company contact. Use approved communication channels and follow payment authorization procedures.",
+      "Report the request to the Service Desk. Do not create an unapproved group or send its invitation QR code or link. Verify the request through a known company contact. Use approved communication channels and follow payment authorization procedures."
     ],
     "clues": [],
     "relatedIncident": {
@@ -61,11 +58,12 @@ window.EXERCISE_CASES = [
       "date": "December 10, 2026 (Sendai case); December 19, 2026 (reported); December 22, 2026 (municipal alert)",
       "kind": "Confirmed fraud incident and observed impersonation campaign",
       "location": "Japan",
-      "summary": "The Sendai High School alumni association reported a loss of JPY 3.2 million after an impersonator moved a business request to LINE and induced unauthorized transfers. Tome City in Miyagi also reported fraudulent emails using the mayor’s name and requesting LINE group invitations.",
+      "summary": "The Sendai High School alumni association reported a loss of JPY 3.2 million after an impersonator obtained a LINE group invitation QR code by email and then instructed the victim to transfer money. Tome City also confirmed emails purporting to be its mayor and asking recipients to create a group and reply with a QR code or invitation link.",
       "relevance": "This fictional corporate scenario teaches employees to avoid unapproved communication channels and independently verify executive requests before granting access or authorizing payments.",
       "sourceLabel": "TBC / TBS NEWS DIG — direct reporting on Sendai High School alumni association",
       "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3169683?display=1"
-    }
+    },
+    "replyMode": "group-invitation"
   },
   {
     "id": "kimsuky-interview-brief-shortcut",
