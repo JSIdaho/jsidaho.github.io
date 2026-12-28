@@ -257,10 +257,6 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "TBC / TBS NEWS DIG — Sendai High School alumni association case (Japanese)",
-        "url": "https://newsdig.tbs.co.jp/articles/-/3169683?display=1"
-      },
-      {
         "label": "Tome City — official impersonation email notice (Japanese)",
         "url": "https://www.city.tome.miyagi.jp/koshitu/kurashi/anzen/bouhan/caution_phishing_mail.html"
       },
