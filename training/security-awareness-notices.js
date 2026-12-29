@@ -171,8 +171,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
       },
       {
-        "label": "Kyoto University Library — Access disruption (Japanese)",
-        "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514"
+        "label": "Kyoto University Library — Access disruption (English)",
+        "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514?lang=en"
       }
     ]
   },
