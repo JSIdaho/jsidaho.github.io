@@ -8,8 +8,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     "initialDisclosure": "Dec. 28, 2026",
     "releaseDate": "Dec. 28, 2026",
     "releaseSortDate": "2026-12-28",
-    "eventDate": "Dec. 28, 2026 (announced)",
-    "eventSortDate": "2026-12-28",
+    "eventDate": "Dec. 26, 2026 (unauthorized access detected)",
+    "eventSortDate": "2026-12-26",
     "addedBy": "manual",
     "summary": "AEON Retail disclosed unauthorized access to its online supermarket and suspended the site for investigation and recovery. The scope is under investigation; it does not hold credit card information on the affected site. PPC reporting was not stated in the announcement.",
     "risk": "An unavailable service can disrupt shopping, while fake recovery notices can lead to phishing.",
@@ -22,141 +22,27 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "AEON Retail — Official incident notice (Japanese)",
         "url": "https://www.aeonretail.jp/pdf/261228R_0.pdf"
       }
-    ]
-  },
-  {
-    "id": "estore-shopserve-dec-2026",
-    "title": "Estore / Shopserve — Possible Data Breach",
-    "country": "Japan",
-    "published": "Dec. 24, 2026",
-    "initialDisclosure": "Dec. 24, 2026",
-    "releaseDate": "Dec. 24, 2026",
-    "releaseSortDate": "2026-12-24",
-    "eventDate": "Dec. 24, 2026 (service suspension)",
-    "eventSortDate": "2026-12-24",
-    "addedBy": "manual",
-    "summary": "Estore suspended its online commerce services, including Shopserve, after detecting an external attack. The incident affected merchants and their customers.",
-    "risk": "An e-commerce provider's outage can interrupt many businesses; fraudulent payment requests may follow.",
-    "actions": [
-      "Verify communications directly with the provider.",
-      "Never re-enter payment details or passwords through unsolicited links.",
-      "Prepare alternative service and recovery plans."
     ],
-    "sources": [
+    "relatedReferences": [
       {
-        "label": "Shopserve — Initial service suspension notice (Japanese)",
-        "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+        "label": "PPC — Related guidance: securing e-commerce and member websites (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
       }
     ],
     "followUps": [
       {
-        "date": "2026-12-28",
-        "summary": "Estore confirmed possible unauthorized data disclosure and submission of a report to the PPC. The number of affected people and restart date remain unknown.",
+        "date": "2026-12-29",
+        "summary": "New orders remain suspended in the affected regions; previously confirmed orders are still being delivered. The date of restoration and whether personal data leaked remain unknown.",
         "sources": [
           {
-            "label": "Estore — Official PPC reporting and investigation update (Japanese)",
-            "url": "https://estore.jp/press/20261228/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "prestige-roadside-assistance-breach",
-    "title": "Prestige International — Roadside Assistance Data Breach",
-    "country": "Japan",
-    "published": "Nov. 2, 2026",
-    "initialDisclosure": "Nov. 2, 2026",
-    "releaseDate": "Nov. 2, 2026",
-    "releaseSortDate": "2026-11-02",
-    "eventDate": "Oct. 29–30, 2026",
-    "eventSortDate": "2026-10-29",
-    "addedBy": "manual",
-    "summary": "Unauthorized access to a roadside-assistance system operated by a group company exposed customer data. The initial disclosure estimated up to 5.5 million records and stated that PPC reporting was being pursued.",
-    "risk": "Stolen contact, vehicle and service details may help criminals impersonate insurers or roadside assistance providers.",
-    "actions": [
-      "Verify calls using official insurer contact details.",
-      "Review third-party security and internet-facing applications.",
-      "Reduce stored personal data."
-    ],
-    "sources": [
-      {
-        "label": "Prestige International — Initial announcement (Japanese)",
-        "url": "https://japanir.jp/wp-content/uploads/2026/11/4290-20261102-01.pdf"
-      }
-    ],
-    "followUps": [
-      {
-        "date": "2026-12-28",
-        "summary": "The forensic investigation confirmed exposure affecting about 10,622,000 people, including employees and business contacts. A software flaw was exploited; the increased total reflects revised counting, not a new intrusion. Three credit card numbers were identified.",
-        "sources": [
+            "label": "AEON Net Supermarket — Customer service notice (Japanese)",
+            "url": "https://shop.aeon.com/netsuper/01050000002620/010500000026204549414652666.html"
+          },
           {
-            "label": "Prestige International — Third report (Japanese)",
-            "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0"
+            "label": "FNN — Service interruption, Dec. 29 (Japanese)",
+            "url": "https://www.fnn.jp/articles/-/1180548"
           }
         ]
-      }
-    ]
-  },
-  {
-    "id": "scala-i-entry-survey-data-breach",
-    "title": "Scala Communications — i-entry Survey Data Breach",
-    "country": "Japan",
-    "published": "Dec. 8, 2026",
-    "initialDisclosure": "Dec. 8, 2026",
-    "releaseDate": "Dec. 8, 2026",
-    "releaseSortDate": "2026-12-08",
-    "eventDate": "Dec. 4, 2026",
-    "eventSortDate": "2026-12-04",
-    "addedBy": "manual",
-    "summary": "Scala disclosed unauthorized access to its i-entry survey and application form system. Data was taken from a shared database. A preliminary PPC report was submitted on Dec. 9.",
-    "risk": "Contact details, form responses and some passwords may enable targeted phishing or account compromise.",
-    "actions": [
-      "Change affected passwords, including reused passwords.",
-      "Verify messages from affected companies.",
-      "Review supplier access controls and shared database isolation."
-    ],
-    "sources": [
-      {
-        "label": "Scala Group — Initial incident disclosure (Japanese)",
-        "url": "https://scalagrp.jp/news/scom-1208"
-      }
-    ],
-    "followUps": [
-      {
-        "date": "2026-12-28",
-        "summary": "The second report identified up to 28,299,546 records, including duplicates, across eight client companies. No secondary harm had been reported. The service remains suspended, and forensic investigation is planned.",
-        "sources": [
-          {
-            "label": "Scala Group — Second report and PPC submission (Japanese)",
-            "url": "https://scalagrp.jp/pdf/ir/news/20261228_IRnews.pdf"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "hama-gakuen-member-site-breach",
-    "title": "Hama Gakuen — Member Data Breach",
-    "country": "Japan",
-    "published": "Dec. 27, 2026",
-    "initialDisclosure": "Dec. 27, 2026",
-    "releaseDate": "Dec. 27, 2026",
-    "releaseSortDate": "2026-12-27",
-    "eventDate": "Dec. 24, 2026",
-    "eventSortDate": "2026-12-24",
-    "addedBy": "manual",
-    "summary": "Hama Gakuen, a Japanese tutoring school, confirmed a member portal breach affecting up to 270,000 people. Exposed data included phone numbers and family relationships; about 66,000 also had names and login IDs exposed. Some records included grades and payment history. The company reported the incident to the PPC.",
-    "risk": "Criminals may impersonate school staff and target families with convincing calls or messages.",
-    "actions": [
-      "Call the school using a known number to verify requests.",
-      "Never provide passwords or banking details to unexpected callers.",
-      "Report suspicious requests promptly."
-    ],
-    "sources": [
-      {
-        "label": "Hama Gakuen — Official incident and PPC report notice (Japanese)",
-        "url": "https://www.hamagakuen.co.jp/member/press/press-39837/"
       }
     ]
   },
@@ -182,155 +68,11 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "JVN — Official vulnerability advisory (English)",
         "url": "https://jvn.jp/en/vu/JVNVU91629745/index.html"
       }
-    ]
-  },
-  {
-    "id": "springer-nature-cybersecurity-outage",
-    "title": "Springer Nature — Publishing Platform Outage",
-    "country": "Germany / Japan (service impact)",
-    "published": "Dec. 27, 2026",
-    "initialDisclosure": "Dec. 27, 2026",
-    "releaseDate": "Dec. 27, 2026",
-    "releaseSortDate": "2026-12-27",
-    "eventDate": "Dec. 24, 2026",
-    "eventSortDate": "2026-12-24",
-    "addedBy": "manual",
-    "summary": "Springer Nature detected a cybersecurity incident and took systems offline. Its Dec. 27 notice said there was no evidence of impact on research records. Japanese universities reported access disruption. No PPC report was stated.",
-    "risk": "Service disruptions can impede access to research and create opportunities for fraudulent login pages.",
-    "actions": [
-      "Check library and publisher notices.",
-      "Use authorized alternative access channels.",
-      "Prepare continuity plans for unavailable third-party services."
     ],
-    "sources": [
+    "relatedReferences": [
       {
-        "label": "Springer Nature — Official incident announcement (English)",
-        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
-      },
-      {
-        "label": "Kyoto University Library — Access disruption (Japanese)",
-        "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514"
-      }
-    ]
-  },
-  {
-    "id": "askul-ransomware-2025",
-    "title": "ASKUL — Ransomware and Logistics Disruption",
-    "country": "Japan",
-    "published": "Oct. 19, 2025",
-    "initialDisclosure": "Oct. 19, 2025",
-    "releaseDate": "Oct. 19, 2025",
-    "releaseSortDate": "2025-10-19",
-    "eventDate": "Oct. 19, 2025",
-    "eventSortDate": "2025-10-19",
-    "addedBy": "manual",
-    "summary": "ASKUL suffered a ransomware attack that disrupted logistics and online services. Customer and business partner information was later confirmed leaked.",
-    "risk": "Ransomware can interrupt deliveries and compromise both company and supplier information.",
-    "actions": [
-      "Maintain isolated backups and test restoration.",
-      "Protect privileged accounts with MFA.",
-      "Verify communications about service recovery."
-    ],
-    "sources": [
-      {
-        "label": "ASKUL — Official incident timeline (Japanese)",
-        "url": "https://www.askul.co.jp/corp/security/"
-      }
-    ],
-    "followUps": [
-      {
-        "date": "2026-07-30",
-        "summary": "ASKUL identified approximately 600,000 additional personal information records whose exposure could not be ruled out. No new intrusion or confirmed disclosure of these additional records was reported.",
-        "sources": [
-          {
-            "label": "ASKUL — Additional notifications (Japanese)",
-            "url": "https://www.askul.co.jp/shopnews/news_260730t_rw_notification.html"
-          }
-        ]
-      },
-      {
-        "date": "2025-12-12",
-        "summary": "ASKUL submitted a final report to the PPC and notified affected parties. The investigation found that logistics systems and backups were encrypted and some information was stolen.",
-        "sources": [
-          {
-            "label": "ASKUL — Investigation and PPC report (English)",
-            "url": "https://pdf.irpocket.com/C2678/PDLX/Lwee/XqJV.pdf"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "cool-japan-fund-server-breach-2025",
-    "title": "Cool Japan Fund — Potential Server Data Leak",
-    "country": "Japan",
-    "published": "May 12, 2025",
-    "initialDisclosure": "May 12, 2025",
-    "releaseDate": "May 12, 2025",
-    "releaseSortDate": "2025-05-12",
-    "eventDate": "May 1, 2025",
-    "eventSortDate": "2025-05-01",
-    "addedBy": "manual",
-    "summary": "Cool Japan Fund detected unauthorized server access, restricted external access and reported the incident to the PPC and other authorities.",
-    "risk": "Compromised network devices can expose employee and business partner information.",
-    "actions": [
-      "Patch and monitor network equipment.",
-      "Limit external access and retain security logs.",
-      "Verify unusual requests for investment or personnel information."
-    ],
-    "sources": [
-      {
-        "label": "Cool Japan Fund — Initial notice (English)",
-        "url": "https://www.cj-fund.co.jp/en/files/press_250512-en.pdf"
-      }
-    ],
-    "followUps": [
-      {
-        "date": "2025-08-28",
-        "summary": "The final report identified possible exposure of 25 shareholder records, approximately 1,080 investee-company records and approximately 100 employee records. No definitive evidence of external leakage or reported misuse was found.",
-        "sources": [
-          {
-            "label": "Cool Japan Fund — Final report (English)",
-            "url": "https://www.cj-fund.co.jp/en/files/press_250828-en.pdf"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "suntory-cloud-data-breach-2026",
-    "title": "Suntory — External Cloud Service Breach",
-    "country": "Japan",
-    "published": "Nov. 2, 2026",
-    "initialDisclosure": "Nov. 2, 2026",
-    "releaseDate": "Nov. 2, 2026",
-    "releaseSortDate": "2026-11-02",
-    "eventDate": "Oct. 28, 2026 (detected)",
-    "eventSortDate": "2026-10-28",
-    "addedBy": "manual",
-    "summary": "Suntory confirmed unauthorized downloads from an external cloud service and reported the personal data breach to the PPC on Nov. 2, 2026.",
-    "risk": "Stolen employee, customer and recruitment information may be used in impersonation and phishing.",
-    "actions": [
-      "Verify unexpected HR and customer messages.",
-      "Review cloud account security and access logs.",
-      "Limit sensitive information stored in shared cloud services."
-    ],
-    "sources": [
-      {
-        "label": "Suntory — Initial incident and PPC report (English)",
-        "url": "https://www.suntory.com/note/detail/pdf/20261102_e.pdf"
-      }
-    ],
-    "followUps": [
-      {
-        "date": "2026-12-18",
-        "summary": "The completed investigation confirmed exposure including names and email addresses of 99,213 employees and partner employees, and registration information for 7,173 graduate recruitment applicants, among other groups.",
-        "sources": [
-          {
-            "label": "Suntory — Investigation results (English)",
-            "url": "https://www.suntory.com/note/detail/pdf/20261218_e.pdf"
-          }
-        ]
+        "label": "PPC — Related guidance: keeping operating systems and software updated (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/260330_chuushou_leaflet.pdf"
       }
     ]
   },
@@ -371,6 +113,66 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: password reuse after a breach (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
+      }
+    ]
+  },
+  {
+    "id": "hama-gakuen-member-site-breach",
+    "title": "Hama Gakuen — Member Data Breach",
+    "country": "Japan",
+    "published": "Dec. 27, 2026",
+    "initialDisclosure": "Dec. 27, 2026",
+    "releaseDate": "Dec. 27, 2026",
+    "releaseSortDate": "2026-12-27",
+    "eventDate": "Dec. 24, 2026",
+    "eventSortDate": "2026-12-24",
+    "addedBy": "manual",
+    "summary": "Hama Gakuen, a Japanese tutoring school, confirmed a member portal breach affecting up to 270,000 people. Exposed data included phone numbers and family relationships; about 66,000 also had names and login IDs exposed. Some records included grades and payment history. The company reported the incident to the PPC.",
+    "risk": "Criminals may impersonate school staff and target families with convincing calls or messages.",
+    "actions": [
+      "Call the school using a known number to verify requests.",
+      "Never provide passwords or banking details to unexpected callers.",
+      "Report suspicious requests promptly."
+    ],
+    "sources": [
+      {
+        "label": "Hama Gakuen — Official incident and PPC report notice (Japanese)",
+        "url": "https://www.hamagakuen.co.jp/member/press/press-39837/"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      }
+    ]
+  },
+  {
+    "id": "springer-nature-cybersecurity-outage",
+    "title": "Springer Nature — Publishing Platform Outage",
+    "country": "Germany / Japan (service impact)",
+    "published": "Dec. 27, 2026",
+    "initialDisclosure": "Dec. 27, 2026",
+    "releaseDate": "Dec. 27, 2026",
+    "releaseSortDate": "2026-12-27",
+    "eventDate": "Dec. 24, 2026",
+    "eventSortDate": "2026-12-24",
+    "addedBy": "manual",
+    "summary": "Springer Nature detected a cybersecurity incident and took systems offline. Its Dec. 27 notice said there was no evidence of impact on research records. Japanese universities reported access disruption. No PPC report was stated.",
+    "risk": "Service disruptions can impede access to research and create opportunities for fraudulent login pages.",
+    "actions": [
+      "Check library and publisher notices.",
+      "Use authorized alternative access channels.",
+      "Prepare continuity plans for unavailable third-party services."
+    ],
+    "sources": [
+      {
+        "label": "Springer Nature — Official incident announcement (English)",
+        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+      },
+      {
+        "label": "Kyoto University Library — Access disruption (Japanese)",
+        "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514"
       }
     ]
   },
@@ -472,11 +274,15 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-28",
-        "summary": "The My Number help line is open 09:30–17:30 Japan time, Dec. 29–Jan. 3. Individual exposure cannot yet be confirmed. Recovery is targeted for January. Online passport applications remain suspended; urgent applicants can use passport offices, while existing applicants can check status through Passken.",
+        "summary": "The My Number help line is open 09:30–17:30 Japan time, Dec. 29–Jan. 3. Individual exposure cannot yet be confirmed. Recovery is targeted for January. Online passport applications remain suspended; urgent applicants can use passport offices, while existing applicants can check status through Passken. For urgent applications use mail or in-person counters. The agency asked ministries and local governments to apply eligible deadline-extension rules flexibly; extensions are not automatic.",
         "sources": [
           {
             "label": "Digital Agency — Updated incident notice (English)",
             "url": "https://www.digital.go.jp/en/press/20261225_01"
+          },
+          {
+            "label": "Digital Agency — Alternative applications and deadline handling (English)",
+            "url": "https://www.digital.go.jp/en/press/20261228_01"
           },
           {
             "label": "Ministry of Foreign Affairs — Passport service update (Dec. 28, Japanese)",
@@ -495,6 +301,53 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: protecting My Number data against unauthorized access (Japanese)",
         "url": "https://www.ppc.go.jp/all_faq_index/faq5-q11-4/"
+      }
+    ]
+  },
+  {
+    "id": "estore-shopserve-dec-2026",
+    "title": "Estore / Shopserve — Possible Data Breach",
+    "country": "Japan",
+    "published": "Dec. 24, 2026",
+    "initialDisclosure": "Dec. 24, 2026",
+    "releaseDate": "Dec. 24, 2026",
+    "releaseSortDate": "2026-12-24",
+    "eventDate": "Dec. 24, 2026 (service suspension)",
+    "eventSortDate": "2026-12-24",
+    "addedBy": "manual",
+    "summary": "Estore suspended its online commerce services, including Shopserve, after detecting an external attack. The incident affected merchants and their customers.",
+    "risk": "An e-commerce provider's outage can interrupt many businesses; fraudulent payment requests may follow.",
+    "actions": [
+      "Verify communications directly with the provider.",
+      "Never re-enter payment details or passwords through unsolicited links.",
+      "Prepare alternative service and recovery plans."
+    ],
+    "sources": [
+      {
+        "label": "Shopserve — Initial service suspension notice (Japanese)",
+        "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "Estore confirmed possible unauthorized data disclosure and submission of a report to the PPC. The number of affected people and restart date remain unknown. Merchants with unshipped orders can retrieve order data until Jan. 15, 2027 at 18:00 JST. Monthly fees will be reduced for the outage; migrating existing data to the suggested alternative service is not currently possible.",
+        "sources": [
+          {
+            "label": "Estore — Official PPC reporting and investigation update (Japanese)",
+            "url": "https://estore.jp/press/20261228/"
+          },
+          {
+            "label": "Shopserve — Merchant recovery and support notice, Dec. 28 (Japanese)",
+            "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
       }
     ]
   },
@@ -558,6 +411,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: reportable payment-card data breaches (Japanese)",
         "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      },
+      {
+        "label": "PPC — Related guidance: securing e-commerce and member websites (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
       }
     ]
   },
@@ -594,6 +451,62 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: protecting personal data in outsourced cloud services (Japanese)",
         "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf?v=20261017193526#page=1"
+      }
+    ]
+  },
+  {
+    "id": "polimill-qommonsai-surfvote-cloud-breach",
+    "addedAt": "2026-12-29T08:04:12Z",
+    "addedBy": "automatic",
+    "title": "Polimill — Government AI Service Data Breach",
+    "country": "Japan",
+    "published": "Dec. 22, 2026",
+    "initialDisclosure": "Dec. 22, 2026",
+    "releaseDate": "Dec. 22, 2026",
+    "releaseSortDate": "2026-12-22",
+    "eventDate": "Dec. 22, 2026 (unauthorized access confirmed)",
+    "eventSortDate": "2026-12-22",
+    "summary": "Polimill shut down QommonsAI, a generative AI service used by Japanese local governments, and Surfvote on Dec. 22. A flaw in Surfvote enabled access to cloud credentials; the services shared a cloud environment. User records, some AI conversations and documents were confirmed leaked. Polimill submitted a preliminary report to Japan's Personal Information Protection Commission (PPC).",
+    "risk": "Confidential documents and personal information may be exposed even when an AI service is not used for model training. Missing cloud access logs make the full impact difficult to establish.",
+    "actions": [
+      "Use only approved AI services; avoid entering sensitive information or secrets unless authorized.",
+      "Change passwords or API keys included in affected chats or documents through the Service Desk.",
+      "Separate service environments, restrict privileges and retain cloud data-access logs."
+    ],
+    "sources": [
+      {
+        "label": "TMC Insight — QommonsAI incident and cloud logging (English)",
+        "url": "https://insight.tmcnet.com/insight/japans-qommonsai-breach-may-have-exposed-334426-names-1f1f03"
+      },
+      {
+        "label": "Polimill — Incident overview and initial reports (Japanese)",
+        "url": "https://polimill.jp/security-update/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The eighth report lists 334,426 potentially exposed name records, not confirmed victims or unique people; 39 name records were confirmed leaked. Polimill contacted 1,202 local governments. Both services remain suspended. The expanded estimate includes records that could have been read, but missing logs prevent confirmation of actual access. Resident data remains under investigation.",
+        "sources": [
+          {
+            "label": "Polimill — Eighth report, Dec. 28 (Japanese)",
+            "url": "https://polimill.jp/261222-3/"
+          },
+          {
+            "label": "Asakuchi City — Impact on local government use, Dec. 28 (Japanese)",
+            "url": "https://www.city.asakuchi.lg.jp/page/24007.html"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data in cloud AI prompts (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-3-3-q1/"
+      },
+      {
+        "label": "PPC — Related guidance: personal data protection by cloud service providers (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf"
       }
     ]
   },
@@ -650,7 +563,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-28",
-        "summary": "Japan Post Bank and Resona began restricting apps below iOS 18.7.7 on Dec. 28. Japan Post Bank browser transfers require a separate token, which may take about a month to obtain. au Jibun Bank also raised its minimum to iOS 18.7.7 for banking, FX and toto apps; Android is unaffected. PC banking remains available, subject to authentication and lock settings.",
+        "summary": "Japan Post Bank and Resona began restricting apps below iOS 18.7.7 on Dec. 28. Japan Post Bank browser transfers require a separate token, which may take about a month to obtain. au Jibun Bank also raised its minimum to iOS 18.7.7 for banking, FX and toto apps; Android is unaffected. PC banking remains available, subject to authentication and lock settings. Mizuho also began phasing out versions below iOS 18.7.7. Aozora Bank stopped supporting its banking and one-time-password apps on iOS below 18, with no related fraudulent transfers reported by that bank.",
         "sources": [
           {
             "label": "Japan Post Bank — support change effective Dec. 28 (Japanese)",
@@ -671,6 +584,14 @@ window.SECURITY_AWARENESS_NOTICES = [
           {
             "label": "au Jibun Bank — App restrictions, updated Dec. 28 (Japanese)",
             "url": "https://spw.prod-ao.allocation.jibunbank.co.jp/announcement/important/detail/a75675532314f9d5fd73154536d3a59a075bed43ec2bd7ca76d935e919ed1344/index.html?lang=ja"
+          },
+          {
+            "label": "Mizuho Bank — Phased support end below iOS 18.7.7 (Japanese)",
+            "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_ios18-7-7.html"
+          },
+          {
+            "label": "Aozora Bank — Banking and OTP apps, Dec. 28 (Japanese)",
+            "url": "https://www.aozorabank.co.jp/info_article/kojin/ios18iphonebank20261228.html"
           }
         ]
       },
@@ -711,6 +632,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval (Japanese)",
         "url": "https://www.netbk.co.jp/contents/lineup/smartauth-neo/deal-approval/"
+      },
+      {
+        "label": "PPC — Related guidance: keeping operating systems and software updated (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/260330_chuushou_leaflet.pdf"
       }
     ]
   },
@@ -892,6 +817,139 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
+    "id": "scala-i-entry-survey-data-breach",
+    "title": "Scala Communications — i-entry Survey Data Breach",
+    "country": "Japan",
+    "published": "Dec. 8, 2026",
+    "initialDisclosure": "Dec. 8, 2026",
+    "releaseDate": "Dec. 8, 2026",
+    "releaseSortDate": "2026-12-08",
+    "eventDate": "Dec. 4, 2026",
+    "eventSortDate": "2026-12-04",
+    "addedBy": "manual",
+    "summary": "Scala disclosed unauthorized access to its i-entry survey and application form system. Data was taken from a shared database. A preliminary PPC report was submitted on Dec. 9.",
+    "risk": "Contact details, form responses and some passwords may enable targeted phishing or account compromise.",
+    "actions": [
+      "Change affected passwords, including reused passwords.",
+      "Verify messages from affected companies.",
+      "Review supplier access controls and shared database isolation."
+    ],
+    "sources": [
+      {
+        "label": "Scala Group — Initial incident disclosure (Japanese)",
+        "url": "https://scalagrp.jp/news/scom-1208"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The second report identified up to 28,299,546 records, including duplicates, across eight client companies. No secondary harm had been reported. The service remains suspended, and forensic investigation is planned.",
+        "sources": [
+          {
+            "label": "Scala Group — Second report and PPC submission (Japanese)",
+            "url": "https://scalagrp.jp/pdf/ir/news/20261228_IRnews.pdf"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      },
+      {
+        "label": "PPC — Related guidance: avoid password reuse (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
+      }
+    ]
+  },
+  {
+    "id": "prestige-roadside-assistance-breach",
+    "title": "Prestige International — Roadside Assistance Data Breach",
+    "country": "Japan",
+    "published": "Nov. 2, 2026",
+    "initialDisclosure": "Nov. 2, 2026",
+    "releaseDate": "Nov. 2, 2026",
+    "releaseSortDate": "2026-11-02",
+    "eventDate": "Oct. 29–30, 2026",
+    "eventSortDate": "2026-10-30",
+    "addedBy": "manual",
+    "summary": "Unauthorized access to a roadside-assistance system operated by a group company exposed customer data. The initial disclosure estimated up to 5.5 million records and stated that PPC reporting was being pursued.",
+    "risk": "Stolen contact, vehicle and service details may help criminals impersonate insurers or roadside assistance providers.",
+    "actions": [
+      "Verify calls using official insurer contact details.",
+      "Review third-party security and internet-facing applications.",
+      "Reduce stored personal data."
+    ],
+    "sources": [
+      {
+        "label": "Prestige International — Initial announcement (Japanese)",
+        "url": "https://japanir.jp/wp-content/uploads/2026/11/4290-20261102-01.pdf"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The forensic investigation confirmed exposure affecting about 10,622,000 people, including employees and business contacts. A software flaw was exploited; the increased total reflects revised counting, not a new intrusion. Three credit card numbers were identified.",
+        "sources": [
+          {
+            "label": "Prestige International — Third report (Japanese)",
+            "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      }
+    ]
+  },
+  {
+    "id": "suntory-cloud-data-breach-2026",
+    "title": "Suntory — External Cloud Service Breach",
+    "country": "Japan",
+    "published": "Nov. 2, 2026",
+    "initialDisclosure": "Nov. 2, 2026",
+    "releaseDate": "Nov. 2, 2026",
+    "releaseSortDate": "2026-11-02",
+    "eventDate": "Oct. 28, 2026 (detected)",
+    "eventSortDate": "2026-10-28",
+    "addedBy": "manual",
+    "summary": "Suntory confirmed unauthorized downloads from an external cloud service and reported the personal data breach to the PPC on Nov. 2, 2026.",
+    "risk": "Stolen employee, customer and recruitment information may be used in impersonation and phishing.",
+    "actions": [
+      "Verify unexpected HR and customer messages.",
+      "Review cloud account security and access logs.",
+      "Limit sensitive information stored in shared cloud services."
+    ],
+    "sources": [
+      {
+        "label": "Suntory — Initial incident and PPC report (English)",
+        "url": "https://www.suntory.com/note/detail/pdf/20261102_e.pdf"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-18",
+        "summary": "The completed investigation confirmed exposure including names and email addresses of 99,213 employees and partner employees, and registration information for 7,173 graduate recruitment applicants, among other groups.",
+        "sources": [
+          {
+            "label": "Suntory — Investigation results (English)",
+            "url": "https://www.suntory.com/note/detail/pdf/20261218_e.pdf"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data protection by cloud service providers (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf"
+      }
+    ]
+  },
+  {
     "id": "php-vulnerability-attacks-japan",
     "title": "PHP — Critical Vulnerabilities and Attacks in Japan",
     "country": "Japan",
@@ -989,7 +1047,13 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-10-20",
     "initialDisclosure": "Oct. 21, 2026",
     "releaseDate": "Oct. 21, 2026",
-    "releaseSortDate": "2026-10-21"
+    "releaseSortDate": "2026-10-21",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data protection by cloud service providers (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf"
+      }
+    ]
   },
   {
     "id": "japan-publisher-ai-fabricated-citations",
@@ -1123,6 +1187,71 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "METI — Warning about misleading SCS solicitations (Japanese)",
         "url": "https://www.meti.go.jp/policy/netsecurity/20260427_scs.html"
       }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-24",
+        "summary": "IPA published the first designated assessment, technical verification and training providers. A second list is planned for January 2027; providers may begin work only after meeting applicable training or materials-review conditions. This does not mean SCS assessments have already started.",
+        "sources": [
+          {
+            "label": "IPA — Official designated providers and implementation conditions (Japanese)",
+            "url": "https://www.ipa.go.jp/security/scs/security-experts-organization/index.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "askul-ransomware-2025",
+    "title": "ASKUL — Ransomware and Logistics Disruption",
+    "country": "Japan",
+    "published": "Oct. 19, 2025",
+    "initialDisclosure": "Oct. 19, 2025",
+    "releaseDate": "Oct. 19, 2025",
+    "releaseSortDate": "2025-10-19",
+    "eventDate": "Oct. 19, 2025",
+    "eventSortDate": "2025-10-19",
+    "addedBy": "manual",
+    "summary": "ASKUL suffered a ransomware attack that disrupted logistics and online services. Customer and business partner information was later confirmed leaked.",
+    "risk": "Ransomware can interrupt deliveries and compromise both company and supplier information.",
+    "actions": [
+      "Maintain isolated backups and test restoration.",
+      "Protect privileged accounts with MFA.",
+      "Verify communications about service recovery."
+    ],
+    "sources": [
+      {
+        "label": "ASKUL — Official incident timeline (Japanese)",
+        "url": "https://www.askul.co.jp/corp/security/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-07-30",
+        "summary": "ASKUL identified approximately 600,000 additional personal information records whose exposure could not be ruled out. No new intrusion or confirmed disclosure of these additional records was reported.",
+        "sources": [
+          {
+            "label": "ASKUL — Additional notifications (Japanese)",
+            "url": "https://www.askul.co.jp/shopnews/news_260730t_rw_notification.html"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-12",
+        "summary": "ASKUL submitted a final report to the PPC and notified affected parties. The investigation found that logistics systems and backups were encrypted and some information was stolen.",
+        "sources": [
+          {
+            "label": "ASKUL — Investigation and PPC report (English)",
+            "url": "https://pdf.irpocket.com/C2678/PDLX/Lwee/XqJV.pdf"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: preventing and containing unauthorized access to personal data (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
+      }
     ]
   },
   {
@@ -1178,6 +1307,12 @@ window.SECURITY_AWARENESS_NOTICES = [
             "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20260218-0201.html"
           }
         ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: preventing and containing unauthorized access to personal data (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
       }
     ]
   },
@@ -1344,10 +1479,11 @@ articleIllustrations.set("springer-nature-cybersecurity-outage",{label:"Disconne
 articleIllustrations.set("askul-ransomware-2025",{label:"Disconnected service",index:7});
 articleIllustrations.set("cool-japan-fund-server-breach-2025",{label:"Compromised server",index:5});
 articleIllustrations.set("suntory-cloud-data-breach-2026",{label:"Cloud service security",index:7});
+articleIllustrations.set('polimill-qommonsai-surfvote-cloud-breach',{label:'AI processor and cybersecurity shield',index:8});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);appendFollowUps(article,n);return article;}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);appendReferenceSection(article,'Related references for awareness',[...(n.relatedReferences||[]),...(n.sources||[]).filter(isRelatedSource)]);appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
