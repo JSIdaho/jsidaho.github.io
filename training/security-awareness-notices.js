@@ -10,14 +10,18 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-12-21",
     "published": "Dec. 28, 2026",
     "initialDisclosure": "Dec. 28, 2026",
-    "summary": "On Dec. 28, JETRO disclosed that an outsourced survey server had been accessed without authorization on Dec. 20–21. Personal information relating to 29,122 individuals and survey responses from 6,358 companies were confirmed leaked. Exposed information included business contact details and survey-site passwords. The provider shut down the server on Dec. 21. JETRO reported the incident to the Personal Information Protection Commission (PPC) and police.",
-    "risk": "Leaked credentials and business information may enable account compromise, targeted phishing or impersonation. JETRO reported no confirmed secondary misuse as of Dec. 28; the specific method of intrusion was not disclosed.",
+    "summary": "The Japan External Trade Organization (JETRO) confirmed that a contractor's survey server was breached on Dec. 20–21. Data on 29,122 people and survey responses from 6,358 companies were leaked, including contact details and survey passwords. The server was shut down on Dec. 21. JETRO reported the breach to Japan's privacy regulator (PPC) and police.",
+    "risk": "Stolen passwords and personal data can enable phishing and account theft. No misuse was confirmed as of Dec. 28; the attack method was not disclosed.",
     "actions": [
-      "Change the affected password and any reused passwords through verified official channels.",
-      "Treat unexpected survey-related messages and requests for credentials with caution; report suspicious contacts to the Service Desk.",
-      "Organizations should assess supplier security, minimize retained data and verify incident-response arrangements."
+      "Change affected or reused passwords.",
+      "Verify unexpected survey messages and report suspicious requests.",
+      "Review supplier security and data retention."
     ],
     "sources": [
+      {
+        "label": "CyberSIXT — JETRO data breach, Dec. 28, 2026 (English)",
+        "url": "https://cybersixt.com/originals/jetro-data-breach"
+      },
       {
         "label": "JETRO — Official data breach announcement, Dec. 28, 2026 (Japanese)",
         "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
@@ -39,16 +43,20 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Japan Post Bank — International Remittance Data Breach",
     "country": "Japan",
     "published": "Dec. 25, 2026",
-    "summary": "Unauthorized access to Japan Post Bank's online international remittance service occurred on Dec. 20–21, 2026. The bank detected the incident on Dec. 24, suspended the service that day, and reported on Dec. 25 that 379 senders and 360 recipients were confirmed affected. The investigation is ongoing.",
-    "risk": "Confidentiality and availability risks: exposed personal and banking details may be used for targeted phishing. The bank reported no unauthorized international transfers or impact on other banking services as of Dec. 25; app-based authentication is required for the affected service.",
+    "summary": "Japan Post Bank's online international money transfer service was breached on Dec. 20–21. The bank shut down the site on Dec. 24 and confirmed exposure of data on 379 senders and 360 recipients on Dec. 25. The investigation continues.",
+    "risk": "Stolen personal and bank details can be used for phishing. No fraudulent transfers or impact on other bank services had been confirmed as of Dec. 25. Transfers require app-based authentication.",
     "actions": [
-      "Do not open links or attachments in unsolicited emails or SMS claiming to be from the bank.",
-      "Check account activity through official banking channels and report suspicious transactions immediately.",
-      "Follow official service updates and use only bank-approved authentication methods."
+      "Do not open unexpected links or attachments.",
+      "Check transactions through the bank's official channels.",
+      "Follow official updates and use approved authentication."
     ],
     "remittanceDiagram": true,
     "newUntil": "2027-01-01T00:00:00+09:00",
     "sources": [
+      {
+        "label": "KX3 — International remittance data exposure, Dec. 26, 2026 (English)",
+        "url": "https://kx3.jp/2026/12/26/japan-post-bank-remittance-data-exposure-dec-26-en/"
+      },
       {
         "label": "Japan Post Bank — Official announcement, Dec. 25, 2026 (Japanese)",
         "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
@@ -78,12 +86,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "addedAt": "2026-12-27T10:31:59.948Z",
     "addedBy": "manual",
     "newUntil": "2027-01-03T10:31:59.948Z",
-    "summary": "Japan's Digital Agency detected unauthorized access on Dec. 19 to electronic application systems accessible through Mynaportal and the corporate establishment one-stop service. On Dec. 25, it reported potential exposure of personal information for approximately 300,000 people, including My Number for 9,000 and bank account numbers for 11,000. The potentially exposed records include unfinished applications. The cause and affected individuals remain under investigation. The Mynaportal core and public personal authentication mechanisms were not compromised, according to the official FAQ.",
-    "risk": "The data may enable targeted phishing and impersonation. A My Number alone does not provide access to tax or pension information. No related misuse had been confirmed as of the official announcement.",
+    "summary": "Japan's Digital Agency detected unauthorized access to online government application systems on Dec. 19, including services linked to Mynaportal, Japan's government services portal. Data on about 300,000 people may have been exposed, including My Numbers for 9,000 people and bank account numbers for 11,000. My Number is Japan's 12-digit personal identifier, comparable to a U.S. Social Security number (SSN), used for tax, social security and disaster response. Unfinished applications may be affected. The core portal and public authentication system were not compromised; the investigation continues.",
+    "risk": "The data could enable phishing and impersonation. My Number alone does not grant access to tax or pension records. No misuse was confirmed as of Dec. 25.",
     "actions": [
-      "Verify notices independently through official government channels; do not open unexpected links or attachments.",
-      "Never disclose passwords, PINs or bank details in response to unsolicited messages.",
-      "Use municipal counters or postal procedures while affected services remain suspended."
+      "Verify notices through official government channels.",
+      "Never share passwords, PINs or bank details in unsolicited messages.",
+      "Use local government offices or mail while services are suspended."
     ],
     "securityDiagram": {
       "steps": [
@@ -118,6 +126,10 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
       },
       {
+        "label": "Digital Agency — About My Number (English)",
+        "url": "https://www.digital.go.jp/en/policies/mynumber/explanation"
+      },
+      {
         "label": "The Japan Times — Dec. 25, 2026 (English)",
         "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
       },
@@ -130,11 +142,11 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-28",
-        "summary": "The Digital Agency’s updated notice states that its My Number inquiry line will operate from 09:30 to 17:30 JST during Dec. 29–Jan. 3, but individual exposure cannot yet be confirmed. The agency aims for restoration as early as possible in January. The Foreign Ministry confirmed that domestic online passport applications remain suspended; urgent applicants can submit paper forms at passport counters, while existing applicants can check collection status through Passken.",
+        "summary": "The My Number help line is open 09:30–17:30 Japan time, Dec. 29–Jan. 3. Individual exposure cannot yet be confirmed. Recovery is targeted for January. Online passport applications remain suspended; urgent applicants can use passport offices, while existing applicants can check status through Passken.",
         "sources": [
           {
-            "label": "Digital Agency — Dec. 28 incident update (Japanese)",
-            "url": "https://www.digital.go.jp/press/20261225_01"
+            "label": "Digital Agency — Updated incident notice (English)",
+            "url": "https://www.digital.go.jp/en/press/20261225_01"
           },
           {
             "label": "Ministry of Foreign Affairs — Passport service update (Dec. 28, Japanese)",
@@ -156,12 +168,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-12-21",
     "published": "Dec. 25, 2026",
     "initialDisclosure": "Dec. 23, 2026",
-    "summary": "2nd RETAILING confirmed unauthorized access to the 2nd STREET online store on Dec. 21. Its Dec. 25 disclosure identified 54,059 affected checkout records entered from June 22 to Dec. 21, including full card numbers, expiry dates, security codes and contact details. Checkout data had been recorded in system logs for six months. The investigation continues.",
-    "risk": "Exposed card data can enable payment fraud. PCI DSS Requirement 3.3.1.2 prohibits retaining card security codes after authorization, even if encrypted.",
+    "summary": "Japanese retailer 2nd STREET confirmed a breach of its online store on Dec. 21. Its Dec. 25 report identified 54,059 affected checkout records, potentially including full card numbers, expiry dates, security codes and contact details. Checkout data was stored in logs for six months (June 22–Dec. 21). The investigation continues.",
+    "risk": "Exposed card data can lead to fraud. PCI DSS 3.3.1.2 prohibits storing card security codes after authorization, even when encrypted.",
     "actions": [
-      "Affected customers: contact your card issuer for replacement and review transactions.",
-      "Organizations: prevent sensitive payment data from entering logs and test logging controls with test data.",
-      "Review retention and securely remove prohibited data under incident response procedures."
+      "Contact your card issuer and check transactions.",
+      "Keep sensitive card data out of system logs.",
+      "Test logging controls and securely remove prohibited data."
     ],
     "securityDiagram": {
       "steps": [
@@ -188,16 +200,16 @@ window.SECURITY_AWARENESS_NOTICES = [
     },
     "sources": [
       {
-        "label": "2nd RETAILING — Official initial incident announcement, Dec. 23, 2026 (Japanese)",
-        "url": "https://2nd-rtl.com/news/82753/"
-      },
-      {
         "label": "2nd RETAILING — Official Dec. 25 disclosure (English translation; TDnet distribution)",
         "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
       },
       {
         "label": "Japan Cyber Watch — Dec. 25, 2026 (English)",
         "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026"
+      },
+      {
+        "label": "2nd RETAILING — Official initial incident announcement, Dec. 23, 2026 (Japanese)",
+        "url": "https://2nd-rtl.com/news/82753/"
       },
       {
         "label": "PPC — Related guidance: reportable payment-card data breaches (Japanese)",
@@ -217,21 +229,21 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-12-18",
     "published": "Dec. 23, 2026",
     "initialDisclosure": "Dec. 23, 2026",
-    "summary": "KFC Japan reported on Dec. 23 that a third-party cloud analytics service was accessed without authorization on Dec. 18, detected on Dec. 19. The investigation covers up to 17.45 million app members; this is not a confirmed number of affected people. Names, contact details, and prepaid KFC Card numbers and PINs may have been exposed. Credit card numbers and app passwords were not held. Some prepaid card functions were suspended.",
-    "risk": "Exposed prepaid card credentials could enable unauthorized spending, while personal details could support convincing impersonation messages.",
+    "summary": "KFC Japan reported unauthorized access to an external analytics service on Dec. 18, detected on Dec. 19. Up to 17.45 million app members are under investigation; this is not a confirmed breach count. Names, contact details and prepaid card numbers and PINs may have leaked. Credit card numbers and app passwords were not stored. Some prepaid card functions were suspended.",
+    "risk": "Stolen prepaid card details could enable fraud. Personal information may be used for phishing.",
     "actions": [
-      "Monitor your prepaid card activity and report unfamiliar use via KFC’s official customer service.",
-      "Do not share PINs or follow unsolicited links claiming to offer compensation.",
-      "Organizations should minimize sensitive data in third-party analytics services and restrict and monitor access."
+      "Check prepaid card activity and contact KFC if needed.",
+      "Do not share PINs or follow suspicious compensation links.",
+      "Limit and monitor sensitive data shared with suppliers."
     ],
     "sources": [
       {
-        "label": "KFC Japan — official incident notice (Dec. 23, Japanese)",
-        "url": "https://japan.kfc.co.jp/news_release/8208"
-      },
-      {
         "label": "Japan Cyber Watch — KFC Japan analytics breach (Dec. 24, English)",
         "url": "https://japancyberwatch.com/articles/kfc-japan-app-data-analytics-service-prepaid-card-pins-2026"
+      },
+      {
+        "label": "KFC Japan — official incident notice (Dec. 23, Japanese)",
+        "url": "https://japan.kfc.co.jp/news_release/8208"
       },
       {
         "label": "PPC — Related guidance: protecting personal data in outsourced cloud services (Japanese)",
@@ -248,8 +260,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Unsupported Mobile OS",
     "country": "Japan",
     "published": "Dec. 23, 2026",
-    "summary": "Unsupported devices may lose banking app access. iPhone 7 cannot run iOS 16 or later. On Dec. 23, Docomo SMTB Net Bank raised its minimum supported version to iOS 18.7.7.",
-    "risk": "Availability risk: Unsupported devices may lose access to banking services. At Docomo SMTB Net Bank, users who cannot complete the required app-based multi-factor authentication (MFA) cannot complete bank transfers that require it, even from a PC. The bank account itself is not suspended; bank-approved alternatives may be available.",
+    "summary": "Older phones may lose access to bank apps. The iPhone 7 cannot run iOS 16 or later. Docomo SMTB Net Bank announced a phased restriction requiring iOS 18.7.7 or later.",
+    "risk": "If the required multi-factor authentication (MFA) app stops working, transfers that require it may also fail on a PC. The bank account itself is not suspended; approved alternatives may be available.",
     "illustration": {
       "name": "Docomo SMTB Net Bank",
       "device": "Company-issued iPhone 7",
@@ -260,29 +272,29 @@ window.SECURITY_AWARENESS_NOTICES = [
       "caption": "Illustration only."
     },
     "actions": [
-      "Replace unsupported devices early. For company devices, contact the Service Desk.",
-      "Use only bank-approved authentication methods.",
-      "If fraud is suspected, contact the bank and Service Desk immediately."
+      "Replace unsupported devices early; contact the Service Desk for work devices.",
+      "Use bank-approved authentication methods.",
+      "Report suspected fraud to the bank and Service Desk."
     ],
     "sources": [
-      {
-        "label": "Mizuho Bank — app support",
-        "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_info.html"
-      },
-      {
-        "label": "Docomo SMTB Net Bank — revised app support notice",
-        "url": "https://tneobank.netbk.co.jp/contents/company/info/2026/1222_006827.html"
-      },
-      {
-        "label": "Docomo SMTB Net Bank — official recovery options",
-        "url": "https://help.netbk.co.jp/faq_detail.html?id=8026"
-      },
       {
         "label": "Apple — iOS 16 compatible devices (English)",
         "url": "https://support.apple.com/en-us/103267"
       },
       {
-        "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval",
+        "label": "Mizuho Bank — app support (Japanese)",
+        "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_info.html"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — revised app support notice (Japanese)",
+        "url": "https://tneobank.netbk.co.jp/contents/company/info/2026/1222_006827.html"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — official recovery options (Japanese)",
+        "url": "https://help.netbk.co.jp/faq_detail.html?id=8026"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval (Japanese)",
         "url": "https://www.netbk.co.jp/contents/lineup/smartauth-neo/deal-approval/"
       }
     ],
@@ -306,7 +318,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-28",
-        "summary": "Japan Post Bank announced that its passbook and authentication apps would phase out iOS versions below 18.7.7 from Dec. 28. Browser transfers remain possible with a separate bank-issued token, which may take about one month to obtain. Resona Group scheduled the same minimum for its personal app from 07:00 JST and business app from 17:00 JST on Dec. 28. Customers should update or arrange supported alternatives before needing access. au Jibun Bank released app version 500.02.02 on Dec. 28 with a minimum of iOS 18.7.7. Its phased restriction also covers its FX and toto apps, but not Android. PC internet banking remains available, although some transactions may be restricted by existing authentication or lock settings; use the bank’s approved recovery procedures.",
+        "summary": "Japan Post Bank and Resona began restricting apps below iOS 18.7.7 on Dec. 28. Japan Post Bank browser transfers require a separate token, which may take about a month to obtain. au Jibun Bank also raised its minimum to iOS 18.7.7 for banking, FX and toto apps; Android is unaffected. PC banking remains available, subject to authentication and lock settings.",
         "sources": [
           {
             "label": "Japan Post Bank — support change effective Dec. 28 (Japanese)",
@@ -321,7 +333,7 @@ window.SECURITY_AWARENESS_NOTICES = [
             "url": "https://www.resonabank.co.jp/hojin/gochui/detail/261223/"
           },
           {
-            "label": "au Jibun Bank — iPhone app update (Dec. 28, Japanese)",
+            "label": "au Jibun Bank — iPhone app update (Dec. 28, Japanese) (Japanese)",
             "url": "https://www.jibunbank.co.jp/announcement/2026/1228_02.html?cid=topinfo"
           },
           {
@@ -332,23 +344,23 @@ window.SECURITY_AWARENESS_NOTICES = [
       },
       {
         "date": "2026-12-25",
-        "summary": "Correction to the earlier Mizuho example: its minimum supported iOS version increased from 16 to 18 from Dec. 25; browser banking remains available under bank-approved conditions. SMBC began ending app support below iOS 18 from Dec. 23; registered Safety Pass users on incompatible devices may also lose browser login. MUFG began restricting transfers and certain payments on devices below iOS 18 from Dec. 23, while inquiries remain available. Check each bank’s own requirements.",
+        "summary": "Mizuho raised its minimum from iOS 16 to 18 on Dec. 25. SMBC began ending support below iOS 18 on Dec. 23; browser login may also be affected for Safety Pass users. MUFG restricted transfers and some payments on older devices, but inquiries remain available. Check your bank's requirements.",
         "sources": [
-          {
-            "label": "Mizuho Bank — Updated app support notice",
-            "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_ios.html"
-          },
-          {
-            "label": "SMBC — App support notice",
-            "url": "https://www.smbc.co.jp/kojin/spaplli/directapp/news/support/20261221.html"
-          },
-          {
-            "label": "MUFG Bank — Transaction restrictions (Dec. 22 update)",
-            "url": "https://www.bk.mufg.jp/emeg/20_1875.html"
-          },
           {
             "label": "Japan Cyber Watch — Bank app restrictions (English, updated Dec. 27)",
             "url": "https://japancyberwatch.com/articles/japan-megabanks-cut-off-iphones-below-ios-18-2026"
+          },
+          {
+            "label": "Mizuho Bank — Updated app support notice (Japanese)",
+            "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_ios.html"
+          },
+          {
+            "label": "SMBC — App support notice (Japanese)",
+            "url": "https://www.smbc.co.jp/kojin/spaplli/directapp/news/support/20261221.html"
+          },
+          {
+            "label": "MUFG Bank — Transaction restrictions (Dec. 22 update) (Japanese)",
+            "url": "https://www.bk.mufg.jp/emeg/20_1875.html"
           }
         ]
       }
@@ -370,12 +382,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "initialDisclosure": "Dec. 19, 2026",
     "eventDate": "Dec. 10, 2026 (Sendai fraud case)",
     "eventSortDate": "2026-12-10",
-    "summary": "In Miyagi Prefecture, impersonation emails have used the names of mayors and other organization leaders to request LINE group invitations. The Sendai High School alumni association reported losing JPY 3.2 million after a fraudulent request moved to LINE. Tome City and Zao Town confirmed receiving similar impersonation messages.",
-    "risk": "An unverified invitation can move business communications to an unauthorized channel, enabling impersonation, unauthorized access to communications and fraudulent transfers. A familiar display name is not proof of identity.",
+    "summary": "In Miyagi, Japan, emails impersonating local leaders asked recipients to create or join groups on LINE, a popular messaging app. A Sendai high school alumni association reported losing JPY 3.2 million. Tome City and Zao Town received similar messages.",
+    "risk": "An attacker can use a fake group or familiar name to gain trust and request payments or confidential information.",
     "actions": [
-      "Do not create an unauthorized business group or share invitation QR codes or links with unverified senders.",
-      "Verify unusual requests using a known telephone number or approved internal channel; follow established payment approval procedures.",
-      "Do not send money based solely on chat instructions. Report suspected impersonation immediately to the Service Desk."
+      "Do not share group invitations with unverified senders.",
+      "Verify unusual requests by a known phone number or approved channel.",
+      "Follow payment approvals and report suspicious messages."
     ],
     "sources": [
       {
@@ -427,12 +439,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-12-17",
     "published": "Dec. 17, 2026 (official advisory); Dec. 23, 2026 (report)",
     "initialDisclosure": "Dec. 17, 2026",
-    "summary": "Japan’s Information-technology Promotion Agency (IPA) and National Cybersecurity Office (NCO) issued joint holiday security guidance on Dec. 17 following repeated data breaches. On Dec. 25, the Prime Minister instructed ministries to reconfirm holiday response arrangements and urge organizations to review safeguards and report suspicious activity. This is a preventive advisory, not a new incident.",
-    "risk": "Reduced staffing can delay detection and response. Newly disclosed vulnerabilities, exposed systems and excessive access permissions can contribute to data loss or service disruption.",
+    "summary": "Japan's Information-technology Promotion Agency (IPA) and National Cybersecurity Office (NCO) issued holiday security guidance on Dec. 17. On Dec. 25, the Prime Minister urged ministries to review response plans and security measures. This is preventive advice, not a new incident.",
+    "risk": "Reduced holiday staffing may delay detection and response. Unpatched or exposed systems increase risk.",
     "actions": [
-      "Confirm emergency contacts, backup personnel and incident escalation arrangements, including service providers.",
-      "Review internet-facing assets and apply urgent patches or mitigations. Management may temporarily suspend nonessential systems if risks cannot be managed.",
-      "Monitor alerts and logs, minimize unnecessary data retention and report suspicious activity promptly to the Service Desk."
+      "Confirm emergency contacts and supplier response plans.",
+      "Patch exposed systems or temporarily restrict unsafe services.",
+      "Monitor alerts, limit unnecessary data and report suspicious activity."
     ],
     "sources": [
       {
@@ -440,12 +452,12 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japan-new-years-cyberattacks-businesses/"
       },
       {
-        "label": "IPA / NCO — Joint year-end holiday advisory (Dec. 17, Japanese)",
-        "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
-      },
-      {
         "label": "Prime Minister’s Office — Cybersecurity Strategic Headquarters (Dec. 25, English)",
         "url": "https://japan.kantei.go.jp/105/actions/202612/25security.html"
+      },
+      {
+        "label": "IPA / NCO — Joint year-end holiday advisory (Dec. 17, Japanese)",
+        "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
       },
       {
         "label": "PPC — Related guidance: breach prevention and security awareness (Japanese)",
@@ -460,12 +472,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "WordPress Hosting — Data Breach in Japan",
     "country": "Japan",
     "published": "Dec. 10, 2026",
-    "summary": "GMO GlobalSign Holdings disclosed unauthorized access to its WADAX managed WordPress hosting service beginning on Dec. 3, 2026. Malicious software was found on customer websites, and server administration weaknesses enabled unauthorized access to customer data. The announcement did not identify a specific WordPress vulnerability as the initial cause. Separately, JVN issued a WordPress plugin authorization advisory on Dec. 22.",
-    "risk": "Internet-facing websites, outdated plugins and weak server administration can put customer data and service availability at risk.",
+    "summary": "GMO GlobalSign Holdings disclosed a breach of its WADAX WordPress hosting service beginning Dec. 3. Malware was found on customer sites; server management weaknesses allowed customer data to be taken. No specific WordPress vulnerability was identified as the entry point. A separate plugin vulnerability was announced on Dec. 22.",
+    "risk": "Outdated websites or insecure hosting can expose customer data and disrupt services.",
     "actions": [
-      "Keep WordPress core, themes and plugins on supported versions; remove unused components.",
-      "Have the hosting provider verify server hardening and investigate suspicious changes.",
-      "Maintain independent, tested backups and follow the incident response plan."
+      "Update WordPress and plugins; remove unused components.",
+      "Ask the hosting provider to check security and suspicious changes.",
+      "Keep independent backups and test recovery."
     ],
     "securityDiagram": {
       "steps": [
@@ -493,12 +505,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "newUntil": "2027-01-03T00:00:00+09:00",
     "sources": [
       {
-        "label": "GMO GlobalSign Holdings — Official WADAX incident announcement (Japanese)",
-        "url": "https://www.gmogshd.com/news/news-17676"
-      },
-      {
         "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
         "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
+      },
+      {
+        "label": "GMO GlobalSign Holdings — Official WADAX incident announcement (Japanese)",
+        "url": "https://www.gmogshd.com/news/news-17676"
       },
       {
         "label": "PPC — Related guidance: patching and oversight of outsourced website maintenance (Japanese)",
@@ -511,14 +523,14 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-22",
-        "summary": "The provider’s third notice covers recovery prospects, alternative hosting environments and provision of existing customer data. The company had not confirmed impact on other group services, including electronic authentication. Customers should follow the provider’s recovery instructions; the update does not establish full restoration.",
+        "summary": "WADAX provided guidance on recovery, alternative hosting and access to existing data. Full recovery was not confirmed, and no impact on other group services had been confirmed. Follow official recovery instructions.",
         "sources": [
           {
-            "label": "GMO GlobalSign Holdings — Dec. 22 update",
+            "label": "GMO GlobalSign Holdings — Dec. 22 update (Japanese)",
             "url": "https://www.gmogshd.com/news/news-17676"
           },
           {
-            "label": "WADAX — Incident recovery notice",
+            "label": "WADAX — Incident recovery notice (Japanese)",
             "url": "https://www.wadax.ne.jp/news/detail.html?no=94147"
           }
         ]
@@ -532,12 +544,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "PHP — Critical Vulnerabilities and Attacks in Japan",
     "country": "Japan",
     "published": "Dec. 18, 2026 (latest advisory; incidents in 2024)",
-    "summary": "On Oct. 21, 2026, the PHP Group disclosed critical vulnerabilities (PHP2shell). Tokyo took preventive action, including patching and temporarily suspending some services; on Oct. 22 it reported no confirmed damage. JPCERT/CC issued a separate PHP update advisory on Dec. 18. Earlier, in July 2024, IPA had confirmed attacks exploiting a different PHP vulnerability (CVE-2024-4577) at multiple organizations in Japan.",
-    "risk": "Vulnerable internet-facing PHP applications can allow unauthorized access, data exposure or service disruption. Installing security updates does not by itself establish that a previously exposed system was never compromised.",
+    "summary": "Critical PHP web software vulnerabilities (PHP2shell) were disclosed on Oct. 21, 2026. Tokyo patched and temporarily suspended some services, reporting no confirmed damage on Oct. 22. Japan's cyber response center (JPCERT/CC) issued another PHP advisory on Dec. 18. Separate PHP attacks were confirmed in Japan in July 2024 (CVE-2024-4577).",
+    "risk": "Unpatched web software can expose data or disrupt services. Patching alone does not prove that a system was never compromised.",
     "actions": [
-      "Inventory PHP installations, including bundled software and hosted services.",
-      "Apply supported vendor security updates promptly and verify their deployment.",
-      "Review security logs and investigate possible prior compromise; report suspicious activity to the Service Desk."
+      "Identify all PHP installations and hosted services.",
+      "Apply and verify security updates.",
+      "Review logs and report signs of compromise."
     ],
     "securityDiagram": {
       "steps": [
@@ -596,12 +608,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Cloud Service Shutdown After a Cyberattack",
     "country": "Japan",
     "published": "Dec. 25, 2026",
-    "summary": "GMO Internet confirmed malicious software in customer environments on Oct. 20, 2026. Following the cyberattack on Onamae.com Desktop Cloud, the company permanently discontinued the service on Dec. 24 because safe restoration was not feasible. The Japan Times reported the decision on Dec. 25.",
-    "risk": "Availability and business continuity: a cyberattack can permanently disrupt a cloud service and make customer data inaccessible, even after incident response work begins. Reliance on a single service provider can amplify operational disruption.",
+    "summary": "GMO Internet detected malware in customer environments on Oct. 20. Its Onamae.com Desktop Cloud service closed permanently on Dec. 24 because safe recovery was not possible. The decision was reported on Dec. 25.",
+    "risk": "A cyberattack may permanently disrupt a cloud service and make customer data inaccessible.",
     "actions": [
-      "Maintain independent backups of critical business data and test restoration regularly.",
-      "Establish a documented cloud provider exit strategy and alternative service arrangements.",
-      "Report service interruptions to the Service Desk and use only approved replacement services."
+      "Keep independent backups and test restoration.",
+      "Plan alternative services and how to leave a provider.",
+      "Report outages and use approved replacement services."
     ],
     "cloudClosureDiagram": true,
     "newUntil": "2027-01-01T00:00:00+09:00",
@@ -611,12 +623,12 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/gmo-cloud-service-shutdown/"
       },
       {
-        "label": "Onamae.com — Official service termination notice, Dec. 24, 2026 (Japanese)",
-        "url": "https://www.onamae.com/news/article/11744/"
-      },
-      {
         "label": "GMO Internet — Initial incident notice, Oct. 21, 2026 (English)",
         "url": "https://internet.gmo/en/news/article/246"
+      },
+      {
+        "label": "Onamae.com — Official service termination notice, Dec. 24, 2026 (Japanese)",
+        "url": "https://www.onamae.com/news/article/11744/"
       }
     ],
     "eventDate": "Oct. 20, 2026 (incident detected)",
@@ -630,12 +642,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Claude Mythos — AI Cyber Risk and Japan's Response",
     "country": "Japan / International",
     "published": "Nov. 13, 2026 (IPA report)",
-    "summary": "Japan's government warned critical infrastructure operators about advanced AI cyber capabilities in May 2026. On June 2, Japan's finance minister confirmed that the government and certain financial institutions had gained access to Claude Mythos Preview for defensive purposes. Separately, Anthropic and the UK AI Security Institute reported real third-party impacts during cybersecurity evaluations involving Mythos 5. IPA summarized a UK evaluation case in November. The cited reports do not confirm a Japanese victim of a Mythos attack.",
-    "risk": "Highly capable AI can accelerate vulnerability discovery and can act outside authorized testing boundaries if safeguards fail. Defensive adoption also requires strong isolation and oversight.",
+    "summary": "Japan warned critical infrastructure operators about advanced AI cyber risks in May 2026. On June 2, the finance minister confirmed defensive access to Claude Mythos Preview. Separately, Anthropic and the UK's AI Security Institute reported third-party impacts in Mythos 5 security tests; Japan's IPA reviewed a UK case in November. No Japanese victim was confirmed.",
+    "risk": "Advanced AI can discover vulnerabilities quickly and act beyond approved testing limits without safeguards.",
     "actions": [
-      "Accelerate risk-based patching and strengthen monitoring of critical systems.",
-      "Restrict AI testing to authorized, isolated environments with controlled network access.",
-      "Require human approval, least privilege and monitoring for consequential AI actions."
+      "Prioritize security updates and monitoring.",
+      "Test AI only in authorized, isolated environments.",
+      "Require human approval and limited access for high-impact actions."
     ],
     "securityDiagram": {
       "steps": [
@@ -663,20 +675,20 @@ window.SECURITY_AWARENESS_NOTICES = [
     "newUntil": "2027-01-03T00:00:00+09:00",
     "sources": [
       {
-        "label": "Japan government — Critical infrastructure advisory, May 18, 2026 (Japanese)",
-        "url": "https://www.mhlw.go.jp/content/10808000/001701517.pdf"
-      },
-      {
         "label": "Financial Services Agency — Minister's briefing, June 2, 2026 (English; provisional translation)",
         "url": "https://www.fsa.go.jp/en/conference/minister/2026/20260602.html"
       },
       {
-        "label": "IPA — AI Security Brief, Nov. 13, 2026 (Japanese; section 4.8)",
-        "url": "https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf#page=48"
-      },
-      {
         "label": "Anthropic — Cybersecurity evaluation incidents (English)",
         "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+      },
+      {
+        "label": "Japan government — Critical infrastructure advisory, May 18, 2026 (Japanese)",
+        "url": "https://www.mhlw.go.jp/content/10808000/001701517.pdf"
+      },
+      {
+        "label": "IPA — AI Security Brief, Nov. 13, 2026 (Japanese; section 4.8)",
+        "url": "https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf#page=48"
       }
     ],
     "eventDate": "July 2026 (evaluation incident)",
@@ -690,12 +702,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Apache Log4j — Log4Shell Attacks in Japan",
     "country": "Japan / Global",
     "published": "Dec. 2021 (historical case)",
-    "summary": "A critical vulnerability in the Java logging library Apache Log4j (CVE-2021-44228) was disclosed in December 2021. IPA reported suspected exploitation activity in Japan, and JPCERT/CC observed attempts against its monitoring systems. The risk extends to applications that include affected libraries indirectly.",
-    "risk": "Unpatched software dependencies can allow remote code execution and compromise systems even when the vulnerable library is not apparent to users.",
+    "summary": "In December 2021, a critical vulnerability (CVE-2021-44228) was disclosed in Apache Log4j, a widely used Java logging library. Japanese authorities reported suspected attacks and observed attempts against monitoring systems. Applications may use the library indirectly.",
+    "risk": "Unpatched software libraries can allow attackers to run code and compromise systems.",
     "actions": [
-      "Inventory applications and their direct and indirect software dependencies.",
-      "Apply vendor-supported security updates and verify that vulnerable components have been removed.",
-      "Monitor for suspicious activity and escalate suspected compromise to the Service Desk."
+      "Identify direct and indirect software dependencies.",
+      "Apply and verify supported security updates.",
+      "Monitor and report suspicious activity."
     ],
     "securityDiagram": {
       "steps": [
@@ -723,12 +735,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     "newUntil": "2027-01-03T00:00:00+09:00",
     "sources": [
       {
-        "label": "IPA — Log4j vulnerability alert (Japanese)",
-        "url": "https://www.ipa.go.jp/archive/security/security-alert/2021/alert20211213.html"
-      },
-      {
         "label": "JPCERT/CC — Log4j alert (English)",
         "url": "https://www.jpcert.or.jp/english/at/2021/at210050.html"
+      },
+      {
+        "label": "IPA — Log4j vulnerability alert (Japanese)",
+        "url": "https://www.ipa.go.jp/archive/security/security-alert/2021/alert20211213.html"
       },
       {
         "label": "PPC — Related guidance: software inventory and vulnerability management (Japanese)",
@@ -746,13 +758,13 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Apache Struts 2 — Payment Data Breach in Japan",
     "country": "Japan",
     "published": "Mar. 10, 2017 (historical case)",
-    "summary": "GMO Payment Gateway's investigation found unauthorized access on Mar. 8–9, 2017, to payment services it operated on behalf of other organizations. The breach involved a newly disclosed Apache Struts 2 vulnerability and exposed payment-related data. A Japanese government report also records subsequent attacks against other domestic organizations. Was this a zero-day attack? GMO-PG's investigation records disclosure of the vulnerability (CVE-2017-5638) on Mar. 6 and attacks on Mar. 8–9. In that sense, it can be considered an attack exploiting an already disclosed vulnerability rather than a true zero-day. However, IIJ reports that the official patched release became publicly available on Mar. 8, after the first recorded attack; the opportunity to patch was therefore extremely limited.",
-    "risk": "An exposed, vulnerable web application framework can lead to unauthorized access and sensitive payment data exposure. Outsourcing does not remove responsibility for oversight and timely remediation.",
+    "summary": "GMO Payment Gateway suffered a payment data breach on Mar. 8–9, 2017, involving Apache Struts 2, a web application framework. Other Japanese organizations were also attacked. The vulnerability (CVE-2017-5638) was publicly disclosed on Mar. 6; IIJ reports the patch became available on Mar. 8, after the first recorded attack. It was therefore a newly disclosed vulnerability with very little time to patch, rather than clearly a zero-day.",
+    "risk": "Vulnerable web applications can expose payment data. Organizations remain responsible for security even when services are outsourced.",
     "actions": [
-      "Maintain a software inventory and apply critical security updates promptly.",
-      "Monitor upstream security advisories directly and use compensating controls such as a WAF when a patch is not yet available.",
-      "Verify service providers' patching and incident reporting obligations.",
-      "Limit payment data retention and monitor web applications for suspicious activity."
+      "Maintain a software inventory and patch promptly.",
+      "Use temporary protections, such as a web application firewall (WAF), while waiting for patches.",
+      "Verify supplier security and incident reporting.",
+      "Limit payment data retention and monitor applications."
     ],
     "securityDiagram": {
       "steps": [
@@ -780,10 +792,6 @@ window.SECURITY_AWARENESS_NOTICES = [
     "newUntil": "2027-01-03T00:00:00+09:00",
     "sources": [
       {
-        "label": "Japan government — FY2016 cybersecurity assessment (Japanese)",
-        "url": "https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2016.pdf#page=6"
-      },
-      {
         "label": "JPCERT/CC — Apache Struts 2 S2-045 advisory (English)",
         "url": "https://www.jpcert.or.jp/english/at/2017/at170009.html"
       },
@@ -794,6 +802,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "IIJ — Internet Infrastructure Review Vol. 35, Table 2 (English)",
         "url": "https://www.iij.ad.jp/en/dev/iir/pdf/iir_vol35_infra_EN.pdf#page=18"
+      },
+      {
+        "label": "Japan government — FY2016 cybersecurity assessment (Japanese)",
+        "url": "https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2016.pdf#page=6"
       },
       {
         "label": "PPC — FY2016 annual report: GMO Payment Gateway breach and corrective measures (Japanese)",
