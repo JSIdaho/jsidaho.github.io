@@ -658,6 +658,46 @@ window.SECURITY_AWARENESS_NOTICES = [
     "releaseSortDate": "2026-10-21"
   },
   {
+    "id": "japan-publisher-ai-fabricated-citations",
+    "addedAt": "2026-12-29T03:22:58.061Z",
+    "addedBy": "manual",
+    "title": "Generative AI — Fabricated Legal Citations",
+    "country": "Japan",
+    "eventDate": "Sep. 11–24, 2026 (publication and recall)",
+    "eventSortDate": "2026-09-24",
+    "published": "Sep. 24, 2026",
+    "initialDisclosure": "Sep. 24, 2026",
+    "summary": "Japanese publisher Koubunken recalled and discontinued a book by a University of the Ryukyus professor after discovering three nonexistent court cases. The author had accepted AI-generated references without checking the original records. The publisher announced the recall on Sep. 24; the author explained the error on Oct. 10.",
+    "risk": "AI-generated citations can appear credible even when the underlying sources do not exist. Errors can undermine the integrity of research, customer deliverables and professional decisions.",
+    "actions": [
+      "Open each cited source and verify its existence, wording and context.",
+      "Independently review AI-assisted work before publication or delivery.",
+      "Correct errors promptly and notify affected readers or customers."
+    ],
+    "sources": [
+      {
+        "label": "Koubunken — Official recall notice and author's explanation (Japanese)",
+        "url": "https://www.koubunken.co.jp/news/n64822.html"
+      },
+      {
+        "label": "ITmedia NEWS — Book recall over nonexistent AI-generated court cases (Japanese)",
+        "url": "https://www.itmedia.co.jp/news/article/2610/13/2000002213/"
+      }
+    ],
+    "releaseDate": "Sep. 24, 2026",
+    "releaseSortDate": "2026-09-24",
+    "relatedReferences": [
+      {
+        "label": "Australian Government — Deloitte assurance review (corrected report, English)",
+        "url": "https://www.dewr.gov.au/assuring-integrity-targeted-compliance-framework/resources/targeted-compliance-framework-assurance-review-final-report"
+      },
+      {
+        "label": "Associated Press — Deloitte to partially refund Australian government (English)",
+        "url": "https://apnews.com/article/ab54858680ffc4ae6555b31c8fb987f3"
+      }
+    ]
+  },
+  {
     "id": "claude-mythos-ai-cyber-risk-japan",
     "title": "Claude Mythos — AI Cyber Risk and Japan's Response",
     "country": "Japan / International",
