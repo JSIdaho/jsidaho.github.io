@@ -274,7 +274,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-28",
-        "summary": "The My Number help line is open 09:30–17:30 Japan time, Dec. 29–Jan. 3. Individual exposure cannot yet be confirmed. Recovery is targeted for January. Online passport applications remain suspended; urgent applicants can use passport offices, while existing applicants can check status through Passken. For urgent applications use mail or in-person counters. The agency asked ministries and local governments to apply eligible deadline-extension rules flexibly; extensions are not automatic.",
+        "summary": "The My Number help line is open 09:30–17:30 Japan time, Dec. 29–Jan. 3. Individual exposure cannot yet be confirmed. Recovery is targeted for January. Online passport applications remain suspended; urgent applicants can use passport offices, while existing applicants can check status through Passken. For urgent applications use mail or in-person counters. The agency asked ministries and local governments to apply eligible deadline-extension rules flexibly; extensions are not automatic. Separately, scheduled maintenance takes the entire portal offline from Dec. 29 until Jan. 4 at 08:30 Japan time; affected application services are expected to remain unavailable after that maintenance.",
         "sources": [
           {
             "label": "Digital Agency — Updated incident notice (English)",
@@ -488,6 +488,20 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "The ninth report confirmed exposure of 16 user chat-history units and 65 documents or attachments. The potentially exposed totals were 176,301 chat-history units and 2,951,602 documents or attachments; these are not victim counts, and missing access logs prevent confirmation. Earlier Surfvote disclosures on Dec. 17 and 21 affected 9 and 26 member records, which may overlap. The company's investigation identified excessive cross-service privileges and reused cloud credentials. Separate service identities and test access boundaries.",
+        "sources": [
+          {
+            "label": "Polimill — Ninth report, Dec. 29, 2026 (Japanese)",
+            "url": "https://polimill.jp/261222-3/"
+          },
+          {
+            "label": "Polimill — Incident lessons and prevention measures (Japanese)",
+            "url": "https://polimill.jp/security-update/lessons/"
+          }
+        ]
+      },
       {
         "date": "2026-12-28",
         "summary": "The eighth report lists 334,426 potentially exposed name records, not confirmed victims or unique people; 39 name records were confirmed leaked. Polimill contacted 1,202 local governments. Both services remain suspended. The expanded estimate includes records that could have been read, but missing logs prevent confirmation of actual access. Resident data remains under investigation.",
@@ -864,6 +878,58 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: avoid password reuse (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
+      }
+    ]
+  },
+  {
+    "id": "digital-agency-gss-file-sharing-possible-leak",
+    "addedAt": "2026-12-29T20:05:07Z",
+    "addedBy": "automatic",
+    "title": "Digital Agency — Government File-Sharing Data Exposure",
+    "country": "Japan",
+    "published": "Nov. 20, 2026",
+    "initialDisclosure": "Nov. 20, 2026",
+    "releaseDate": "Nov. 20, 2026",
+    "releaseSortDate": "2026-11-20",
+    "eventDate": "Jul. 30–Nov. 12, 2026 (unauthorized access; detected Nov. 12)",
+    "eventSortDate": "2026-11-12",
+    "summary": "Japan’s Digital Agency disclosed unauthorized access to its Government Solution Service (GSS) file-sharing system on Nov. 20, 2026. The access occurred from July 30 to Nov. 12, when the agency suspended the service. The agency reported the incident to Japan’s Personal Information Protection Commission (PPC). This is separate from the Mynaportal online application incident.",
+    "risk": "Files shared with government agencies and contractors may include personal information that could be used to impersonate officials or target employees. The investigation is ongoing.",
+    "actions": [
+      "Share files only with authorized recipients; review permissions and remove expired access.",
+      "Verify unexpected requests through known official channels, not links in messages.",
+      "Report suspected exposure to the Service Desk; retain access logs and review external file-sharing controls."
+    ],
+    "sources": [
+      {
+        "label": "Digital Agency — Initial disclosure, Nov. 20, 2026 (English)",
+        "url": "https://www.digital.go.jp/en/press/a966ee61-478c-4194-8f13-f97599fae986"
+      },
+      {
+        "label": "Digital Agency — Japanese original (correct November 2026 suspension date)",
+        "url": "https://www.digital.go.jp/press/a966ee61-478c-4194-8f13-f97599fae986"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The agency identified about 61,000 potentially exposed personal-information records, including about 41,000 names, 5,000 email addresses, 15,000 telephone numbers and 15,000 addresses. Categories overlap; these are not confirmed leaks or unique victim counts. The information concerns government staff and external partners. No misuse had been confirmed, and individual notifications are planned.",
+        "sources": [
+          {
+            "label": "Digital Agency — Updated investigation results, Dec. 28, 2026 (English)",
+            "url": "https://www.digital.go.jp/en/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+          },
+          {
+            "label": "The Japan Times — Government file-sharing incident, Dec. 29, 2026 (English)",
+            "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/japan-digital-agency-hacked/"
+          }
+        ]
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: protection of personal information by administrative bodies (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_administrative/"
       }
     ]
   },
@@ -1484,6 +1550,7 @@ articleIllustrations.set("askul-ransomware-2025",{label:"Disconnected service",i
 articleIllustrations.set("cool-japan-fund-server-breach-2025",{label:"Compromised server",index:5});
 articleIllustrations.set("suntory-cloud-data-breach-2026",{label:"Cloud service security",index:7});
 articleIllustrations.set('polimill-qommonsai-surfvote-cloud-breach',{label:'AI processor and cybersecurity shield',index:8});
+articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:'Compromised file-sharing server and broken shield',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
