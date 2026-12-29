@@ -114,6 +114,30 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
+    "id": "jetro-outsourced-survey-data-breach",
+    "addedAt": "2026-12-29T00:28:33.670Z",
+    "addedBy": "manual",
+    "title": "JETRO — Third-Party Data Breach",
+    "country": "Japan",
+    "eventDate": "Dec. 20–21, 2026 (unauthorized access)",
+    "eventSortDate": "2026-12-21",
+    "published": "Dec. 28, 2026",
+    "initialDisclosure": "Dec. 28, 2026",
+    "summary": "On Dec. 28, JETRO disclosed that an outsourced survey server had been accessed without authorization on Dec. 20–21. Personal information relating to 29,122 individuals and survey responses from 6,358 companies were confirmed leaked. Exposed information included business contact details and survey-site passwords. The provider shut down the server on Dec. 21. JETRO reported the incident to the Personal Information Protection Commission (PPC) and police.",
+    "risk": "Leaked credentials and business information may enable account compromise, targeted phishing or impersonation. JETRO reported no confirmed secondary misuse as of Dec. 28; the specific method of intrusion was not disclosed.",
+    "actions": [
+      "Change the affected password and any reused passwords through verified official channels.",
+      "Treat unexpected survey-related messages and requests for credentials with caution; report suspicious contacts to the Service Desk.",
+      "Organizations should assess supplier security, minimize retained data and verify incident-response arrangements."
+    ],
+    "sources": [
+      {
+        "label": "JETRO — Official data breach announcement, Dec. 28, 2026 (Japanese)",
+        "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+      }
+    ]
+  },
+  {
     "id": "2nd-street-checkout-payment-data-breach",
     "addedAt": "2026-12-27T22:07:12Z",
     "addedBy": "automatic",
@@ -733,6 +757,7 @@ function appendFollowUps(article,n){
  article.append(area);
 }
 const articleIllustrations=new Map([["unsupported-ios-mobile-banking","Smartphone with security update warning"],["2nd-street-checkout-payment-data-breach","Credit card and exposed system log"],["japan-post-bank-remittance-data-breach","Bank transfer and data protection"],["mynaportal-personal-data-possible-leak","Identity card and protective shield"],["fake-executive-line-invitation","Fraudulent chat invitation on a smartphone"],["wordpress-hosting-wadax-japan","Compromised website and broken shield"],["php-vulnerability-attacks-japan","Web server and software vulnerability warning"],["gmo-desktop-cloud-service-closure","Disconnected cloud service"],["claude-mythos-ai-cyber-risk-japan","AI processor and cybersecurity shield"],["apache-log4j-log4shell-japan","Software dependency and vulnerability warning"],["apache-struts-2-japan-payment-breach","Online payment application and broken lock"]].map(([id,label],index)=>[id,{label,index}]));
+articleIllustrations.set('jetro-outsourced-survey-data-breach',{label:'Compromised third-party server and broken shield',index:5});
 articleIllustrations.set('kfc-japan-analytics-data-exposure',{label:'Prepaid card and exposed data',index:1});
 articleIllustrations.set('japan-year-end-cybersecurity-advisory-2026',{label:'Internet-facing system security warning',index:6});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
