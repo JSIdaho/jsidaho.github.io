@@ -393,6 +393,10 @@ window.SECURITY_AWARENESS_NOTICES = [
     },
     "sources": [
       {
+        "label": "YouTube — Video analysis: payment-card data retained in system logs (Japanese)",
+        "url": "https://www.youtube.com/watch?v=KehE-vVnZ0M"
+      },
+      {
         "label": "2nd RETAILING — Official Dec. 25 disclosure (English translation; TDnet distribution)",
         "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
       },
