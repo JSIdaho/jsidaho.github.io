@@ -421,7 +421,7 @@ loadChunkedVideos();
 
   document.querySelectorAll('[data-study-tour-published]').forEach(badge => {
     const age = Date.now() - Date.parse(badge.dataset.studyTourPublished);
-    badge.hidden = !Number.isFinite(age) || age < 0 || age > 5 * 86400000;
+    badge.hidden = !Number.isFinite(age) || age < 0 || age >= 2 * 86400000;
   });
   document.querySelectorAll('.awareness-video-card video, .fde-video-card video, .study-tour-video-card video').forEach(preview => {
     const title = preview.getAttribute('aria-label')?.replace(' — Ransomware response', ' — Ransomware Response')
@@ -491,17 +491,18 @@ loadChunkedVideos();
     'training/awareness-video-1-20261217-narrated.mp4': '2026-12-18T02:18:08Z',
     'training/video-parts/awareness-video-1-20261217.part-01.mp4': '2026-12-18T02:18:08Z'
   };
-  const recentWindow = 5 * 86400000;
+  const revisedWindow = 5 * 86400000;
+  const newWindow = 2 * 86400000;
   const cards = [...document.querySelectorAll('.level-card[data-education-updated]')];
   function showNew(card) {
     const top=card.querySelector('.level-top');if(!top)return;
     let badge=top.querySelector('[data-recent-badge]');
     const isAuto=card.classList.contains('social-engineering-card')||card.classList.contains('phishing-card')||card.classList.contains('security-awareness-card');
-    if(isAuto){const stamp=Date.parse(card.dataset.autoRevised||'');if(!badge){badge=document.createElement('span');badge.className='media-new';badge.dataset.recentBadge='true';top.append(badge);}badge.textContent='REVISED';const age=Date.now()-stamp;badge.hidden=!Number.isFinite(stamp)||age<0||age>=recentWindow;return;}
+    if(isAuto){const stamp=Date.parse(card.dataset.autoRevised||'');if(!badge){badge=document.createElement('span');badge.className='media-new';badge.dataset.recentBadge='true';top.append(badge);}badge.textContent='REVISED';const age=Date.now()-stamp;badge.hidden=!Number.isFinite(stamp)||age<0||age>=revisedWindow;return;}
     if(card.classList.contains('social-engineering-card')){if(badge)badge.remove();return;}
     if(!badge){badge=document.createElement('span');badge.className='media-new';badge.dataset.recentBadge='true';badge.textContent='NEW';top.append(badge);}
     const age=Date.now()-Date.parse(card.dataset.educationUpdated||'');
-    badge.hidden=!Number.isFinite(age)||age<0||age>recentWindow;
+    badge.hidden=!Number.isFinite(age)||age<0||age>=newWindow;
   }
   for(const card of cards){
     showNew(card);

@@ -322,14 +322,14 @@ function directVideoSource(preview){return preview.dataset.iosSrc || null;}
     opener = null;
   });
 
-  const recentWindow = 5 * 86400000;
+  const recentWindow = 2 * 86400000;
   const cards = [...document.querySelectorAll('.level-card[data-education-updated]')];
   function showNew(card) {
     const top=card.querySelector('.level-top');if(!top)return;
     let badge=top.querySelector('[data-recent-badge]');
     if(!badge){badge=document.createElement('span');badge.className='media-new';badge.dataset.recentBadge='true';badge.textContent='NEW';top.append(badge);}
     const age=Date.now()-Date.parse(card.dataset.educationUpdated||'');
-    badge.hidden=!Number.isFinite(age)||age<0||age>recentWindow;
+    badge.hidden=!Number.isFinite(age)||age<0||age>=recentWindow;
   }
   for(const card of cards){
     showNew(card);
