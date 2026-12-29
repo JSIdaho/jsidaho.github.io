@@ -1,6 +1,340 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "aeon-net-supermarket-unauthorized-access",
+    "title": "AEON Net Supermarket — Service Suspension",
+    "country": "Japan",
+    "published": "Dec. 28, 2026",
+    "initialDisclosure": "Dec. 28, 2026",
+    "releaseDate": "Dec. 28, 2026",
+    "releaseSortDate": "2026-12-28",
+    "eventDate": "Dec. 28, 2026 (announced)",
+    "eventSortDate": "2026-12-28",
+    "addedBy": "manual",
+    "summary": "AEON Retail disclosed unauthorized access to its online supermarket and suspended the site for investigation and recovery. The scope is under investigation; it does not hold credit card information on the affected site. PPC reporting was not stated in the announcement.",
+    "risk": "An unavailable service can disrupt shopping, while fake recovery notices can lead to phishing.",
+    "actions": [
+      "Check updates through the official website.",
+      "Do not disclose payment details in response to unsolicited messages."
+    ],
+    "sources": [
+      {
+        "label": "AEON Retail — Official incident notice (Japanese)",
+        "url": "https://www.aeonretail.jp/pdf/261228R_0.pdf"
+      }
+    ]
+  },
+  {
+    "id": "estore-shopserve-dec-2026",
+    "title": "Estore / Shopserve — Possible Data Breach",
+    "country": "Japan",
+    "published": "Dec. 24, 2026",
+    "initialDisclosure": "Dec. 24, 2026",
+    "releaseDate": "Dec. 24, 2026",
+    "releaseSortDate": "2026-12-24",
+    "eventDate": "Dec. 24, 2026 (service suspension)",
+    "eventSortDate": "2026-12-24",
+    "addedBy": "manual",
+    "summary": "Estore suspended its online commerce services, including Shopserve, after detecting an external attack. The incident affected merchants and their customers.",
+    "risk": "An e-commerce provider's outage can interrupt many businesses; fraudulent payment requests may follow.",
+    "actions": [
+      "Verify communications directly with the provider.",
+      "Never re-enter payment details or passwords through unsolicited links.",
+      "Prepare alternative service and recovery plans."
+    ],
+    "sources": [
+      {
+        "label": "Shopserve — Initial service suspension notice (Japanese)",
+        "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "Estore confirmed possible unauthorized data disclosure and submission of a report to the PPC. The number of affected people and restart date remain unknown.",
+        "sources": [
+          {
+            "label": "Estore — Official PPC reporting and investigation update (Japanese)",
+            "url": "https://estore.jp/press/20261228/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prestige-roadside-assistance-breach",
+    "title": "Prestige International — Roadside Assistance Data Breach",
+    "country": "Japan",
+    "published": "Nov. 2, 2026",
+    "initialDisclosure": "Nov. 2, 2026",
+    "releaseDate": "Nov. 2, 2026",
+    "releaseSortDate": "2026-11-02",
+    "eventDate": "Oct. 29–30, 2026",
+    "eventSortDate": "2026-10-29",
+    "addedBy": "manual",
+    "summary": "Unauthorized access to a roadside-assistance system operated by a group company exposed customer data. The initial disclosure estimated up to 5.5 million records and stated that PPC reporting was being pursued.",
+    "risk": "Stolen contact, vehicle and service details may help criminals impersonate insurers or roadside assistance providers.",
+    "actions": [
+      "Verify calls using official insurer contact details.",
+      "Review third-party security and internet-facing applications.",
+      "Reduce stored personal data."
+    ],
+    "sources": [
+      {
+        "label": "Prestige International — Initial announcement (Japanese)",
+        "url": "https://japanir.jp/wp-content/uploads/2026/11/4290-20261102-01.pdf"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The forensic investigation confirmed exposure affecting about 10,622,000 people, including employees and business contacts. A software flaw was exploited; the increased total reflects revised counting, not a new intrusion. Three credit card numbers were identified.",
+        "sources": [
+          {
+            "label": "Prestige International — Third report (Japanese)",
+            "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scala-i-entry-survey-data-breach",
+    "title": "Scala Communications — i-entry Survey Data Breach",
+    "country": "Japan",
+    "published": "Dec. 8, 2026",
+    "initialDisclosure": "Dec. 8, 2026",
+    "releaseDate": "Dec. 8, 2026",
+    "releaseSortDate": "2026-12-08",
+    "eventDate": "Dec. 4, 2026",
+    "eventSortDate": "2026-12-04",
+    "addedBy": "manual",
+    "summary": "Scala disclosed unauthorized access to its i-entry survey and application form system. Data was taken from a shared database. A preliminary PPC report was submitted on Dec. 9.",
+    "risk": "Contact details, form responses and some passwords may enable targeted phishing or account compromise.",
+    "actions": [
+      "Change affected passwords, including reused passwords.",
+      "Verify messages from affected companies.",
+      "Review supplier access controls and shared database isolation."
+    ],
+    "sources": [
+      {
+        "label": "Scala Group — Initial incident disclosure (Japanese)",
+        "url": "https://scalagrp.jp/news/scom-1208"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The second report identified up to 28,299,546 records, including duplicates, across eight client companies. No secondary harm had been reported. The service remains suspended, and forensic investigation is planned.",
+        "sources": [
+          {
+            "label": "Scala Group — Second report and PPC submission (Japanese)",
+            "url": "https://scalagrp.jp/pdf/ir/news/20261228_IRnews.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hama-gakuen-member-site-breach",
+    "title": "Hama Gakuen — Member Data Breach",
+    "country": "Japan",
+    "published": "Dec. 27, 2026",
+    "initialDisclosure": "Dec. 27, 2026",
+    "releaseDate": "Dec. 27, 2026",
+    "releaseSortDate": "2026-12-27",
+    "eventDate": "Dec. 24, 2026",
+    "eventSortDate": "2026-12-24",
+    "addedBy": "manual",
+    "summary": "Hama Gakuen, a Japanese tutoring school, confirmed a member portal breach affecting up to 270,000 people. Exposed data included phone numbers and family relationships; about 66,000 also had names and login IDs exposed. Some records included grades and payment history. The company reported the incident to the PPC.",
+    "risk": "Criminals may impersonate school staff and target families with convincing calls or messages.",
+    "actions": [
+      "Call the school using a known number to verify requests.",
+      "Never provide passwords or banking details to unexpected callers.",
+      "Report suspicious requests promptly."
+    ],
+    "sources": [
+      {
+        "label": "Hama Gakuen — Official incident and PPC report notice (Japanese)",
+        "url": "https://www.hamagakuen.co.jp/member/press/press-39837/"
+      }
+    ]
+  },
+  {
+    "id": "growi-missing-authorization",
+    "title": "GROWI — Missing Authorization Vulnerability",
+    "country": "Japan",
+    "published": "Dec. 28, 2026",
+    "initialDisclosure": "Dec. 28, 2026",
+    "releaseDate": "Dec. 28, 2026",
+    "releaseSortDate": "2026-12-28",
+    "eventDate": "Dec. 28, 2026 (advisory)",
+    "eventSortDate": "2026-12-28",
+    "addedBy": "manual",
+    "summary": "Japan Vulnerability Notes disclosed a missing authorization vulnerability in GROWI versions 1.0.0 through 8.0.11. Exploitation is suspected but not confirmed.",
+    "risk": "An authenticated user may gain access to pages that should be restricted.",
+    "actions": [
+      "Update to version 8.0.12 or later.",
+      "Review user permissions and report unexpected changes."
+    ],
+    "sources": [
+      {
+        "label": "JVN — Official vulnerability advisory (English)",
+        "url": "https://jvn.jp/en/vu/JVNVU91629745/index.html"
+      }
+    ]
+  },
+  {
+    "id": "springer-nature-cybersecurity-outage",
+    "title": "Springer Nature — Publishing Platform Outage",
+    "country": "Germany / Japan (service impact)",
+    "published": "Dec. 27, 2026",
+    "initialDisclosure": "Dec. 27, 2026",
+    "releaseDate": "Dec. 27, 2026",
+    "releaseSortDate": "2026-12-27",
+    "eventDate": "Dec. 24, 2026",
+    "eventSortDate": "2026-12-24",
+    "addedBy": "manual",
+    "summary": "Springer Nature detected a cybersecurity incident and took systems offline. Its Dec. 27 notice said there was no evidence of impact on research records. Japanese universities reported access disruption. No PPC report was stated.",
+    "risk": "Service disruptions can impede access to research and create opportunities for fraudulent login pages.",
+    "actions": [
+      "Check library and publisher notices.",
+      "Use authorized alternative access channels.",
+      "Prepare continuity plans for unavailable third-party services."
+    ],
+    "sources": [
+      {
+        "label": "Springer Nature — Official incident announcement (English)",
+        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+      },
+      {
+        "label": "Kyoto University Library — Access disruption (Japanese)",
+        "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514"
+      }
+    ]
+  },
+  {
+    "id": "askul-ransomware-2025",
+    "title": "ASKUL — Ransomware and Logistics Disruption",
+    "country": "Japan",
+    "published": "Oct. 19, 2025",
+    "initialDisclosure": "Oct. 19, 2025",
+    "releaseDate": "Oct. 19, 2025",
+    "releaseSortDate": "2025-10-19",
+    "eventDate": "Oct. 19, 2025",
+    "eventSortDate": "2025-10-19",
+    "addedBy": "manual",
+    "summary": "ASKUL suffered a ransomware attack that disrupted logistics and online services. Customer and business partner information was later confirmed leaked.",
+    "risk": "Ransomware can interrupt deliveries and compromise both company and supplier information.",
+    "actions": [
+      "Maintain isolated backups and test restoration.",
+      "Protect privileged accounts with MFA.",
+      "Verify communications about service recovery."
+    ],
+    "sources": [
+      {
+        "label": "ASKUL — Official incident timeline (Japanese)",
+        "url": "https://www.askul.co.jp/corp/security/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-07-30",
+        "summary": "ASKUL identified approximately 600,000 additional personal information records whose exposure could not be ruled out. No new intrusion or confirmed disclosure of these additional records was reported.",
+        "sources": [
+          {
+            "label": "ASKUL — Additional notifications (Japanese)",
+            "url": "https://www.askul.co.jp/shopnews/news_260730t_rw_notification.html"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-12",
+        "summary": "ASKUL submitted a final report to the PPC and notified affected parties. The investigation found that logistics systems and backups were encrypted and some information was stolen.",
+        "sources": [
+          {
+            "label": "ASKUL — Investigation and PPC report (English)",
+            "url": "https://pdf.irpocket.com/C2678/PDLX/Lwee/XqJV.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cool-japan-fund-server-breach-2025",
+    "title": "Cool Japan Fund — Potential Server Data Leak",
+    "country": "Japan",
+    "published": "May 12, 2025",
+    "initialDisclosure": "May 12, 2025",
+    "releaseDate": "May 12, 2025",
+    "releaseSortDate": "2025-05-12",
+    "eventDate": "May 1, 2025",
+    "eventSortDate": "2025-05-01",
+    "addedBy": "manual",
+    "summary": "Cool Japan Fund detected unauthorized server access, restricted external access and reported the incident to the PPC and other authorities.",
+    "risk": "Compromised network devices can expose employee and business partner information.",
+    "actions": [
+      "Patch and monitor network equipment.",
+      "Limit external access and retain security logs.",
+      "Verify unusual requests for investment or personnel information."
+    ],
+    "sources": [
+      {
+        "label": "Cool Japan Fund — Initial notice (English)",
+        "url": "https://www.cj-fund.co.jp/en/files/press_250512-en.pdf"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2025-08-28",
+        "summary": "The final report identified possible exposure of 25 shareholder records, approximately 1,080 investee-company records and approximately 100 employee records. No definitive evidence of external leakage or reported misuse was found.",
+        "sources": [
+          {
+            "label": "Cool Japan Fund — Final report (English)",
+            "url": "https://www.cj-fund.co.jp/en/files/press_250828-en.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suntory-cloud-data-breach-2026",
+    "title": "Suntory — External Cloud Service Breach",
+    "country": "Japan",
+    "published": "Nov. 2, 2026",
+    "initialDisclosure": "Nov. 2, 2026",
+    "releaseDate": "Nov. 2, 2026",
+    "releaseSortDate": "2026-11-02",
+    "eventDate": "Oct. 28, 2026 (detected)",
+    "eventSortDate": "2026-10-28",
+    "addedBy": "manual",
+    "summary": "Suntory confirmed unauthorized downloads from an external cloud service and reported the personal data breach to the PPC on Nov. 2, 2026.",
+    "risk": "Stolen employee, customer and recruitment information may be used in impersonation and phishing.",
+    "actions": [
+      "Verify unexpected HR and customer messages.",
+      "Review cloud account security and access logs.",
+      "Limit sensitive information stored in shared cloud services."
+    ],
+    "sources": [
+      {
+        "label": "Suntory — Initial incident and PPC report (English)",
+        "url": "https://www.suntory.com/note/detail/pdf/20261102_e.pdf"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-18",
+        "summary": "The completed investigation confirmed exposure including names and email addresses of 99,213 employees and partner employees, and registration information for 7,173 graduate recruitment applicants, among other groups.",
+        "sources": [
+          {
+            "label": "Suntory — Investigation results (English)",
+            "url": "https://www.suntory.com/note/detail/pdf/20261218_e.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "jetro-outsourced-survey-data-breach",
     "addedAt": "2026-12-29T00:28:33.670Z",
     "addedBy": "manual",
@@ -823,6 +1157,28 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Asahi Group — July 2026 exposure update (English)",
         "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20260717-0201.html"
       }
+    ],
+    "followUps": [
+      {
+        "date": "2026-07-17",
+        "summary": "Asahi expanded the scope of potentially exposed personal information after review with the PPC. The previously confirmed exposure remained unchanged; no secondary misuse had been confirmed.",
+        "sources": [
+          {
+            "label": "Asahi Group — July 2026 update (English)",
+            "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20260717-0201.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-02-18",
+        "summary": "The investigation confirmed exposure of 115,513 personal information records. Asahi announced prevention and governance improvements.",
+        "sources": [
+          {
+            "label": "Asahi Group — Investigation and measures (English)",
+            "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20260218-0201.html"
+          }
+        ]
+      }
     ]
   },
   {
@@ -978,6 +1334,16 @@ const articleIllustrations=new Map([["unsupported-ios-mobile-banking","Smartphon
 articleIllustrations.set('jetro-outsourced-survey-data-breach',{label:'Compromised third-party server and broken shield',index:5});
 articleIllustrations.set('kfc-japan-analytics-data-exposure',{label:'Prepaid card and exposed data',index:1});
 articleIllustrations.set('japan-year-end-cybersecurity-advisory-2026',{label:'Internet-facing system security warning',index:6});
+articleIllustrations.set("aeon-net-supermarket-unauthorized-access",{label:"Compromised website",index:5});
+articleIllustrations.set("estore-shopserve-dec-2026",{label:"Compromised e-commerce server",index:5});
+articleIllustrations.set("prestige-roadside-assistance-breach",{label:"Customer data and shield",index:2});
+articleIllustrations.set("scala-i-entry-survey-data-breach",{label:"Compromised data server",index:5});
+articleIllustrations.set("hama-gakuen-member-site-breach",{label:"Personal data and shield",index:3});
+articleIllustrations.set("growi-missing-authorization",{label:"Software security warning",index:6});
+articleIllustrations.set("springer-nature-cybersecurity-outage",{label:"Disconnected service",index:7});
+articleIllustrations.set("askul-ransomware-2025",{label:"Disconnected service",index:7});
+articleIllustrations.set("cool-japan-fund-server-breach-2025",{label:"Compromised server",index:5});
+articleIllustrations.set("suntory-cloud-data-breach-2026",{label:"Cloud service security",index:7});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
