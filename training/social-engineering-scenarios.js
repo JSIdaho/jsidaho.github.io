@@ -1,6 +1,79 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "cyber-records-trusted-business-chat",
+    "newSince": "2026-12-29T20:02:00Z",
+    "sourceDiscovery": "Independent primary sources: Cyber Records, December 2 and 11, 2026; municipal follow-up, December 28, 2026. Not attributed to a monitored YouTube video.",
+    "sourceFollowupUrls": [
+      "https://www.cyber-records.co.jp/news/announcement20261211/",
+      "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html"
+    ],
+    "category": [
+      "Workplace chat · Account takeover",
+      "Workplace chat · Account takeover"
+    ],
+    "channel": "teams",
+    "label": [
+      "Trusted partner chat",
+      "Trusted partner chat"
+    ],
+    "subject": [
+      "Existing supplier conversation",
+      "Existing supplier conversation"
+    ],
+    "name": [
+      "M. Sato · Hinoki Materials",
+      "M. Sato · Hinoki Materials"
+    ],
+    "email": "Existing external contact",
+    "replyTo": "Existing external contact",
+    "time": "10:14",
+    "phishing": true,
+    "body": [
+      [
+        "Yesterday · Thanks for confirming the delivery schedule.",
+        "Yesterday · Thanks for confirming the delivery schedule."
+      ],
+      [
+        "Today · The revised schedule is ready. The document opens in a separate sign-in window.",
+        "Today · The revised schedule is ready. The document opens in a separate sign-in window."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "cta": [
+      "View revised schedule",
+      "View revised schedule"
+    ],
+    "url": "https://review.komorebi-work.jp/schedule",
+    "kind": "elementary",
+    "previewTitle": "Work collaboration | Sign in",
+    "previewLines": [
+      "Revised delivery schedule",
+      "Sign-in required · Work account",
+      "Your work chat session is already active."
+    ],
+    "confirmLabel": "Continue sign-in",
+    "alert": "Possible business chat account takeover!",
+    "explain": [
+      "Report the unexpected sign-in request to the Service Desk. An established contact and an authentic conversation do not prove the sender is still in control of the account. Do not re-enter work credentials through the separate link. Open the approved collaboration app directly and verify the request using a separately known contact method, not a reply in the same chat. If credentials were entered, immediately report the possible takeover so the Service Desk can reset credentials, revoke active sessions and coordinate warnings to other contacts. A compromised account can expose chat history and send new phishing messages to trusted partners. No credentials are collected in this simulation.",
+      "Report the unexpected sign-in request to the Service Desk. An established contact and an authentic conversation do not prove the sender is still in control of the account. Do not re-enter work credentials through the separate link. Open the approved collaboration app directly and verify the request using a separately known contact method, not a reply in the same chat. If credentials were entered, immediately report the possible takeover so the Service Desk can reset credentials, revoke active sessions and coordinate warnings to other contacts. A compromised account can expose chat history and send new phishing messages to trusted partners. No credentials are collected in this simulation."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "Cyber Records — Chatwork account compromise and onward suspicious messages",
+      "date": "November 17–18, 2026 (incident); December 2, 2026 (initial disclosure); December 28, 2026 (municipal follow-up)",
+      "kind": "Confirmed phishing and account takeover",
+      "location": "Japan",
+      "summary": "Cyber Records confirmed that one employee entered credentials on a fake Chatwork sign-in page reached through a message impersonating a business partner. An unauthorized party gained access to the account, making chat contents and attachments accessible. Messages containing suspicious URLs were actually sent from the compromised account to some business partners and municipalities. Actual file downloads were not established; the December 11 investigation did not confirm misuse. Fukagawa City published an update on December 28.",
+      "relevance": "This fictional workplace-chat exercise places the learner on the receiving side of an established partner conversation. The original attack involved a fake sign-in page; the company confirmed onward suspicious URLs, but did not establish that those onward links used the same page. The fictional contact, link and screen illustrate the risk of propagation through a compromised trusted account.",
+      "sourceLabel": "Cyber Records — official incident disclosure (December 2, Japanese)",
+      "sourceUrl": "https://www.cyber-records.co.jp/news/announcement20261202/"
+    }
+  },
+  {
     "id": "uec-android-insurance-app-refund",
     "newSince": "2026-12-29T08:00:21Z",
     "sourceDiscovery": "Independent primary observation; not attributed to the monitored YouTube video.",
