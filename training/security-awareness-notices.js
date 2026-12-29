@@ -1,6 +1,247 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "jetro-outsourced-survey-data-breach",
+    "addedAt": "2026-12-29T00:28:33.670Z",
+    "addedBy": "manual",
+    "title": "JETRO — Third-Party Data Breach",
+    "country": "Japan",
+    "eventDate": "Dec. 20–21, 2026 (unauthorized access)",
+    "eventSortDate": "2026-12-21",
+    "published": "Dec. 28, 2026",
+    "initialDisclosure": "Dec. 28, 2026",
+    "summary": "On Dec. 28, JETRO disclosed that an outsourced survey server had been accessed without authorization on Dec. 20–21. Personal information relating to 29,122 individuals and survey responses from 6,358 companies were confirmed leaked. Exposed information included business contact details and survey-site passwords. The provider shut down the server on Dec. 21. JETRO reported the incident to the Personal Information Protection Commission (PPC) and police.",
+    "risk": "Leaked credentials and business information may enable account compromise, targeted phishing or impersonation. JETRO reported no confirmed secondary misuse as of Dec. 28; the specific method of intrusion was not disclosed.",
+    "actions": [
+      "Change the affected password and any reused passwords through verified official channels.",
+      "Treat unexpected survey-related messages and requests for credentials with caution; report suspicious contacts to the Service Desk.",
+      "Organizations should assess supplier security, minimize retained data and verify incident-response arrangements."
+    ],
+    "sources": [
+      {
+        "label": "JETRO — Official data breach announcement, Dec. 28, 2026 (Japanese)",
+        "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+      },
+      {
+        "label": "PPC — Related guidance: outsourced data breach response and supplier oversight (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      },
+      {
+        "label": "PPC — Related guidance: password reuse after a breach (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
+      }
+    ],
+    "releaseDate": "Dec. 28, 2026",
+    "releaseSortDate": "2026-12-28"
+  },
+  {
+    "id": "japan-post-bank-remittance-data-breach",
+    "title": "Japan Post Bank — International Remittance Data Breach",
+    "country": "Japan",
+    "published": "Dec. 25, 2026",
+    "summary": "Unauthorized access to Japan Post Bank's online international remittance service occurred on Dec. 20–21, 2026. The bank detected the incident on Dec. 24, suspended the service that day, and reported on Dec. 25 that 379 senders and 360 recipients were confirmed affected. The investigation is ongoing.",
+    "risk": "Confidentiality and availability risks: exposed personal and banking details may be used for targeted phishing. The bank reported no unauthorized international transfers or impact on other banking services as of Dec. 25; app-based authentication is required for the affected service.",
+    "actions": [
+      "Do not open links or attachments in unsolicited emails or SMS claiming to be from the bank.",
+      "Check account activity through official banking channels and report suspicious transactions immediately.",
+      "Follow official service updates and use only bank-approved authentication methods."
+    ],
+    "remittanceDiagram": true,
+    "newUntil": "2027-01-01T00:00:00+09:00",
+    "sources": [
+      {
+        "label": "Japan Post Bank — Official announcement, Dec. 25, 2026 (Japanese)",
+        "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+      },
+      {
+        "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
+        "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+      },
+      {
+        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
+      }
+    ],
+    "eventDate": "Dec. 20–21, 2026 (incident)",
+    "eventSortDate": "2026-12-21",
+    "initialDisclosure": "Dec. 25, 2026",
+    "releaseDate": "Dec. 25, 2026",
+    "releaseSortDate": "2026-12-25"
+  },
+  {
+    "id": "mynaportal-personal-data-possible-leak",
+    "title": "Mynaportal — Potential My Number Data Leak",
+    "country": "Japan",
+    "published": "Dec. 25, 2026",
+    "eventDate": "Dec. 19, 2026 (detected)",
+    "eventSortDate": "2026-12-19",
+    "addedAt": "2026-12-27T10:31:59.948Z",
+    "addedBy": "manual",
+    "newUntil": "2027-01-03T10:31:59.948Z",
+    "summary": "Japan's Digital Agency detected unauthorized access on Dec. 19 to electronic application systems accessible through Mynaportal and the corporate establishment one-stop service. On Dec. 25, it reported potential exposure of personal information for approximately 300,000 people, including My Number for 9,000 and bank account numbers for 11,000. The potentially exposed records include unfinished applications. The cause and affected individuals remain under investigation. The Mynaportal core and public personal authentication mechanisms were not compromised, according to the official FAQ.",
+    "risk": "The data may enable targeted phishing and impersonation. A My Number alone does not provide access to tax or pension information. No related misuse had been confirmed as of the official announcement.",
+    "actions": [
+      "Verify notices independently through official government channels; do not open unexpected links or attachments.",
+      "Never disclose passwords, PINs or bank details in response to unsolicited messages.",
+      "Use municipal counters or postal procedures while affected services remain suspended."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Potentially affected",
+          "About 300,000 people",
+          "#eed0c8"
+        ],
+        [
+          "ID",
+          "My Number (Japan’s Social Security and Tax Number)",
+          "About 9,000 people",
+          "#efdca9"
+        ],
+        [
+          "🏦",
+          "Bank account numbers",
+          "About 11,000 people",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Potential exposure reported by the Digital Agency on Dec. 25, 2026; figures may change."
+    },
+    "sources": [
+      {
+        "label": "Digital Agency — Official announcement, Dec. 25, 2026 (English)",
+        "url": "https://www.digital.go.jp/en/press/20261225_01"
+      },
+      {
+        "label": "Digital Agency — Official incident FAQ (English; agency-provided translation)",
+        "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
+      },
+      {
+        "label": "The Japan Times — Dec. 25, 2026 (English)",
+        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
+      },
+      {
+        "label": "PPC — Related guidance: protecting My Number data against unauthorized access (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq5-q11-4/"
+      }
+    ],
+    "initialDisclosure": "Dec. 25, 2026",
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The Digital Agency’s updated notice states that its My Number inquiry line will operate from 09:30 to 17:30 JST during Dec. 29–Jan. 3, but individual exposure cannot yet be confirmed. The agency aims for restoration as early as possible in January. The Foreign Ministry confirmed that domestic online passport applications remain suspended; urgent applicants can submit paper forms at passport counters, while existing applicants can check collection status through Passken.",
+        "sources": [
+          {
+            "label": "Digital Agency — Dec. 28 incident update (Japanese)",
+            "url": "https://www.digital.go.jp/press/20261225_01"
+          },
+          {
+            "label": "Ministry of Foreign Affairs — Passport service update (Dec. 28, Japanese)",
+            "url": "https://www.mofa.go.jp/mofaj/toko/passport/index.html"
+          }
+        ]
+      }
+    ],
+    "releaseDate": "Dec. 25, 2026",
+    "releaseSortDate": "2026-12-25"
+  },
+  {
+    "id": "2nd-street-checkout-payment-data-breach",
+    "addedAt": "2026-12-27T22:07:12Z",
+    "addedBy": "automatic",
+    "title": "2nd STREET — Payment Data in System Logs",
+    "country": "Japan",
+    "eventDate": "Dec. 21, 2026 (unauthorized access confirmed)",
+    "eventSortDate": "2026-12-21",
+    "published": "Dec. 25, 2026",
+    "initialDisclosure": "Dec. 23, 2026",
+    "summary": "2nd RETAILING confirmed unauthorized access to the 2nd STREET online store on Dec. 21. Its Dec. 25 disclosure identified 54,059 affected checkout records entered from June 22 to Dec. 21, including full card numbers, expiry dates, security codes and contact details. Checkout data had been recorded in system logs for six months. The investigation continues.",
+    "risk": "Exposed card data can enable payment fraud. PCI DSS Requirement 3.3.1.2 prohibits retaining card security codes after authorization, even if encrypted.",
+    "actions": [
+      "Affected customers: contact your card issuer for replacement and review transactions.",
+      "Organizations: prevent sensitive payment data from entering logs and test logging controls with test data.",
+      "Review retention and securely remove prohibited data under incident response procedures."
+    ],
+    "securityDiagram": {
+      "steps": [
+        [
+          "⚠",
+          "Checkout data retained",
+          "Card details entered into system logs",
+          "#eed0c8"
+        ],
+        [
+          "🔒",
+          "54,059 records exposed",
+          "Full card numbers and security codes",
+          "#efdca9"
+        ],
+        [
+          "✓",
+          "Prevention",
+          "Exclude sensitive data from logs",
+          "#c7e4d8"
+        ]
+      ],
+      "caption": "Illustration: payment-data minimization and logging controls."
+    },
+    "sources": [
+      {
+        "label": "2nd RETAILING — Official initial incident announcement, Dec. 23, 2026 (Japanese)",
+        "url": "https://2nd-rtl.com/news/82753/"
+      },
+      {
+        "label": "2nd RETAILING — Official Dec. 25 disclosure (English translation; TDnet distribution)",
+        "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
+      },
+      {
+        "label": "Japan Cyber Watch — Dec. 25, 2026 (English)",
+        "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026"
+      },
+      {
+        "label": "PPC — Related guidance: reportable payment-card data breaches (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "releaseDate": "Dec. 23, 2026",
+    "releaseSortDate": "2026-12-23"
+  },
+  {
+    "id": "kfc-japan-analytics-data-exposure",
+    "addedAt": "2026-12-28T08:04:42Z",
+    "addedBy": "automatic",
+    "title": "KFC Japan — Possible Data Exposure",
+    "country": "Japan",
+    "eventDate": "Dec. 18, 2026 (unauthorized access)",
+    "eventSortDate": "2026-12-18",
+    "published": "Dec. 23, 2026",
+    "initialDisclosure": "Dec. 23, 2026",
+    "summary": "KFC Japan reported on Dec. 23 that a third-party cloud analytics service was accessed without authorization on Dec. 18, detected on Dec. 19. The investigation covers up to 17.45 million app members; this is not a confirmed number of affected people. Names, contact details, and prepaid KFC Card numbers and PINs may have been exposed. Credit card numbers and app passwords were not held. Some prepaid card functions were suspended.",
+    "risk": "Exposed prepaid card credentials could enable unauthorized spending, while personal details could support convincing impersonation messages.",
+    "actions": [
+      "Monitor your prepaid card activity and report unfamiliar use via KFC’s official customer service.",
+      "Do not share PINs or follow unsolicited links claiming to offer compensation.",
+      "Organizations should minimize sensitive data in third-party analytics services and restrict and monitor access."
+    ],
+    "sources": [
+      {
+        "label": "KFC Japan — official incident notice (Dec. 23, Japanese)",
+        "url": "https://japan.kfc.co.jp/news_release/8208"
+      },
+      {
+        "label": "Japan Cyber Watch — KFC Japan analytics breach (Dec. 24, English)",
+        "url": "https://japancyberwatch.com/articles/kfc-japan-app-data-analytics-service-prepaid-card-pins-2026"
+      },
+      {
+        "label": "PPC — Related guidance: protecting personal data in outsourced cloud services (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf?v=20261017193526#page=1"
+      }
+    ],
+    "releaseDate": "Dec. 23, 2026",
+    "releaseSortDate": "2026-12-23"
+  },
+  {
     "id": "unsupported-ios-mobile-banking",
     "addedAt": "2026-12-27T04:36:50.841Z",
     "addedBy": "manual",
@@ -111,274 +352,9 @@ window.SECURITY_AWARENESS_NOTICES = [
           }
         ]
       }
-    ]
-  },
-  {
-    "id": "jetro-outsourced-survey-data-breach",
-    "addedAt": "2026-12-29T00:28:33.670Z",
-    "addedBy": "manual",
-    "title": "JETRO — Third-Party Data Breach",
-    "country": "Japan",
-    "eventDate": "Dec. 20–21, 2026 (unauthorized access)",
-    "eventSortDate": "2026-12-21",
-    "published": "Dec. 28, 2026",
-    "initialDisclosure": "Dec. 28, 2026",
-    "summary": "On Dec. 28, JETRO disclosed that an outsourced survey server had been accessed without authorization on Dec. 20–21. Personal information relating to 29,122 individuals and survey responses from 6,358 companies were confirmed leaked. Exposed information included business contact details and survey-site passwords. The provider shut down the server on Dec. 21. JETRO reported the incident to the Personal Information Protection Commission (PPC) and police.",
-    "risk": "Leaked credentials and business information may enable account compromise, targeted phishing or impersonation. JETRO reported no confirmed secondary misuse as of Dec. 28; the specific method of intrusion was not disclosed.",
-    "actions": [
-      "Change the affected password and any reused passwords through verified official channels.",
-      "Treat unexpected survey-related messages and requests for credentials with caution; report suspicious contacts to the Service Desk.",
-      "Organizations should assess supplier security, minimize retained data and verify incident-response arrangements."
     ],
-    "sources": [
-      {
-        "label": "JETRO — Official data breach announcement, Dec. 28, 2026 (Japanese)",
-        "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
-      },
-      {
-        "label": "PPC — Related guidance: outsourced data breach response and supplier oversight (Japanese)",
-        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
-      },
-      {
-        "label": "PPC — Related guidance: password reuse after a breach (Japanese)",
-        "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
-      }
-    ]
-  },
-  {
-    "id": "2nd-street-checkout-payment-data-breach",
-    "addedAt": "2026-12-27T22:07:12Z",
-    "addedBy": "automatic",
-    "title": "2nd STREET — Payment Data in System Logs",
-    "country": "Japan",
-    "eventDate": "Dec. 21, 2026 (unauthorized access confirmed)",
-    "eventSortDate": "2026-12-21",
-    "published": "Dec. 25, 2026",
-    "initialDisclosure": "Dec. 23, 2026",
-    "summary": "2nd RETAILING confirmed unauthorized access to the 2nd STREET online store on Dec. 21. Its Dec. 25 disclosure identified 54,059 affected checkout records entered from June 22 to Dec. 21, including full card numbers, expiry dates, security codes and contact details. Checkout data had been recorded in system logs for six months. The investigation continues.",
-    "risk": "Exposed card data can enable payment fraud. PCI DSS Requirement 3.3.1.2 prohibits retaining card security codes after authorization, even if encrypted.",
-    "actions": [
-      "Affected customers: contact your card issuer for replacement and review transactions.",
-      "Organizations: prevent sensitive payment data from entering logs and test logging controls with test data.",
-      "Review retention and securely remove prohibited data under incident response procedures."
-    ],
-    "securityDiagram": {
-      "steps": [
-        [
-          "⚠",
-          "Checkout data retained",
-          "Card details entered into system logs",
-          "#eed0c8"
-        ],
-        [
-          "🔒",
-          "54,059 records exposed",
-          "Full card numbers and security codes",
-          "#efdca9"
-        ],
-        [
-          "✓",
-          "Prevention",
-          "Exclude sensitive data from logs",
-          "#c7e4d8"
-        ]
-      ],
-      "caption": "Illustration: payment-data minimization and logging controls."
-    },
-    "sources": [
-      {
-        "label": "2nd RETAILING — Official initial incident announcement, Dec. 23, 2026 (Japanese)",
-        "url": "https://2nd-rtl.com/news/82753/"
-      },
-      {
-        "label": "2nd RETAILING — Official Dec. 25 disclosure (English translation; TDnet distribution)",
-        "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
-      },
-      {
-        "label": "Japan Cyber Watch — Dec. 25, 2026 (English)",
-        "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026"
-      },
-      {
-        "label": "PPC — Related guidance: reportable payment-card data breaches (Japanese)",
-        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
-      }
-    ]
-  },
-  {
-    "id": "japan-post-bank-remittance-data-breach",
-    "title": "Japan Post Bank — International Remittance Data Breach",
-    "country": "Japan",
-    "published": "Dec. 25, 2026",
-    "summary": "Unauthorized access to Japan Post Bank's online international remittance service occurred on Dec. 20–21, 2026. The bank detected the incident on Dec. 24, suspended the service that day, and reported on Dec. 25 that 379 senders and 360 recipients were confirmed affected. The investigation is ongoing.",
-    "risk": "Confidentiality and availability risks: exposed personal and banking details may be used for targeted phishing. The bank reported no unauthorized international transfers or impact on other banking services as of Dec. 25; app-based authentication is required for the affected service.",
-    "actions": [
-      "Do not open links or attachments in unsolicited emails or SMS claiming to be from the bank.",
-      "Check account activity through official banking channels and report suspicious transactions immediately.",
-      "Follow official service updates and use only bank-approved authentication methods."
-    ],
-    "remittanceDiagram": true,
-    "newUntil": "2027-01-01T00:00:00+09:00",
-    "sources": [
-      {
-        "label": "Japan Post Bank — Official announcement, Dec. 25, 2026 (Japanese)",
-        "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
-      },
-      {
-        "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
-        "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
-      },
-      {
-        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
-        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
-      }
-    ],
-    "eventDate": "Dec. 20–21, 2026 (incident)",
-    "eventSortDate": "2026-12-21",
-    "initialDisclosure": "Dec. 25, 2026"
-  },
-  {
-    "id": "mynaportal-personal-data-possible-leak",
-    "title": "Mynaportal — Potential My Number Data Leak",
-    "country": "Japan",
-    "published": "Dec. 25, 2026",
-    "eventDate": "Dec. 19, 2026 (detected)",
-    "eventSortDate": "2026-12-19",
-    "addedAt": "2026-12-27T10:31:59.948Z",
-    "addedBy": "manual",
-    "newUntil": "2027-01-03T10:31:59.948Z",
-    "summary": "Japan's Digital Agency detected unauthorized access on Dec. 19 to electronic application systems accessible through Mynaportal and the corporate establishment one-stop service. On Dec. 25, it reported potential exposure of personal information for approximately 300,000 people, including My Number for 9,000 and bank account numbers for 11,000. The potentially exposed records include unfinished applications. The cause and affected individuals remain under investigation. The Mynaportal core and public personal authentication mechanisms were not compromised, according to the official FAQ.",
-    "risk": "The data may enable targeted phishing and impersonation. A My Number alone does not provide access to tax or pension information. No related misuse had been confirmed as of the official announcement.",
-    "actions": [
-      "Verify notices independently through official government channels; do not open unexpected links or attachments.",
-      "Never disclose passwords, PINs or bank details in response to unsolicited messages.",
-      "Use municipal counters or postal procedures while affected services remain suspended."
-    ],
-    "securityDiagram": {
-      "steps": [
-        [
-          "⚠",
-          "Potentially affected",
-          "About 300,000 people",
-          "#eed0c8"
-        ],
-        [
-          "ID",
-          "My Number (Japan’s Social Security and Tax Number)",
-          "About 9,000 people",
-          "#efdca9"
-        ],
-        [
-          "🏦",
-          "Bank account numbers",
-          "About 11,000 people",
-          "#c7e4d8"
-        ]
-      ],
-      "caption": "Potential exposure reported by the Digital Agency on Dec. 25, 2026; figures may change."
-    },
-    "sources": [
-      {
-        "label": "Digital Agency — Official announcement, Dec. 25, 2026 (English)",
-        "url": "https://www.digital.go.jp/en/press/20261225_01"
-      },
-      {
-        "label": "Digital Agency — Official incident FAQ (English; agency-provided translation)",
-        "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
-      },
-      {
-        "label": "The Japan Times — Dec. 25, 2026 (English)",
-        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
-      },
-      {
-        "label": "PPC — Related guidance: protecting My Number data against unauthorized access (Japanese)",
-        "url": "https://www.ppc.go.jp/all_faq_index/faq5-q11-4/"
-      }
-    ],
-    "initialDisclosure": "Dec. 25, 2026",
-    "followUps": [
-      {
-        "date": "2026-12-28",
-        "summary": "The Digital Agency’s updated notice states that its My Number inquiry line will operate from 09:30 to 17:30 JST during Dec. 29–Jan. 3, but individual exposure cannot yet be confirmed. The agency aims for restoration as early as possible in January. The Foreign Ministry confirmed that domestic online passport applications remain suspended; urgent applicants can submit paper forms at passport counters, while existing applicants can check collection status through Passken.",
-        "sources": [
-          {
-            "label": "Digital Agency — Dec. 28 incident update (Japanese)",
-            "url": "https://www.digital.go.jp/press/20261225_01"
-          },
-          {
-            "label": "Ministry of Foreign Affairs — Passport service update (Dec. 28, Japanese)",
-            "url": "https://www.mofa.go.jp/mofaj/toko/passport/index.html"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "kfc-japan-analytics-data-exposure",
-    "addedAt": "2026-12-28T08:04:42Z",
-    "addedBy": "automatic",
-    "title": "KFC Japan — Possible Data Exposure",
-    "country": "Japan",
-    "eventDate": "Dec. 18, 2026 (unauthorized access)",
-    "eventSortDate": "2026-12-18",
-    "published": "Dec. 23, 2026",
-    "initialDisclosure": "Dec. 23, 2026",
-    "summary": "KFC Japan reported on Dec. 23 that a third-party cloud analytics service was accessed without authorization on Dec. 18, detected on Dec. 19. The investigation covers up to 17.45 million app members; this is not a confirmed number of affected people. Names, contact details, and prepaid KFC Card numbers and PINs may have been exposed. Credit card numbers and app passwords were not held. Some prepaid card functions were suspended.",
-    "risk": "Exposed prepaid card credentials could enable unauthorized spending, while personal details could support convincing impersonation messages.",
-    "actions": [
-      "Monitor your prepaid card activity and report unfamiliar use via KFC’s official customer service.",
-      "Do not share PINs or follow unsolicited links claiming to offer compensation.",
-      "Organizations should minimize sensitive data in third-party analytics services and restrict and monitor access."
-    ],
-    "sources": [
-      {
-        "label": "KFC Japan — official incident notice (Dec. 23, Japanese)",
-        "url": "https://japan.kfc.co.jp/news_release/8208"
-      },
-      {
-        "label": "Japan Cyber Watch — KFC Japan analytics breach (Dec. 24, English)",
-        "url": "https://japancyberwatch.com/articles/kfc-japan-app-data-analytics-service-prepaid-card-pins-2026"
-      },
-      {
-        "label": "PPC — Related guidance: protecting personal data in outsourced cloud services (Japanese)",
-        "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf?v=20261017193526#page=1"
-      }
-    ]
-  },
-  {
-    "id": "japan-year-end-cybersecurity-advisory-2026",
-    "addedAt": "2026-12-28T20:06:38Z",
-    "addedBy": "automatic",
-    "title": "Year-End Holiday — Cybersecurity Precautions",
-    "country": "Japan",
-    "eventDate": "Dec. 17, 2026 (joint advisory issued)",
-    "eventSortDate": "2026-12-17",
-    "published": "Dec. 17, 2026 (official advisory); Dec. 23, 2026 (report)",
-    "initialDisclosure": "Dec. 17, 2026",
-    "summary": "Japan’s Information-technology Promotion Agency (IPA) and National Cybersecurity Office (NCO) issued joint holiday security guidance on Dec. 17 following repeated data breaches. On Dec. 25, the Prime Minister instructed ministries to reconfirm holiday response arrangements and urge organizations to review safeguards and report suspicious activity. This is a preventive advisory, not a new incident.",
-    "risk": "Reduced staffing can delay detection and response. Newly disclosed vulnerabilities, exposed systems and excessive access permissions can contribute to data loss or service disruption.",
-    "actions": [
-      "Confirm emergency contacts, backup personnel and incident escalation arrangements, including service providers.",
-      "Review internet-facing assets and apply urgent patches or mitigations. Management may temporarily suspend nonessential systems if risks cannot be managed.",
-      "Monitor alerts and logs, minimize unnecessary data retention and report suspicious activity promptly to the Service Desk."
-    ],
-    "sources": [
-      {
-        "label": "The Japan Times — Holiday cybersecurity precautions (Dec. 23, English)",
-        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japan-new-years-cyberattacks-businesses/"
-      },
-      {
-        "label": "IPA / NCO — Joint year-end holiday advisory (Dec. 17, Japanese)",
-        "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
-      },
-      {
-        "label": "Prime Minister’s Office — Cybersecurity Strategic Headquarters (Dec. 25, English)",
-        "url": "https://japan.kantei.go.jp/105/actions/202612/25security.html"
-      },
-      {
-        "label": "PPC — Related guidance: breach prevention and security awareness (Japanese)",
-        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
-      }
-    ]
+    "releaseDate": "Dec. 22, 2026",
+    "releaseSortDate": "2026-12-22"
   },
   {
     "id": "fake-executive-line-invitation",
@@ -437,7 +413,47 @@ window.SECURITY_AWARENESS_NOTICES = [
         ]
       ],
       "caption": "Illustration: executive impersonation and unauthorized messaging requests."
-    }
+    },
+    "releaseDate": "Dec. 19, 2026",
+    "releaseSortDate": "2026-12-19"
+  },
+  {
+    "id": "japan-year-end-cybersecurity-advisory-2026",
+    "addedAt": "2026-12-28T20:06:38Z",
+    "addedBy": "automatic",
+    "title": "Year-End Holiday — Cybersecurity Precautions",
+    "country": "Japan",
+    "eventDate": "Dec. 17, 2026 (joint advisory issued)",
+    "eventSortDate": "2026-12-17",
+    "published": "Dec. 17, 2026 (official advisory); Dec. 23, 2026 (report)",
+    "initialDisclosure": "Dec. 17, 2026",
+    "summary": "Japan’s Information-technology Promotion Agency (IPA) and National Cybersecurity Office (NCO) issued joint holiday security guidance on Dec. 17 following repeated data breaches. On Dec. 25, the Prime Minister instructed ministries to reconfirm holiday response arrangements and urge organizations to review safeguards and report suspicious activity. This is a preventive advisory, not a new incident.",
+    "risk": "Reduced staffing can delay detection and response. Newly disclosed vulnerabilities, exposed systems and excessive access permissions can contribute to data loss or service disruption.",
+    "actions": [
+      "Confirm emergency contacts, backup personnel and incident escalation arrangements, including service providers.",
+      "Review internet-facing assets and apply urgent patches or mitigations. Management may temporarily suspend nonessential systems if risks cannot be managed.",
+      "Monitor alerts and logs, minimize unnecessary data retention and report suspicious activity promptly to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "The Japan Times — Holiday cybersecurity precautions (Dec. 23, English)",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japan-new-years-cyberattacks-businesses/"
+      },
+      {
+        "label": "IPA / NCO — Joint year-end holiday advisory (Dec. 17, Japanese)",
+        "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+      },
+      {
+        "label": "Prime Minister’s Office — Cybersecurity Strategic Headquarters (Dec. 25, English)",
+        "url": "https://japan.kantei.go.jp/105/actions/202612/25security.html"
+      },
+      {
+        "label": "PPC — Related guidance: breach prevention and security awareness (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
+      }
+    ],
+    "releaseDate": "Dec. 17, 2026",
+    "releaseSortDate": "2026-12-17"
   },
   {
     "id": "wordpress-hosting-wadax-japan",
@@ -507,7 +523,9 @@ window.SECURITY_AWARENESS_NOTICES = [
           }
         ]
       }
-    ]
+    ],
+    "releaseDate": "Dec. 10, 2026",
+    "releaseSortDate": "2026-12-10"
   },
   {
     "id": "php-vulnerability-attacks-japan",
@@ -569,7 +587,9 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)",
     "eventSortDate": "2026-10-21",
-    "initialDisclosure": "July 5, 2024"
+    "initialDisclosure": "July 5, 2024",
+    "releaseDate": "Oct. 21, 2026",
+    "releaseSortDate": "2026-10-21"
   },
   {
     "id": "gmo-desktop-cloud-service-closure",
@@ -601,7 +621,9 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "Oct. 20, 2026 (incident detected)",
     "eventSortDate": "2026-10-20",
-    "initialDisclosure": "Oct. 21, 2026"
+    "initialDisclosure": "Oct. 21, 2026",
+    "releaseDate": "Oct. 21, 2026",
+    "releaseSortDate": "2026-10-21"
   },
   {
     "id": "claude-mythos-ai-cyber-risk-japan",
@@ -659,7 +681,9 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "July 2026 (evaluation incident)",
     "eventSortDate": "2026-07",
-    "initialDisclosure": "May 18, 2026"
+    "initialDisclosure": "May 18, 2026",
+    "releaseDate": "May 18, 2026",
+    "releaseSortDate": "2026-05-18"
   },
   {
     "id": "apache-log4j-log4shell-japan",
@@ -713,7 +737,9 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "Dec. 2021 (attacks observed)",
     "eventSortDate": "2021-12",
-    "initialDisclosure": "Dec. 11, 2021"
+    "initialDisclosure": "Dec. 11, 2021",
+    "releaseDate": "Dec. 11, 2021",
+    "releaseSortDate": "2021-12-11"
   },
   {
     "id": "apache-struts-2-japan-payment-breach",
@@ -776,7 +802,9 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "eventDate": "Mar. 8–9, 2017 (historical incident)",
     "eventSortDate": "2017-03-09",
-    "initialDisclosure": "Mar. 10, 2017"
+    "initialDisclosure": "Mar. 10, 2017",
+    "releaseDate": "Mar. 10, 2017",
+    "releaseSortDate": "2017-03-10"
   }
 ];
 (() => {
@@ -789,8 +817,8 @@ function breachDiagram(){const f=el('figure','figure');const panel=el('div','bre
 function remittanceDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const card=(icon,label,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const m=el('span','',icon);m.setAttribute('aria-hidden','true');m.style.cssText='font-size:23px;text-align:center';const body=el('div','');const h=el('strong','',label);h.style.cssText='display:block;font-size:14px;line-height:1.3';const d=el('div','',detail);d.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';body.append(h,d);c.append(m,body);return c;};panel.append(card('⚠','Data exposed','379 senders and 360 recipients confirmed affected','#eed0c8'),card('🔒','App authentication required','No unauthorized international transfers reported as of Dec. 25','#c7e4d8'),card('⏸','Service suspended','International remittance website unavailable from Dec. 24','#efdca9'));f.append(panel,el('figcaption','caption','Reported status as of Dec. 25, 2026.'));return f;}
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
-// Order by verified event date, preserving the precision recorded in eventSortDate.
-const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.eventSortDate||'').localeCompare(String(a.eventSortDate||'')));
+// Order by the first verified public release date; incident and follow-up dates remain separate.
+const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
 function appendFollowUps(article,n){
  if(!Array.isArray(n.followUps)||!n.followUps.length)return;
  const area=el('section','follow-up-area');area.append(el('h3','','Follow-up Updates'));
@@ -809,7 +837,7 @@ articleIllustrations.set('jetro-outsourced-survey-data-breach',{label:'Compromis
 articleIllustrations.set('kfc-japan-analytics-data-exposure',{label:'Prepaid card and exposed data',index:1});
 articleIllustrations.set('japan-year-end-cybersecurity-advisory-2026',{label:'Internet-facing system security warning',index:6});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.eventDate)headerCopy.append(el('p','published','Event date: '+n.eventDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
