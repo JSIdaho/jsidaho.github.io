@@ -1,6 +1,76 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "uec-android-insurance-app-refund",
+    "newSince": "2026-12-29T08:00:21Z",
+    "sourceDiscovery": "Independent primary observation; not attributed to the monitored YouTube video.",
+    "category": [
+      "Email · Android app impersonation",
+      "Email · Android app impersonation"
+    ],
+    "channel": "email",
+    "label": [
+      "Unverified Android app",
+      "Unverified Android app"
+    ],
+    "subject": [
+      "Health insurance benefit — application notice",
+      "Health insurance benefit — application notice"
+    ],
+    "name": [
+      "Aoi Health Insurance · Member Services",
+      "Aoi Health Insurance · Member Services"
+    ],
+    "email": "benefits@aoi-hoken.jp",
+    "replyTo": "benefits@aoi-hoken.jp",
+    "time": "09:10",
+    "phishing": true,
+    "body": [
+      [
+        "Your benefit statement is ready.",
+        "Your benefit statement is ready."
+      ],
+      [
+        "View the statement using the Android member app.",
+        "View the statement using the Android member app."
+      ]
+    ],
+    "signature": [
+      "Member Services | Aoi Health Insurance",
+      "Member Services | Aoi Health Insurance"
+    ],
+    "cta": [
+      "View benefit statement",
+      "View benefit statement"
+    ],
+    "url": "https://member.aoi-hoken.jp/benefits",
+    "kind": "elementary",
+    "previewTitle": "Aoi Health Insurance | Member app",
+    "previewLines": [
+      "Device: Company-managed Android phone",
+      "Aoi Benefits · Android application",
+      "Package: AoiBenefits.apk",
+      "App source: Direct browser download (outside the managed app catalog)"
+    ],
+    "confirmLabel": "Install app",
+    "alert": "Possible Android device compromise!",
+    "explain": [
+      "Report the unsolicited notice to the Service Desk. An Android APK distributed from a website is not an approved app-store installation. Do not install it or override the device's security warnings. Check benefit information through a separately verified insurer contact and use only the company-approved app catalog. If you already installed an unknown app, stop using the device for sensitive activity, isolate it from networks if safe, preserve evidence, and contact the Service Desk. No app was downloaded or installed in this simulation.",
+      "Report the unsolicited notice to the Service Desk. An Android APK distributed from a website is not an approved app-store installation. Do not install it or override the device's security warnings. Check benefit information through a separately verified insurer contact and use only the company-approved app catalog. If you already installed an unknown app, stop using the device for sensitive activity, isolate it from networks if safe, preserve evidence, and contact the Service Desk. No app was downloaded or installed in this simulation."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "Japan — National Health Insurance impersonation delivering Android malware",
+      "date": "December 28, 2026 (observed and published)",
+      "kind": "Observed malware-delivery campaign",
+      "location": "Japan",
+      "summary": "The University of Electro-Communications Information Technology Center confirmed that fraudulent emails impersonating Japan's National Health Insurance had reached university email addresses. The messages used refund and payment-account pretexts; the links led to malware distribution sites intended to induce Android malware installation. The notice did not report confirmed device infections or financial losses.",
+      "relevance": "This fictional insurer notice focuses on the decision not to install an Android package from an unverified website or bypass managed-device app approval. The app, sender and preview are fictional; the notice does not identify the actual package or confirm its installation.",
+      "sourceLabel": "The University of Electro-Communications — observed Android malware emails (Japanese)",
+      "sourceUrl": "https://www.cc.uec.ac.jp/blogs/news/2026/12/20261228kokuhomalspam.html"
+    }
+  },
+  {
     "id": "fake-executive-line-invitation",
     "newSince": "2026-12-28T05:42:39.220Z",
     "channel": "email",
