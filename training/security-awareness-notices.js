@@ -658,6 +658,52 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
+    "id": "talentx-mytalent-crm-data-breach",
+    "title": "TalentX — Recruitment Data Breach",
+    "releaseDate": "Dec. 21, 2026",
+    "releaseSortDate": "2026-12-21",
+    "eventDate": "Dec. 20, 2026 (unauthorized access detected)",
+    "eventSortDate": "2026-12-20",
+    "summary": "TalentX confirmed that applicants' personal data was stolen from MyTalent CRM, a recruitment management service. Exposed records included names, contact details, dates of birth and employment information. TalentX reported the incident orally to Japan's Personal Information Protection Commission (PPC) on Dec. 21, blocked the access route, reset affected system credentials and restored service.",
+    "risk": "Stolen recruitment details can make impersonation convincing. Data deleted by a customer may still remain in a supplier's database.",
+    "actions": [
+      "Verify unexpected recruitment messages through known contact channels.",
+      "Never provide passwords or financial details in response to unsolicited requests.",
+      "Confirm supplier retention and deletion practices, and monitor privileged access."
+    ],
+    "sources": [
+      {
+        "label": "TalentX — Initial incident announcement, Dec. 21 (Japanese)",
+        "url": "https://talentx.co.jp/news/info/n261221"
+      },
+      {
+        "label": "TalentX — Confirmed data exposure and PPC report, Dec. 22 (Japanese)",
+        "url": "https://talentx.co.jp/news/info/n261222"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "Mitsui Sumitomo Insurance disclosed up to 21,159 affected records, including 8,725 deleted from its system but retained in the supplier's database. Aioi Nissay Dowa Insurance disclosed up to 1,729 records, including 106 similarly retained. Both figures refer to their respective applicant records, not the incident-wide total.",
+        "sources": [
+          {
+            "label": "Mitsui Sumitomo Insurance — Official disclosure (Japanese)",
+            "url": "https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf"
+          },
+          {
+            "label": "Aioi Nissay Dowa Insurance — Official disclosure (Japanese)",
+            "url": "https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122901543.pdf"
+          }
+        ]
+      }
+    ],
+    "country": "Japan",
+    "published": "Dec. 21, 2026",
+    "initialDisclosure": "Dec. 21, 2026",
+    "addedAt": "2026-12-29T23:46:39.058Z",
+    "addedBy": "manual"
+  },
+  {
     "id": "fake-executive-line-invitation",
     "relatedExercise": {
       "id": "fake-executive-line-invitation",
@@ -880,6 +926,48 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
       }
     ]
+  },
+  {
+    "id": "nhn-techorus-data-center-breach",
+    "title": "NHN Techorus — Data Center Breach",
+    "releaseDate": "Dec. 7, 2026",
+    "releaseSortDate": "2026-12-07",
+    "eventDate": "From Dec. 6, 2026 (intrusion identified)",
+    "eventSortDate": "2026-12-06",
+    "summary": "NHN Techorus reported unauthorized access to data center management servers. Stolen customer credentials and a flaw in a management application allowed the compromise to spread. Twelve managed hosting customers and 34 mail delivery customers were identified as affected. Credentials and some personal data were exposed or potentially exposed. NHN submitted a preliminary report to Japan's PPC on Dec. 11.",
+    "risk": "Shared administrative access can spread a breach from one customer environment to others.",
+    "actions": [
+      "Use least privilege and separate customer environments and administrative accounts.",
+      "Rotate exposed credentials and review access logs.",
+      "Follow verified service-provider recovery notices."
+    ],
+    "sources": [
+      {
+        "label": "NHN Techorus — Incident updates and initial disclosure (Japanese)",
+        "url": "https://nhn-techorus.com/support/detail/QsLiJWT9"
+      },
+      {
+        "label": "NHN Techorus — Fourth report: scope, cause and PPC report (Japanese)",
+        "url": "https://nhn-techorus.com/support/detail/2026_1218_1"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "The fifth report confirmed no new intrusion in the management environment since the fourth report. Unverified equipment remains isolated, the investigation continues, and the next update is expected in January.",
+        "sources": [
+          {
+            "label": "NHN Techorus — Fifth report (Japanese)",
+            "url": "https://nhn-techorus.com/support/detail/2026_1229_1"
+          }
+        ]
+      }
+    ],
+    "country": "Japan",
+    "published": "Dec. 7, 2026",
+    "initialDisclosure": "Dec. 7, 2026",
+    "addedAt": "2026-12-29T23:46:39.058Z",
+    "addedBy": "manual"
   },
   {
     "id": "digital-agency-gss-file-sharing-possible-leak",
@@ -1124,6 +1212,100 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf"
       }
     ]
+  },
+  {
+    "id": "sagawa-express-shipment-tracking-data-breach",
+    "title": "Sagawa Express — Parcel Tracking Data Exposure",
+    "releaseDate": "Sep. 30, 2026",
+    "releaseSortDate": "2026-09-30",
+    "eventDate": "Sep. 30, 2026 (unauthorized access detected)",
+    "eventSortDate": "2026-09-30",
+    "summary": "Sagawa Express detected unauthorized access to its parcel tracking website. Shipping records may have been exposed, including names, addresses and telephone numbers. Sagawa submitted a preliminary report to Japan's PPC on Oct. 1 and restored its tracking service on Oct. 23 after security checks.",
+    "risk": "Exposed delivery details may be used in convincing parcel-related phishing messages or calls.",
+    "actions": [
+      "Check delivery status directly on the official carrier website.",
+      "Do not enter payment details or passwords using unexpected message links.",
+      "Review third-party delivery data handling and incident notifications."
+    ],
+    "sources": [
+      {
+        "label": "Sagawa Express — Fifth report and PPC report (Japanese)",
+        "url": "https://www2.sagawa-exp.co.jp/information/detail/430/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "Mitani Corporation and Tokyo Yakult Swallows disclosed possible exposure of their customers' shipping information. Neither gave a customer count. Sagawa's earlier PPC report is confirmed; a separate completed report by each customer organization was not verified.",
+        "sources": [
+          {
+            "label": "Mitani Corporation — Official disclosure (Japanese)",
+            "url": "https://www.mitani-corp.co.jp/release/%E9%85%8D%E9%80%81%E5%A7%94%E8%A8%97%E5%85%88%EF%BC%88%E4%BD%90%E5%B7%9D%E6%80%A5%E4%BE%BF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%EF%BC%89%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA%E7%94%9F%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+          },
+          {
+            "label": "Tokyo Yakult Swallows — Official disclosure (Japanese)",
+            "url": "https://www.yakult-swallows.co.jp/news/detail/32809"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "summary": "The Tokyo Metropolitan Government disclosed that about 220 contact-person names from a medical testing support program were potentially exposed, including one home address. Actual leakage was not confirmed.",
+        "sources": [
+          {
+            "label": "Tokyo Metropolitan Government — Official disclosure (Japanese)",
+            "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/12/2026122801"
+          }
+        ]
+      }
+    ],
+    "country": "Japan",
+    "published": "Sep. 30, 2026",
+    "initialDisclosure": "Sep. 30, 2026",
+    "addedAt": "2026-12-29T23:46:39.058Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fines-reservation-system-data-breach",
+    "title": "Fines — Reservation System Data Breach",
+    "releaseDate": "Sep. 25, 2026",
+    "releaseSortDate": "2026-09-25",
+    "eventDate": "Sep. 21–22, 2026 (unauthorized access confirmed)",
+    "eventSortDate": "2026-09-22",
+    "summary": "Fines disclosed unauthorized access to its Itsuaki and TSUNAGU booking systems. The investigation identified 1,542,254 affected customer registration records, including possible duplicates. Names, contact details, booking information and customer notes were involved. Software flaws and insufficient access controls and monitoring contributed to the incident. A final investigation report was submitted to Japan's PPC on Nov. 20.",
+    "risk": "Booking records and sensitive notes can expose private customer information and increase impersonation risk.",
+    "actions": [
+      "Restrict access to customer records and avoid unnecessary sensitive notes.",
+      "Fix application flaws, test access controls and monitor unusual activity.",
+      "Verify unexpected messages from booking services through trusted channels."
+    ],
+    "sources": [
+      {
+        "label": "Fines — Initial incident notice, Sep. 25 (Japanese)",
+        "url": "https://e-tenki.co.jp/news/reserve-system-incident/"
+      },
+      {
+        "label": "Fines — Investigation results and PPC report, Nov. 20 (Japanese)",
+        "url": "https://e-tenki.co.jp/news/reserve-system-incident-final/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "Fines disclosed that a list of registered stores was also obtained on Sep. 21, potentially including contact details for individual business owners or staff. The additional record count was not disclosed. Fines submitted a further report to the PPC that day; no related secondary harm had been confirmed.",
+        "sources": [
+          {
+            "label": "Fines — Dec. 29 update and additional PPC report (Japanese)",
+            "url": "https://e-tenki.co.jp/news/reserve-system-incident-final/"
+          }
+        ]
+      }
+    ],
+    "country": "Japan",
+    "published": "Sep. 25, 2026",
+    "initialDisclosure": "Sep. 25, 2026",
+    "addedAt": "2026-12-29T23:46:39.058Z",
+    "addedBy": "manual"
   },
   {
     "id": "japan-publisher-ai-fabricated-citations",
