@@ -758,6 +758,74 @@ window.SECURITY_AWARENESS_NOTICES = [
     "releaseSortDate": "2026-05-18"
   },
   {
+    "id": "japan-scs-evaluation-policy-2026",
+    "addedAt": "2026-12-29T03:30:07.952Z",
+    "addedBy": "manual",
+    "title": "Japan — Supply Chain Security Evaluation (SCS)",
+    "country": "Japan",
+    "eventDate": "Mar. 27, 2026 (final policy)",
+    "eventSortDate": "2026-03-27",
+    "published": "Mar. 27, 2026",
+    "initialDisclosure": "Mar. 27, 2026",
+    "releaseDate": "Mar. 27, 2026",
+    "releaseSortDate": "2026-03-27",
+    "summary": "Japan's Ministry of Economy, Trade and Industry (METI) and National Cybersecurity Office announced a policy for the Supply Chain Security (SCS) evaluation system. It uses common security criteria to help customers and suppliers assess security controls. The voluntary scheme is planned to start around the end of fiscal year 2026 (March 2027).",
+    "risk": "Weak supplier controls can expose the entire supply chain. Misleading claims about mandatory certification can cause unnecessary costs.",
+    "actions": [
+      "Review official requirements and planned implementation dates.",
+      "Assess supplier risks and agree on suitable security controls.",
+      "Verify claims about mandatory certification with METI."
+    ],
+    "sources": [
+      {
+        "label": "METI — Final SCS evaluation system policy (Japanese)",
+        "url": "https://www.meti.go.jp/press/2025/03/20260327001/20260327001.html"
+      },
+      {
+        "label": "METI — Official SCS scheme information (Japanese)",
+        "url": "https://www.meti.go.jp/policy/netsecurity/scs.html"
+      },
+      {
+        "label": "METI — Warning about misleading SCS solicitations (Japanese)",
+        "url": "https://www.meti.go.jp/policy/netsecurity/20260427_scs.html"
+      }
+    ]
+  },
+  {
+    "id": "asahi-group-ransomware-2025",
+    "addedAt": "2026-12-29T03:30:07.952Z",
+    "addedBy": "manual",
+    "title": "Asahi Group — Ransomware and Data Exposure",
+    "country": "Japan",
+    "eventDate": "Sep. 29, 2025",
+    "eventSortDate": "2025-09-29",
+    "published": "Sep. 29, 2025",
+    "initialDisclosure": "Sep. 29, 2025",
+    "releaseDate": "Sep. 29, 2025",
+    "releaseSortDate": "2025-09-29",
+    "summary": "Asahi Group's ransomware attack disrupted orders, shipments and customer service in Japan. It reported the incident to Japan's Personal Information Protection Commission (PPC) on Sep. 30. By Feb. 18, 2026, 115,513 personal information records were confirmed exposed. A July 2026 review expanded the scope of possible exposure.",
+    "risk": "Compromised network equipment and stolen data can disrupt operations and enable further fraud.",
+    "actions": [
+      "Secure and monitor network devices.",
+      "Maintain tested, isolated backups and recovery plans.",
+      "Report suspected data exposure promptly."
+    ],
+    "sources": [
+      {
+        "label": "Asahi Group — Initial cyberattack notice (English)",
+        "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20250929-0202.html"
+      },
+      {
+        "label": "Asahi Group — Investigation, PPC reports and prevention measures (English)",
+        "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20260218-0201.html"
+      },
+      {
+        "label": "Asahi Group — July 2026 exposure update (English)",
+        "url": "https://www.asahigroup-holdings.com/en/newsroom/detail/20260717-0201.html"
+      }
+    ]
+  },
+  {
     "id": "apache-log4j-log4shell-japan",
     "title": "Apache Log4j — Log4Shell Attacks in Japan",
     "country": "Japan / Global",
