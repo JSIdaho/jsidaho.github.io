@@ -134,6 +134,14 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "JETRO — Official data breach announcement, Dec. 28, 2026 (Japanese)",
         "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+      },
+      {
+        "label": "PPC — Related guidance: outsourced data breach response and supplier oversight (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      },
+      {
+        "label": "PPC — Related guidance: password reuse after a breach (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
       }
     ]
   },
@@ -189,6 +197,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Japan Cyber Watch — Dec. 25, 2026 (English)",
         "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026"
+      },
+      {
+        "label": "PPC — Related guidance: reportable payment-card data breaches (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
       }
     ]
   },
@@ -214,6 +226,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
         "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+      },
+      {
+        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
       }
     ],
     "eventDate": "Dec. 20–21, 2026 (incident)",
@@ -272,6 +288,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "The Japan Times — Dec. 25, 2026 (English)",
         "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
+      },
+      {
+        "label": "PPC — Related guidance: protecting My Number data against unauthorized access (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq5-q11-4/"
       }
     ],
     "initialDisclosure": "Dec. 25, 2026",
@@ -317,6 +337,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Japan Cyber Watch — KFC Japan analytics breach (Dec. 24, English)",
         "url": "https://japancyberwatch.com/articles/kfc-japan-app-data-analytics-service-prepaid-card-pins-2026"
+      },
+      {
+        "label": "PPC — Related guidance: protecting personal data in outsourced cloud services (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf?v=20261017193526#page=1"
       }
     ]
   },
@@ -349,6 +373,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Prime Minister’s Office — Cybersecurity Strategic Headquarters (Dec. 25, English)",
         "url": "https://japan.kantei.go.jp/105/actions/202612/25security.html"
+      },
+      {
+        "label": "PPC — Related guidance: breach prevention and security awareness (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
       }
     ]
   },
@@ -381,6 +409,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Zao Town — official impersonation warning (Japanese)",
         "url": "https://town.zao.miyagi.jp/news/shinchaku_zaoumachi/20261222.html"
+      },
+      {
+        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
       }
     ],
     "securityDiagram": {
@@ -451,6 +483,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
         "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
+      },
+      {
+        "label": "PPC — Related guidance: patching and oversight of outsourced website maintenance (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
       }
     ],
     "eventDate": "Dec. 3, 2026 (incident began)",
@@ -525,6 +561,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "JPCERT/CC — PHP vulnerabilities, Dec. 18, 2026 (Japanese)",
         "url": "https://www.jpcert.or.jp/newsflash/2026121801.html"
+      },
+      {
+        "label": "PPC — Related case: exploitation of unsupported PHP, FY2024 Q4 supervision report, case 18 (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/250611_shiryou-2-1.pdf#page=5"
       }
     ],
     "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)",
@@ -665,6 +705,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "JPCERT/CC — Log4j alert (English)",
         "url": "https://www.jpcert.or.jp/english/at/2021/at210050.html"
+      },
+      {
+        "label": "PPC — Related guidance: software inventory and vulnerability management (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
       }
     ],
     "eventDate": "Dec. 2021 (attacks observed)",
@@ -724,6 +768,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "IIJ — Internet Infrastructure Review Vol. 35, Table 2 (English)",
         "url": "https://www.iij.ad.jp/en/dev/iir/pdf/iir_vol35_infra_EN.pdf#page=18"
+      },
+      {
+        "label": "PPC — FY2016 annual report: GMO Payment Gateway breach and corrective measures (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/personal_sekougaiyou_28ppc.pdf#page=52"
       }
     ],
     "eventDate": "Mar. 8–9, 2017 (historical incident)",
