@@ -25,7 +25,11 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "JETRO — Official data breach announcement, Dec. 28, 2026 (Japanese)",
         "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
-      },
+      }
+    ],
+    "releaseDate": "Dec. 28, 2026",
+    "releaseSortDate": "2026-12-28",
+    "relatedReferences": [
       {
         "label": "PPC — Related guidance: outsourced data breach response and supplier oversight (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
@@ -34,9 +38,7 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: password reuse after a breach (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
       }
-    ],
-    "releaseDate": "Dec. 28, 2026",
-    "releaseSortDate": "2026-12-28"
+    ]
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
@@ -64,17 +66,19 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Japan Post Bank — Official press release, Dec. 25, 2026 (Japanese)",
         "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
-      },
-      {
-        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
-        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
       }
     ],
     "eventDate": "Dec. 20–21, 2026 (incident)",
     "eventSortDate": "2026-12-21",
     "initialDisclosure": "Dec. 25, 2026",
     "releaseDate": "Dec. 25, 2026",
-    "releaseSortDate": "2026-12-25"
+    "releaseSortDate": "2026-12-25",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
+      }
+    ]
   },
   {
     "id": "mynaportal-personal-data-possible-leak",
@@ -126,16 +130,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
       },
       {
-        "label": "Digital Agency — About My Number (English)",
-        "url": "https://www.digital.go.jp/en/policies/mynumber/explanation"
-      },
-      {
         "label": "The Japan Times — Dec. 25, 2026 (English)",
         "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
-      },
-      {
-        "label": "PPC — Related guidance: protecting My Number data against unauthorized access (Japanese)",
-        "url": "https://www.ppc.go.jp/all_faq_index/faq5-q11-4/"
       }
     ],
     "initialDisclosure": "Dec. 25, 2026",
@@ -156,7 +152,17 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "releaseDate": "Dec. 25, 2026",
-    "releaseSortDate": "2026-12-25"
+    "releaseSortDate": "2026-12-25",
+    "relatedReferences": [
+      {
+        "label": "Digital Agency — About My Number (English)",
+        "url": "https://www.digital.go.jp/en/policies/mynumber/explanation"
+      },
+      {
+        "label": "PPC — Related guidance: protecting My Number data against unauthorized access (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq5-q11-4/"
+      }
+    ]
   },
   {
     "id": "2nd-street-checkout-payment-data-breach",
@@ -210,14 +216,16 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "2nd RETAILING — Official initial incident announcement, Dec. 23, 2026 (Japanese)",
         "url": "https://2nd-rtl.com/news/82753/"
-      },
+      }
+    ],
+    "releaseDate": "Dec. 23, 2026",
+    "releaseSortDate": "2026-12-23",
+    "relatedReferences": [
       {
         "label": "PPC — Related guidance: reportable payment-card data breaches (Japanese)",
         "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
       }
-    ],
-    "releaseDate": "Dec. 23, 2026",
-    "releaseSortDate": "2026-12-23"
+    ]
   },
   {
     "id": "kfc-japan-analytics-data-exposure",
@@ -244,14 +252,16 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "KFC Japan — official incident notice (Dec. 23, Japanese)",
         "url": "https://japan.kfc.co.jp/news_release/8208"
-      },
+      }
+    ],
+    "releaseDate": "Dec. 23, 2026",
+    "releaseSortDate": "2026-12-23",
+    "relatedReferences": [
       {
         "label": "PPC — Related guidance: protecting personal data in outsourced cloud services (Japanese)",
         "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf?v=20261017193526#page=1"
       }
-    ],
-    "releaseDate": "Dec. 23, 2026",
-    "releaseSortDate": "2026-12-23"
+    ]
   },
   {
     "id": "unsupported-ios-mobile-banking",
@@ -278,24 +288,12 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "Apple — iOS 16 compatible devices (English)",
-        "url": "https://support.apple.com/en-us/103267"
-      },
-      {
         "label": "Mizuho Bank — app support (Japanese)",
         "url": "https://www.mizuhobank.co.jp/oshirase/direct_app_info.html"
       },
       {
         "label": "Docomo SMTB Net Bank — revised app support notice (Japanese)",
         "url": "https://tneobank.netbk.co.jp/contents/company/info/2026/1222_006827.html"
-      },
-      {
-        "label": "Docomo SMTB Net Bank — official recovery options (Japanese)",
-        "url": "https://help.netbk.co.jp/faq_detail.html?id=8026"
-      },
-      {
-        "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval (Japanese)",
-        "url": "https://www.netbk.co.jp/contents/lineup/smartauth-neo/deal-approval/"
       }
     ],
     "factsHeading": "Examples in Japan",
@@ -333,7 +331,7 @@ window.SECURITY_AWARENESS_NOTICES = [
             "url": "https://www.resonabank.co.jp/hojin/gochui/detail/261223/"
           },
           {
-            "label": "au Jibun Bank — iPhone app update (Dec. 28, Japanese) (Japanese)",
+            "label": "au Jibun Bank — iPhone app update (Dec. 28, Japanese)",
             "url": "https://www.jibunbank.co.jp/announcement/2026/1228_02.html?cid=topinfo"
           },
           {
@@ -366,7 +364,21 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "releaseDate": "Dec. 22, 2026",
-    "releaseSortDate": "2026-12-22"
+    "releaseSortDate": "2026-12-22",
+    "relatedReferences": [
+      {
+        "label": "Apple — iOS 16 compatible devices (English)",
+        "url": "https://support.apple.com/en-us/103267"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — official recovery options (Japanese)",
+        "url": "https://help.netbk.co.jp/faq_detail.html?id=8026"
+      },
+      {
+        "label": "Docomo SMTB Net Bank — Smart Authentication NEO transaction approval (Japanese)",
+        "url": "https://www.netbk.co.jp/contents/lineup/smartauth-neo/deal-approval/"
+      }
+    ]
   },
   {
     "id": "fake-executive-line-invitation",
@@ -397,10 +409,6 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Zao Town — official impersonation warning (Japanese)",
         "url": "https://town.zao.miyagi.jp/news/shinchaku_zaoumachi/20261222.html"
-      },
-      {
-        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
-        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
       }
     ],
     "securityDiagram": {
@@ -427,7 +435,13 @@ window.SECURITY_AWARENESS_NOTICES = [
       "caption": "Illustration: executive impersonation and unauthorized messaging requests."
     },
     "releaseDate": "Dec. 19, 2026",
-    "releaseSortDate": "2026-12-19"
+    "releaseSortDate": "2026-12-19",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
+      }
+    ]
   },
   {
     "id": "japan-year-end-cybersecurity-advisory-2026",
@@ -458,14 +472,16 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "IPA / NCO — Joint year-end holiday advisory (Dec. 17, Japanese)",
         "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
-      },
+      }
+    ],
+    "releaseDate": "Dec. 17, 2026",
+    "releaseSortDate": "2026-12-17",
+    "relatedReferences": [
       {
         "label": "PPC — Related guidance: breach prevention and security awareness (Japanese)",
         "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
       }
-    ],
-    "releaseDate": "Dec. 17, 2026",
-    "releaseSortDate": "2026-12-17"
+    ]
   },
   {
     "id": "wordpress-hosting-wadax-japan",
@@ -505,16 +521,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     "newUntil": "2027-01-03T00:00:00+09:00",
     "sources": [
       {
-        "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
-        "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
-      },
-      {
         "label": "GMO GlobalSign Holdings — Official WADAX incident announcement (Japanese)",
         "url": "https://www.gmogshd.com/news/news-17676"
-      },
-      {
-        "label": "PPC — Related guidance: patching and oversight of outsourced website maintenance (Japanese)",
-        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
       }
     ],
     "eventDate": "Dec. 3, 2026 (incident began)",
@@ -537,7 +545,17 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "releaseDate": "Dec. 10, 2026",
-    "releaseSortDate": "2026-12-10"
+    "releaseSortDate": "2026-12-10",
+    "relatedReferences": [
+      {
+        "label": "JVN — WordPress plugin authorization vulnerability, Dec. 22, 2026 (English)",
+        "url": "https://jvn.jp/en/jp/JVN76673568/index.html"
+      },
+      {
+        "label": "PPC — Related guidance: patching and oversight of outsourced website maintenance (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "php-vulnerability-attacks-japan",
@@ -577,16 +595,23 @@ window.SECURITY_AWARENESS_NOTICES = [
     "newUntil": "2027-01-03T00:00:00+09:00",
     "sources": [
       {
-        "label": "IPA — Confirmed PHP attacks, July 2024 (Japanese)",
-        "url": "https://www.ipa.go.jp/security/security-alert/2024/alert_20240705.html"
-      },
-      {
         "label": "JPCERT/CC — PHP2shell advisory, Oct. 22, 2026 (Japanese)",
         "url": "https://www.jpcert.or.jp/at/2026/at260033.html"
       },
       {
         "label": "Tokyo Metropolitan Government — PHP response, Oct. 22, 2026 (Japanese)",
         "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026102215"
+      }
+    ],
+    "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)",
+    "eventSortDate": "2026-10-21",
+    "initialDisclosure": "July 5, 2024",
+    "releaseDate": "Oct. 21, 2026",
+    "releaseSortDate": "2026-10-21",
+    "relatedReferences": [
+      {
+        "label": "IPA — Confirmed PHP attacks, July 2024 (Japanese)",
+        "url": "https://www.ipa.go.jp/security/security-alert/2024/alert_20240705.html"
       },
       {
         "label": "JPCERT/CC — PHP vulnerabilities, Dec. 18, 2026 (Japanese)",
@@ -596,12 +621,7 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related case: exploitation of unsupported PHP, FY2024 Q4 supervision report, case 18 (Japanese)",
         "url": "https://www.ppc.go.jp/files/pdf/250611_shiryou-2-1.pdf#page=5"
       }
-    ],
-    "eventDate": "Oct. 21, 2026 (critical vulnerabilities disclosed)",
-    "eventSortDate": "2026-10-21",
-    "initialDisclosure": "July 5, 2024",
-    "releaseDate": "Oct. 21, 2026",
-    "releaseSortDate": "2026-10-21"
+    ]
   },
   {
     "id": "gmo-desktop-cloud-service-closure",
@@ -741,17 +761,19 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "IPA — Log4j vulnerability alert (Japanese)",
         "url": "https://www.ipa.go.jp/archive/security/security-alert/2021/alert20211213.html"
-      },
-      {
-        "label": "PPC — Related guidance: software inventory and vulnerability management (Japanese)",
-        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
       }
     ],
     "eventDate": "Dec. 2021 (attacks observed)",
     "eventSortDate": "2021-12",
     "initialDisclosure": "Dec. 11, 2021",
     "releaseDate": "Dec. 11, 2021",
-    "releaseSortDate": "2021-12-11"
+    "releaseSortDate": "2021-12-11",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: software inventory and vulnerability management (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/1903_warning.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "apache-struts-2-japan-payment-breach",
@@ -849,7 +871,9 @@ articleIllustrations.set('jetro-outsourced-survey-data-breach',{label:'Compromis
 articleIllustrations.set('kfc-japan-analytics-data-exposure',{label:'Prepaid card and exposed data',index:1});
 articleIllustrations.set('japan-year-end-cybersecurity-advisory-2026',{label:'Internet-facing system security warning',index:6});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}if(n.sources?.length){const area=el('section','source-area');area.append(el('h3','','Sources'));const links=el('ul','source-list');for(const src of n.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}appendFollowUps(article,n);return article;}
+function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
+function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);if(n.relatedExercise){const related=el('section','related-exercise source-area');related.append(el('h3','','Related Social Engineering Exercise'));const link=el('a','',n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);related.append(link);article.append(related);}const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));const related=[...(n.relatedReferences||[]),...(n.sources||[]).filter(isRelatedSource)];appendReferenceSection(article,'Sources',direct);appendReferenceSection(article,'Related references',related);appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
