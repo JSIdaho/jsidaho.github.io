@@ -104,3 +104,10 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
  #level-video-panel{max-width:min(1120px,calc((100vh - 198px) * 16 / 9 + 22px));max-width:min(1120px,calc((100dvh - 198px) * 16 / 9 + 22px))}
  #level-video-panel video{width:100%;height:auto;max-height:none;margin-inline:auto;aspect-ratio:16/9;object-fit:contain}
 }
+
+/* Align desktop navigation and video panel to a shared column, maximizing the image. */
+@media(min-width:900px){
+ main:has(#level-video-panel:not([hidden])){width:min(96%,calc((100vh - 170px) * 16 / 9 + 42px));width:min(96%,calc((100dvh - 170px) * 16 / 9 + 42px));max-width:1240px;padding-inline:10px}
+ #level-video-panel{width:100%;max-width:none;padding-inline:8px}
+ #level-video-panel video{display:block;width:100%;height:auto;max-width:100%;max-height:none}
+}
