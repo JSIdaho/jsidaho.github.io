@@ -74,7 +74,7 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 
 /* Fit the Introduction and Start Level 1 within a laptop viewport. */
 .site-head{align-items:center;gap:8px}
-.site-head h1{font-size:clamp(21px,2.4vw,24px);line-height:1.15}
+.site-head h1{font-size:20px;line-height:1.2}
 .site-head>.button{min-height:30px;padding:5px 12px;font-size:12px}
 .level-switcher{grid-template-columns:repeat(11,minmax(82px,1fr));gap:4px;margin-top:4px}
 .level-switcher .level-choice{min-height:32px;padding:3px 5px}
