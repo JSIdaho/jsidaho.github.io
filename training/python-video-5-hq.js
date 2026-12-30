@@ -4,8 +4,8 @@
   if(!video) return;
   const play=video.previousElementSibling?.querySelector(".training-play");
   if(!play) return;
-  const sizes=[9000000,9000000,9000000,9000000,9000000,9000000,31447];
-  const urls=sizes.map((_,i)=>"video-parts/python-video-5-jerimi-soma-20261230.part-"+String(i+1).padStart(2,"0")+".mp4");
+  const sizes=[9000000,9000000,1496625];
+  const urls=sizes.map((_,i)=>"video-parts/python-video-5-yuko-synchronized-20261230.part-"+String(i+1).padStart(2,"0")+".mp4");
   let loading=false,ready=false,objectUrl=null;
   const setButton=(label,disabled)=>{play.textContent=label;play.setAttribute("aria-label",label);play.disabled=disabled};
   async function load(){
