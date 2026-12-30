@@ -93,3 +93,14 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 
 /* Fit the introduction and roadmap in the desktop viewport. */
 #level-video-panel .learning-roadmap{margin:5px 0;padding:5px 8px}@media(min-width:761px){#level-video-panel video{width:auto;max-width:100%;max-height:max(180px,calc(100dvh - 300px));aspect-ratio:16/9;object-fit:contain;margin-inline:auto}}
+
+/* Balance readable gaps and a larger video, keeping the Start button visible. */
+.level-switcher{column-gap:6px;margin-top:7px}
+#level-video-panel{margin-top:8px;padding-block:8px}
+#level-video-panel .training-video-controls{gap:8px;margin-bottom:8px}
+#level-video-panel .learning-roadmap{margin:8px 0 6px;padding:5px 10px}
+@media(min-width:900px){
+ main:has(#level-video-panel:not([hidden])){width:96%;max-width:1200px}
+ #level-video-panel{max-width:min(1120px,calc((100vh - 230px) * 16 / 9 + 22px));max-width:min(1120px,calc((100dvh - 230px) * 16 / 9 + 22px))}
+ #level-video-panel video{width:100%;height:auto;max-height:none;margin-inline:auto;aspect-ratio:16/9;object-fit:contain}
+}
