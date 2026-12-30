@@ -439,6 +439,48 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
+    "id": "fujita-health-university-research-data-breach",
+    "addedAt": "2026-12-30T20:09:39Z",
+    "addedBy": "automatic",
+    "title": "Fujita Health University — Research and Student Data Breach",
+    "country": "Japan",
+    "published": "Dec. 24, 2026",
+    "initialDisclosure": "Dec. 24, 2026",
+    "releaseDate": "Dec. 24, 2026",
+    "releaseSortDate": "2026-12-24",
+    "eventDate": "Dec. 13, 2026 (unauthorized access); detected Dec. 14",
+    "eventSortDate": "2026-12-13",
+    "summary": "Fujita Health University disclosed on Dec. 24 that seven systems were compromised after unauthorized access on Dec. 13, detected the next day. Data leakage was confirmed for about 43,000 people (13,000 patients and 30,000 staff); about 20,000 students and family members may also be affected. The university isolated systems and reported to Japan's Personal Information Protection Commission (PPC) and relevant ministries. A link to a separate incident disclosed Dec. 17 remains unconfirmed.",
+    "risk": "Exposed or potentially exposed data includes patient identities, credentials, identity-document images and bank details. This may enable impersonation, targeted scams and account misuse.",
+    "actions": [
+      "Change reused passwords and enable multi-factor authentication.",
+      "Verify unexpected university or medical messages through official contacts; monitor bank transactions.",
+      "Restrict access to sensitive research and identity data and segregate systems."
+    ],
+    "sources": [
+      {
+        "label": "Fujita Health University — First report, Dec. 24 (Japanese)",
+        "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: handling personal data leaks in healthcare (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq3-qb3-7/"
+      }
+    ],
+    "relatedExercises": [
+      {
+        "id": "medical-notice-executable",
+        "label": "Medical expense notice"
+      },
+      {
+        "id": "code",
+        "label": "Helpdesk call"
+      }
+    ]
+  },
+  {
     "id": "estore-shopserve-dec-2026",
     "relatedExercises": [
       {
@@ -648,6 +690,16 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "followUps": [
+      {
+        "date": "2026-12-30",
+        "summary": "Correction: Dec. 28 notices to some local governments omitted leaked non-email login IDs. Polimill confirmed 2,644 QommonsAI users had only such IDs leaked (2,647 previously reported minus three development-contractor users). It contacted all 17 previously delayed organizations and sent notices to 126 other public-sector organizations and 29 companies. Both services remain suspended; the company is reviewing chat and document content with organizations' consent.",
+        "sources": [
+          {
+            "label": "Polimill — Tenth report, Dec. 30 (Japanese)",
+            "url": "https://polimill.jp/261222-3/"
+          }
+        ]
+      },
       {
         "date": "2026-12-29",
         "summary": "The ninth report confirmed exposure of 16 user chat-history units and 65 documents or attachments. The potentially exposed totals were 176,301 chat-history units and 2,951,602 documents or attachments; these are not victim counts, and missing access logs prevent confirmation. Earlier Surfvote disclosures on Dec. 17 and 21 affected 9 and 26 member records, which may overlap. The company's investigation identified excessive cross-service privileges and reused cloud credentials. Separate service identities and test access boundaries.",
@@ -873,13 +925,29 @@ window.SECURITY_AWARENESS_NOTICES = [
             "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
           }
         ]
+      },
+      {
+        "date": "2026-12-25",
+        "summary": "Members Co. confirmed exposure of 100 mid-career applicants' records, potentially including compensation and selection information. No secondary damage or compromise of its own systems was confirmed. It was proceeding with a joint PPC report with TalentX on Dec. 25; completion was not stated.",
+        "sources": [
+          {
+            "label": "Members Co. — Official disclosure, Dec. 25 (Japanese)",
+            "url": "https://www.members.co.jp/company/news/2026/1225"
+          }
+        ]
       }
     ],
     "country": "Japan",
     "published": "Dec. 21, 2026",
     "initialDisclosure": "Dec. 21, 2026",
     "addedAt": "2026-12-29T23:46:39.058Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: outsourced data breach reporting and supplier oversight (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      }
+    ]
   },
   {
     "id": "fake-executive-line-invitation",
@@ -952,6 +1020,18 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
       }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-24",
+        "summary": "The Japan Building Maintenance Association reported messages impersonating its and local associations' chairs that requested LINE account information or QR codes. It urged staff to verify unusual payment requests independently and use multiple-person payment checks. No loss from these specific messages was reported.",
+        "sources": [
+          {
+            "label": "Japan Building Maintenance Association — Impersonation warning, Dec. 24 (Japanese)",
+            "url": "https://www.j-bma.or.jp/notice/123091"
+          }
+        ]
+      }
     ]
   },
   {
@@ -1005,6 +1085,16 @@ window.SECURITY_AWARENESS_NOTICES = [
           {
             "label": "PMDA — Official electronic submission gateway holiday notice (Japanese)",
             "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "summary": "The Financial Services Agency asked financial institutions' management to check holiday cybersecurity readiness, correct deficiencies and promptly notify the FSA or regional finance bureau when a cyber incident is detected.",
+        "sources": [
+          {
+            "label": "Financial Services Agency — Year-end cybersecurity notice, Dec. 28 (Japanese)",
+            "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html"
           }
         ]
       }
@@ -1514,11 +1604,15 @@ window.SECURITY_AWARENESS_NOTICES = [
       },
       {
         "date": "2026-12-28",
-        "summary": "The Tokyo Metropolitan Government disclosed that about 220 contact-person names from a medical testing support program were potentially exposed, including one home address. Actual leakage was not confirmed.",
+        "summary": "The Tokyo Metropolitan Government disclosed that about 220 contact-person names from a medical testing support program were potentially exposed, including one home address. Actual leakage was not confirmed. Yamaguchi Prefecture also disclosed 96 potentially exposed delivery records from its gift program for families with multiple children (not 96 individual people). Records included names, addresses and phone numbers, not payment information. Actual external disclosure was not confirmed. The contractor will notify affected recipients.",
         "sources": [
           {
             "label": "Tokyo Metropolitan Government — Official disclosure (Japanese)",
             "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/12/2026122801"
+          },
+          {
+            "label": "Yamaguchi Prefecture — Official disclosure, Dec. 28 (Japanese)",
+            "url": "https://www.pref.yamaguchi.lg.jp/press/375398.html"
           }
         ]
       }
@@ -1527,7 +1621,13 @@ window.SECURITY_AWARENESS_NOTICES = [
     "published": "Sep. 30, 2026",
     "initialDisclosure": "Sep. 30, 2026",
     "addedAt": "2026-12-29T23:46:39.058Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: outsourced data breach reporting and supplier oversight (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      }
+    ]
   },
   {
     "id": "fines-reservation-system-data-breach",
@@ -1579,7 +1679,13 @@ window.SECURITY_AWARENESS_NOTICES = [
     "published": "Sep. 25, 2026",
     "initialDisclosure": "Sep. 25, 2026",
     "addedAt": "2026-12-29T23:46:39.058Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: outsourced data breach reporting and supplier oversight (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      }
+    ]
   },
   {
     "id": "japan-publisher-ai-fabricated-citations",
@@ -1679,7 +1785,27 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-07",
     "initialDisclosure": "May 18, 2026",
     "releaseDate": "May 18, 2026",
-    "releaseSortDate": "2026-05-18"
+    "releaseSortDate": "2026-05-18",
+    "followUps": [
+      {
+        "date": "2026-12-30",
+        "summary": "On Dec. 15, Japan's Financial Services Agency recommended faster monitoring and response, prioritizing critical systems, managed defensive AI and practical recovery tests. On Dec. 17 the Japanese Bankers Association described system reviews and accelerated patching; Dec. 30 reporting described banks considering emergency shutdowns. These are defensive measures, not proof that AI caused a particular breach.",
+        "sources": [
+          {
+            "label": "Financial Services Agency — AI-era financial cybersecurity recommendations (English)",
+            "url": "https://www.fsa.go.jp/en/news/2026/20261215-2/20261215-2.html"
+          },
+          {
+            "label": "Jiji Press / Nippon.com — Banking cybersecurity measures (English)",
+            "url": "https://www.nippon.com/en/articles/-/59681"
+          },
+          {
+            "label": "Japanese Bankers Association — Dec. 17 press conference (Japanese)",
+            "url": "https://www.zenginkyo.or.jp/news/conference/2026/261217/"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "japan-scs-evaluation-policy-2026",
@@ -2786,6 +2912,7 @@ articleIllustrations.set("suntory-cloud-data-breach-2026",{label:"Cloud service 
 articleIllustrations.set('polimill-qommonsai-surfvote-cloud-breach',{label:'AI processor and cybersecurity shield',index:8});
 articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:'Compromised file-sharing server and broken shield',index:5});
 articleIllustrations.set('fujicco-online-shopping-data-breach',{label:'Compromised online shopping database',index:5});
+articleIllustrations.set('fujita-health-university-research-data-breach',{label:'Sensitive identity and research data',index:3});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
