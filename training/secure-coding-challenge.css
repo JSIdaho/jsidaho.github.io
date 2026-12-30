@@ -64,3 +64,10 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
  #level-video-panel .training-video-controls>h2{font-size:16px;margin-right:1px}
  #level-video-panel .training-capstone{margin-left:0}
 }
+
+/* All eleven level buttons remain on one compact horizontal row. */
+.level-switcher{display:grid;grid-template-columns:repeat(11,minmax(88px,1fr));gap:4px;margin-top:5px;overflow-x:auto;overscroll-behavior-inline:contain;padding:1px 1px 3px}
+.level-switcher .level-choice{min-width:0;min-height:37px;padding:4px 6px;gap:0;border-radius:5px}
+.level-switcher .level-choice strong{font-size:12px;line-height:1.2;white-space:nowrap}
+.level-switcher .level-choice span{font-size:9px;line-height:1.2;white-space:normal}
+@media(max-width:760px){.level-switcher .level-choice{min-height:44px}}
