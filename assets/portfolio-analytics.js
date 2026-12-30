@@ -163,3 +163,6 @@ const noticesRoot=document.querySelector('#notices');if(noticesRoot)new Mutation
 const documentList=document.querySelector('#document-list');
 if(documentList)new MutationObserver(decorateResources).observe(documentList,{childList:true,subtree:true});
 })();
+
+/* Portfolio media policy: hide download UI on all present and dynamically inserted video players. */
+(()=>{"use strict";const apply=v=>{if(!v.matches("video"))return;const tokens=new Set((v.getAttribute("controlslist")||"").split(/\s+/).filter(Boolean));if(!tokens.has("nodownload")){tokens.add("nodownload");v.setAttribute("controlslist",Array.from(tokens).join(" "));}};const scan=root=>{if(root.nodeType===1&&root.matches("video"))apply(root);root.querySelectorAll?.("video").forEach(apply);};scan(document);document.addEventListener("contextmenu",e=>{if(e.target.closest?.("video"))e.preventDefault();},true);new MutationObserver(records=>{for(const record of records){if(record.type==="attributes")apply(record.target);else for(const node of record.addedNodes)scan(node);}}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["controlslist"]});})();
