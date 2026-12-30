@@ -22,7 +22,7 @@ function showOwnerStatus(){
 }
 window.addEventListener('hashchange',()=>{if(readOwnerLink()){showOwnerStatus();if(!readExclusion()&&!tracker.isConnected)location.reload()}});
 
-const strictPage=/^\/training\/(security-awareness|social-engineering-exercise|secure-coding-challenge)\.html$/.test(pagePath)||['/knowledge-base.html','/rag-development-plan.html','/privacy-policy.html'].includes(pagePath);
+const strictPage=/^\/training\/(security-awareness|social-engineering-exercise|secure-coding-challenge|ai-training)\.html$/.test(pagePath)||['/knowledge-base.html','/rag-development-plan.html','/privacy-policy.html'].includes(pagePath);
 const pixels=new Set();
 function pixel(event){
  if(readExclusion()||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||navigator.webdriver)return;
@@ -86,7 +86,7 @@ function decorateResources(){
 }
 const cards=[
  ['.awareness-video-card:not(.tokyo-vlog-card)','awareness-video-1','Ransomware Training'],
- ['.fde-video-card','fde','AI Training 1 - Responsible AI'],
+ ['.fde-video-card','fde','AI Training & Exams - Responsible AI'],
  ['.study-tour-video-card','study-tour','ISO27001 Lead Implementation Exam Tour'],
  ['.secure-coding-card','secure-coding','Python Application Development - Step by Step'],
  ['.social-engineering-card','social-engineering','Social Engineering Training'],
@@ -114,7 +114,7 @@ function decorateEducation(){
    if(video){
     video.addEventListener('playing',()=>track(item));
     card.addEventListener('click',()=>{selectedVideo=item},true);
-   }else{
+   }else if(id!=='fde'){
     card.querySelectorAll('a[href]').forEach(a=>{a.addEventListener('click',()=>track(item));a.addEventListener('auxclick',e=>{if(e.button===1)track(item)})});
    }
   }
@@ -153,7 +153,7 @@ function decorateNotices(){
 function decorateTrainingVideos(){
  for(const panel of document.querySelectorAll('.level-video-panel[id]')){
   if(!/^[a-z0-9-]{1,80}$/.test(panel.id))continue;
-  const item={key:'secure-coding-video:'+panel.id,title:'Python training video'};
+  const item=pagePath==='/training/ai-training.html'?{key:'education-view:fde',title:'AI Training & Exams - Responsible AI'}:{key:'secure-coding-video:'+panel.id,title:'Python training video'};
   addCount(panel.querySelector('.training-video-controls')||panel,item.key,'Visitors');
   if(entries.has(panel))continue;entries.set(panel,item);panel.querySelector('video')?.addEventListener('playing',()=>track(item));
  }
