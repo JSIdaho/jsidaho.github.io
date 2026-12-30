@@ -18,7 +18,7 @@ const requested = new URLSearchParams(location.search).get('file') || '';
 // First-page update labels mirror category status; no PDF bytes are modified.
 const policyCoverPath='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf';
 const autoUpdatePDFs=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
-const newWindow=2*86400000, revisedWindow=5*86400000;
+const newWindow=2*86400000, revisedWindow=2*86400000;
 let documentStatus={auto:autoUpdatePDFs.has(requested),stamp:0};
 function refreshDocumentStatus(){
  const age=Date.now()-documentStatus.stamp;
