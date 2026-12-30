@@ -1285,8 +1285,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "Prestige International — Initial announcement (Japanese)",
-        "url": "https://japanir.jp/wp-content/uploads/2026/11/4290-20261102-01.pdf"
+        "label": "Prestige International — Initial announcement (English; issuer translation)",
+        "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261102_en_01.pdf"
       }
     ],
     "followUps": [
@@ -1295,8 +1295,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "summary": "The forensic investigation confirmed exposure affecting about 10,622,000 people, including employees and business contacts. A software flaw was exploited; the increased total reflects revised counting, not a new intrusion. Three credit card numbers were identified.",
         "sources": [
           {
-            "label": "Prestige International — Third report (Japanese)",
-            "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0"
+            "label": "Prestige International — Third report (English; issuer translation)",
+            "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01_en.pdf"
           }
         ]
       }
@@ -2047,8 +2047,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "JPCERT/CC — Attack activity by Kimsuky observed in 2026 (Japanese)",
-        "url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html"
+        "label": "JPCERT/CC — Attack activity by Kimsuky observed in 2026 (English)",
+        "url": "https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html"
       }
     ],
     "relatedExercise": {
