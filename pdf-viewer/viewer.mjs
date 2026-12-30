@@ -19,7 +19,14 @@ const requested = new URLSearchParams(location.search).get('file') || '';
 const policyCoverPath='category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf';
 const autoUpdatePDFs=new Set(["category-3-governance/GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","category-3-governance/GOV_Training_and_Awareness_Policy_JS_EN.pdf","category-3-governance/GOV_Third_Party_Management_Procedure_JS_EN.pdf","category-3-governance/GOV_Internal_Audit_Procedure_JS_EN.pdf","category-3-governance/GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf","category-3-governance/GOV_Risk_Governance_Policy_JS_EN.pdf"]);
 const newWindow=2*86400000, revisedWindow=2*86400000;
-let documentStatus={auto:autoUpdatePDFs.has(requested),stamp:0};
+// Only verified substantive amendments qualify for the Updates panel; do not use file/deploy dates.
+const redUpdateWindow=30*86400000;
+const verifiedManualRedUpdateDates=Object.freeze({"category-3-governance/GOV_Cybersecurity_Policy_JS_EN.pdf":"2026-12-25T23:12:49Z"});
+let documentStatus={auto:autoUpdatePDFs.has(requested),stamp:0,updateStamp:Date.parse(verifiedManualRedUpdateDates[requested]||'')||0};
+function hasRecentRedUpdate(now=Date.now()){
+ const age=now-documentStatus.updateStamp;
+ return documentStatus.updateStamp>0&&age>=0&&age<redUpdateWindow;
+}
 function refreshDocumentStatus(){
  const age=Date.now()-documentStatus.stamp;
  for(const badges of document.querySelectorAll('.document-status-labels')){
@@ -28,6 +35,7 @@ function refreshDocumentStatus(){
    updated.hidden=!(documentStatus.stamp>0&&age>=0&&age<(documentStatus.auto?revisedWindow:newWindow));
    badges.hidden=updated.hidden;
  }
+ refreshRedUpdateStatus();
 }
 function addDocumentStatus(slot){
  if(slot.number!==1)return;
@@ -54,6 +62,7 @@ async function loadDocumentStatus(){
   if(records){try{const item=JSON.parse(records[1]).find(d=>d.file===filename);if(item&&folder==='category-3-governance')documentStatus.auto=/^Sample\b/i.test(item.title);}catch{}}
   const dates=readCategoryMap(source,documentStatus.auto?'autoRevisionDates':'materialDates');
   documentStatus.stamp=Date.parse(dates[filename]||'')||0;
+  documentStatus.updateStamp=Math.max(Date.parse(verifiedManualRedUpdateDates[requested]||'')||0,Date.parse(readCategoryMap(source,'autoRevisionDates')[filename]||'')||0);
   refreshDocumentStatus();
  }catch{}
 }
@@ -376,13 +385,19 @@ if(isFourCmTrial)document.body.classList.add('regulation-4cm-trial');
 const redDialog=$('red-updates-dialog'),redList=$('red-updates-list'),redButton=$('red-updates');
 let redScanId=0,redResults=null;
 const redIncidents=$('red-update-incidents');
+function refreshRedUpdateStatus(){
+ if(!redUpdateDocuments.has(requested))return;
+ const recent=hasRecentRedUpdate();
+ redButton.hidden=false;redButton.disabled=!pdf||!recent;redButton.textContent=recent?'View Updates':'No Updates';
+ if(!recent&&redDialog.open){redDialog.close();redResults=null;}
+}
 function redRegionBounds(ctx,w,h,scale){
  const pixels=ctx.getImageData(0,0,w,h).data,rows=[];
  for(let y=0;y<h;y++){
    let count=0,left=w,right=-1;
    for(let x=0;x<w;x++){
      const i=(y*w+x)*4,r=pixels[i],g=pixels[i+1],b=pixels[i+2];
-     if(r>=100&&r-g>=45&&r-b>=38&&g<=175){count++;left=Math.min(left,x);right=Math.max(right,x);}
+     if(r>=165&&r-g>=75&&r-b>=75&&g<=145&&b<=145){count++;left=Math.min(left,x);right=Math.max(right,x);}
    }
    if(count>=3)rows.push({y,count,left,right});
  }
@@ -439,7 +454,7 @@ async function displayRedIncidents(scan){
 }
 function displayRedResults(results){
  redList.replaceChildren();redIncidents.hidden=true;
- if(!results.length){redList.textContent='No red-text updates found.';return;}
+ if(!results.length){redList.textContent='No Updates';return;}
  for(const item of results){
    const entry=document.createElement('section'),head=document.createElement('div'),label=document.createElement('strong'),goButton=document.createElement('button');
    entry.className='red-update-entry';head.className='red-update-head';label.textContent='Page '+item.page;goButton.type='button';goButton.textContent='Go to page';
@@ -450,7 +465,7 @@ function displayRedResults(results){
  displayRedIncidents(redScanId);
 }
 async function showRedUpdates(){
- if(!pdf||!redUpdateDocuments.has(requested))return;
+ if(!pdf||!redUpdateDocuments.has(requested)||!hasRecentRedUpdate())return;
  redIncidents.hidden=true;redDialog.showModal();if(redResults){displayRedResults(redResults);return;}
  const scan=++redScanId,results=[],scanScale=2;
  redList.textContent='Finding red-text updates…';
@@ -537,5 +552,5 @@ let resizeTimer;window.addEventListener('resize',()=>{if(!pdf)return;clearTimeou
    }
  }
  $('pages').replaceChildren(fragment);layout(false);
- if(redUpdateDocuments.has(requested)){redButton.hidden=false;redButton.disabled=false;}
+ refreshRedUpdateStatus();
 })().catch(reportError);
