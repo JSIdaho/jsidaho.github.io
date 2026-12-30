@@ -8,16 +8,15 @@
   const urls=sizes.map((_,i)=>"video-parts/python-video-5-hq-v27.part-"+String(i+1).padStart(2,"0")+".mp4");
   let loading=false,ready=false,objectUrl=null;
   const setButton=(label,disabled)=>{play.textContent=label;play.setAttribute("aria-label",label);play.disabled=disabled};
-  // Reconstruct the verified v28 MP4 from the original parts and the small v28 correction.
+  // Reconstruct the verified v29 MP4 from the original parts and the v29 video corrections.
   async function correctedVideo(pieces){
-    const response=await fetch("video-parts/python-video-5-hq-v28-title-patch.txt");
-    if(!response.ok)throw new Error("Introduction title update unavailable");
-    const decoded=atob((await response.text()).trim());
+    const blocks=await Promise.all(["video-parts/python-video-5-hq-v29-patch-01.txt","video-parts/python-video-5-hq-v29-patch-02.txt","video-parts/python-video-5-hq-v29-patch-03.txt","video-parts/python-video-5-hq-v29-patch-04.txt","video-parts/python-video-5-hq-v29-patch-05.txt"].map(async (url)=>{const response=await fetch(url);if(!response.ok)throw new Error("Updated video part unavailable");return (await response.text()).trim();}));
+    const decoded=atob(blocks.join(""));
     const patch=Uint8Array.from(decoded,c=>c.charCodeAt(0));
     const view=new DataView(patch.buffer);
-    if(patch.byteLength!==520021||view.getUint32(0,true)!==0x31504456)throw new Error("Invalid title update");
+    if(patch.byteLength!==1707581||view.getUint32(0,true)!==0x31504456)throw new Error("Invalid title update");
     const length=view.getUint32(4,true),count=view.getUint32(8,true),literalLength=view.getUint32(12,true),literalStart=16+count*9;
-    if(length!==44776495||literalStart+literalLength!==patch.byteLength)throw new Error("Incomplete title update");
+    if(length!==40534250||literalStart+literalLength!==patch.byteLength)throw new Error("Incomplete title update");
     const original=new Uint8Array(sizes.reduce((a,b)=>a+b,0));
     let offset=0;for(const piece of pieces){original.set(new Uint8Array(piece),offset);offset+=piece.byteLength}
     const output=new Uint8Array(length);offset=0;
