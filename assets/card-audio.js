@@ -67,7 +67,7 @@
       header.prepend(master);
     }
   }
-  const isAudible = card => !!card?.querySelector('video');
+  const isAudible = card => !!card?.querySelector('video') || !!card?.classList.contains('fde-video-card');
   const activeTitle = () => document.querySelector('#awareness-modal[open] h2')?.textContent.trim();
   const modalPlayer = document.querySelector('#awareness-modal video');
   for (const card of document.querySelectorAll('.level-card')) {
@@ -77,7 +77,7 @@
     const query = new URLSearchParams(location.search);
     if (query.get('video') === title && ['on','off'].includes(query.get('sound'))) write(title, query.get('sound')==='on');
     top.append(createToggle(title, enabled => {
-      video.muted = !enabled;
+      if (video) video.muted = !enabled;
       if (modalPlayer && activeTitle() === title) {
         if (enabled && modalPlayer.volume === 0) modalPlayer.volume = 1;
         modalPlayer.muted = !enabled;
