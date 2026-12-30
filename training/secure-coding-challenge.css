@@ -101,6 +101,6 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 #level-video-panel .learning-roadmap{margin:8px 0 6px;padding:5px 10px}
 @media(min-width:900px){
  main:has(#level-video-panel:not([hidden])){width:96%;max-width:1200px}
- #level-video-panel{max-width:min(1120px,calc((100vh - 230px) * 16 / 9 + 22px));max-width:min(1120px,calc((100dvh - 230px) * 16 / 9 + 22px))}
+ #level-video-panel{max-width:min(1120px,calc((100vh - 198px) * 16 / 9 + 22px));max-width:min(1120px,calc((100dvh - 198px) * 16 / 9 + 22px))}
  #level-video-panel video{width:100%;height:auto;max-height:none;margin-inline:auto;aspect-ratio:16/9;object-fit:contain}
 }
