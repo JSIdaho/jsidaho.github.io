@@ -71,3 +71,6 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 .level-switcher .level-choice strong{font-size:12px;line-height:1.2;white-space:nowrap}
 .level-switcher .level-choice span{font-size:9px;line-height:1.2;white-space:normal}
 @media(max-width:760px){.level-switcher .level-choice{min-height:44px}}
+
+/* Compact title and level navigation */
+.site-head h1{font-size:clamp(22px,3vw,26px);line-height:1.15}.level-choice{min-height:36px;padding:3px 5px}.level-choice strong{font-size:12px}.level-choice span{font-size:10px}.level-switcher{gap:4px;grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}@media(min-width:1100px){.level-switcher{grid-template-columns:repeat(11,minmax(0,1fr))}}@media(max-width:720px){.level-choice{min-height:44px}}
