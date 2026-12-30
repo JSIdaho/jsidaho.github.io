@@ -43,3 +43,6 @@ body.smartphone-view-active{overflow:hidden}
 .smartphone-video-exit:not([hidden]){position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:2147483647;background:#101c31;color:#fff;border:1px solid #d8c49d;border-radius:5px;min-height:44px;padding:8px 12px;font:600 13px system-ui,sans-serif;cursor:pointer}
 #level-video:fullscreen{object-fit:contain;background:#000}
 #level-video:-webkit-full-screen{object-fit:contain;background:#000}
+
+/* Prioritize the video above the fold. */
+main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-head p:not(.eyebrow){margin-top:2px;line-height:1.3}.level-switcher{margin-top:5px;row-gap:4px}#level-video-panel{margin-top:5px;padding-block:6px}#level-video-panel h2{margin-bottom:4px}#level-video-panel .training-video-controls{margin-bottom:4px}
