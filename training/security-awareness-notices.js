@@ -2,6 +2,7 @@
 window.SECURITY_AWARENESS_NOTICES = [
   {
     "id": "aeon-net-supermarket-unauthorized-access",
+    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"},{"id":"mobile-roaming-overdue","label":"Mobile account overdue text"}],
     "title": "AEON Net Supermarket — Service Suspension",
     "country": "Japan",
     "published": "Dec. 28, 2026",
@@ -78,6 +79,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "jetro-outsourced-survey-data-breach",
+    "relatedExercises": [{"id":"compromised-contact-form","label":"Official contact form"},{"id":"exec-impersonation","label":"Confidential report"}],
     "addedAt": "2026-12-29T00:28:33.670Z",
     "addedBy": "manual",
     "title": "JETRO — Third-Party Data Breach",
@@ -118,6 +120,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hama-gakuen-member-site-breach",
+    "relatedExercises": [{"id":"code","label":"Helpdesk call"},{"id":"exec-impersonation","label":"Confidential report"}],
     "title": "Hama Gakuen — Member Data Breach",
     "country": "Japan",
     "published": "Dec. 27, 2026",
@@ -149,6 +152,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "springer-nature-cybersecurity-outage",
+    "relatedExercises": [{"id":"account","label":"Training reminder"},{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
     "title": "Springer Nature — Publishing Platform Outage",
     "country": "Germany / Japan (service impact)",
     "published": "Dec. 27, 2026",
@@ -178,6 +182,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
+    "relatedExercises": [{"id":"bank-call","label":"Bank security call"},{"id":"compromised-contact-form","label":"Official contact form"}],
     "title": "Japan Post Bank — International Remittance Data Breach",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -218,6 +223,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mynaportal-personal-data-possible-leak",
+    "relatedExercises": [{"id":"uec-android-insurance-app-refund","label":"Unverified Android app"},{"id":"compromised-contact-form","label":"Official contact form"}],
     "title": "Mynaportal — Potential My Number Data Leak",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -306,6 +312,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "estore-shopserve-dec-2026",
+    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"},{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
     "title": "Estore / Shopserve — Possible Data Breach",
     "country": "Japan",
     "published": "Dec. 24, 2026",
@@ -424,6 +431,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kfc-japan-analytics-data-exposure",
+    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"}],
     "addedAt": "2026-12-28T08:04:42Z",
     "addedBy": "automatic",
     "title": "KFC Japan — Possible Data Exposure",
@@ -659,6 +667,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "talentx-mytalent-crm-data-breach",
+    "relatedExercises": [{"id":"headhunter-impersonation","label":"Recruiter outreach"},{"id":"fake-job-interview-coding-test","label":"Technical interview assessment"}],
     "title": "TalentX — Recruitment Data Breach",
     "releaseDate": "Dec. 21, 2026",
     "releaseSortDate": "2026-12-21",
@@ -705,6 +714,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fake-executive-line-invitation",
+    "relatedExercises": [{"id":"exec-impersonation","label":"Confidential report"},{"id":"deepfake-vishing","label":"Urgent manager call"}],
     "relatedExercise": {
       "id": "fake-executive-line-invitation",
       "label": "LINE group invitation"
@@ -882,6 +892,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "scala-i-entry-survey-data-breach",
+    "relatedExercises": [{"id":"compromised-contact-form","label":"Official contact form"},{"id":"exec-impersonation","label":"Confidential report"}],
     "title": "Scala Communications — i-entry Survey Data Breach",
     "country": "Japan",
     "published": "Dec. 8, 2026",
@@ -929,6 +940,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nhn-techorus-data-center-breach",
+    "relatedExercises": [{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
     "title": "NHN Techorus — Data Center Breach",
     "releaseDate": "Dec. 7, 2026",
     "releaseSortDate": "2026-12-07",
@@ -971,6 +983,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "digital-agency-gss-file-sharing-possible-leak",
+    "relatedExercises": [{"id":"exec-impersonation","label":"Confidential report"},{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
     "addedAt": "2026-12-29T20:05:07Z",
     "addedBy": "automatic",
     "title": "Digital Agency — Government File-Sharing Data Exposure",
@@ -1023,6 +1036,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "prestige-roadside-assistance-breach",
+    "relatedExercises": [{"id":"international-scam-number","label":"International-number scam call"},{"id":"uec-android-insurance-app-refund","label":"Unverified Android app"}],
     "title": "Prestige International — Roadside Assistance Data Breach",
     "country": "Japan",
     "published": "Nov. 2, 2026",
@@ -1066,6 +1080,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "suntory-cloud-data-breach-2026",
+    "relatedExercises": [{"id":"headhunter-impersonation","label":"Recruiter outreach"},{"id":"ceo","label":"Updated benefits guide"}],
     "title": "Suntory — External Cloud Service Breach",
     "country": "Japan",
     "published": "Nov. 2, 2026",
@@ -1215,6 +1230,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "sagawa-express-shipment-tracking-data-breach",
+    "relatedExercises": [{"id":"delivery","label":"Delivery text"},{"id":"quishing","label":"Delivery notification"}],
     "title": "Sagawa Express — Parcel Tracking Data Exposure",
     "releaseDate": "Sep. 30, 2026",
     "releaseSortDate": "2026-09-30",
@@ -1267,6 +1283,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fines-reservation-system-data-breach",
+    "relatedExercises": [{"id":"exec-impersonation","label":"Confidential report"},{"id":"compromised-contact-form","label":"Official contact form"}],
     "title": "Fines — Reservation System Data Breach",
     "releaseDate": "Sep. 25, 2026",
     "releaseSortDate": "2026-09-25",
@@ -1455,6 +1472,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "askul-ransomware-2025",
+    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"}],
     "title": "ASKUL — Ransomware and Logistics Disruption",
     "country": "Japan",
     "published": "Oct. 19, 2025",
@@ -1736,7 +1754,9 @@ articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Awareness links must point only to existing Social Engineering cards; no general guidance section. */if(n.relatedExercise?.id&&n.relatedExercise?.label){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const link=el('a','','Social Engineering — '+n.relatedExercise.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(n.relatedExercise.id);const links=el('ul','source-list');const li=el('li','');li.append(link);links.append(li);related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
+function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
+const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
+if(exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
 const cards=notices.map(render);root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
