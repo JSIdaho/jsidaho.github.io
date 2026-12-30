@@ -27,3 +27,11 @@
 
 /* Match the audio and playback controls on the other Education videos. */
 .training-video-controls{display:flex;align-items:center;gap:8px;margin:0 0 9px;flex-wrap:wrap}.training-speaker,.training-play{flex:none;min-height:32px;border:1px solid #d8c49d;border-radius:5px;background:#101c31;color:#f4f1eb;cursor:pointer}.training-speaker{display:inline-grid;place-items:center;width:32px;height:32px;padding:5px}.training-speaker svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.training-play{font:600 12px/1.2 system-ui,sans-serif;padding:5px 12px}.training-speaker:focus-visible,.training-play:focus-visible{outline:2px solid #b59c69;outline-offset:2px}.training-capstone{margin-left:auto;font-size:12px;color:var(--muted);text-align:right}@media(max-width:760px){.training-speaker{width:44px;height:44px}.training-play{min-height:44px}}
+
+/* Compact vertical spacing on Secure Coding Exams. Keep the video width and touch targets unchanged. */
+main{padding-top:10px}
+.site-head p:not(.eyebrow){margin-top:4px}
+.level-switcher{margin-top:8px}
+#level-video-panel{margin-top:8px}
+#level-video-panel h2{margin-bottom:6px}
+#level-video-panel .training-video-controls{margin-bottom:6px}
