@@ -35,3 +35,11 @@ main{padding-top:10px}
 #level-video-panel{margin-top:8px}
 #level-video-panel h2{margin-bottom:6px}
 #level-video-panel .training-video-controls{margin-bottom:6px}
+
+/* Smartphone playback: native fullscreen first, viewport-maximized fallback. */
+.training-smartphone:disabled{opacity:.5;cursor:wait}
+body.smartphone-view-active{overflow:hidden}
+#level-video.smartphone-video-expanded{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;max-width:none!important;max-height:none!important;object-fit:contain!important;margin:0!important;border:0!important;border-radius:0!important;background:#000;z-index:2147483646}
+.smartphone-video-exit:not([hidden]){position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:2147483647;background:#101c31;color:#fff;border:1px solid #d8c49d;border-radius:5px;min-height:44px;padding:8px 12px;font:600 13px system-ui,sans-serif;cursor:pointer}
+#level-video:fullscreen{object-fit:contain;background:#000}
+#level-video:-webkit-full-screen{object-fit:contain;background:#000}
