@@ -137,7 +137,7 @@ function showFeedback(a){
   appendRelatedIncident(box,c,'feedback-related-incident-heading');
 }
  function appendRelatedIncident(parent,c,headingId){
-   if(!c.relatedIncident)return;
+   if(!c.awarenessArticleId&&!window.renderSecurityAwarenessArticle?.(undefined,c.id))return;
    const section=el('section','answer-incident');
    section.setAttribute('aria-labelledby',headingId);
    showRelatedIncident(c,section,headingId);
@@ -145,24 +145,13 @@ function showFeedback(a){
  }
  function showRelatedIncident(c,section=$('related-incident'),headingId='related-incident-heading'){
    if(!section)return;
-   const incident=c.relatedIncident;
    section.replaceChildren();
-   if(!incident){section.hidden=true;return;}
-   const heading=el('h3','related-incident-heading','Related security incident');
-   heading.id=headingId;
-   const meta=el('p','incident-meta',incident.kind+' · '+incident.date);const location=el('p','incident-location','Country / region: '+(incident.location||'Not disclosed'));
-   const title=el('h4','incident-title',incident.title);
-   const overview=el('p','incident-summary',incident.summary);
-   const context=el('p','incident-relevance');
-   context.append(el('strong','','Relevance to this exercise: '),document.createTextNode(incident.relevance));
-   const source=el('p','incident-source');
-   source.append(el('strong','','Source: '));
-   if(/^https:\/\//i.test(incident.sourceUrl)){
-     const link=el('a','',incident.sourceLabel);
-     link.href=incident.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
-     source.append(link);
-   }else source.append(document.createTextNode(incident.sourceLabel));
-   section.append(heading,meta,location,title,overview,context,source);
+   const article=window.renderSecurityAwarenessArticle?.(c.awarenessArticleId,c.id);
+   if(!article){section.hidden=true;return;}
+   const heading=article.querySelector('h2');
+   if(heading)heading.id=headingId;
+   article.removeAttribute('id');
+   section.append(article);
    section.hidden=false;
  }
  function showAnswer(){

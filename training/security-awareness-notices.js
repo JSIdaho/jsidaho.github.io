@@ -2,7 +2,16 @@
 window.SECURITY_AWARENESS_NOTICES = [
   {
     "id": "aeon-net-supermarket-unauthorized-access",
-    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"},{"id":"mobile-roaming-overdue","label":"Mobile account overdue text"}],
+    "relatedExercises": [
+      {
+        "id": "corporate-relief",
+        "label": "Breach relief payment"
+      },
+      {
+        "id": "mobile-roaming-overdue",
+        "label": "Mobile account overdue text"
+      }
+    ],
     "title": "AEON Net Supermarket — Service Suspension",
     "country": "Japan",
     "published": "Dec. 28, 2026",
@@ -79,7 +88,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "jetro-outsourced-survey-data-breach",
-    "relatedExercises": [{"id":"compromised-contact-form","label":"Official contact form"},{"id":"exec-impersonation","label":"Confidential report"}],
+    "relatedExercises": [
+      {
+        "id": "compromised-contact-form",
+        "label": "Official contact form"
+      },
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      }
+    ],
     "addedAt": "2026-12-29T00:28:33.670Z",
     "addedBy": "manual",
     "title": "JETRO — Third-Party Data Breach",
@@ -120,7 +138,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hama-gakuen-member-site-breach",
-    "relatedExercises": [{"id":"code","label":"Helpdesk call"},{"id":"exec-impersonation","label":"Confidential report"}],
+    "relatedExercises": [
+      {
+        "id": "code",
+        "label": "Helpdesk call"
+      },
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      }
+    ],
     "title": "Hama Gakuen — Member Data Breach",
     "country": "Japan",
     "published": "Dec. 27, 2026",
@@ -152,7 +179,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "springer-nature-cybersecurity-outage",
-    "relatedExercises": [{"id":"account","label":"Training reminder"},{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
+    "relatedExercises": [
+      {
+        "id": "account",
+        "label": "Training reminder"
+      },
+      {
+        "id": "cyber-records-trusted-business-chat",
+        "label": "Trusted partner chat"
+      }
+    ],
     "title": "Springer Nature — Publishing Platform Outage",
     "country": "Germany / Japan (service impact)",
     "published": "Dec. 27, 2026",
@@ -182,7 +218,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
-    "relatedExercises": [{"id":"bank-call","label":"Bank security call"},{"id":"compromised-contact-form","label":"Official contact form"}],
+    "relatedExercises": [
+      {
+        "id": "bank-call",
+        "label": "Bank security call"
+      },
+      {
+        "id": "compromised-contact-form",
+        "label": "Official contact form"
+      }
+    ],
     "title": "Japan Post Bank — International Remittance Data Breach",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -223,7 +268,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mynaportal-personal-data-possible-leak",
-    "relatedExercises": [{"id":"uec-android-insurance-app-refund","label":"Unverified Android app"},{"id":"compromised-contact-form","label":"Official contact form"}],
+    "relatedExercises": [
+      {
+        "id": "uec-android-insurance-app-refund",
+        "label": "Unverified Android app"
+      },
+      {
+        "id": "compromised-contact-form",
+        "label": "Official contact form"
+      }
+    ],
     "title": "Mynaportal — Potential My Number Data Leak",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -312,7 +366,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "estore-shopserve-dec-2026",
-    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"},{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
+    "relatedExercises": [
+      {
+        "id": "corporate-relief",
+        "label": "Breach relief payment"
+      },
+      {
+        "id": "cyber-records-trusted-business-chat",
+        "label": "Trusted partner chat"
+      }
+    ],
     "title": "Estore / Shopserve — Possible Data Breach",
     "country": "Japan",
     "published": "Dec. 24, 2026",
@@ -431,7 +494,12 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kfc-japan-analytics-data-exposure",
-    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"}],
+    "relatedExercises": [
+      {
+        "id": "corporate-relief",
+        "label": "Breach relief payment"
+      }
+    ],
     "addedAt": "2026-12-28T08:04:42Z",
     "addedBy": "automatic",
     "title": "KFC Japan — Possible Data Exposure",
@@ -667,7 +735,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "talentx-mytalent-crm-data-breach",
-    "relatedExercises": [{"id":"headhunter-impersonation","label":"Recruiter outreach"},{"id":"fake-job-interview-coding-test","label":"Technical interview assessment"}],
+    "relatedExercises": [
+      {
+        "id": "headhunter-impersonation",
+        "label": "Recruiter outreach"
+      },
+      {
+        "id": "fake-job-interview-coding-test",
+        "label": "Technical interview assessment"
+      }
+    ],
     "title": "TalentX — Recruitment Data Breach",
     "releaseDate": "Dec. 21, 2026",
     "releaseSortDate": "2026-12-21",
@@ -714,7 +791,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fake-executive-line-invitation",
-    "relatedExercises": [{"id":"exec-impersonation","label":"Confidential report"},{"id":"deepfake-vishing","label":"Urgent manager call"}],
+    "relatedExercises": [
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      },
+      {
+        "id": "deepfake-vishing",
+        "label": "Urgent manager call"
+      }
+    ],
     "relatedExercise": {
       "id": "fake-executive-line-invitation",
       "label": "LINE group invitation"
@@ -892,7 +978,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "scala-i-entry-survey-data-breach",
-    "relatedExercises": [{"id":"compromised-contact-form","label":"Official contact form"},{"id":"exec-impersonation","label":"Confidential report"}],
+    "relatedExercises": [
+      {
+        "id": "compromised-contact-form",
+        "label": "Official contact form"
+      },
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      }
+    ],
     "title": "Scala Communications — i-entry Survey Data Breach",
     "country": "Japan",
     "published": "Dec. 8, 2026",
@@ -940,7 +1035,12 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nhn-techorus-data-center-breach",
-    "relatedExercises": [{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
+    "relatedExercises": [
+      {
+        "id": "cyber-records-trusted-business-chat",
+        "label": "Trusted partner chat"
+      }
+    ],
     "title": "NHN Techorus — Data Center Breach",
     "releaseDate": "Dec. 7, 2026",
     "releaseSortDate": "2026-12-07",
@@ -983,7 +1083,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "digital-agency-gss-file-sharing-possible-leak",
-    "relatedExercises": [{"id":"exec-impersonation","label":"Confidential report"},{"id":"cyber-records-trusted-business-chat","label":"Trusted partner chat"}],
+    "relatedExercises": [
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      },
+      {
+        "id": "cyber-records-trusted-business-chat",
+        "label": "Trusted partner chat"
+      }
+    ],
     "addedAt": "2026-12-29T20:05:07Z",
     "addedBy": "automatic",
     "title": "Digital Agency — Government File-Sharing Data Exposure",
@@ -1036,7 +1145,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "prestige-roadside-assistance-breach",
-    "relatedExercises": [{"id":"international-scam-number","label":"International-number scam call"},{"id":"uec-android-insurance-app-refund","label":"Unverified Android app"}],
+    "relatedExercises": [
+      {
+        "id": "international-scam-number",
+        "label": "International-number scam call"
+      },
+      {
+        "id": "uec-android-insurance-app-refund",
+        "label": "Unverified Android app"
+      }
+    ],
     "title": "Prestige International — Roadside Assistance Data Breach",
     "country": "Japan",
     "published": "Nov. 2, 2026",
@@ -1080,7 +1198,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "suntory-cloud-data-breach-2026",
-    "relatedExercises": [{"id":"headhunter-impersonation","label":"Recruiter outreach"},{"id":"ceo","label":"Updated benefits guide"}],
+    "relatedExercises": [
+      {
+        "id": "headhunter-impersonation",
+        "label": "Recruiter outreach"
+      },
+      {
+        "id": "ceo",
+        "label": "Updated benefits guide"
+      }
+    ],
     "title": "Suntory — External Cloud Service Breach",
     "country": "Japan",
     "published": "Nov. 2, 2026",
@@ -1230,7 +1357,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "sagawa-express-shipment-tracking-data-breach",
-    "relatedExercises": [{"id":"delivery","label":"Delivery text"},{"id":"quishing","label":"Delivery notification"}],
+    "relatedExercises": [
+      {
+        "id": "delivery",
+        "label": "Delivery text"
+      },
+      {
+        "id": "quishing",
+        "label": "Delivery notification"
+      }
+    ],
     "title": "Sagawa Express — Parcel Tracking Data Exposure",
     "releaseDate": "Sep. 30, 2026",
     "releaseSortDate": "2026-09-30",
@@ -1283,7 +1419,16 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fines-reservation-system-data-breach",
-    "relatedExercises": [{"id":"exec-impersonation","label":"Confidential report"},{"id":"compromised-contact-form","label":"Official contact form"}],
+    "relatedExercises": [
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      },
+      {
+        "id": "compromised-contact-form",
+        "label": "Official contact form"
+      }
+    ],
     "title": "Fines — Reservation System Data Breach",
     "releaseDate": "Sep. 25, 2026",
     "releaseSortDate": "2026-09-25",
@@ -1472,7 +1617,12 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "askul-ransomware-2025",
-    "relatedExercises": [{"id":"corporate-relief","label":"Breach relief payment"}],
+    "relatedExercises": [
+      {
+        "id": "corporate-relief",
+        "label": "Breach relief payment"
+      }
+    ],
     "title": "ASKUL — Ransomware and Logistics Disruption",
     "country": "Japan",
     "published": "Oct. 19, 2025",
@@ -1708,6 +1858,776 @@ window.SECURITY_AWARENESS_NOTICES = [
     "initialDisclosure": "Mar. 10, 2017",
     "releaseDate": "Mar. 10, 2017",
     "releaseSortDate": "2017-03-10"
+  },
+  {
+    "id": "se-cyber-records-trusted-business-chat",
+    "title": "Cyber Records — Chatwork account compromise and onward suspicious messages",
+    "country": "Japan",
+    "published": "Dec. 2, 2026",
+    "initialDisclosure": "Dec. 2, 2026",
+    "releaseDate": "Dec. 2, 2026",
+    "releaseSortDate": "2026-12-02",
+    "summary": "Cyber Records confirmed that one employee entered credentials on a fake Chatwork sign-in page reached through a message impersonating a business partner. An unauthorized party gained access to the account, making chat contents and attachments accessible. Messages containing suspicious URLs were actually sent from the compromised account to some business partners and municipalities. Actual file downloads were not established; the December 11 investigation did not confirm misuse. Fukagawa City published an update on December 28.",
+    "risk": "A compromised trusted account can expose chat contents and spread suspicious links to business partners.",
+    "actions": [
+      "Verify unexpected sign-in requests through a separate known channel.",
+      "Report suspicious links to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Cyber Records — official incident disclosure (December 2, Japanese)",
+        "url": "https://www.cyber-records.co.jp/news/announcement20261202/"
+      },
+      {
+        "label": "Cyber Records — investigation update (Japanese)",
+        "url": "https://www.cyber-records.co.jp/news/announcement20261211/"
+      },
+      {
+        "label": "Fukagawa City — municipal follow-up (Japanese)",
+        "url": "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "cyber-records-trusted-business-chat",
+      "label": "Trusted partner chat"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-uec-android-insurance-app-refund",
+    "title": "Japan — National Health Insurance impersonation delivering Android malware",
+    "country": "Japan",
+    "published": "Dec. 28, 2026",
+    "initialDisclosure": "Dec. 28, 2026",
+    "releaseDate": "Dec. 28, 2026",
+    "releaseSortDate": "2026-12-28",
+    "summary": "The University of Electro-Communications Information Technology Center confirmed that fraudulent emails impersonating Japan's National Health Insurance had reached university email addresses. The messages used refund and payment-account pretexts; the links led to malware distribution sites intended to induce Android malware installation. The notice did not report confirmed device infections or financial losses.",
+    "risk": "Unverified Android apps can install malware or expose device data.",
+    "actions": [
+      "Do not install apps from unsolicited messages.",
+      "Use approved app stores and report suspicious notices."
+    ],
+    "sources": [
+      {
+        "label": "The University of Electro-Communications — observed Android malware emails (Japanese)",
+        "url": "https://www.cc.uec.ac.jp/blogs/news/2026/12/20261228kokuhomalspam.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "uec-android-insurance-app-refund",
+      "label": "Unverified Android app"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-kimsuky-interview-brief-shortcut",
+    "title": "Kimsuky — spear-phishing targeting Japanese organizations",
+    "country": "Japan",
+    "published": "Dec. 8, 2026",
+    "initialDisclosure": "Dec. 8, 2026",
+    "releaseDate": "Dec. 8, 2026",
+    "releaseSortDate": "2026-12-08",
+    "summary": "JPCERT/CC observed targeted emails with spoofed senders and links to cloud-hosted archives. The archives contained shortcuts disguised with PDF icons; executing a shortcut could install malware and enable unauthorized remote access. The report does not identify individual victims.",
+    "risk": "Disguised shortcut files can execute malware and enable remote access.",
+    "actions": [
+      "Verify unexpected interview invitations independently.",
+      "Do not execute unexpected shortcuts or archives."
+    ],
+    "sources": [
+      {
+        "label": "JPCERT/CC — Attack activity by Kimsuky observed in 2026 (Japanese)",
+        "url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "kimsuky-interview-brief-shortcut",
+      "label": "Unexpected interview request"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-medical-notice-executable",
+    "title": "Health insurance notice impersonation — malicious executable attachment",
+    "country": "Japan",
+    "published": "Mar. 26, 2021 (guide publication)",
+    "initialDisclosure": "Mar. 26, 2021 (guide publication)",
+    "releaseDate": "Mar. 26, 2021 (guide publication)",
+    "releaseSortDate": "2021-03-26",
+    "summary": "An employee at a company opened an attachment appearing to be a medical expense notice from its health insurance association. The attachment was an executable (.exe), disguised with a Word icon; a remote-control tool ran.",
+    "risk": "An executable disguised as a document can install remote-control software.",
+    "actions": [
+      "Check file extensions; do not run unexpected executables.",
+      "Report suspicious attachments."
+    ],
+    "sources": [
+      {
+        "label": "Tokyo Metropolitan Government — Cybersecurity Guidebook (Japanese)",
+        "url": "https://www.cybersecurity.metro.tokyo.lg.jp/security/guidebook/194/index.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "medical-notice-executable",
+      "label": "Medical expense notice"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-moldyroost-mobile-ad-impersonation",
+    "title": "MoldyRoost — malicious advertising targeting iPhones",
+    "country": "Japan and global",
+    "published": "Nov. 20, 2026",
+    "initialDisclosure": "Nov. 20, 2026",
+    "releaseDate": "Nov. 20, 2026",
+    "releaseSortDate": "2026-11-20",
+    "summary": "Confiant documented a malvertising campaign using deceptive advertisements, including imitations of established brands, to lead users to pages capable of compromising vulnerable iPhones. Japan was among the targeted markets. The Japanese Bankers Association issued a broader smartphone malware and phishing advisory on December 21, 2026; neither that warning nor the campaign report establishes a link to particular unauthorized bank transfers in Japan.",
+    "risk": "Deceptive advertisements may lead to exploit pages targeting vulnerable devices.",
+    "actions": [
+      "Avoid unfamiliar sponsored links.",
+      "Keep devices and browsers updated."
+    ],
+    "sources": [
+      {
+        "label": "Confiant — MoldyRoost primary threat research",
+        "url": "https://blog.confiant.com/p/moldyroost-a-malvertising-machine"
+      }
+    ],
+    "relatedExercise": {
+      "id": "moldyroost-mobile-ad-impersonation",
+      "label": "Sponsored travel offer on a work iPhone"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-fake-job-interview-coding-test",
+    "title": "1Password — fraudulent coding interview",
+    "country": "Canada and global",
+    "published": "Dec. 17, 2026",
+    "initialDisclosure": "Dec. 17, 2026",
+    "releaseDate": "Dec. 17, 2026",
+    "releaseSortDate": "2026-12-17",
+    "summary": "A fake recruitment assessment compromised a developer’s device. 1Password reported unauthorized access to source code, deployment of malicious backend code and exposure of some U.S. account records; its investigation found no evidence that vault data was taken.",
+    "risk": "Unverified coding assessments can compromise developer devices and corporate resources.",
+    "actions": [
+      "Do not execute unverified recruitment assignments on work devices.",
+      "Verify the recruiter and use approved environments."
+    ],
+    "sources": [
+      {
+        "label": "1Password incident report",
+        "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+      }
+    ],
+    "relatedExercise": {
+      "id": "fake-job-interview-coding-test",
+      "label": "Technical interview assessment"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-account",
+    "title": "HR self-service portal phishing",
+    "country": "United States",
+    "published": "Jun. 13, 2017",
+    "initialDisclosure": "Jun. 13, 2017",
+    "releaseDate": "Jun. 13, 2017",
+    "releaseSortDate": "2017-06-13",
+    "summary": "The FBI described phishing messages impersonating HR and directing employees toward fraudulent self-service login pages in a scheme intended to steal employee and payroll information.",
+    "risk": "Fake HR login pages can steal employee credentials and payroll information.",
+    "actions": [
+      "Confirm training or HR requests in the official portal.",
+      "Report unexpected login links."
+    ],
+    "sources": [
+      {
+        "label": "FBI — Building a Digital Defense Against PII (Part 2)",
+        "url": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2"
+      }
+    ],
+    "relatedExercise": {
+      "id": "account",
+      "label": "Training reminder"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-web-popup",
+    "title": "Large-scale malvertising campaign",
+    "country": "Global",
+    "published": "Mar. 6, 2025",
+    "initialDisclosure": "Mar. 6, 2025",
+    "releaseDate": "Mar. 6, 2025",
+    "releaseSortDate": "2025-03-06",
+    "summary": "Microsoft identified malicious advertising redirects on streaming sites in a campaign targeting nearly one million devices globally for information theft.",
+    "risk": "Malicious advertising redirects can deliver information-stealing malware.",
+    "actions": [
+      "Close unexpected pop-ups without clicking the advertisement.",
+      "Report suspicious redirects."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Threat Intelligence",
+        "url": "https://www.microsoft.com/en-us/security/blog/2025/03/06/malvertising-campaign-leads-to-info-stealers-hosted-on-github/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "web-popup",
+      "label": "Web pop-up"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-international-scam-number",
+    "title": "Automated calls impersonating a mobile carrier",
+    "country": "Japan",
+    "published": "Sep. 2023",
+    "initialDisclosure": "Sep. 2023",
+    "releaseDate": "Sep. 2023",
+    "releaseSortDate": "2023-09",
+    "summary": "NTT DOCOMO reported suspicious automated calls claiming unpaid telephone charges or imminent service suspension.",
+    "risk": "Urgent automated calls can pressure recipients into disclosing information or making payments.",
+    "actions": [
+      "End unexpected urgent calls.",
+      "Verify charges using the carrier’s official contact channel."
+    ],
+    "sources": [
+      {
+        "label": "NTT DOCOMO official warning",
+        "url": "https://www.docomo.ne.jp/info/notice/page/230908_00_m.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "international-scam-number",
+      "label": "International-number scam call"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-code",
+    "title": "Scattered Spider — helpdesk impersonation",
+    "country": "United States",
+    "published": "Nov. 2023",
+    "initialDisclosure": "Nov. 2023",
+    "releaseDate": "Nov. 2023",
+    "releaseSortDate": "2023-11",
+    "summary": "CISA and the FBI documented social engineering by Scattered Spider, including impersonation of company IT or helpdesk staff to obtain employee credentials and gain unauthorized access.",
+    "risk": "Helpdesk impersonation can enable credential theft and unauthorized access.",
+    "actions": [
+      "Never disclose passwords to callers.",
+      "Verify requests through the official Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "CISA / FBI joint advisory AA23-320A",
+        "url": "https://www.cisa.gov/sites/default/files/2023-11/aa23-320a_scattered_spider_0.pdf"
+      }
+    ],
+    "relatedExercise": {
+      "id": "code",
+      "label": "Helpdesk call"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-delivery",
+    "title": "Japan Post impersonation via SMS",
+    "country": "Japan",
+    "published": "Not disclosed (undated warning)",
+    "initialDisclosure": "Not disclosed (undated warning)",
+    "releaseDate": "Not disclosed (undated warning)",
+    "releaseSortDate": "",
+    "summary": "Japan Post has reported fraudulent messages and websites impersonating parcel delivery services, including requests aimed at acquiring personal or payment information.",
+    "risk": "Fake parcel messages can steal personal and payment information.",
+    "actions": [
+      "Verify shipments using the carrier’s known website or app.",
+      "Do not enter payment details via unsolicited links."
+    ],
+    "sources": [
+      {
+        "label": "Japan Post Group official fraud alert",
+        "url": "https://www.japanpost.jp/news/fraud-mail/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "delivery",
+      "label": "Delivery text"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-mobile-roaming-overdue",
+    "title": "NTT DOCOMO — fraudulent billing messages",
+    "country": "Japan",
+    "published": "Oct. 2, 2021",
+    "initialDisclosure": "Oct. 2, 2021",
+    "releaseDate": "Oct. 2, 2021",
+    "releaseSortDate": "2021-10-02",
+    "summary": "NTT DOCOMO reported phishing texts falsely claiming unpaid bills and confirmed unauthorized purchases made through its online shop after customers were deceived.",
+    "risk": "False billing notices can lead to phishing and unauthorized purchases.",
+    "actions": [
+      "Verify charges through the official carrier service.",
+      "Report suspicious billing messages."
+    ],
+    "sources": [
+      {
+        "label": "NTT DOCOMO official incident notice",
+        "url": "https://www.docomo.ne.jp/info/notice/page/211002_00.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "mobile-roaming-overdue",
+      "label": "Mobile account overdue text"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-ceo",
+    "title": "SINEI (新鋭株式会社) — Emotet infection via ZIP attachment",
+    "country": "Japan",
+    "published": "Oct. 22, 2020",
+    "initialDisclosure": "Oct. 22, 2020",
+    "releaseDate": "Oct. 22, 2020",
+    "releaseSortDate": "2020-10-22",
+    "summary": "An employee opened a password-protected ZIP attachment in an email impersonating a business partner. The company confirmed Emotet infection of one employee computer and later detected suspicious emails sent in its name.",
+    "risk": "Malicious attachments can infect devices and spread impersonation messages.",
+    "actions": [
+      "Verify unexpected archives with the sender independently.",
+      "Do not open suspicious attachments."
+    ],
+    "sources": [
+      {
+        "label": "SINEI / SecuSTATION — Official investigation report (Japanese)",
+        "url": "https://secu.jp/news/?p=592"
+      }
+    ],
+    "relatedExercise": {
+      "id": "ceo",
+      "label": "Updated benefits guide"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-instagram",
+    "title": "SSA impersonation using fake badge images",
+    "country": "United States",
+    "published": "Apr. 28, 2026",
+    "initialDisclosure": "Apr. 28, 2026",
+    "releaseDate": "Apr. 28, 2026",
+    "releaseSortDate": "2026-04-28",
+    "summary": "The U.S. Social Security Administration OIG reported fraud involving real employee names, fabricated credential images and fraudulent social-media profiles.",
+    "risk": "Copied badges and employee identities can facilitate impersonation.",
+    "actions": [
+      "Do not share employee badge photographs with unverified contacts.",
+      "Report suspicious requests."
+    ],
+    "sources": [
+      {
+        "label": "SSA Office of Inspector General scam alert",
+        "url": "https://oig.ssa.gov/scam-alerts/2026-04-28-new-wave-of-imposter-scams-criminals-using-real-ssa-employee-names-and-fake-badges/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "instagram",
+      "label": "Instagram badge photo request"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-bank-call",
+    "title": "Financial institution support impersonation",
+    "country": "United States",
+    "published": "2025",
+    "initialDisclosure": "2025",
+    "releaseDate": "2025",
+    "releaseSortDate": "2025",
+    "summary": "The FBI warned about criminals impersonating financial institution support personnel and obtaining authentication information, including one-time passcodes, to take over accounts.",
+    "risk": "Impersonators can use authentication codes to take over bank accounts.",
+    "actions": [
+      "Never disclose one-time codes to an unsolicited caller.",
+      "Contact the bank using a known official number."
+    ],
+    "sources": [
+      {
+        "label": "FBI — Account Takeover Fraud via Impersonation of Financial Institution Support",
+        "url": "https://www.fbi.gov/investigate/cyber/alerts/2025/account-takeover-fraud-via-impersonation-of-financial-institution-support"
+      }
+    ],
+    "relatedExercise": {
+      "id": "bank-call",
+      "label": "Bank security call"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-visitor",
+    "title": "U.S. Postal Service physical security audit",
+    "country": "United States",
+    "published": "2017",
+    "initialDisclosure": "2017",
+    "releaseDate": "2017",
+    "releaseSortDate": "2017",
+    "summary": "The U.S. Postal Service OIG documented gaps in facility access controls that allowed employees and unauthorized individuals to follow others through an access gate without independent verification.",
+    "risk": "Tailgating can allow unauthorized physical access without individual verification.",
+    "actions": [
+      "Ensure every entrant is independently authorized.",
+      "Refer unknown visitors to reception or security."
+    ],
+    "sources": [
+      {
+        "label": "USPS OIG Report IT-AR-17-005",
+        "url": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/IT-AR-17-005.pdf"
+      }
+    ],
+    "relatedExercise": {
+      "id": "visitor",
+      "label": "Office entrance"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-exec-impersonation",
+    "title": "Executive impersonation and employee PII theft",
+    "country": "United States",
+    "published": "Jun. 13, 2017",
+    "initialDisclosure": "Jun. 13, 2017",
+    "releaseDate": "Jun. 13, 2017",
+    "releaseSortDate": "2017-06-13",
+    "summary": "The FBI described fraudsters impersonating corporate executives and persuading HR or finance staff to disclose employee personal information under plausible business pretexts.",
+    "risk": "Executive impersonation can trick staff into disclosing sensitive employee data.",
+    "actions": [
+      "Independently verify unusual executive requests.",
+      "Follow approved procedures for releasing personal information."
+    ],
+    "sources": [
+      {
+        "label": "FBI — Building a Digital Defense Against PII (Part 2)",
+        "url": "https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-tech-tuesday---building-a-digital-defense-against-pii-part-2"
+      }
+    ],
+    "relatedExercise": {
+      "id": "exec-impersonation",
+      "label": "Confidential report"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-clickfix",
+    "title": "ClickFix — fake verification prompts",
+    "country": "Global",
+    "published": "Aug. 21, 2025",
+    "initialDisclosure": "Aug. 21, 2025",
+    "releaseDate": "Aug. 21, 2025",
+    "releaseSortDate": "2025-08-21",
+    "summary": "Microsoft documented ClickFix campaigns using deceptive verification prompts, including fake CAPTCHA pages, to persuade users to perform unsafe actions that could lead to malware or unauthorized access.",
+    "risk": "Deceptive verification prompts can persuade users to run malware.",
+    "actions": [
+      "Do not execute unfamiliar commands from websites.",
+      "Close suspicious pages and report them."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Threat Intelligence",
+        "url": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "clickfix",
+      "label": "Document access"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-remote-support",
+    "title": "Storm-1811 — misuse of Quick Assist",
+    "country": "Country not disclosed",
+    "published": "May 15, 2024",
+    "initialDisclosure": "May 15, 2024",
+    "releaseDate": "May 15, 2024",
+    "releaseSortDate": "2024-05-15",
+    "summary": "Microsoft observed attackers impersonating IT support and abusing remote-assistance software in attacks that led to malware and Black Basta ransomware.",
+    "risk": "Unsolicited remote assistance can provide attackers with access and lead to ransomware.",
+    "actions": [
+      "Refuse unverified requests for remote access.",
+      "Contact the official Service Desk independently."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Threat Intelligence",
+        "url": "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "remote-support",
+      "label": "Unverified remote support"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-quishing",
+    "title": "Unsolicited packages containing QR codes",
+    "country": "United States",
+    "published": "Jul. 31, 2025",
+    "initialDisclosure": "Jul. 31, 2025",
+    "releaseDate": "Jul. 31, 2025",
+    "releaseSortDate": "2025-07-31",
+    "summary": "The FBI warned about unsolicited packages containing QR codes used to solicit personal or financial information or lead recipients toward unsafe downloads.",
+    "risk": "Unexpected QR codes can lead to credential theft or unsafe downloads.",
+    "actions": [
+      "Avoid scanning unsolicited QR codes.",
+      "Use a known official app or website instead."
+    ],
+    "sources": [
+      {
+        "label": "FBI public service announcement I-073125-PSA",
+        "url": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes"
+      }
+    ],
+    "relatedExercise": {
+      "id": "quishing",
+      "label": "Delivery notification"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-mfa-fatigue",
+    "title": "Uber — contractor account compromise",
+    "country": "United States and global",
+    "published": "Sep. 19, 2022",
+    "initialDisclosure": "Sep. 19, 2022",
+    "releaseDate": "Sep. 19, 2022",
+    "releaseSortDate": "2022-09-19",
+    "summary": "Uber reported that an attacker used compromised contractor credentials and repeatedly triggered two-factor authentication requests. One request was accepted, allowing unauthorized access to internal tools.",
+    "risk": "Repeated authentication requests can trick users into approving unauthorized access.",
+    "actions": [
+      "Reject authentication prompts you did not initiate.",
+      "Report repeated unexpected prompts."
+    ],
+    "sources": [
+      {
+        "label": "Uber security update filed with the SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm"
+      }
+    ],
+    "relatedExercise": {
+      "id": "mfa-fatigue",
+      "label": "Sign-in alerts"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-oauth-consent",
+    "title": "Verified publisher impersonation and OAuth consent phishing",
+    "country": "United Kingdom and Ireland",
+    "published": "Jan. 31, 2023",
+    "initialDisclosure": "Jan. 31, 2023",
+    "releaseDate": "Jan. 31, 2023",
+    "releaseSortDate": "2023-01-31",
+    "summary": "Microsoft found that fraudulent third-party applications exploited users’ trust in apparently verified publishers, obtaining consent and then using granted access to extract email.",
+    "risk": "Fraudulent apps can abuse consent permissions to access email and files.",
+    "actions": [
+      "Approve only authorized apps and necessary permissions.",
+      "Report unfamiliar or excessive permission requests."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Response Center",
+        "url": "https://www.microsoft.com/en-us/msrc/blog/2023/01/threat-actor-consent-phishing-campaign-abusing-the-verified-publisher-process"
+      }
+    ],
+    "relatedExercise": {
+      "id": "oauth-consent",
+      "label": "App permission request"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-deepfake-vishing",
+    "title": "Hong Kong — deepfake financial impersonation fraud",
+    "country": "Hong Kong SAR, China",
+    "published": "Jun. 26, 2024",
+    "initialDisclosure": "Jun. 26, 2024",
+    "releaseDate": "Jun. 26, 2024",
+    "releaseSortDate": "2024-06-26",
+    "summary": "Hong Kong authorities reported that a finance employee authorized transfers totaling about HK$200 million following a fabricated video conference impersonating a senior executive.",
+    "risk": "Deepfake impersonation can pressure staff into authorizing fraudulent transfers.",
+    "actions": [
+      "Independently verify payment requests.",
+      "Follow established payment approval procedures."
+    ],
+    "sources": [
+      {
+        "label": "Hong Kong Government — Legislative Council reply",
+        "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+      }
+    ],
+    "relatedExercise": {
+      "id": "deepfake-vishing",
+      "label": "Urgent manager call"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-headhunter-impersonation",
+    "title": "Contagious Interview — fake recruitment campaign",
+    "country": "Japan and global",
+    "published": "Sep. 22, 2026",
+    "initialDisclosure": "Sep. 22, 2026",
+    "releaseDate": "Sep. 22, 2026",
+    "releaseSortDate": "2026-09-22",
+    "summary": "Australia’s cyber security authority and partners documented fake job offers and interviews targeting IT professionals to obtain sensitive data and credentials and distribute malware.",
+    "risk": "Fake recruitment offers can lead to theft of credentials and malware infection.",
+    "actions": [
+      "Verify recruiters independently.",
+      "Use the employer’s established application process."
+    ],
+    "sources": [
+      {
+        "label": "Australian Cyber Security Centre joint advisory",
+        "url": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals"
+      }
+    ],
+    "relatedExercise": {
+      "id": "headhunter-impersonation",
+      "label": "Recruiter outreach"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-corporate-relief",
+    "title": "Equifax breach — imitation settlement website warning",
+    "country": "United States and global",
+    "published": "Jul. 2019 (FTC warning)",
+    "initialDisclosure": "Jul. 2019 (FTC warning)",
+    "releaseDate": "Jul. 2019 (FTC warning)",
+    "releaseSortDate": "2019-07",
+    "summary": "Following the Equifax breach and settlement, the FTC warned that fraudulent websites could imitate the official claims process. Legitimate settlement benefits were real.",
+    "risk": "Fraudulent settlement sites may exploit trust in a legitimate compensation process.",
+    "actions": [
+      "Confirm settlement and compensation requests through trusted channels.",
+      "Do not submit sensitive information to unverified sites."
+    ],
+    "sources": [
+      {
+        "label": "FTC consumer alert",
+        "url": "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-beware-fake-settlement-websites"
+      }
+    ],
+    "relatedExercise": {
+      "id": "corporate-relief",
+      "label": "Breach relief payment"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-ai-usage-upgrade",
+    "title": "Fake generative-AI tools distributing malware",
+    "country": "Country not disclosed",
+    "published": "May 2023",
+    "initialDisclosure": "May 2023",
+    "releaseDate": "May 2023",
+    "releaseSortDate": "2023-05",
+    "summary": "Meta reported malicious software families and browser extensions masquerading as ChatGPT or similar AI tools, attempting to compromise user accounts.",
+    "risk": "Fake AI tools and extensions may compromise user accounts.",
+    "actions": [
+      "Use approved AI services and extensions.",
+      "Verify upgrades through the official service."
+    ],
+    "sources": [
+      {
+        "label": "Meta Q1 2023 security reports",
+        "url": "https://about.fb.com/news/2023/05/metas-q1-2023-security-reports/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "ai-usage-upgrade",
+      "label": "AI usage limit notification"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-compromised-contact-form",
+    "title": "British Airways — compromised website",
+    "country": "United Kingdom and global",
+    "published": "Oct. 16, 2020 (ICO decision)",
+    "initialDisclosure": "Oct. 16, 2020 (ICO decision)",
+    "releaseDate": "Oct. 16, 2020 (ICO decision)",
+    "releaseSortDate": "2020-10-16",
+    "summary": "The UK Information Commissioner documented unauthorized modification of code on the airline’s legitimate website to capture payment card data.",
+    "risk": "A compromised legitimate website can expose payment information.",
+    "actions": [
+      "Report unexpected or suspicious form behavior.",
+      "Use verified approved channels for sensitive information."
+    ],
+    "sources": [
+      {
+        "label": "UK ICO penalty notice, October 16, 2020",
+        "url": "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf"
+      }
+    ],
+    "relatedExercise": {
+      "id": "compromised-contact-form",
+      "label": "Official contact form"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-instagram-drive-by",
+    "title": "Hong Kong watering-hole website attacks",
+    "country": "Hong Kong SAR, China",
+    "published": "2021",
+    "initialDisclosure": "2021",
+    "releaseDate": "2021",
+    "releaseSortDate": "2021",
+    "summary": "Google’s Threat Analysis Group documented compromised websites carrying exploit code targeting vulnerable systems in a watering-hole campaign.",
+    "risk": "Compromised websites may exploit vulnerable browsers and devices.",
+    "actions": [
+      "Keep browsers and devices updated.",
+      "Avoid unfamiliar links and report suspicious activity."
+    ],
+    "sources": [
+      {
+        "label": "Google Threat Analysis Group",
+        "url": "https://blog.google/threat-analysis-group/analyzing-watering-hole-campaign-using-macos-exploits/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "instagram-drive-by",
+      "label": "Instagram profile link"
+    },
+    "addedBy": "manual"
+  },
+  {
+    "id": "se-police-caller-id-video-impersonation",
+    "title": "Japan — Police impersonation and spoofed caller ID",
+    "country": "Japan",
+    "published": "Dec. 22, 2026",
+    "initialDisclosure": "Dec. 22, 2026",
+    "releaseDate": "Dec. 22, 2026",
+    "releaseSortDate": "2026-12-22",
+    "summary": "Tokyo police reported numerous calls impersonating officers. The notices describe pressure to move to video chat, apparent official credentials or warrants, and demands for money. They also warn that a police station's phone number may be spoofed. No specific financial loss is established by these two notices.",
+    "risk": "Spoofed caller ID and apparently official video-chat credentials can persuade recipients to transfer money.",
+    "actions": [
+      "End the call and verify independently using an official contact number.",
+      "Do not transfer money or disclose credentials to unexpected callers."
+    ],
+    "sources": [
+      {
+        "label": "Azabu Police Station — official notice via Sumida City, Dec. 22 (Japanese)",
+        "url": "https://sumida-city.site.ktaiwork.jp/?p=4517"
+      },
+      {
+        "label": "Police notice via Sumida City (Japanese)",
+        "url": "https://sumida-city.site.ktaiwork.jp/?p=4521"
+      },
+      {
+        "label": "National Police Agency — Fraud guidance (Japanese)",
+        "url": "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/250425/01.html"
+      }
+    ],
+    "relatedExercise": {
+      "id": "police-caller-id-video-impersonation",
+      "label": "Police investigation call"
+    },
+    "addedBy": "manual"
   }
 ];
 (() => {
@@ -1754,10 +2674,12 @@ articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
-function render(n,i){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy,nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
+function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
-if(exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
-const cards=notices.map(render);root.replaceChildren(...cards);
+if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
+window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=notices.find(item=>item.id===id)||notices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
+if(!root)return;
+const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
 if(location.hash)showNotice(indexFromHash(),'next',false);window.addEventListener('hashchange',()=>showNotice(indexFromHash(),'next',false));
