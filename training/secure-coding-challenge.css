@@ -116,3 +116,7 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 .site-head{justify-content:flex-start;gap:10px;flex-wrap:wrap}
 .site-head>.button{flex:none;white-space:nowrap}
 .site-head>.portfolio-view-count{margin-left:auto}
+
+/* Level 1 is visually dimmed until selected, but remains available. */
+.level-choice.level-dimmed[aria-pressed="false"]{background:#e9edf0;border-color:#d8dfe3;color:#75828c;box-shadow:none}
+.level-choice.level-dimmed[aria-pressed="false"] span{color:#74808b}
