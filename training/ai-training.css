@@ -1,5 +1,4 @@
 /* Apply the shared Secure Coding video layout to the available AI Introduction. */
-.ai-training .level-switcher{grid-template-columns:repeat(1,minmax(88px,112px))}
 .ai-training .level-choice[aria-current="page"]{background:#e8f6f1;border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);cursor:default}
 .ai-training .level-video-panel #ai-playback-status{font-size:13px;color:var(--muted)}
 .ai-training footer{margin-top:8px}
