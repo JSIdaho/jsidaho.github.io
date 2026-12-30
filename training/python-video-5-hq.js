@@ -9,7 +9,7 @@
   let loading=false,ready=false,objectUrl=null;
   const setButton=(label,disabled)=>{play.textContent=label;play.setAttribute("aria-label",label);play.disabled=disabled};
   // Reconstruct the verified v30 MP4 from the original parts and the v30 video corrections.
-  async function correctedVideo(pieces){
+  async function correctedVideoV30(pieces){
     const blocks=await Promise.all(["video-parts/python-video-5-hq-v30-patch-01.txt","video-parts/python-video-5-hq-v30-patch-02.txt","video-parts/python-video-5-hq-v30-patch-03.txt","video-parts/python-video-5-hq-v30-patch-04.txt","video-parts/python-video-5-hq-v30-patch-05.txt","video-parts/python-video-5-hq-v30-patch-06.txt","video-parts/python-video-5-hq-v30-patch-07.txt"].map(async (url)=>{const response=await fetch(url);if(!response.ok)throw new Error("Updated video part unavailable");return (await response.text()).trim();}));
     const decoded=atob(blocks.join(""));
     const patch=Uint8Array.from(decoded,c=>c.charCodeAt(0));
@@ -19,6 +19,26 @@
     if(length!==40873393||literalStart+literalLength!==patch.byteLength)throw new Error("Incomplete title update");
     const original=new Uint8Array(sizes.reduce((a,b)=>a+b,0));
     let offset=0;for(const piece of pieces){original.set(new Uint8Array(piece),offset);offset+=piece.byteLength}
+    const output=new Uint8Array(length);offset=0;
+    for(let i=0;i<count;i++){
+      const p=16+i*9,type=view.getUint8(p),start=view.getUint32(p+1,true),n=view.getUint32(p+5,true);
+      const source=type===0?original:type===1?patch.subarray(literalStart):null;
+      if(!source||start+n>source.length||offset+n>output.length)throw new Error("Invalid title update range");
+      output.set(source.subarray(start,start+n),offset);offset+=n;
+    }
+    if(offset!==output.length)throw new Error("Incomplete updated video");
+    return output;
+  }
+  async function correctedVideo(pieces){
+    const blocks=await Promise.all(["video-parts/python-video-5-hq-v31-patch-01.txt","video-parts/python-video-5-hq-v31-patch-02.txt","video-parts/python-video-5-hq-v31-patch-03.txt"].map(async (url)=>{const response=await fetch(url);if(!response.ok)throw new Error("Updated video part unavailable");return (await response.text()).trim();}));
+    const decoded=atob(blocks.join(""));
+    const patch=Uint8Array.from(decoded,c=>c.charCodeAt(0));
+    const view=new DataView(patch.buffer);
+    if(patch.byteLength!==920626||view.getUint32(0,true)!==0x31504456)throw new Error("Invalid title update");
+    const length=view.getUint32(4,true),count=view.getUint32(8,true),literalLength=view.getUint32(12,true),literalStart=16+count*9;
+    if(length!==40996212||literalStart+literalLength!==patch.byteLength)throw new Error("Incomplete title update");
+    const original=await correctedVideoV30(pieces);
+    let offset=0;
     const output=new Uint8Array(length);offset=0;
     for(let i=0;i<count;i++){
       const p=16+i*9,type=view.getUint8(p),start=view.getUint32(p+1,true),n=view.getUint32(p+5,true);
