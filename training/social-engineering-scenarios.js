@@ -1,6 +1,70 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "police-caller-id-video-impersonation",
+    "newSince": "2026-12-30T02:07:27Z",
+    "addedBy": "manual",
+    "sourceDiscovery": "Independent official police notifications published via Sumida City on December 22 and 28, 2026, with NPA confirmed fraud guidance.",
+    "sourceFollowupUrls": [
+      "https://sumida-city.site.ktaiwork.jp/?p=4521",
+      "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/250425/01.html"
+    ],
+    "channel": "phone",
+    "category": [
+      "Phone call · Authority and caller ID",
+      "Phone call · Authority and caller ID"
+    ],
+    "label": [
+      "Police investigation call",
+      "Police investigation call"
+    ],
+    "subject": [
+      "Incoming phone call",
+      "Incoming phone call"
+    ],
+    "name": [
+      "Police station",
+      "Police station"
+    ],
+    "email": "Caller ID matches the published station number",
+    "replyTo": "Caller ID matches the published station number",
+    "time": "10:25",
+    "phishing": true,
+    "body": [
+      [
+        "The caller claims to be investigating a case involving your bank account. The displayed number matches a police station's published telephone number.",
+        "The caller claims to be investigating a case involving your bank account. The displayed number matches a police station's published telephone number."
+      ]
+    ],
+    "signature": [
+      "",
+      ""
+    ],
+    "kind": "elementary",
+    "previewTitle": "Investigation call",
+    "previewLines": [
+      "The caller asks for an interview on a video chat app and presents what looks like a police ID and warrant.",
+      "They insist that money must be transferred to investigate the account."
+    ],
+    "confirmLabel": "Agree to the transfer",
+    "alert": "Fraudulent transfer authorized!",
+    "explain": [
+      "End the call. Caller ID can be spoofed, and an apparent police ID or warrant shown on video is not proof of identity. Do not transfer money, provide credentials, or disclose personal information. Contact the police station yourself using a number independently obtained from its official website. If this involves a work device or company information, report it to the Service Desk.",
+      "End the call. Caller ID can be spoofed, and an apparent police ID or warrant shown on video is not proof of identity. Do not transfer money, provide credentials, or disclose personal information. Contact the police station yourself using a number independently obtained from its official website. If this involves a work device or company information, report it to the Service Desk."
+    ],
+    "clues": [],
+    "relatedIncident": {
+      "title": "Japan — Police impersonation and spoofed caller ID",
+      "date": "December 22 and 28, 2026 (police notices)",
+      "kind": "Observed scam attempts",
+      "location": "Japan",
+      "summary": "Tokyo police reported numerous calls impersonating officers. The notices describe pressure to move to video chat, apparent official credentials or warrants, and demands for money. They also warn that a police station's phone number may be spoofed. No specific financial loss is established by these two notices.",
+      "relevance": "This exercise demonstrates why even a matching caller ID and official-looking credentials cannot authenticate a caller. Verify independently rather than complying with payment requests.",
+      "sourceLabel": "Azabu Police Station — official notice via Sumida City, Dec. 22 (Japanese)",
+      "sourceUrl": "https://sumida-city.site.ktaiwork.jp/?p=4517"
+    }
+  },
+  {
     "id": "cyber-records-trusted-business-chat",
     "newSince": "2026-12-29T20:02:00Z",
     "sourceDiscovery": "Independent primary sources: Cyber Records, December 2 and 11, 2026; municipal follow-up, December 28, 2026. Not attributed to a monitored YouTube video.",
