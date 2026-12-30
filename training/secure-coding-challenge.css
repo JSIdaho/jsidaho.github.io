@@ -111,3 +111,8 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
  #level-video-panel{width:100%;max-width:none;padding-inline:8px}
  #level-video-panel video{display:block;width:100%;height:auto;max-width:100%;max-height:none}
 }
+
+/* Keep Back to Category adjacent to the training title; visitor count remains on the right. */
+.site-head{justify-content:flex-start;gap:10px;flex-wrap:wrap}
+.site-head>.button{flex:none;white-space:nowrap}
+.site-head>.portfolio-view-count{margin-left:auto}
