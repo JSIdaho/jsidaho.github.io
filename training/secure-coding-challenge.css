@@ -50,3 +50,17 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 /* Keep the roadmap and Start Level 1 button close together. */
 #level-video-panel .learning-roadmap{margin-bottom:5px}
 #level-video-panel #start-level1{margin-top:0}
+
+/* Maximize introduction video area and align its heading, controls and metadata. */
+#level-video-panel{box-sizing:border-box;width:100%;max-width:1040px;padding-inline:10px}
+#level-video-panel .training-video-controls{display:flex;align-items:center;gap:6px;margin:0 0 5px;flex-wrap:wrap}
+#level-video-panel .training-video-controls>h2{flex:0 0 auto;margin:0 5px 0 0;line-height:1.2;font-size:18px}
+#level-video-panel .training-capstone{margin-left:auto;white-space:nowrap;font-size:12px}
+#level-video-panel .training-video-controls>.portfolio-view-count{flex:none}
+@media(max-width:760px){
+ main:has(#level-video-panel:not([hidden])){width:calc(100% - 12px);max-width:none}
+ #level-video-panel{padding-inline:6px}
+ #level-video-panel .training-video-controls{gap:5px}
+ #level-video-panel .training-video-controls>h2{font-size:16px;margin-right:1px}
+ #level-video-panel .training-capstone{margin-left:0}
+}
