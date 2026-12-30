@@ -214,6 +214,60 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "Kyoto University Library — Access disruption (English)",
         "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514?lang=en"
       }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "Nature.com and Springer Nature Link are back online, and published research can again be read and downloaded. Other functions are returning after safety checks; publishing was scheduled to resume that week, but new submissions remained pending. The company said there was no evidence of harm to research records. Its investigation continues.",
+        "sources": [
+          {
+            "label": "Springer Nature — Official issuer release via Deutsche Börse (English)",
+            "url": "https://live.deutsche-boerse.com/news/EQS-News-Springer-Nature-restores-research-content-access-following-cybersecurity-incident-7ccae208-7428-45a1-b4e0-0d4e0142c967"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fujicco-online-shopping-data-breach",
+    "addedAt": "2026-12-30T08:03:29Z",
+    "addedBy": "automatic",
+    "title": "Fujicco — Online Shopping Data Breach",
+    "country": "Japan",
+    "published": "Dec. 25, 2026",
+    "initialDisclosure": "Dec. 25, 2026",
+    "releaseDate": "Dec. 25, 2026",
+    "releaseSortDate": "2026-12-25",
+    "eventDate": "Dec. 20, 2026 (database manipulated; detected Dec. 21)",
+    "eventSortDate": "2026-12-20",
+    "summary": "Japanese food producer Fujicco disclosed on Dec. 25 that unauthorized access to its online store had leaked an estimated 2,434,597 customer records, including names, addresses and contact details. This is a record count, not the number of people. The database also served telephone orders. Fujicco detected the malicious file on Dec. 21, closed the store on Dec. 22 and reported the incident to Japan’s Personal Information Protection Commission (PPC) on Dec. 24.",
+    "risk": "Logs showed retrieval of 150 credit-card records and login information, but actual viewing or removal of these items is unconfirmed. Card numbers were masked and encrypted. Stolen contact details may enable convincing scams. No related damage was reported as of Dec. 24.",
+    "actions": [
+      "Change reused passwords and check card statements for unfamiliar charges.",
+      "Verify unexpected messages independently through official channels.",
+      "Separate customer databases from public-facing systems and restrict access."
+    ],
+    "sources": [
+      {
+        "label": "Fujicco — Official incident disclosure (English)",
+        "url": "https://www.fujicco.co.jp/english/shared/images/under/investors/timely/pdf/2026_8.pdf"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: avoid password reuse (Japanese)",
+        "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
+      }
+    ],
+    "relatedExercises": [
+      {
+        "id": "delivery",
+        "label": "Delivery text"
+      },
+      {
+        "id": "corporate-relief",
+        "label": "Breach relief payment"
+      }
     ]
   },
   {
@@ -226,6 +280,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "id": "compromised-contact-form",
         "label": "Official contact form"
+      },
+      {
+        "id": "police-caller-id-video-impersonation",
+        "label": "Police investigation call"
       }
     ],
     "title": "Japan Post Bank — International Remittance Data Breach",
@@ -264,6 +322,18 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: precautions against suspicious messages (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/cyberattack_for_personal/"
       }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "The bank has not announced a restart date. Applications received by Dec. 24 are being processed. Where further checks prevent a transfer from being sent overseas, refunds including the fee are scheduled from Dec. 28 onward; customers will be notified by post. The bank offers no substitute international remittance service. Check refunds in your bank records and verify any unexpected messages independently.",
+        "sources": [
+          {
+            "label": "Japan Post Bank — Official customer FAQ, Dec. 29 (Japanese)",
+            "url": "https://www.jp-bank.japanpost.jp/news/2026/pdf/nw2026122902.pdf#page=1"
+          }
+        ]
+      }
     ]
   },
   {
@@ -276,6 +346,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "id": "compromised-contact-form",
         "label": "Official contact form"
+      },
+      {
+        "id": "police-caller-id-video-impersonation",
+        "label": "Police investigation call"
       }
     ],
     "title": "Mynaportal — Potential My Number Data Leak",
@@ -399,6 +473,16 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "followUps": [
+      {
+        "date": "2026-12-30",
+        "summary": "Estore is rebuilding a new system environment. It aims to restore the merchant administration panel by year-end, but has not confirmed a restart date. The shopping cart will follow once the panel is stable, then the storefronts. Each stage requires security and stability checks; no actual restart had been announced.",
+        "sources": [
+          {
+            "label": "Shopserve — Official recovery progress, Dec. 30 (Japanese)",
+            "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+          }
+        ]
+      },
       {
         "date": "2026-12-28",
         "summary": "Estore confirmed possible unauthorized data disclosure and submission of a report to the PPC. The number of affected people and restart date remain unknown. Merchants with unshipped orders can retrieve order data until Jan. 15, 2027 at 18:00 JST. Monthly fees will be reduced for the outage; migrating existing data to the suggested alternative service is not currently possible.",
@@ -770,7 +854,7 @@ window.SECURITY_AWARENESS_NOTICES = [
     "followUps": [
       {
         "date": "2026-12-29",
-        "summary": "Mitsui Sumitomo Insurance disclosed up to 21,159 affected records, including 8,725 deleted from its system but retained in the supplier's database. Aioi Nissay Dowa Insurance disclosed up to 1,729 records, including 106 similarly retained. Both figures refer to their respective applicant records, not the incident-wide total.",
+        "summary": "Mitsui Sumitomo Insurance disclosed up to 21,159 affected records, including 8,725 deleted from its system but retained in the supplier's database. Aioi Nissay Dowa Insurance disclosed up to 1,729 records, including 106 similarly retained. Both figures refer to their respective applicant records, not the incident-wide total. Sony Group also reported up to 88,202 affected applicants, including 61,180 whose data it had previously asked TalentX to delete. Hitachi confirmed a leak affecting 4,711 people, including some whose records originated in other TalentX services. Both reported jointly with TalentX to the PPC. Neither had confirmed secondary damage. These are separate organization figures, not an incident-wide total.",
         "sources": [
           {
             "label": "Mitsui Sumitomo Insurance — Official disclosure (Japanese)",
@@ -779,6 +863,14 @@ window.SECURITY_AWARENESS_NOTICES = [
           {
             "label": "Aioi Nissay Dowa Insurance — Official disclosure (Japanese)",
             "url": "https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122901543.pdf"
+          },
+          {
+            "label": "Sony Group — Official disclosure (Japanese)",
+            "url": "https://www.sony.com/ja/SonyInfo/News/ServiceArea/261229/"
+          },
+          {
+            "label": "Hitachi — Official disclosure (Japanese)",
+            "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
           }
         ]
       }
@@ -899,6 +991,22 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: breach prevention and security awareness (Japanese)",
         "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "Japan Cyber Watch reported that a Japanese security blog had identified about 120 organizations planning holiday service restrictions by Dec. 27; the list was not exhaustive. These preventive measures do not necessarily indicate a breach. For example, Japan's medical products regulator (PMDA) announced a submission gateway outage from Dec. 28 at 18:00 to Jan. 4 at 09:30 JST. Check individual notices, plan submissions and apply needed security fixes before restarting systems.",
+        "sources": [
+          {
+            "label": "Japan Cyber Watch — Analysis of planned holiday shutdowns (English)",
+            "url": "https://japancyberwatch.com/articles/japan-new-year-planned-service-shutdowns-security-2026"
+          },
+          {
+            "label": "PMDA — Official electronic submission gateway holiday notice (Japanese)",
+            "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html"
+          }
+        ]
       }
     ]
   },
@@ -1091,6 +1199,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "id": "cyber-records-trusted-business-chat",
         "label": "Trusted partner chat"
+      },
+      {
+        "id": "police-caller-id-video-impersonation",
+        "label": "Police investigation call"
       }
     ],
     "addedAt": "2026-12-29T20:05:07Z",
@@ -2641,7 +2753,9 @@ function remittanceDiagram(){const f=el('figure','figure');const panel=el('div',
 function cloudClosureDiagram(){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';const step=(icon,title,detail,tone)=>{const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const symbol=el('span','',icon);symbol.setAttribute('aria-hidden','true');symbol.style.cssText='font-size:23px;text-align:center';const copy=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';copy.append(h,p);c.append(symbol,copy);return c;};panel.append(step('☁','Cloud service attacked','Unauthorized access','#eed0c8'),step('⏸','Service permanently closed','Dec. 24, 2026','#efdca9'),step('💾','Business continuity','Independent backups and exit plan','#c7e4d8'));f.append(panel,el('figcaption','caption','Illustration: cloud service resilience and recovery planning.'));return f;}
 function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('div','breach-visual');panel.style.cssText='border:1px solid #d8e4ec;border-radius:16px;padding:16px;background:#f1f6fb;color:#17324b;display:grid;gap:9px';for(const [icon,title,detail,tone] of v.steps){const c=el('div','');c.style.cssText='background:#fff;border:1px solid '+tone+';border-left:5px solid '+tone+';border-radius:12px;padding:12px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center';const mark=el('span','',icon);mark.setAttribute('aria-hidden','true');mark.style.cssText='font-size:23px;text-align:center';const b=el('div','');const h=el('strong','',title);h.style.cssText='display:block;font-size:14px;line-height:1.3';const p=el('div','',detail);p.style.cssText='font-size:12px;line-height:1.4;color:#506478;margin-top:4px';b.append(h,p);c.append(mark,b);panel.append(c)}f.append(panel,el('figcaption','caption',v.caption));return f;}
 // Order by the first verified public release date; incident and follow-up dates remain separate.
-const notices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
+const allNotices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
+// Exercise-only companion articles are rendered through the embedded API, not the main news list.
+const notices=allNotices.filter(n=>!n.id.startsWith('se-'));
 function appendFollowUps(article,n){
  if(!Array.isArray(n.followUps)||!n.followUps.length)return;
  const area=el('section','follow-up-area');area.append(el('h3','','Follow-up Updates'));
@@ -2671,13 +2785,14 @@ articleIllustrations.set("cool-japan-fund-server-breach-2025",{label:"Compromise
 articleIllustrations.set("suntory-cloud-data-breach-2026",{label:"Cloud service security",index:7});
 articleIllustrations.set('polimill-qommonsai-surfvote-cloud-breach',{label:'AI processor and cybersecurity shield',index:8});
 articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:'Compromised file-sharing server and broken shield',index:5});
+articleIllustrations.set('fujicco-online-shopping-data-breach',{label:'Compromised online shopping database',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
-function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';nav.append(home);const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
+function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');for(const [label,index] of [['Previous',i-1],['Next',i+1]]){if(index<0||index>=notices.length){const button=el('button','notice-nav-button',label);button.disabled=true;controls.append(button);}else{const link=el('a','notice-nav-button',label);link.href='#'+encodeURIComponent(notices[index].id);controls.append(link);}}controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
 if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
-window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=notices.find(item=>item.id===id)||notices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
+window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=allNotices.find(item=>item.id===id)||allNotices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
 if(!root)return;
 const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
