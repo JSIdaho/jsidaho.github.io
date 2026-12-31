@@ -2965,7 +2965,7 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  if(!card||!card.classList.contains('notice'))continue;
  const entries=[];
  const added=timestamp(n.addedAt);
- if(added!==null)entries.push({kind:'New card',label:'NEW!',title:n.title,anchor:n.id,time:added,auto:n.addedBy==='automatic'});
+ if(added!==null)entries.push({kind:'New card',label:'NEW!',title:n.title,anchor:n.id,cardId:n.id,time:added,auto:n.addedBy==='automatic'});
  const updates=[...(n.followUps||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  const rendered=card.querySelectorAll('.follow-up-item');
  updates.forEach((f,i)=>{
@@ -2977,7 +2977,7 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
   rendered[i].tabIndex=-1;
   const t=timestamp(f.addedAt||f.updatedAt);
   const sourceDate=/^\d{4}-\d{2}-\d{2}$/.test(f.date||'')?Date.parse(f.date+'T00:00:00Z'):NaN;
-  entries.push({kind:'Follow-up',label:'REVISED',title:n.title,anchor,time:t,sourceDate,auto:f.addedBy==='automatic',summary:f.summary});
+  entries.push({kind:'Follow-up',label:'REVISED',title:n.title,anchor,cardId:n.id,time:t,sourceDate,auto:f.addedBy==='automatic',summary:f.summary});
  });
  entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
  allEntries.push(...entries);
@@ -3000,8 +3000,8 @@ function render({toggle,panel,list,entries}){
   meta.append(el('span','',e.kind));
   if(isRecent(e.time,now))meta.append(el('span','awareness-update-badge recent',e.label));
   if(e.auto)meta.append(el('span','awareness-update-badge automatic','AUTO UPDATE'));
-  const link=el('a','awareness-update-title',e.title);link.href='#'+encodeURIComponent(e.anchor);
-  link.addEventListener('click',()=>{panel.close();const target=document.getElementById(e.anchor);if(target){const area=target.closest('.follow-up-area');if(area)area.hidden=false;}if(target)requestAnimationFrame(()=>{target.scrollIntoView({block:'start'});const heading=target.matches('.notice')?target.querySelector('h2'):target;heading?.focus({preventScroll:true});});});
+  const link=el('a','awareness-update-title',e.title);link.href='#'+encodeURIComponent(e.cardId);
+  link.addEventListener('click',()=>{panel.close();const card=document.getElementById(e.cardId);if(card)requestAnimationFrame(()=>{card.scrollIntoView({block:'start',behavior:'auto'});card.querySelector('h2')?.focus({preventScroll:true});});});
   const stamp=el('div','awareness-update-time',e.time!==null?fmt.format(e.time)+' JST':Number.isFinite(e.sourceDate)?'Source date: '+dateFmt.format(e.sourceDate)+' · site update time not recorded':'Site update time not recorded');
   item.append(meta,link,stamp);
   frag.append(item);
