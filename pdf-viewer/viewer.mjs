@@ -118,6 +118,28 @@ function safeLink(raw){
    return url.href;
  }catch{return null;}
 }
+
+// Click regions for visible reference URLs omitted from the image-only PDF.
+// Coordinates are top-left PDF page points; each wrapped line has its own region.
+const rasterReferenceLinks = Object.freeze({
+  "category-3-governance/GOV_01_BCP_and_Risk_Management.pdf": {"10":[{"url":"https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final","rect":[28.33,254,350.67,268.67]},{"url":"https://csrc.nist.gov/pubs/sp/800/171/r3/final","rect":[62,314.33,353.67,329.33]}],"11":[{"url":"https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final","rect":[291.67,130,548.33,141.67]},{"url":"https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final","rect":[58,166,470.33,177.67]}],"12":[{"url":"https://www.iso.org/obp/ui/en/#iso:std:iso-iec:27014:ed-2:v1:en","rect":[28,143.67,353.33,155.33]},{"url":"https://www.iso.org/obp/ui/en/#iso:std:iso-iec:29134:ed-2:v1:en","rect":[28,243.67,353.33,255.33]},{"url":"https://www.iso.org/obp/ui/en/#iso:std:iso:22301:ed-2:v1:en","rect":[239,280,546,291.67]}],"13":[{"url":"https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v4_0_1.pdf","rect":[28.67,117,625.33,133]},{"url":"https://www.meti.go.jp/policy/it_policy/privacy/ppc2.pdf","rect":[28.67,191,432,207]},{"url":"https://www.ismap.go.jp/csm?id=kb_article_view&sys_kb_id=757ef62ac3755250076ededb05013195","rect":[28.67,265.33,242.67,281]},{"url":"https://www.ismap.go.jp/csm?id=kb_article_view&sys_kb_id=757ef62ac3755250076ededb05013195","rect":[28.33,284,515.67,300]}],"23":[{"url":"https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final","rect":[28.33,254,350.67,268.67]},{"url":"https://csrc.nist.gov/pubs/sp/800/171/r3/final","rect":[62,314.33,353.67,329.33]}],"24":[{"url":"https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final","rect":[291.67,130,548.33,141.67]},{"url":"https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final","rect":[58,166,470.33,177.67]}],"25":[{"url":"https://www.iso.org/obp/ui/en/#iso:std:iso-iec:27014:ed-2:v1:en","rect":[28,143.67,353.33,155.33]},{"url":"https://www.iso.org/obp/ui/en/#iso:std:iso-iec:29134:ed-2:v1:en","rect":[28,243.67,353.33,255.33]},{"url":"https://www.iso.org/obp/ui/en/#iso:std:iso:22301:ed-2:v1:en","rect":[239,280,546,291.67]}],"26":[{"url":"https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v4_0_1.pdf","rect":[28.67,117,625.33,133]},{"url":"https://www.meti.go.jp/policy/it_policy/privacy/ppc2.pdf","rect":[28.67,191,432,207]},{"url":"https://www.ismap.go.jp/csm?id=kb_article_view&sys_kb_id=757ef62ac3755250076ededb05013195","rect":[28.67,265.33,242.67,281]},{"url":"https://www.ismap.go.jp/csm?id=kb_article_view&sys_kb_id=757ef62ac3755250076ededb05013195","rect":[28.33,284,515.67,300]}]}
+});
+function appendRasterReferenceLinks(slot, links, vp){
+  const entries=rasterReferenceLinks[requested]?.[slot.number]||[];
+  const original=slot.page.getViewport({scale:1});
+  for(const {url,rect} of entries){
+    const href=safeLink(url);if(!href)continue;
+    const [x1,y1,x2,y2]=rect;
+    const sx=vp.width/original.width,sy=vp.height/original.height;
+    const a=document.createElement('a');
+    a.href=href;a.target='_blank';a.rel='noopener noreferrer';
+    a.title=url;a.setAttribute('aria-label',url);
+    a.className='raster-reference-link';
+    Object.assign(a.style,{left:(x1*sx-1)+'px',top:(y1*sy-1)+'px',width:((x2-x1)*sx+2)+'px',height:((y2-y1)*sy+2)+'px',borderBottom:'1px solid #245d80'});
+    links.append(a);
+  }
+}
+
 for(const event of ['contextmenu','copy','cut','selectstart','dragstart'])document.addEventListener(event,e=>e.preventDefault(),true);
 document.addEventListener('keydown',e=>{
  if((e.ctrlKey||e.metaKey)&&['p','s','c','x','a'].includes(e.key.toLowerCase())){e.preventDefault();e.stopPropagation();}
@@ -283,6 +305,7 @@ async function draw(slot){
      }}
      links.append(el);
    }
+   appendRasterReferenceLinks(slot,links,vp);
    addDocumentStatus(slot);
    slot.rendered=true;slot.node.setAttribute('aria-busy','false');
  }catch(e){
