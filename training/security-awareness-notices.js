@@ -2982,16 +2982,16 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
  allEntries.push(...entries);
  const nav=card.querySelector('.notice-nav-controls');
- if(nav){const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');toggle.type='button';nav.prepend(toggle);controls.push(toggle);}
+ if(nav){const toggle=el('button','notice-nav-button awareness-updates-toggle','View All Updates');toggle.type='button';nav.prepend(toggle);controls.push(toggle);}
 }
 const pageHeader=document.querySelector('.page-header');
-const panel=el('dialog','awareness-updates');panel.id='all-awareness-updates';
+const panel=el('dialog','awareness-updates');panel.id='all-awareness-updates';panel.setAttribute('aria-labelledby','awareness-updates-heading');
 panel.style.cssText='width:min(720px,92vw);max-height:85vh;overflow:auto;color:#17324b;border:1px solid #d6e0e6;border-radius:10px;padding:18px';
 const close=el('button','notice-nav-button','Close');close.type='button';close.style.float='right';close.addEventListener('click',()=>panel.close());
-const list=el('ul','awareness-updates-list');panel.append(close,el('h3','','All Security Awareness Updates'),list);document.body.append(panel);
-if(pageHeader){const toolbar=el('div','awareness-updates-toolbar');const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');toggle.type='button';toolbar.append(toggle);pageHeader.append(toolbar);controls.push(toggle);}
+const list=el('ul','awareness-updates-list');const heading=el('h3','','All Security Awareness Updates');heading.id='awareness-updates-heading';panel.append(close,heading,list);document.body.append(panel);
+if(pageHeader){const toolbar=el('div','awareness-updates-toolbar');const toggle=el('button','notice-nav-button awareness-updates-toggle','View All Updates');toggle.type='button';toolbar.append(toggle);pageHeader.append(toolbar);controls.push(toggle);}
 const entries=allEntries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
-for(const toggle of controls){toggle.setAttribute('aria-haspopup','dialog');toggle.setAttribute('aria-controls',panel.id);toggle.addEventListener('click',()=>{render({toggle,panel,list,entries});if(!panel.open)panel.showModal();});}
+for(const toggle of controls){toggle.setAttribute('aria-haspopup','dialog');toggle.setAttribute('aria-controls',panel.id);toggle.addEventListener('click',()=>{render({toggle,panel,list,entries});if(!panel.open){panel.showModal();panel.scrollTop=0;}});}
 function render({toggle,panel,list,entries}){
  const now=Date.now(), frag=document.createDocumentFragment();
  for(const e of entries){
