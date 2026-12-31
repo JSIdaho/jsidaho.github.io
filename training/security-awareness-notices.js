@@ -2940,7 +2940,7 @@ function appendReferenceSection(article,title,items){const valid=[...new Map((it
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
 function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
-if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);if(!embedded){let area=article.querySelector('.follow-up-area');if(!area){area=el('section','follow-up-area');area.append(el('h3','','Follow-up Updates'),el('p','','No updates yet.'));article.append(area);}area.hidden=false;}return article;}
+if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
 window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=allNotices.find(item=>item.id===id)||allNotices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
 if(!root)return;
 const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
@@ -2981,21 +2981,17 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  });
  entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
  allEntries.push(...entries);
- const toolbar=el('div','awareness-updates-toolbar');
- const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');
- toggle.type='button';toggle.setAttribute('aria-expanded','false');
- const panel=el('section','awareness-updates');panel.id=n.id+'--updates';panel.hidden=true;
- const title=el('h3','','Updates for this card');title.id=panel.id+'-heading';
- panel.setAttribute('aria-labelledby',title.id);
- toggle.setAttribute('aria-controls',panel.id);
- const list=el('ul','awareness-updates-list');
- panel.append(title,list);toolbar.append(toggle);
- const body=card.querySelector('.notice-grid');
- const nav=card.querySelector('.notice-nav-controls');if(nav)nav.prepend(toggle);else card.insertBefore(toolbar,body);card.insertBefore(panel,body);
- controls.push({toggle,panel,list,entries});
- toggle.addEventListener('click',()=>{const opening=panel.hidden;panel.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));if(opening)render({toggle,panel,list,entries});});
+ const nav=card.querySelector('.notice-nav-controls');
+ if(nav){const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');toggle.type='button';nav.prepend(toggle);controls.push(toggle);}
 }
-
+const pageHeader=document.querySelector('.page-header');
+const panel=el('dialog','awareness-updates');panel.id='all-awareness-updates';
+panel.style.cssText='width:min(720px,92vw);max-height:85vh;overflow:auto;color:#17324b;border:1px solid #d6e0e6;border-radius:10px;padding:18px';
+const close=el('button','notice-nav-button','Close');close.type='button';close.style.float='right';close.addEventListener('click',()=>panel.close());
+const list=el('ul','awareness-updates-list');panel.append(close,el('h3','','All Security Awareness Updates'),list);document.body.append(panel);
+if(pageHeader){const toolbar=el('div','awareness-updates-toolbar');const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');toggle.type='button';toolbar.append(toggle);pageHeader.append(toolbar);controls.push(toggle);}
+const entries=allEntries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
+for(const toggle of controls){toggle.setAttribute('aria-haspopup','dialog');toggle.setAttribute('aria-controls',panel.id);toggle.addEventListener('click',()=>{render({toggle,panel,list,entries});if(!panel.open)panel.showModal();});}
 function render({toggle,panel,list,entries}){
  const now=Date.now(), frag=document.createDocumentFragment();
  for(const e of entries){
@@ -3005,7 +3001,7 @@ function render({toggle,panel,list,entries}){
   if(isRecent(e.time,now))meta.append(el('span','awareness-update-badge recent',e.label));
   if(e.auto)meta.append(el('span','awareness-update-badge automatic','AUTO UPDATE'));
   const link=el('a','awareness-update-title',e.title);link.href='#'+encodeURIComponent(e.anchor);
-  link.addEventListener('click',()=>{panel.hidden=true;toggle.setAttribute('aria-expanded','false');const target=document.getElementById(e.anchor);if(target){const area=target.closest('.follow-up-area');if(area)area.hidden=false;}if(target)requestAnimationFrame(()=>{target.scrollIntoView({block:'start'});const heading=target.matches('.notice')?target.querySelector('h2'):target;heading?.focus({preventScroll:true});});});
+  link.addEventListener('click',()=>{panel.close();const target=document.getElementById(e.anchor);if(target){const area=target.closest('.follow-up-area');if(area)area.hidden=false;}if(target)requestAnimationFrame(()=>{target.scrollIntoView({block:'start'});const heading=target.matches('.notice')?target.querySelector('h2'):target;heading?.focus({preventScroll:true});});});
   const stamp=el('div','awareness-update-time',e.time!==null?fmt.format(e.time)+' JST':Number.isFinite(e.sourceDate)?'Source date: '+dateFmt.format(e.sourceDate)+' · site update time not recorded':'Site update time not recorded');
   item.append(meta,link,stamp);
   if(e.summary)item.append(el('p','awareness-update-summary',e.summary));
@@ -3014,7 +3010,7 @@ function render({toggle,panel,list,entries}){
  list.replaceChildren(frag);
  if(!entries.length)list.append(el('li','','No recorded content updates.'));
 }
-function refreshOpen(){for(const control of controls)if(!control.panel.hidden)render(control);}
+function refreshOpen(){if(panel.open)render({toggle:controls[0],panel,list,entries});}
 setInterval(refreshOpen,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpen();});
 function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=allEntries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));}
