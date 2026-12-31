@@ -67,7 +67,7 @@
       header.prepend(master);
     }
   }
-  const isAudible = card => !!card?.querySelector('video') || !!card?.classList.contains('fde-video-card');
+  const isAudible = card => !!card?.querySelector('video') || !!card?.classList.contains('fde-video-card') || !!card?.querySelector('a[href*="/training/awareness-training.html"]');
   const activeTitle = () => document.querySelector('#awareness-modal[open] h2')?.textContent.trim();
   const modalPlayer = document.querySelector('#awareness-modal video');
   for (const card of document.querySelectorAll('.level-card')) {
