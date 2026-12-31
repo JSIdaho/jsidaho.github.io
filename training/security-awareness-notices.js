@@ -224,7 +224,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Springer Nature — Official issuer release via Deutsche Börse (English)",
             "url": "https://live.deutsche-boerse.com/news/EQS-News-Springer-Nature-restores-research-content-access-following-cybersecurity-incident-7ccae208-7428-45a1-b4e0-0d4e0142c967"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T08:05:15Z",
+        "addedBy": "automatic"
       }
     ]
   },
@@ -332,7 +334,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Japan Post Bank — Official customer FAQ, Dec. 29 (Japanese)",
             "url": "https://www.jp-bank.japanpost.jp/news/2026/pdf/nw2026122902.pdf#page=1"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T08:05:15Z",
+        "addedBy": "automatic"
       }
     ]
   },
@@ -523,7 +527,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Shopserve — Official recovery progress, Dec. 30 (Japanese)",
             "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T08:05:15Z",
+        "addedBy": "automatic"
       },
       {
         "date": "2026-12-28",
@@ -698,7 +704,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Polimill — Tenth report, Dec. 30 (Japanese)",
             "url": "https://polimill.jp/261222-3/"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
       },
       {
         "date": "2026-12-29",
@@ -924,7 +932,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Hitachi — Official disclosure (Japanese)",
             "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T08:05:15Z",
+        "addedBy": "automatic"
       },
       {
         "date": "2026-12-25",
@@ -934,7 +944,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Members Co. — Official disclosure, Dec. 25 (Japanese)",
             "url": "https://www.members.co.jp/company/news/2026/1225"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
       }
     ],
     "country": "Japan",
@@ -1030,7 +1042,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Japan Building Maintenance Association — Impersonation warning, Dec. 24 (Japanese)",
             "url": "https://www.j-bma.or.jp/notice/123091"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
       }
     ]
   },
@@ -1086,7 +1100,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "PMDA — Official electronic submission gateway holiday notice (Japanese)",
             "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T08:05:15Z",
+        "addedBy": "automatic"
       },
       {
         "date": "2026-12-28",
@@ -1096,7 +1112,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Financial Services Agency — Year-end cybersecurity notice, Dec. 28 (Japanese)",
             "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
       }
     ]
   },
@@ -1614,7 +1632,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Yamaguchi Prefecture — Official disclosure, Dec. 28 (Japanese)",
             "url": "https://www.pref.yamaguchi.lg.jp/press/375398.html"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
       }
     ],
     "country": "Japan",
@@ -1803,7 +1823,9 @@ window.SECURITY_AWARENESS_NOTICES = [
             "label": "Japanese Bankers Association — Dec. 17 press conference (Japanese)",
             "url": "https://www.zenginkyo.or.jp/news/conference/2026/261217/"
           }
-        ]
+        ],
+        "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
       }
     ]
   },
@@ -2925,4 +2947,63 @@ const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
 function indexFromHash(){try{const id=decodeURIComponent(location.hash.slice(1));const i=notices.findIndex(n=>n.id===id);return i<0?0:i;}catch{return 0;}}
 function showNotice(index,direction,updateHash){if(index<0||index>=cards.length)return;const card=cards[index];if(updateHash){try{history.replaceState(null,'','#'+encodeURIComponent(notices[index].id));}catch{}const heading=card.querySelector('h2');if(heading)heading.focus({preventScroll:true});}card.scrollIntoView({block:'start',behavior:'auto'});}
 if(location.hash)showNotice(indexFromHash(),'next',false);window.addEventListener('hashchange',()=>showNotice(indexFromHash(),'next',false));
+})();
+
+/* Public substantive update history; no article content or display order changes. */
+(() => {
+'use strict';
+const toggle=document.getElementById('awareness-updates-toggle');
+const panel=document.getElementById('awareness-updates');
+const list=document.getElementById('awareness-updates-list');
+if(!toggle||!panel||!list)return;
+const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',year:'numeric',month:'short',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const dateFmt=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',year:'numeric',month:'short',day:'2-digit'});
+const el=(tag,cls,value)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(value!==undefined)node.textContent=value;return node;};
+const timestamp=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T/.test(v)&&Number.isFinite(Date.parse(v))?Date.parse(v):null;
+const ageLimit=48*60*60*1000;
+const isRecent=(time,now)=>time!==null&&time<=now&&now-time<ageLimit;
+const entries=[];
+for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
+ const card=document.getElementById(n.id);
+ if(!card||!card.classList.contains('notice'))continue;
+ const added=timestamp(n.addedAt);
+ if(added!==null)entries.push({kind:'New card',label:'NEW!',title:n.title,anchor:n.id,time:added,auto:n.addedBy==='automatic'});
+ const updates=[...(n.followUps||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const rendered=card.querySelectorAll('.follow-up-item');
+ updates.forEach((f,i)=>{
+  if(!f.summary||!rendered[i])return;
+  let hash=2166136261;
+  for(const ch of String(f.date)+'|'+f.summary){hash=Math.imul(hash^ch.charCodeAt(0),16777619);}
+  const anchor=n.id+'--follow-up-'+(hash>>>0).toString(36);
+  rendered[i].id=anchor;
+  rendered[i].tabIndex=-1;
+  const t=timestamp(f.addedAt||f.updatedAt);
+  const sourceDate=/^\d{4}-\d{2}-\d{2}$/.test(f.date||'')?Date.parse(f.date+'T00:00:00Z'):NaN;
+  entries.push({kind:'Follow-up',label:'REVISED',title:n.title,anchor,time:t,sourceDate,auto:f.addedBy==='automatic',summary:f.summary});
+ });
+}
+entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
+function render(){
+ const now=Date.now(), frag=document.createDocumentFragment();
+ for(const e of entries){
+  const item=el('li','awareness-update-entry');
+  const meta=el('div','awareness-update-meta');
+  meta.append(el('span','',e.kind));
+  if(isRecent(e.time,now))meta.append(el('span','awareness-update-badge recent',e.label));
+  if(e.auto)meta.append(el('span','awareness-update-badge automatic','AUTO UPDATE'));
+  const link=el('a','awareness-update-title',e.title);link.href='#'+encodeURIComponent(e.anchor);
+  link.addEventListener('click',()=>{panel.hidden=true;toggle.setAttribute('aria-expanded','false');const target=document.getElementById(e.anchor);if(target)requestAnimationFrame(()=>{target.scrollIntoView({block:'start'});const heading=target.matches('.notice')?target.querySelector('h2'):target;heading?.focus({preventScroll:true});});});
+  const stamp=el('div','awareness-update-time',e.time!==null?fmt.format(e.time)+' JST':Number.isFinite(e.sourceDate)?'Source date: '+dateFmt.format(e.sourceDate)+' · site update time not recorded':'Site update time not recorded');
+  item.append(meta,link,stamp);
+  if(e.summary)item.append(el('p','awareness-update-summary',e.summary));
+  frag.append(item);
+ }
+ list.replaceChildren(frag);
+ if(!entries.length)list.append(el('li','','No recorded content updates.'));
+}
+toggle.addEventListener('click',()=>{const opening=panel.hidden;panel.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));if(opening)render();});
+setInterval(()=>{if(!panel.hidden)render();},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!panel.hidden)render();});
+function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=entries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));}
+window.addEventListener('hashchange',followHash);followHash();
 })();
