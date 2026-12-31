@@ -1,6 +1,48 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "tokium-invoice-upload-data-breach",
+    "addedAt": "2026-12-31T08:01:22Z",
+    "addedBy": "automatic",
+    "title": "TOKIUM — Invoice Upload Data Breach",
+    "country": "Japan",
+    "published": "Dec. 30, 2026",
+    "initialDisclosure": "Dec. 30, 2026",
+    "releaseDate": "Dec. 30, 2026",
+    "releaseSortDate": "2026-12-30",
+    "eventDate": "Sep. 16 and Dec. 20, 2026 (detected Dec. 20)",
+    "eventSortDate": "2026-12-20",
+    "summary": "TOKIUM disclosed on Dec. 30 that missing access controls exposed invoice sender and recipient lists. An estimated 470,000 sender registration rows were obtained on Sep. 16 and 19,930 on Dec. 20; these counts may include duplicates. The company fixed the flaw and restored service on Dec. 20 after security testing. It reported the incident to Japan’s Personal Information Protection Commission (PPC) on Dec. 24 and submitted a follow-up on Dec. 29.",
+    "risk": "Exposed names, including some individuals, invoice-routing addresses and internal identifiers could help criminals impersonate suppliers. Invoice files, sender contact details and login credentials were not included; no secondary misuse was confirmed.",
+    "actions": [
+      "Verify payment changes through a known supplier contact.",
+      "Require independent approval for payment and bank-detail changes.",
+      "Test access controls on supplier-facing portals and monitor unauthorized access."
+    ],
+    "sources": [
+      {
+        "label": "TOKIUM — Official incident disclosure and PPC reporting (Japanese)",
+        "url": "https://corp.tokium.jp/news/91-ei6pzav/"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: access control and authorization testing (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-18/"
+      }
+    ],
+    "relatedExercises": [
+      {
+        "id": "deepfake-vishing",
+        "label": "Urgent manager call"
+      },
+      {
+        "id": "cyber-records-trusted-business-chat",
+        "label": "Trusted partner chat"
+      }
+    ]
+  },
+  {
     "id": "aeon-net-supermarket-unauthorized-access",
     "relatedExercises": [
       {
@@ -174,6 +216,20 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "The second report clarifies that names, login IDs, email addresses, grades, payment history and schedules may have been exposed; phone numbers and family relationships were confirmed categories (up to 270,000 people). The portal reopened Dec. 28, with nightly maintenance planned through Jan. 4. Individual notifications are planned for mid-January. Hama Gakuen will strengthen data retention and supplier oversight. Its Dec. 30 addition advises users not to respond to unfamiliar payment messages while support is closed Dec. 31–Jan. 3.",
+        "sources": [
+          {
+            "label": "Hama Gakuen — Second report, Dec. 29, with Dec. 30 addition (Japanese)",
+            "url": "https://www.hamagakuen.co.jp/member/press/press-39884/"
+          }
+        ],
+        "addedAt": "2026-12-31T08:01:22Z",
+        "addedBy": "automatic"
       }
     ]
   },
@@ -519,6 +575,18 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "followUps": [
+      {
+        "date": "2026-12-31",
+        "summary": "Shopserve revised its target for reopening the merchant administration panel from year-end to Jan. 3, 2027. The restart is not yet confirmed. Cart and storefront services will follow in stages after security and stability checks. No new information on the scale of the possible data leak was announced.",
+        "sources": [
+          {
+            "label": "Shopserve — Official recovery update, Dec. 31 (Japanese)",
+            "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+          }
+        ],
+        "addedAt": "2026-12-31T08:01:22Z",
+        "addedBy": "automatic"
+      },
       {
         "date": "2026-12-30",
         "summary": "Estore is rebuilding a new system environment. It aims to restore the merchant administration panel by year-end, but has not confirmed a restart date. The shopping cart will follow once the panel is stable, then the storefronts. Each stage requires security and stability checks; no actual restart had been announced.",
@@ -937,6 +1005,18 @@ window.SECURITY_AWARENESS_NOTICES = [
         "addedBy": "automatic"
       },
       {
+        "date": "2026-12-28",
+        "summary": "Deloitte Tohmatsu confirmed that 1,604 records from its Talent Cross career platform leaked through TalentX. They include names, email addresses and career-related information. Deloitte and TalentX jointly reported the incident to the PPC on Dec. 25. No misuse or secondary damage involving these registrants had been confirmed.",
+        "sources": [
+          {
+            "label": "Deloitte Tohmatsu Group — Official disclosure, Dec. 28 (Japanese)",
+            "url": "https://www.deloitte.com/jp/ja/about/press-room/nr20261228.html"
+          }
+        ],
+        "addedAt": "2026-12-31T08:01:22Z",
+        "addedBy": "automatic"
+      },
+      {
         "date": "2026-12-25",
         "summary": "Members Co. confirmed exposure of 100 mid-career applicants' records, potentially including compensation and selection information. No secondary damage or compromise of its own systems was confirmed. It was proceeding with a joint PPC report with TalentX on Dec. 25; completion was not stated.",
         "sources": [
@@ -1034,6 +1114,18 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "Tottori Prefectural Police confirmed a separate school alumni association lost JPY 3.6 million after a fraudster impersonated its chair and moved communications into a LINE group. Police advise confirming payment requests directly with the real sender by phone or another known channel.",
+        "sources": [
+          {
+            "label": "Tottori Prefectural Police — Confirmed impersonation fraud, Dec. 28 (Japanese)",
+            "url": "https://tori-bousai.jp/toripymail/detail.php?id=128503"
+          }
+        ],
+        "addedAt": "2026-12-31T08:01:22Z",
+        "addedBy": "automatic"
+      },
       {
         "date": "2026-12-24",
         "summary": "The Japan Building Maintenance Association reported messages impersonating its and local associations' chairs that requested LINE account information or QR codes. It urged staff to verify unusual payment requests independently and use multiple-person payment checks. No loss from these specific messages was reported.",
@@ -1295,7 +1387,13 @@ window.SECURITY_AWARENESS_NOTICES = [
     "published": "Dec. 7, 2026",
     "initialDisclosure": "Dec. 7, 2026",
     "addedAt": "2026-12-29T23:46:39.058Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: least-privilege access and authorization testing (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-18/"
+      }
+    ]
   },
   {
     "id": "digital-agency-gss-file-sharing-possible-leak",
@@ -1634,6 +1732,18 @@ window.SECURITY_AWARENESS_NOTICES = [
           }
         ],
         "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-12-25",
+        "summary": "Sharp disclosed possible exposure of up to 17,269 shipment records for COCORO STORE orders handled by Sagawa between June 21 and Sep. 30. Sender and recipient names, addresses and telephone numbers may be affected. Actual disclosure was not confirmed. Sharp’s store continues to operate normally.",
+        "sources": [
+          {
+            "label": "Sharp — Official delivery-data exposure notice, Dec. 25 (Japanese)",
+            "url": "https://corporate.jp.sharp/info/notices/261225-a.html"
+          }
+        ],
+        "addedAt": "2026-12-31T08:01:22Z",
         "addedBy": "automatic"
       }
     ],
@@ -2935,12 +3045,13 @@ articleIllustrations.set('polimill-qommonsai-surfvote-cloud-breach',{label:'AI p
 articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:'Compromised file-sharing server and broken shield',index:5});
 articleIllustrations.set('fujicco-online-shopping-data-breach',{label:'Compromised online shopping database',index:5});
 articleIllustrations.set('fujita-health-university-research-data-breach',{label:'Sensitive identity and research data',index:3});
+articleIllustrations.set('tokium-invoice-upload-data-breach',{label:'Compromised invoice portal and broken shield',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
-function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);if(!embedded)appendFollowUps(article,n);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
+function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
-if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}if(embedded)appendFollowUps(article,n);return article;}
+if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
 window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=allNotices.find(item=>item.id===id)||allNotices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
 if(!root)return;
 const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
