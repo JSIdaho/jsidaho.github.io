@@ -238,6 +238,12 @@ function showFeedback(a){
   const hero=el('div','travel-poster');const plane=el('div','travel-plane','✈');plane.setAttribute('aria-hidden','true');const copy=el('div','travel-poster-copy');copy.append(el('small','','BUSINESS TRAVEL'),el('strong','',c.travelVisual.destination),el('span','','Flight + Hotel'));hero.append(plane,copy);
   const offer=el('div','travel-booking-offer');const breakfast=el('figure','travel-breakfast');const breakfastPhoto=el('img','travel-breakfast-photo');breakfastPhoto.src='../assets/content-previews/travel-breakfast-buffet.webp';breakfastPhoto.alt='Luxury hotel breakfast buffet with fresh fruit, pastries, Japanese and Western dishes';breakfastPhoto.width=1000;breakfastPhoto.height=563;breakfastPhoto.loading='lazy';breakfast.append(breakfastPhoto,el('figcaption','','Complimentary luxury breakfast buffet'));offer.append(el('strong','','Business travel package'),el('span','','Flight: 4,000 JPY + 4,000 JPY/night'),el('span','','✈  Round trip'),el('span','','▣  Hotel and Breakfast included'),breakfast,action('Check availability','elementary-confirm','travel-offer-cta'));
   const availability=el('div','travel-scarcity-notice','Only 2 seats are available now!');site.append(mast,availability,hero,offer);browser.append(bar,site);b.append(browser);
+  // Any click within the simulated booking page is an unsafe interaction, not just the CTA.
+  browser.addEventListener('click',event=>{
+   if(cases[current]!==c||answers[current])return;
+   event.preventDefault();event.stopPropagation();
+   finish('danger');
+  },true);
   $('modal-actions').append(action('Return to scenario','close','secondary'));
  }
  function showPickedUpCall(){if(cases[current].kind==='elementary'){showElementarySimulation();return;}
