@@ -123,3 +123,40 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 
 /* Navigation links share the playback toolbar appearance. */
 .training-video-controls .training-nav{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+
+
+/* Approved Learning goals by level layout (2027-01-01). */
+#level-video-panel .learning-roadmap {
+  margin:10px 0;
+  padding:7px 12px 10px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fff;
+}
+#level-video-panel .learning-roadmap summary {
+  font-size:18px;
+  font-weight:700;
+  line-height:1.5;
+}
+#level-video-panel .learning-roadmap ol {
+  margin:12px 0 8px;
+  padding:0 0 0 26px;
+  list-style:none;
+  font-size:15px;
+  line-height:1.55;
+  color:var(--muted);
+}
+#level-video-panel .learning-roadmap li { padding:7px 0; }
+#level-video-panel .learning-roadmap p {
+  font-size:15px;
+  line-height:1.55;
+  margin:5px 0 3px;
+  color:var(--muted);
+}
+@media(min-width:900px) {
+  main:has(#level-video-panel:not([hidden])) { width:96%;max-width:1320px;padding-inline:10px; }
+  #level-video-panel { padding-inline:10px; }
+}
+@media(max-width:760px) {
+  #level-video-panel .learning-roadmap ol { padding-left:14px; }
+}
