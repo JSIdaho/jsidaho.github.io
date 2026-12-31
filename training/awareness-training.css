@@ -1,0 +1,11 @@
+/* Awareness training uses the same video layout as the other training pages. */
+.awareness-training .awareness-number-switcher{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:580px;margin-inline:auto}
+.awareness-training .level-choice[aria-current="page"]{background:#e8f6f1;border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);cursor:default}
+.awareness-training #awareness-playback-status{font-size:13px;color:var(--muted)}
+.awareness-guidance{padding:12px 4px 4px;text-align:left}
+.awareness-guidance h2{font-size:18px;margin:0 0 10px}
+.awareness-guidance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.awareness-guidance-grid>div{padding:12px 14px;border:1px solid #cfd8dd;border-radius:6px;background:#fff}
+.awareness-guidance h3{font-size:15px;margin:0 0 6px}.awareness-do h3{color:#246447}.awareness-dont h3{color:#a52e35}
+.awareness-guidance ul{margin:0;padding-left:19px;font-size:13px;line-height:1.55}
+@media(max-width:580px){.awareness-guidance-grid{grid-template-columns:1fr}}
