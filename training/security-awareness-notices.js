@@ -2985,7 +2985,7 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');
  toggle.type='button';toggle.setAttribute('aria-expanded','false');
  const panel=el('section','awareness-updates');panel.id=n.id+'--updates';panel.hidden=true;
- const title=el('h3','','Content updates');title.id=panel.id+'-heading';
+ const title=el('h3','','Updates for this card');title.id=panel.id+'-heading';
  panel.setAttribute('aria-labelledby',title.id);
  toggle.setAttribute('aria-controls',panel.id);
  const list=el('ul','awareness-updates-list');
@@ -2995,7 +2995,7 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  controls.push({toggle,panel,list,entries});
  toggle.addEventListener('click',()=>{const opening=panel.hidden;panel.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));if(opening)render({toggle,panel,list,entries});});
 }
-const pageHeader=document.querySelector('.page-header');if(pageHeader){const toolbar=el('div','awareness-updates-toolbar');const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');toggle.type='button';toggle.setAttribute('aria-expanded','false');const panel=el('section','awareness-updates');panel.id='all-awareness-updates';panel.hidden=true;toggle.setAttribute('aria-controls',panel.id);const list=el('ul','awareness-updates-list');panel.append(el('h3','','All content updates'),list);toolbar.append(toggle);pageHeader.append(toolbar);pageHeader.after(panel);const entries=allEntries.sort((a,b)=>(b.time??b.sourceDate??0)-(a.time??a.sourceDate??0));const control={toggle,panel,list,entries};controls.push(control);toggle.addEventListener('click',()=>{panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)render(control);});}
+
 function render({toggle,panel,list,entries}){
  const now=Date.now(), frag=document.createDocumentFragment();
  for(const e of entries){
