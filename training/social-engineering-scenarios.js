@@ -1,6 +1,70 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "digital-agency-mynaportal-phishing",
+    "newSince": "2026-12-31T07:58:18Z",
+    "addedBy": "automatic",
+    "sourceDiscovery": "Digital Agency official warning updated December 28, 2026; the agency reported observed emails impersonating the Digital Agency and Myna Portal and directing recipients to lookalike sites.",
+    "sourceFollowupUrls": [
+      "https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f"
+    ],
+    "channel": "email",
+    "category": [
+      "Email · Government-service impersonation",
+      "Email · Government-service impersonation"
+    ],
+    "label": [
+      "Digital certificate expiry notice",
+      "Digital certificate expiry notice"
+    ],
+    "subject": [
+      "Your digital certificate is nearing expiration",
+      "Your digital certificate is nearing expiration"
+    ],
+    "name": [
+      "Mina Portal Support",
+      "Mina Portal Support"
+    ],
+    "email": "notice@myna-support.jp",
+    "replyTo": "notice@myna-support.jp",
+    "time": "08:45",
+    "phishing": true,
+    "body": [
+      [
+        "Your digital certificate is nearing expiration. Confirm your identity to keep online government services available.",
+        "Your digital certificate is nearing expiration. Confirm your identity to keep online government services available."
+      ]
+    ],
+    "signature": [
+      "Mina Portal Support",
+      "Mina Portal Support"
+    ],
+    "kind": "elementary",
+    "previewTitle": "Government-service certificate notice",
+    "previewLines": [
+      "The message uses a public-service name and an urgent certificate-expiration deadline.",
+      "Its button opens a sign-in page asking for identity details and a PIN."
+    ],
+    "confirmLabel": "Enter identity details",
+    "alert": "Identity details submitted!",
+    "explain": [
+      "Do not click the message link or enter a My Number, PIN, password or bank detail. Open the official Myna Portal through your approved bookmark or official app and verify the notice there. Report the message to the Service Desk or your organization’s security contact. If any information was entered, report it immediately so sessions and credentials can be reviewed.",
+      "Do not click the message link or enter a My Number, PIN, password or bank detail. Open the official Myna Portal through your approved bookmark or official app and verify the notice there. Report the message to the Service Desk or your organization’s security contact. If any information was entered, report it immediately so sessions and credentials can be reviewed."
+    ],
+    "clues": [],
+    "awarenessArticleId": "mynaportal-phishing-campaign-dec2026",
+    "relatedIncident": {
+      "title": "Digital Agency / Myna Portal phishing emails and lookalike sites",
+      "date": "First notice November 30, 2026; update December 28, 2026 (publication dates)",
+      "kind": "Observed phishing campaign (official warning; no specific victim or financial loss confirmed)",
+      "location": "Japan",
+      "summary": "The Digital Agency reported observed emails impersonating the agency and Myna Portal, using digital-certificate expiration claims to direct recipients to lookalike sites. The December 28 update repeated the warning; it does not establish a specific victim or financial loss.",
+      "relevance": "This exercise teaches recipients to verify public-service notices through the official portal or app rather than use links in impersonation emails.",
+      "sourceLabel": "Digital Agency — Myna Portal phishing warning (updated Dec. 28, 2026)",
+      "sourceUrl": "https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f"
+    }
+  },
+  {
     "id": "police-caller-id-video-impersonation",
     "newSince": "2026-12-30T02:07:27Z",
     "addedBy": "manual",
