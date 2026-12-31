@@ -9,7 +9,7 @@
 <script defer src="/assets/portfolio-nav.js?v=20261227-unified-category"></script>
 <script defer src="/assets/portfolio-analytics.js?v=20261229-public-content-visitors"></script>
 <script defer src="./copy-protection.js?v=20261218"></script>
-<script defer src="./pci-dss-numeric-quiz.js?v=20261218-excerpt-1041"></script>
+<script defer src="./pci-dss-numeric-quiz.js?v=20261231-visible-next"></script>
 <style>
 :root{color-scheme:light;--bg:#fafaf8;--ink:#263142;--muted:#596373;--line:#dcdfe2;--navy:#14283f;--gold:#b59c69}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -64,6 +64,9 @@ footer a{color:#806b3e}
 .quiz-topic-choice:disabled span{color:#74808b}
 @media(max-width:900px){.quiz-topic-switcher{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:420px){.quiz-topic-switcher{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Keep question navigation visible at the bottom of the viewport, even with long explanations. */
+.quiz-navigation{position:sticky;bottom:0;z-index:5;background:#fff;border-top:1px solid var(--line);padding:10px 0 5px;flex-wrap:wrap;gap:8px;margin-top:14px}.quiz-navigation #next-hint{margin-right:auto;color:var(--muted);font-size:12px}.primary:disabled{opacity:.5;cursor:not-allowed}.primary:disabled:hover{background:var(--navy)}@media(max-width:600px){.quiz-navigation #next-hint{flex-basis:100%}.quiz-navigation{justify-content:flex-end}}
 </style>
 <link rel="stylesheet" href="/assets/capstone-purpose.css?v=20261228-core591-15px-regular"></head>
 <body><span class="capstone-site-label">This website is solely for the capstone project of CORE 591 — Project (Experiential Learning) — Drafting</span>
@@ -82,7 +85,7 @@ footer a{color:#806b3e}
 <p class="reference" id="requirement"></p>
 <p id="explanation"></p>
 </div>
-<div class="actions"><button type="button" class="primary" id="next" hidden>Next question</button></div>
+<div class="actions quiz-navigation"><span id="next-hint" role="status">Select an answer to continue.</span><button type="button" class="primary" id="next" disabled>Next question</button><a class="portfolio-back" href="../category-6-education/index.html">Back to Category</a></div>
 </section>
 <section id="results" class="panel" hidden aria-label="Quiz results">
 <h2 id="result-heading" tabindex="-1">Quiz complete</h2>
