@@ -1,6 +1,48 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "mazda-authentication-system-possible-data-leak",
+    "addedAt": "2026-12-31T20:12:59Z",
+    "addedBy": "automatic",
+    "title": "Mazda — Possible Account Data Breach",
+    "country": "Japan and global",
+    "published": "Dec. 30, 2026",
+    "initialDisclosure": "Dec. 30, 2026",
+    "releaseDate": "Dec. 30, 2026",
+    "releaseSortDate": "2026-12-30",
+    "eventDate": "Dec. 24–25, 2026 (detected Dec. 25)",
+    "eventSortDate": "2026-12-25",
+    "summary": "Mazda disclosed an intrusion into its internal authentication server. Attackers exploited a vulnerability on Dec. 24–25. Up to 10,831 account records, including duplicates, may have leaked: names, email addresses, user IDs and passwords of employees, group companies, dealers and business partners. Mazda blocked access, reset potentially affected passwords and suspended some business systems, disrupting partner operations. It reported the incident to Japan’s Personal Information Protection Commission (PPC) on Dec. 29.",
+    "risk": "Exposed credentials could enable account takeovers and targeted impersonation. Customer personal information and payment card data were not affected; Mazda had not confirmed misuse as of Dec. 30.",
+    "actions": [
+      "Change reused passwords on other services.",
+      "Use multi-factor authentication; reject unexpected sign-in requests.",
+      "Report suspicious activity to the Service Desk. Patch and monitor authentication systems."
+    ],
+    "sources": [
+      {
+        "label": "Mazda — Official incident disclosure (English)",
+        "url": "https://newsroom.mazda.com/en/publicity/release/2026/202612/261230a.pdf"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: password protection and security updates (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/260330_chuushou_leaflet.pdf"
+      }
+    ],
+    "relatedExercises": [
+      {
+        "id": "mfa-fatigue",
+        "label": "Sign-in alerts"
+      },
+      {
+        "id": "code",
+        "label": "Helpdesk call"
+      }
+    ]
+  },
+  {
     "id": "tokium-invoice-upload-data-breach",
     "addedAt": "2026-12-31T08:01:22Z",
     "addedBy": "automatic",
@@ -410,6 +452,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "id": "police-caller-id-video-impersonation",
         "label": "Police investigation call"
+      },
+      {
+        "id": "digital-agency-mynaportal-phishing",
+        "label": "Digital certificate expiry notice"
       }
     ],
     "title": "Mynaportal — Potential My Number Data Leak",
@@ -765,6 +811,18 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "followUps": [
       {
+        "date": "2026-12-31",
+        "summary": "Polimill completed revised investigation materials for affected organizations and began sending corrections. The login ID leak was confirmed, but some affected users could only be inferred. It is arranging independent forensic review of the cause and impact. Both services remain offline while investigation, recovery and prevention work continue. The next public report is planned for Jan. 4, unless important findings emerge sooner.",
+        "sources": [
+          {
+            "label": "Polimill — Eleventh report, Dec. 31 (Japanese)",
+            "url": "https://polimill.jp/261222-3/"
+          }
+        ],
+        "addedAt": "2026-12-31T20:12:59Z",
+        "addedBy": "automatic"
+      },
+      {
         "date": "2026-12-30",
         "summary": "Correction: Dec. 28 notices to some local governments omitted leaked non-email login IDs. Polimill confirmed 2,644 QommonsAI users had only such IDs leaked (2,647 previously reported minus three development-contractor users). It contacted all 17 previously delayed organizations and sent notices to 126 other public-sector organizations and 29 companies. Both services remain suspended; the company is reviewing chat and document content with organizations' consent.",
         "sources": [
@@ -867,6 +925,18 @@ window.SECURITY_AWARENESS_NOTICES = [
     "eventSortDate": "2026-12-24",
     "initialDisclosure": "Dec. 22, 2026",
     "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "Fukuoka Bank announced that from Dec. 31, its app blocks transfers, transfers between accounts and new scheduled-transfer registrations on iOS below 18.7.7 (previously below iOS 18 from Dec. 24). Balance and transaction-history inquiries and deletion of existing scheduled transfers remain available. Upgrade or arrange approved device replacement.",
+        "sources": [
+          {
+            "label": "Fukuoka Bank — Dec. 29 notice, effective Dec. 31 (Japanese)",
+            "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/20261229.html"
+          }
+        ],
+        "addedAt": "2026-12-31T20:12:59Z",
+        "addedBy": "automatic"
+      },
       {
         "date": "2026-12-28",
         "summary": "Japan Post Bank and Resona began restricting apps below iOS 18.7.7 on Dec. 28. Japan Post Bank browser transfers require a separate token, which may take about a month to obtain. au Jibun Bank also raised its minimum to iOS 18.7.7 for banking, FX and toto apps; Android is unaffected. PC banking remains available, subject to authentication and lock settings. Mizuho also began phasing out versions below iOS 18.7.7. Aozora Bank stopped supporting its banking and one-time-password apps on iOS below 18, with no related fraudulent transfers reported by that bank.",
@@ -981,6 +1051,22 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "followUps": [
       {
+        "date": "2026-12-31",
+        "summary": "NS Solutions confirmed leakage affecting recruitment-mail registrants; 1,560 people had been identified. Its separate application form and submitted application documents were unaffected. No misuse had been confirmed, and it reported the incident to the PPC. Japan Cyber Watch also highlighted the risk of data remaining in vendor databases after deletion. Require verifiable deletion, including backup retention rules.",
+        "sources": [
+          {
+            "label": "Japan Cyber Watch — Deleted applicant data (English)",
+            "url": "https://japancyberwatch.com/articles/talentx-breach-deleted-applicant-data-sony-2026"
+          },
+          {
+            "label": "NS Solutions — Official disclosure (Japanese)",
+            "url": "https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html"
+          }
+        ],
+        "addedAt": "2026-12-31T20:12:59Z",
+        "addedBy": "automatic"
+      },
+      {
         "date": "2026-12-29",
         "summary": "Mitsui Sumitomo Insurance disclosed up to 21,159 affected records, including 8,725 deleted from its system but retained in the supplier's database. Aioi Nissay Dowa Insurance disclosed up to 1,729 records, including 106 similarly retained. Both figures refer to their respective applicant records, not the incident-wide total. Sony Group also reported up to 88,202 affected applicants, including 61,180 whose data it had previously asked TalentX to delete. Hitachi confirmed a leak affecting 4,711 people, including some whose records originated in other TalentX services. Both reported jointly with TalentX to the PPC. Neither had confirmed secondary damage. These are separate organization figures, not an incident-wide total.",
         "sources": [
@@ -1017,6 +1103,26 @@ window.SECURITY_AWARENESS_NOTICES = [
         "addedBy": "automatic"
       },
       {
+        "date": "2026-12-28",
+        "summary": "Nichii Gakkan reported 47,733 affected records, including six containing sensitive personal information, and suspended its use of the service. Honda confirmed 6,689 affected records, including former employees' network registrants; its PPC reporting was in progress. NTT DATA CCS confirmed names and emails leaked, with some birth dates and interests, but disclosed no count. These are separate organizations' figures, not the incident-wide total.",
+        "sources": [
+          {
+            "label": "Nichii Gakkan — Official disclosure (Japanese)",
+            "url": "https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf"
+          },
+          {
+            "label": "Honda — Official recruitment notice (Japanese)",
+            "url": "https://www.honda-jobs.com/apology/"
+          },
+          {
+            "label": "NTT DATA CCS — Official disclosure (Japanese)",
+            "url": "https://www.nttdata-ccs.co.jp/topics/2026/1228.html"
+          }
+        ],
+        "addedAt": "2026-12-31T20:12:59Z",
+        "addedBy": "automatic"
+      },
+      {
         "date": "2026-12-25",
         "summary": "Members Co. confirmed exposure of 100 mid-career applicants' records, potentially including compensation and selection information. No secondary damage or compromise of its own systems was confirmed. It was proceeding with a joint PPC report with TalentX on Dec. 25; completion was not stated.",
         "sources": [
@@ -1026,6 +1132,26 @@ window.SECURITY_AWARENESS_NOTICES = [
           }
         ],
         "addedAt": "2026-12-30T20:09:59Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-12-25",
+        "summary": "Tokyu Community identified 1,289 affected people, including 865 whose information it had deleted through the service but which remained in the vendor database. JAF confirmed leakage involving 255 registrant records and reported jointly to the PPC. EPS Holdings identified 553 people and EPS one person, including information originally registered via another TalentX service.",
+        "sources": [
+          {
+            "label": "Tokyu Community — Official disclosure (Japanese)",
+            "url": "https://www.tokyu-com.co.jp/wp-content/uploads/2026/12/20261225.pdf"
+          },
+          {
+            "label": "Japan Automobile Federation — Official disclosure (Japanese)",
+            "url": "https://jaf.or.jp/common/news/2026/20261225-001"
+          },
+          {
+            "label": "EPS Holdings — Official disclosure (Japanese)",
+            "url": "https://www.eps-holdings.co.jp/news/detail/20261225154934.html"
+          }
+        ],
+        "addedAt": "2026-12-31T20:12:59Z",
         "addedBy": "automatic"
       }
     ],
@@ -1299,9 +1425,9 @@ window.SECURITY_AWARENESS_NOTICES = [
     "title": "Scala Communications — i-entry Survey Data Breach",
     "country": "Japan",
     "published": "Dec. 8, 2026",
-    "initialDisclosure": "Dec. 8, 2026",
-    "releaseDate": "Dec. 8, 2026",
-    "releaseSortDate": "2026-12-08",
+    "initialDisclosure": "Dec. 7, 2026",
+    "releaseDate": "Dec. 7, 2026",
+    "releaseSortDate": "2026-12-07",
     "eventDate": "Dec. 4, 2026",
     "eventSortDate": "2026-12-04",
     "addedBy": "manual",
@@ -1316,6 +1442,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Scala Group — Initial incident disclosure (Japanese)",
         "url": "https://scalagrp.jp/news/scom-1208"
+      },
+      {
+        "label": "Sompo Japan — First public disclosure, Dec. 7 (Japanese)",
+        "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf"
       }
     ],
     "followUps": [
@@ -1328,6 +1458,18 @@ window.SECURITY_AWARENESS_NOTICES = [
             "url": "https://scalagrp.jp/pdf/ir/news/20261228_IRnews.pdf"
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "summary": "Sompo Japan reported up to 11.62 million records containing policyholder names, contact details, dates of birth and policy numbers; its other record categories include 960,000 survey free-text records, some possibly containing health information. These figures are records, not unique victims, and are not additional to Scala’s later incident-wide total. No bank account, card or My Number information had been identified. No secondary misuse was confirmed.",
+        "sources": [
+          {
+            "label": "Sompo Japan — Second report, Dec. 21 (Japanese)",
+            "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+          }
+        ],
+        "addedAt": "2026-12-31T20:12:59Z",
+        "addedBy": "automatic"
       }
     ],
     "relatedReferences": [
@@ -3046,6 +3188,7 @@ articleIllustrations.set('digital-agency-gss-file-sharing-possible-leak',{label:
 articleIllustrations.set('fujicco-online-shopping-data-breach',{label:'Compromised online shopping database',index:5});
 articleIllustrations.set('fujita-health-university-research-data-breach',{label:'Sensitive identity and research data',index:3});
 articleIllustrations.set('tokium-invoice-upload-data-breach',{label:'Compromised invoice portal and broken shield',index:5});
+articleIllustrations.set('mazda-authentication-system-possible-data-leak',{label:'Compromised authentication server and broken shield',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
