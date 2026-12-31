@@ -3004,7 +3004,6 @@ function render({toggle,panel,list,entries}){
   link.addEventListener('click',()=>{panel.close();const target=document.getElementById(e.anchor);if(target){const area=target.closest('.follow-up-area');if(area)area.hidden=false;}if(target)requestAnimationFrame(()=>{target.scrollIntoView({block:'start'});const heading=target.matches('.notice')?target.querySelector('h2'):target;heading?.focus({preventScroll:true});});});
   const stamp=el('div','awareness-update-time',e.time!==null?fmt.format(e.time)+' JST':Number.isFinite(e.sourceDate)?'Source date: '+dateFmt.format(e.sourceDate)+' · site update time not recorded':'Site update time not recorded');
   item.append(meta,link,stamp);
-  if(e.summary)item.append(el('p','awareness-update-summary',e.summary));
   frag.append(item);
  }
  list.replaceChildren(frag);
