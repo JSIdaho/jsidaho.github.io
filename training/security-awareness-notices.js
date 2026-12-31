@@ -2952,20 +2952,18 @@ if(location.hash)showNotice(indexFromHash(),'next',false);window.addEventListene
 /* Public substantive update history; no article content or display order changes. */
 (() => {
 'use strict';
-const toggle=document.getElementById('awareness-updates-toggle');
-const panel=document.getElementById('awareness-updates');
-const list=document.getElementById('awareness-updates-list');
-if(!toggle||!panel||!list)return;
+if(!document.getElementById('notices'))return;
 const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',year:'numeric',month:'short',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 const dateFmt=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',year:'numeric',month:'short',day:'2-digit'});
 const el=(tag,cls,value)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(value!==undefined)node.textContent=value;return node;};
 const timestamp=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T/.test(v)&&Number.isFinite(Date.parse(v))?Date.parse(v):null;
 const ageLimit=48*60*60*1000;
 const isRecent=(time,now)=>time!==null&&time<=now&&now-time<ageLimit;
-const entries=[];
+const allEntries=[],controls=[];
 for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  const card=document.getElementById(n.id);
  if(!card||!card.classList.contains('notice'))continue;
+ const entries=[];
  const added=timestamp(n.addedAt);
  if(added!==null)entries.push({kind:'New card',label:'NEW!',title:n.title,anchor:n.id,time:added,auto:n.addedBy==='automatic'});
  const updates=[...(n.followUps||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
@@ -2981,9 +2979,23 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
   const sourceDate=/^\d{4}-\d{2}-\d{2}$/.test(f.date||'')?Date.parse(f.date+'T00:00:00Z'):NaN;
   entries.push({kind:'Follow-up',label:'REVISED',title:n.title,anchor,time:t,sourceDate,auto:f.addedBy==='automatic',summary:f.summary});
  });
+ entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
+ allEntries.push(...entries);
+ const toolbar=el('div','awareness-updates-toolbar');
+ const toggle=el('button','notice-nav-button awareness-updates-toggle','View Updates');
+ toggle.type='button';toggle.setAttribute('aria-expanded','false');
+ const panel=el('section','awareness-updates');panel.id=n.id+'--updates';panel.hidden=true;
+ const title=el('h3','','Content updates');title.id=panel.id+'-heading';
+ panel.setAttribute('aria-labelledby',title.id);
+ toggle.setAttribute('aria-controls',panel.id);
+ const list=el('ul','awareness-updates-list');
+ panel.append(title,list);toolbar.append(toggle);
+ const body=card.querySelector('.notice-grid');
+ card.insertBefore(toolbar,body);card.insertBefore(panel,body);
+ controls.push({toggle,panel,list,entries});
+ toggle.addEventListener('click',()=>{const opening=panel.hidden;panel.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));if(opening)render({toggle,panel,list,entries});});
 }
-entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
-function render(){
+function render({toggle,panel,list,entries}){
  const now=Date.now(), frag=document.createDocumentFragment();
  for(const e of entries){
   const item=el('li','awareness-update-entry');
@@ -3001,9 +3013,9 @@ function render(){
  list.replaceChildren(frag);
  if(!entries.length)list.append(el('li','','No recorded content updates.'));
 }
-toggle.addEventListener('click',()=>{const opening=panel.hidden;panel.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));if(opening)render();});
-setInterval(()=>{if(!panel.hidden)render();},60000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!panel.hidden)render();});
-function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=entries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));}
+function refreshOpen(){for(const control of controls)if(!control.panel.hidden)render(control);}
+setInterval(refreshOpen,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpen();});
+function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=allEntries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));}
 window.addEventListener('hashchange',followHash);followHash();
 })();
