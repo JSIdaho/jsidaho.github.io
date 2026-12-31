@@ -71,6 +71,11 @@ footer a{color:#806b3e}
 /* Matched, persistent navigation controls. */
 #quiz .quiz-navigation #next,#quiz .quiz-navigation>a.portfolio-back{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:160px!important;min-width:0!important;height:44px!important;min-height:44px!important;padding:8px 10px!important;border-radius:4px!important;font:600 14px/1.25 system-ui,sans-serif!important;text-align:center!important;white-space:normal!important;margin:0!important}
 @media(max-width:420px){#quiz .quiz-navigation #next,#quiz .quiz-navigation>a.portfolio-back{width:calc((100% - 8px)/2)!important;flex:1 1 0}}
+/* Keep the existing topic selector outside all quiz states and visible while scrolling through feedback. */
+.quiz-topic-switcher{position:sticky;top:0;z-index:10;background:var(--bg)}
+#question,#feedback,#result-heading{scroll-margin-top:56px}
+@media(max-width:900px){#question,#feedback,#result-heading{scroll-margin-top:104px}}
+@media(max-width:420px){#question,#feedback,#result-heading{scroll-margin-top:234px}}
 </style>
 <link rel="stylesheet" href="/assets/capstone-purpose.css?v=20261228-core591-15px-regular"></head>
 <body><span class="capstone-site-label">This website is solely for the capstone project of CORE 591 — Project (Experiential Learning) — Drafting</span>
