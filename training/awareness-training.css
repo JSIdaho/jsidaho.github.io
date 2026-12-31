@@ -6,7 +6,7 @@
 .awareness-guidance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .awareness-guidance-grid>div{padding:12px 14px;border:1px solid #cfd8dd;border-radius:6px;background:#fff}
 .awareness-guidance h3{font-size:15px;margin:0 0 6px}.awareness-do h3{color:#246447}.awareness-dont h3{color:#a52e35}
-.awareness-guidance ul{margin:0;padding-left:19px;font-size:13px;line-height:1.55}
+.awareness-guidance ol{margin:0;padding-left:3.3em;font-size:13px;line-height:1.55;list-style:decimal}.awareness-guidance ol li{padding-left:3px;margin:5px 0}.awareness-guidance ol li::marker{content:'No. ' counter(list-item) '  ';font-weight:600}
 @media(max-width:580px){.awareness-guidance-grid{grid-template-columns:1fr}}
 
 
