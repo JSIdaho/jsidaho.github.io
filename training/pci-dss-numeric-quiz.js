@@ -61,7 +61,7 @@
     $('options').replaceChildren();
     $('feedback').hidden = true;
     $('next').hidden = false;
-    $('next').disabled = true;
+    $('next').disabled = false;
     if ($('next-hint')) $('next-hint').hidden = false;
     $('next').textContent = index === order.length-1 ? 'View results' : 'Next question';
     const options = shuffle([correct, ...alternatives]);
@@ -134,7 +134,7 @@
     render();
   }
   $('next').addEventListener('click', () => {
-    if (!answered) return;
+    // Unanswered questions may be skipped and earn zero points.
     if (++index < order.length) {
       render(); $('question').focus();
     } else {
