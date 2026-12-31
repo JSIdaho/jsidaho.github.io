@@ -9,7 +9,7 @@
 <script defer src="/assets/portfolio-nav.js?v=20261227-unified-category"></script>
 <script defer src="/assets/portfolio-analytics.js?v=20261229-public-content-visitors"></script>
 <script defer src="./copy-protection.js?v=20261218"></script>
-<script defer src="./pci-dss-numeric-quiz.js?v=20261231-visible-next"></script>
+<script defer src="./pci-dss-numeric-quiz.js?v=20261231-equal-navigation"></script>
 <style>
 :root{color-scheme:light;--bg:#fafaf8;--ink:#263142;--muted:#596373;--line:#dcdfe2;--navy:#14283f;--gold:#b59c69}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -67,6 +67,10 @@ footer a{color:#806b3e}
 
 /* Keep question navigation visible at the bottom of the viewport, even with long explanations. */
 .quiz-navigation{position:sticky;bottom:0;z-index:5;background:#fff;border-top:1px solid var(--line);padding:10px 0 5px;flex-wrap:wrap;gap:8px;margin-top:14px}.quiz-navigation #next-hint{margin-right:auto;color:var(--muted);font-size:12px}.primary:disabled{opacity:.5;cursor:not-allowed}.primary:disabled:hover{background:var(--navy)}@media(max-width:600px){.quiz-navigation #next-hint{flex-basis:100%}.quiz-navigation{justify-content:flex-end}}
+
+/* Matched, persistent navigation controls. */
+#quiz .quiz-navigation #next,#quiz .quiz-navigation>a.portfolio-back{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:160px!important;min-width:0!important;height:44px!important;min-height:44px!important;padding:8px 10px!important;border-radius:4px!important;font:600 14px/1.25 system-ui,sans-serif!important;text-align:center!important;white-space:normal!important;margin:0!important}
+@media(max-width:420px){#quiz .quiz-navigation #next,#quiz .quiz-navigation>a.portfolio-back{width:calc((100% - 8px)/2)!important;flex:1 1 0}}
 </style>
 <link rel="stylesheet" href="/assets/capstone-purpose.css?v=20261228-core591-15px-regular"></head>
 <body><span class="capstone-site-label">This website is solely for the capstone project of CORE 591 — Project (Experiential Learning) — Drafting</span>
@@ -85,7 +89,7 @@ footer a{color:#806b3e}
 <p class="reference" id="requirement"></p>
 <p id="explanation"></p>
 </div>
-<div class="actions quiz-navigation"><span id="next-hint" role="status">Select an answer to continue.</span><button type="button" class="primary" id="next" disabled>Next question</button><a class="portfolio-back" href="../category-6-education/index.html">Back to Category</a></div>
+<div class="actions quiz-navigation"><span id="next-hint" role="status">Select an answer, or skip this question.</span><button type="button" class="primary" id="next">Next question</button><a class="portfolio-back" href="../category-6-education/index.html">Back to Category</a></div>
 </section>
 <section id="results" class="panel" hidden aria-label="Quiz results">
 <h2 id="result-heading" tabindex="-1">Quiz complete</h2>
