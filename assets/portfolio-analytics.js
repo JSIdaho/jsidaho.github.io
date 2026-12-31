@@ -67,7 +67,9 @@ function addCount(container,key,label='Visitors'){
  count.style.cssText='display:inline-block;white-space:nowrap;font-size:12px;font-weight:500;line-height:1.4;opacity:.85;font-variant-numeric:tabular-nums';
  count.textContent=label+': —';
  count.title='Cumulative recorded visits; counts are not unique lifetime individuals.';
- container.append(count);
+ // Keep the visitor count immediately before a paired card speaker control.
+ const speaker=container.querySelector(':scope > .card-audio-toggle');
+ if(speaker)container.insertBefore(count,speaker);else container.append(count);
  countFor(key).then(value=>{count.textContent=label+': '+(value??'—');if(value===null)count.title='Visit count temporarily unavailable.'});
 }
 function decoratePage(){
