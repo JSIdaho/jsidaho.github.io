@@ -120,3 +120,6 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 /* Level 1 is visually dimmed until selected, but remains available. */
 .level-choice.level-dimmed[aria-pressed="false"]{background:#e9edf0;border-color:#d8dfe3;color:#75828c;box-shadow:none}
 .level-choice.level-dimmed[aria-pressed="false"] span{color:#74808b}
+
+/* Navigation links share the playback toolbar appearance. */
+.training-video-controls .training-nav{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
