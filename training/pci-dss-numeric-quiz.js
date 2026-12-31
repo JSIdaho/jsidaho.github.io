@@ -60,7 +60,9 @@
     $('question').textContent = prompt;
     $('options').replaceChildren();
     $('feedback').hidden = true;
-    $('next').hidden = true;
+    $('next').hidden = false;
+    $('next').disabled = true;
+    if ($('next-hint')) $('next-hint').hidden = false;
     $('next').textContent = index === order.length-1 ? 'View results' : 'Next question';
     const options = shuffle([correct, ...alternatives]);
     options.forEach((choice, i) => {
@@ -116,6 +118,8 @@
         $('progress').value = index + 1;
         $('score').textContent = 'Score: ' + score + ' / ' + (index+1);
         $('next').hidden = false;
+        $('next').disabled = false;
+        if ($('next-hint')) $('next-hint').hidden = true;
         $('feedback').focus({preventScroll:true});
         const rect = $('feedback').getBoundingClientRect();
         if (rect.bottom > window.innerHeight) $('feedback').scrollIntoView({block:'nearest',behavior:'instant'});
