@@ -136,23 +136,36 @@ function showFeedback(a){
   );
   appendRelatedIncident(box,c,'feedback-related-incident-heading');
 }
+ function renderScenarioIncident(c){
+   const ri=c?.relatedIncident;
+   if(!ri)return null;
+   const article=el('article','notice');
+   const meta=el('div','notice-meta');
+   meta.append(el('span','notice-country','Country / region: '+(ri.location||'Country not disclosed')));
+   const heading=el('h2','',ri.title||'Related security incident');
+   const header=el('header','notice-header');
+   const copy=el('div','notice-header-copy');
+   copy.append(meta,heading);
+   if(ri.date)copy.append(el('p','published','Incident / publication dates: '+ri.date));
+   header.append(copy);article.append(header);
+   const grid=el('div','notice-grid');const body=el('div','copy');
+   if(ri.summary)body.append(el('p','',ri.summary));
+   if(ri.kind){body.append(el('h3','','Incident type'));body.append(el('p','',ri.kind));}
+   if(ri.relevance){body.append(el('h3','','Relevance'));body.append(el('p','',ri.relevance));}
+   if(ri.sourceLabel&&ri.sourceUrl){body.append(el('h3','','Sources'));const list=el('ul','source-list');const item=el('li','');const link=el('a','',ri.sourceLabel);link.href=ri.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';item.append(link);list.append(item);body.append(list);}
+   grid.append(body);article.append(grid);return article;
+ }
  function appendRelatedIncident(parent,c,headingId){
-   if(!c.awarenessArticleId&&!window.renderSecurityAwarenessArticle?.(undefined,c.id))return;
-   const section=el('section','answer-incident');
-   section.setAttribute('aria-labelledby',headingId);
-   showRelatedIncident(c,section,headingId);
-   parent.append(section);
+   if(!c?.awarenessArticleId&&!c?.relatedIncident)return;
+   const section=el('section','answer-incident');section.setAttribute('aria-labelledby',headingId);
+   showRelatedIncident(c,section,headingId);parent.append(section);
  }
  function showRelatedIncident(c,section=$('related-incident'),headingId='related-incident-heading'){
-   if(!section)return;
-   section.replaceChildren();
-   const article=window.renderSecurityAwarenessArticle?.(c.awarenessArticleId,c.id);
+   if(!section)return;section.replaceChildren();
+   const article=window.renderSecurityAwarenessArticle?.(c.awarenessArticleId,c.id)||renderScenarioIncident(c);
    if(!article){section.hidden=true;return;}
-   const heading=article.querySelector('h2');
-   if(heading)heading.id=headingId;
-   article.removeAttribute('id');
-   section.append(article);
-   section.hidden=false;
+   const heading=article.querySelector('h2');if(heading)heading.id=headingId;
+   article.removeAttribute('id');section.append(article);section.hidden=false;
  }
  function showAnswer(){
    const c=cases[current],a=answers[current];if(!a)return;
