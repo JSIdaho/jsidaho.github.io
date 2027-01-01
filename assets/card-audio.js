@@ -67,7 +67,7 @@
       header.prepend(master);
     }
   }
-  const isAudible = card => !!card?.querySelector('video') || !!card?.classList.contains('fde-video-card') || !!card?.querySelector('a[href*="/training/awareness-training.html"]');
+  const isAudible = card => !!card?.querySelector('video') || !!card?.classList.contains('fde-video-card') || !!card?.classList.contains('secure-coding-card') || !!card?.querySelector('a[href*="/training/awareness-training.html"]');
   const activeTitle = () => document.querySelector('#awareness-modal[open] h2')?.textContent.trim();
   const modalPlayer = document.querySelector('#awareness-modal video');
   for (const card of document.querySelectorAll('.level-card')) {
@@ -76,13 +76,22 @@
     if (!title || !top) continue;
     const query = new URLSearchParams(location.search);
     if (query.get('video') === title && ['on','off'].includes(query.get('sound'))) write(title, query.get('sound')==='on');
-    top.append(createToggle(title, enabled => {
+    const toggle = createToggle(title, enabled => {
       if (video) video.muted = !enabled;
       if (modalPlayer && activeTitle() === title) {
         if (enabled && modalPlayer.volume === 0) modalPlayer.volume = 1;
         modalPlayer.muted = !enabled;
       }
-    }));
+    });
+    if (card.classList.contains('secure-coding-card')) {
+      // The two Secure Coding players retain their existing preference keys.
+      toggle.addEventListener('click', () => {
+        const enabled = read(title);
+        write('Python Application Development - Step by Step', enabled);
+        write('Python Application Development - Level 1 completion', enabled);
+      });
+    }
+    top.append(toggle);
   }
   // Consume incoming sound preference once so later in-page changes survive a reload.
   const incoming = new URL(location.href);
