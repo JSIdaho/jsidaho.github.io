@@ -763,10 +763,6 @@ window.SECURITY_AWARENESS_NOTICES = [
     },
     "sources": [
       {
-        "label": "YouTube — Video analysis: payment-card data retained in system logs (Japanese)",
-        "url": "https://www.youtube.com/watch?v=KehE-vVnZ0M"
-      },
-      {
         "label": "2nd RETAILING — Official Dec. 25 disclosure (English translation; TDnet distribution)",
         "url": "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261225503581"
       },
@@ -3196,6 +3192,17 @@ window.SECURITY_AWARENESS_NOTICES = [
     "addedBy": "manual"
   }
 ];
+// Security Awareness uses non-YouTube references only.
+(() => {
+  const allowed = source => {
+    try { const host = new URL(source.url).hostname.toLowerCase(); return !/(^|\.)(youtube\.com|youtu\.be|youtube-nocookie\.com)$/.test(host); }
+    catch { return true; }
+  };
+  for (const notice of window.SECURITY_AWARENESS_NOTICES || []) {
+    for (const key of ['sources','relatedReferences']) if (Array.isArray(notice[key])) notice[key] = notice[key].filter(allowed);
+    for (const update of notice.followUps || []) if (Array.isArray(update.sources)) update.sources = update.sources.filter(allowed);
+  }
+})();
 (() => {
 'use strict';
 const root=document.getElementById('notices');
