@@ -160,3 +160,30 @@ main{padding-top:2px}.site-head{gap:8px}.site-head h1{line-height:1.12}.site-hea
 @media(max-width:760px) {
   #level-video-panel .learning-roadmap ol { padding-left:14px; }
 }
+
+/* Laptop viewport: all video navigation remains visible; no cropping. */
+@media(min-width:761px){
+ main:has(#level-video-panel:not([hidden])){width:min(100%,1180px);max-width:1180px;padding:8px 14px 10px}
+ main:has(#level-video-panel:not([hidden])) .site-head{gap:8px}
+ main:has(#level-video-panel:not([hidden])) .level-switcher{
+  grid-template-columns:repeat(11,minmax(0,1fr));gap:4px;overflow-x:visible;
+ }
+ main.awareness-training .awareness-number-switcher{grid-template-columns:repeat(10,minmax(0,1fr))}
+ main:has(#level-video-panel:not([hidden])) .level-switcher .level-choice{min-width:0;padding:4px 3px}
+ main:has(#level-video-panel:not([hidden])) .level-switcher .level-choice span{overflow-wrap:anywhere}
+ #level-video-panel{width:100%;max-width:100%;min-width:0;margin:6px auto 0;padding:8px 10px}
+ #level-video-panel .training-video-controls{gap:5px;flex-wrap:wrap;margin-bottom:6px}
+ #level-video-panel .training-video-controls>h2{font-size:16px;margin:0 4px 0 0}
+ #level-video-panel .training-play{padding:4px 8px;font-size:12px;min-height:30px}
+ #level-video-panel .training-capstone{white-space:normal;font-size:11px}
+ #level-video-panel video:not(.smartphone-video-expanded):not(:fullscreen),
+ #completion-video-panel video:not(:fullscreen){
+  width:min(100%,840px,calc(max(180px,100vh - 265px) * 16 / 9));
+  width:min(100%,840px,calc(max(180px,100dvh - 265px) * 16 / 9));
+  max-width:100%;height:auto;max-height:max(180px,calc(100vh - 265px));
+  max-height:max(180px,calc(100dvh - 265px));aspect-ratio:16/9;object-fit:contain;margin-inline:auto;
+ }
+ #level-video-panel .learning-roadmap{margin:6px 0;padding:5px 10px}
+ #level-video-panel .learning-roadmap summary{font-size:15px}
+ main:has(#level-video-panel:not([hidden])) footer{margin:6px 0 0}
+}
