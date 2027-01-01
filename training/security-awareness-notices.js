@@ -1760,6 +1760,74 @@ window.SECURITY_AWARENESS_NOTICES = [
     ]
   },
   {
+    "id": "belc-arara-email-service-data-breach",
+    "addedAt": "2027-01-01T20:03:02Z",
+    "addedBy": "automatic",
+    "title": "Belc / Arara — Email Service Data Breach",
+    "country": "Japan",
+    "published": "Oct. 29, 2026",
+    "initialDisclosure": "Oct. 29, 2026",
+    "releaseDate": "Oct. 29, 2026",
+    "releaseSortDate": "2026-10-29",
+    "eventDate": "Oct. 27–31, 2026 (Arara incident)",
+    "eventSortDate": "2026-10-31",
+    "summary": "Arara's email delivery service was breached on Oct. 27–31 through a web application flaw (SQL injection) and stolen credentials. Its Dec. 4 investigation confirmed 82,035,384 exposed email addresses across 369 client companies, not unique people. Belc, a Japanese supermarket chain, initially reported no leak on Oct. 29; its Nov. 27 correction confirmed 780,667 customer email addresses leaked, but no names, phone numbers or payment details. Arara reported to Japan's Personal Information Protection Commission (PPC) on Oct. 29; a separate Belc report has not been confirmed.",
+    "risk": "Leaked addresses and trusted email senders can make fraudulent messages more convincing.",
+    "actions": [
+      "Verify unexpected emails or texts through known official channels; never provide PINs or card details.",
+      "Minimize data shared with mailing vendors; test access controls and require prompt incident reporting.",
+      "Prepare alternative ways to notify affected customers."
+    ],
+    "sources": [
+      {
+        "label": "Japan Cyber Watch — Arara Message investigation and email delivery breaches (English)",
+        "url": "https://japancyberwatch.com/articles/japan-email-delivery-services-breaches-2026"
+      },
+      {
+        "label": "Belc — Official initial disclosure and corrected findings (Japanese)",
+        "url": "https://www.belc.jp/news/20261029"
+      },
+      {
+        "label": "Arara — Final investigation and PPC reporting, Dec. 4 (Japanese)",
+        "url": "https://www.arara.com/dcms_media/other/arara_20261204.pdf"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-30",
+        "summary": "Belc sent SMS notices to registered phone numbers for customers who did not receive its Nov. 27 email or Dec. 21 resend. This was additional notification, not a newly identified leak. Belc's SMS contained only its official website homepage and did not request PINs or card information.",
+        "sources": [
+          {
+            "label": "Belc — Official SMS notification update, Dec. 30 (Japanese)",
+            "url": "https://www.belc.jp/news/20261029"
+          }
+        ],
+        "addedAt": "2027-01-01T20:03:02Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: oversight and incident reporting by suppliers (Japanese)",
+        "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      },
+      {
+        "label": "PPC — Related guidance: protection against unauthorized access (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-20/"
+      }
+    ],
+    "relatedExercises": [
+      {
+        "id": "mobile-roaming-overdue",
+        "label": "Mobile account overdue text"
+      },
+      {
+        "id": "corporate-relief",
+        "label": "Breach relief payment"
+      }
+    ]
+  },
+  {
     "id": "php-vulnerability-attacks-japan",
     "title": "PHP — Critical Vulnerabilities and Attacks in Japan",
     "country": "Japan",
@@ -3301,6 +3369,7 @@ articleIllustrations.set('fujita-health-university-research-data-breach',{label:
 articleIllustrations.set('tokium-invoice-upload-data-breach',{label:'Compromised invoice portal and broken shield',index:5});
 articleIllustrations.set('mazda-authentication-system-possible-data-leak',{label:'Compromised authentication server and broken shield',index:5});
 articleIllustrations.set('honshu-shikoku-emergency-information-sharing-data-breach',{label:'Compromised emergency information system and broken shield',index:5});
+articleIllustrations.set('belc-arara-email-service-data-breach',{label:'Compromised email service and broken shield',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
