@@ -1510,6 +1510,18 @@ window.SECURITY_AWARENESS_NOTICES = [
         ]
       },
       {
+        "date": "2026-12-23",
+        "summary": "JACCS confirmed leakage of 32,622 records, revised down from a maximum of 48,521. Exposed data included application details, some unfinished submissions and images of student IDs, driver's licenses, residence cards and the fronts of two My Number cards (without the personal number). Card numbers and bank account numbers were not held in i-entry. No secondary misuse had been confirmed. JACCS reported to relevant authorities but did not name the PPC in this announcement.",
+        "sources": [
+          {
+            "label": "JACCS — Official second report, Dec. 23 (Japanese)",
+            "url": "https://www.jaccs.co.jp/information/emerge/page_01242.html"
+          }
+        ],
+        "addedAt": "2027-01-01T20:06:05Z",
+        "addedBy": "automatic"
+      },
+      {
         "date": "2026-12-21",
         "summary": "Sompo Japan reported up to 11.62 million records containing policyholder names, contact details, dates of birth and policy numbers; its other record categories include 960,000 survey free-text records, some possibly containing health information. These figures are records, not unique victims, and are not additional to Scala’s later incident-wide total. No bank account, card or My Number information had been identified. No secondary misuse was confirmed.",
         "sources": [
@@ -1531,6 +1543,12 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: avoid password reuse (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
       }
+    ],
+    "followUpDigest": [
+      3,
+      "2026-12-28",
+      "Dec. 21–28, 2026",
+      "The service remains suspended; Scala reported up to 28,299,546 records across eight clients (duplicates possible), with further forensic investigation planned. JACCS confirmed 32,622 leaked records including unfinished submissions and identity-document images, while Sompo Japan reported up to 11.62 million policyholder records and 960,000 survey text records, some potentially containing health information. These are separate client counts, not additional to Scala's total. No secondary harm had been confirmed. Minimize retained form data and incomplete submissions."
     ]
   },
   {
