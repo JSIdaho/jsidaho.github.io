@@ -1,6 +1,56 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "honshu-shikoku-emergency-information-sharing-data-breach",
+    "addedAt": "2027-01-01T08:08:00Z",
+    "addedBy": "automatic",
+    "title": "Honshu-Shikoku Bridge Expressway — Emergency Information-Sharing System Data Breach",
+    "country": "Japan",
+    "published": "Dec. 30, 2026",
+    "initialDisclosure": "Dec. 30, 2026",
+    "releaseDate": "Dec. 30, 2026",
+    "releaseSortDate": "2026-12-30",
+    "eventDate": "Dec. 28, 2026 (unauthorized access detected)",
+    "eventSortDate": "2026-12-28",
+    "summary": "Honshu-Shikoku Bridge Expressway detected unauthorized access to its emergency information-sharing system on Dec. 28. It confirmed leakage of 192 personal information records: 141 employee records and 51 staff records from partner organizations, including surnames, job titles and email addresses. Another 238 organizational contact records were leaked separately. The company blocked external access, reported to Japan's Personal Information Protection Commission (PPC) and is investigating. No leak of highway users' or business partners' data or operational disruption had been confirmed.",
+    "risk": "Exposed staff details could enable targeted impersonation, including false urgent requests during emergencies.",
+    "actions": [
+      "Verify unusual emergency requests using established contact channels.",
+      "Restrict external access to emergency systems; monitor and patch them.",
+      "Maintain tested alternative emergency communications and report suspicious requests to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Abijita — Incident report (English)",
+        "url": "https://www.abijita.com/honshu-shikoku-expressway-data-breach-staff-records/"
+      },
+      {
+        "label": "Honshu-Shikoku Bridge Expressway — Official incident disclosure and PPC report (Japanese)",
+        "url": "https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf"
+      },
+      {
+        "label": "KSB — Confirmed data breach, Dec. 30 (Japanese)",
+        "url": "https://news.ksb.co.jp/article/17173137"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: protecting systems from unauthorized access (Japanese)",
+        "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-20/"
+      }
+    ],
+    "relatedExercises": [
+      {
+        "id": "cyber-records-trusted-business-chat",
+        "label": "Trusted partner chat"
+      },
+      {
+        "id": "exec-impersonation",
+        "label": "Confidential report"
+      }
+    ]
+  },
+  {
     "id": "mazda-authentication-system-possible-data-leak",
     "addedAt": "2026-12-31T20:12:59Z",
     "addedBy": "automatic",
@@ -258,6 +308,10 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
+      },
+      {
+        "label": "PPC — Related guidance: protecting student information in schools (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/250625_alert_school.pdf"
       }
     ],
     "followUps": [
@@ -3239,6 +3293,7 @@ articleIllustrations.set('fujicco-online-shopping-data-breach',{label:'Compromis
 articleIllustrations.set('fujita-health-university-research-data-breach',{label:'Sensitive identity and research data',index:3});
 articleIllustrations.set('tokium-invoice-upload-data-breach',{label:'Compromised invoice portal and broken shield',index:5});
 articleIllustrations.set('mazda-authentication-system-possible-data-leak',{label:'Compromised authentication server and broken shield',index:5});
+articleIllustrations.set('honshu-shikoku-emergency-information-sharing-data-breach',{label:'Compromised emergency information system and broken shield',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
