@@ -3156,16 +3156,66 @@ function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('d
 const allNotices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
 // Exercise-only companion articles are rendered through the embedded API, not the main news list.
 const notices=allNotices.filter(n=>!n.id.startsWith('se-'));
+/* Display-only summaries; original followUps remain unchanged for source links and history. */
+const followUpDigests={
+  "estore-shopserve-dec-2026": [
+    3,
+    "2026-12-31",
+    "Dec. 28–31, 2026",
+    "The merchant admin panel target moved from year-end to Jan. 3, 2027 (not confirmed); cart and storefront recovery will follow security checks. On Dec. 28, Estore reported possible disclosure to the PPC; scope remains unknown. Unshipped-order data can be retrieved until Jan. 15 at 18:00 JST; outage fees will be reduced, but migration to the suggested alternative is unavailable."
+  ],
+  "polimill-qommonsai-surfvote-cloud-breach": [
+    4,
+    "2026-12-31",
+    "Dec. 28–31, 2026",
+    "Both services remain offline; corrected notices are being sent, independent forensics are being arranged, and the next report is planned for Jan. 4. Confirmed exposure includes 2,644 non-email-only login IDs, 39 name records, 16 chat-history units and 65 documents/attachments. Potential totals (not victim counts) are 334,426 name records, 176,301 chat units and 2,951,602 documents/attachments. Missing logs limit confirmation. Excessive cross-service privileges and reused cloud credentials were identified; resident data remains under investigation."
+  ],
+  "unsupported-ios-mobile-banking": [
+    3,
+    "2026-12-29",
+    "Dec. 25–29, 2026",
+    "From Dec. 31, Fukuoka Bank blocks transfers and new scheduled transfers below iOS 18.7.7; inquiries and schedule cancellation remain available. Japan Post Bank, Resona, au Jibun Bank and Mizuho have introduced or phased in iOS 18.7.7 restrictions. SMBC and Aozora ended support below iOS 18; MUFG restricts some transactions on older devices. Browser banking may require separate authentication. Check the bank's requirements before upgrading or replacing the device."
+  ],
+  "talentx-mytalent-crm-data-breach": [
+    6,
+    "2026-12-31",
+    "Dec. 25–31, 2026",
+    "The latest notice from NS Solutions confirms 1,560 affected people (recruitment-mail registrants); its separate application form and documents were unaffected. Earlier disclosures by Sony (up to 88,202), Nichii (47,733), Mitsui Sumitomo (up to 21,159), Honda (6,689), Hitachi (4,711), and other employers are separate counts, not an incident total. Previously deleted applicant records remained in the supplier database in several cases. PPC reporting status varies by organization. Require verifiable deletion, including backup retention."
+  ],
+  "sagawa-express-shipment-tracking-data-breach": [
+    3,
+    "2026-12-29",
+    "Dec. 25–29, 2026",
+    "Mitani Corporation and Tokyo Yakult Swallows reported possible exposure of shipping information without counts. Tokyo reported about 220 contact names potentially exposed (including one home address), Yamaguchi 96 delivery records, and Sharp up to 17,269 shipment records. Actual disclosure was not confirmed. Sagawa's PPC report is confirmed; separate reports by each customer organization have not been verified."
+  ]
+};
 function appendFollowUps(article,n){
  if(!Array.isArray(n.followUps)||!n.followUps.length)return;
- const area=el('section','follow-up-area');area.append(el('h3','','Follow-up Updates'));
- for(const update of [...n.followUps].sort((a,b)=>String(b.date).localeCompare(String(a.date)))){
+ const updates=[...n.followUps].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const area=el('section','follow-up-area');
+ const heading=el('h3','','Follow-up Updates');
+ heading.style.cssText='background:#dce8f2;color:#17324b;border-radius:5px;padding:9px 12px;margin:0 0 12px;font-weight:700';
+ area.append(heading);
+ const digest=n.followUpDigest||followUpDigests[n.id];
+ const valid=Array.isArray(digest)&&digest[0]===updates.length&&digest[1]===updates[0].date;
+ let parent=area;
+ if(valid||updates.length>=4){
+  const brief=el('div','follow-up-digest');
+  brief.style.cssText='padding:0 2px 10px;font-size:14px';
+  brief.append(el('strong','follow-up-date',valid?digest[2]:String(updates[0].date)+' — Latest update'),el('p','',valid?digest[3]:updates[0].summary));
+  area.append(brief);
+  const details=el('details','follow-up-originals');
+  const toggle=el('summary','','View all '+updates.length+' original updates and sources');
+  toggle.style.cssText='cursor:pointer;color:#255e91;font-size:13px;font-weight:650;padding:7px 0';
+  details.append(toggle);area.append(details);parent=details;
+ }
+ for(const update of updates){
   const item=el('div','follow-up-item');
   const date=new Date(String(update.date)+'T00:00:00Z');
   const label=Number.isFinite(date.getTime())?new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(date):String(update.date||'');
   item.append(el('strong','follow-up-date',label),el('p','',update.summary));
   if(update.sources?.length){const links=el('ul','source-list');for(const src of update.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}item.append(links);}
-  area.append(item);
+  parent.append(item);
  }
  article.append(area);
 }
@@ -3231,7 +3281,7 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
   rendered[i].tabIndex=-1;
   const t=timestamp(f.addedAt||f.updatedAt);
   const sourceDate=/^\d{4}-\d{2}-\d{2}$/.test(f.date||'')?Date.parse(f.date+'T00:00:00Z'):NaN;
-  entries.push({kind:'Follow-up',label:'REVISED',title:n.title,anchor,cardId:n.id,time:t,sourceDate,auto:f.addedBy==='automatic',summary:f.summary});
+  entries.push({kind:'Follow-up',label:'REVISED',title:n.title,anchor,cardId:n.id,time:t,sourceDate,auto:f.addedBy==='automatic',summary:f.summary,sources:f.sources});
  });
  entries.sort((a,b)=>(b.time??(Number.isFinite(b.sourceDate)?b.sourceDate:0))-(a.time??(Number.isFinite(a.sourceDate)?a.sourceDate:0)));
  allEntries.push(...entries);
@@ -3256,6 +3306,7 @@ function render({toggle,panel,list,entries}){
   link.addEventListener('click',()=>{panel.close();const card=document.getElementById(e.cardId);if(card)requestAnimationFrame(()=>{card.scrollIntoView({block:'start',behavior:'auto'});card.querySelector('h2')?.focus({preventScroll:true});});});
   const stamp=el('div','awareness-update-time',e.time!==null?fmt.format(e.time)+' JST':Number.isFinite(e.sourceDate)?'Source date: '+dateFmt.format(e.sourceDate)+' · site update time not recorded':'Site update time not recorded');
   item.append(meta,link,stamp);
+  if(e.kind==='Follow-up'&&e.summary){const detail=el('details','awareness-update-original');detail.append(el('summary','','Original update'),el('p','',e.summary));if(e.sources?.length){const links=el('ul','source-list');for(const src of e.sources){if(!/^https:\/\//i.test(src.url))continue;const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}detail.append(links);}item.append(detail);}
   frag.append(item);
  }
  list.replaceChildren(frag);
@@ -3264,6 +3315,6 @@ function render({toggle,panel,list,entries}){
 function refreshOpen(){if(panel.open)render({toggle:controls[0],panel,list,entries});}
 setInterval(refreshOpen,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpen();});
-function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=allEntries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));}
+function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=allEntries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>{const target=document.getElementById(id);if(target){const details=target.closest('details');if(details)details.open=true;target.scrollIntoView({block:'start'});}});}
 window.addEventListener('hashchange',followHash);followHash();
 })();
