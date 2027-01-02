@@ -13935,6 +13935,7 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "osaka-medical-pharmaceutical-usb-2024",
+    "relatedTrainingVideo": "laptop-theft",
     "title": "Osaka Medical and Pharmaceutical University Hospital — Missing USB Drive",
     "country": "Japan",
     "published": "Dec 25, 2024",
