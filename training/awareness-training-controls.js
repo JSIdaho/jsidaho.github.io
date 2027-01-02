@@ -20,7 +20,7 @@ for(const [id,title] of [["level-video","Awareness Training"]]){
  // The existing player serves each published topic; unpublished topics stay disabled.
  const published={
   1:{title:"Ransomware",src:"video-direct/awareness-video-1-device-removed.mp4"},
-  2:{title:"Laptop Theft in a Cafeteria",playlist:"video-direct/awareness-video-2-laptop-theft/index.m3u8"}
+  2:{title:"Laptop Theft in a Cafeteria",playlist:"video-direct/awareness-video-2-laptop-theft-final/index.m3u8"}
  };
  const topicButtons=[...document.querySelectorAll(".awareness-number-switcher [data-topic]")];
  const status=document.getElementById("awareness-playback-status");
@@ -73,7 +73,7 @@ for(const [id,title] of [["level-video","Awareness Training"]]){
   if(updateURL){const url=new URL(location.href);if(n===1)url.searchParams.delete("topic");else url.searchParams.set("topic",String(n));history.replaceState(history.state,"",url);}
  }
  for(const button of topicButtons)button.addEventListener("click",()=>selectTopic(Number(button.dataset.topic)));
- selectTopic(query.get("topic")==="2"?2:1,false);
+ selectTopic(query.get("topic")==="2"||location.hash==="#topic-2"?2:1,false);
  addEventListener("storage",e=>{if(e.key===key||e.key===master)use(read(key))});
 }
 })();
