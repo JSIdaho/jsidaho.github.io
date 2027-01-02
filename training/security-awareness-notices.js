@@ -5690,28 +5690,167 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "starbucks-japan-laptop-theft-2008",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 5 — Loss and Theft Reporting (5O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      }
+    ],
     "title": "Starbucks Coffee Japan — Laptop Theft",
     "country": "Japan",
     "published": "Apr. 20, 2008",
     "initialDisclosure": "Apr. 20, 2008",
     "releaseDate": "Apr. 20, 2008",
     "releaseSortDate": "2008-04-20",
-    "summary": "Starbucks Coffee Japan disclosed the loss of a laptop containing applicant and employee information; approximately 5,700 people were affected according to contemporaneous coverage.",
+    "summary": "Starbucks Coffee Japan disclosed on April 20 that a laptop had been stolen from a traveling employee at JR Osaka Station on April 16. The laptop held information concerning 4,842 recruitment applicants and 897 employees; no customer data was included. A follow-up report identified additional employee and former employee records.",
     "risk": "Portable computers containing recruitment or employment information can be lost or stolen.",
     "actions": [
-      "Encrypt portable computers.",
-      "Avoid leaving devices unattended in public places.",
-      "Keep only necessary data on laptops."
+      "Keep work devices with you whenever leaving your seat, including trips to a restroom or drink bar.",
+      "Store only necessary information on portable devices and use approved encryption.",
+      "Report loss or theft immediately through the designated incident reporting channel."
     ],
     "sources": [
       {
         "label": "ITmedia — Contemporary report (Japanese)",
         "url": "https://www.itmedia.co.jp/enterprise/articles/0804/21/news094.html"
+      },
+      {
+        "label": "Security NEXT — Follow-up coverage (Japanese)",
+        "url": "https://www.security-next.com/008084"
       }
     ],
     "addedAt": "2027-01-02T01:21:06.998Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "relatedTrainingVideo": "laptop-theft"
+  },
+  {
+    "id": "apaman-auditor-laptop-theft-2009",
+    "country": "Japan",
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      }
+    ],
+    "relatedTrainingVideo": "laptop-theft",
+    "addedAt": "2027-01-02T04:20:00.000Z",
+    "addedBy": "manual",
+    "title": "Apaman Shop — External Auditor Laptop Theft",
+    "published": "Mar. 26, 2009",
+    "initialDisclosure": "Mar. 26, 2009",
+    "releaseDate": "Mar. 26, 2009",
+    "releaseSortDate": "2009-03-26",
+    "summary": "A March 26 report stated that an employee of Apaman Shop Holdings' external auditor, Kasumigaseki Audit Corporation, had a bag containing a laptop stolen in a café on March 9. The incident was reported to police; the computer was password-protected. The cited secondary report does not establish actual disclosure of the data.",
+    "risk": "Portable audit equipment could expose confidential or personal information if lost or stolen.",
+    "actions": [
+      "Keep work devices with you whenever leaving your seat, including trips to a restroom or drink bar.",
+      "Store only necessary information on portable devices and use approved encryption.",
+      "Report loss or theft immediately through the designated incident reporting channel."
+    ],
+    "sources": [
+      {
+        "label": "OneBe — Contemporary incident report (Japanese)",
+        "url": "https://www.onebe.co.jp/dlpnews/?p=12977"
+      }
+    ]
+  },
+  {
+    "id": "etic-restaurant-laptop-theft-2011",
+    "country": "Japan",
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      }
+    ],
+    "relatedTrainingVideo": "laptop-theft",
+    "addedAt": "2027-01-02T04:20:00.000Z",
+    "addedBy": "manual",
+    "title": "ETIC. — Laptop Theft at a Restaurant",
+    "published": "May 25, 2011",
+    "initialDisclosure": "May 25, 2011",
+    "releaseDate": "May 25, 2011",
+    "releaseSortDate": "2011-05-25",
+    "summary": "A May 25 report stated that an employee of NPO ETIC. had a laptop stolen at a restaurant on May 23. The laptop contained personal information concerning 603 interns. The incident was reported to police; no misuse had been identified at the time of reporting.",
+    "risk": "Leaving work equipment unattended in public places creates a risk of theft and possible exposure of personal data.",
+    "actions": [
+      "Keep work devices with you whenever leaving your seat, including trips to a restroom or drink bar.",
+      "Store only necessary information on portable devices and use approved encryption.",
+      "Report loss or theft immediately through the designated incident reporting channel."
+    ],
+    "sources": [
+      {
+        "label": "OneBe — Contemporary incident report (Japanese)",
+        "url": "https://www.onebe.co.jp/dlpnews/?p=10547"
+      }
+    ]
+  },
+  {
+    "id": "kaga-electronics-laptop-loss-2022",
+    "country": "Japan",
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      }
+    ],
+    "relatedTrainingVideo": "laptop-theft",
+    "addedAt": "2027-01-02T04:20:00.000Z",
+    "addedBy": "manual",
+    "title": "Kaga Electronics — Loss of a Work Laptop",
+    "published": "Sep. 30, 2022",
+    "initialDisclosure": "Sep. 30, 2022",
+    "releaseDate": "Sep. 30, 2022",
+    "releaseSortDate": "2022-09-30",
+    "summary": "Kaga Electronics disclosed that an employee lost a bag containing a work laptop while returning home on September 22. The laptop contained email contact information for about 2,800 group employees and 200 business contacts. Contemporary coverage reported the employee had been drinking before the loss. The company investigated possible theft; theft and unauthorized use had not been confirmed in the initial statement.",
+    "risk": "A lost laptop can expose business and personal information even when theft has not been established.",
+    "actions": [
+      "Keep work devices with you whenever leaving your seat, including trips to a restroom or drink bar.",
+      "Store only necessary information on portable devices and use approved encryption.",
+      "Report loss or theft immediately through the designated incident reporting channel."
+    ],
+    "sources": [
+      {
+        "label": "Kaga Electronics — Official disclosure (Japanese)",
+        "url": "https://www.taxan.co.jp/news-information/wp-content/uploads/2022/09/220930-1.pdf"
+      },
+      {
+        "label": "Security NEXT — Follow-up coverage (Japanese)",
+        "url": "https://www.security-next.com/140286"
+      }
+    ]
   },
   {
     "id": "moe-health-survey-leak-2009",
@@ -7341,6 +7480,9 @@ articleIllustrations.set("dnp-outsourced-data-theft-2007",{label:'Security incid
 articleIllustrations.set("hitachi-sankyo-file-sharing-leak-2008",{label:'Security incident illustration',index:3});
 articleIllustrations.set("kepco-winny-leak-2008",{label:'Security incident illustration',index:3});
 articleIllustrations.set("starbucks-japan-laptop-theft-2008",{label:'Security incident illustration',index:5});
+articleIllustrations.set("apaman-auditor-laptop-theft-2009",{label:'Security incident illustration',index:5});
+articleIllustrations.set("etic-restaurant-laptop-theft-2011",{label:'Security incident illustration',index:5});
+articleIllustrations.set("kaga-electronics-laptop-loss-2022",{label:'Security incident illustration',index:5});
 articleIllustrations.set("moe-health-survey-leak-2009",{label:'Security incident illustration',index:3});
 articleIllustrations.set("gumblar-japan-2010",{label:'Security incident illustration',index:3});
 articleIllustrations.set("calpis-campaign-data-exposure-2012",{label:'Security incident illustration',index:3});
@@ -7352,7 +7494,7 @@ function appendReferenceSection(article,title,items){const valid=[...new Map((it
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
 function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;if(n.ppcReportConfirmed===true&&!embedded){const ppc=el('span','ppc-report-icon','PPC');ppc.title='Reported to Japan’s Personal Information Protection Commission';ppc.setAttribute('aria-label','Confirmed PPC report');heading.append(document.createTextNode(' '),ppc);}const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
-if(!embedded){const references=el('section','related-exercise source-area');references.append(el('h3','','Reference from my documents'));const links=el('ul','source-list');const addReference=(a)=>{const li=el('li','');li.append(a);links.append(li);};for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);addReference(link);}if(!exercises.length&&n.relatedQuiz?.requirement&&n.relatedQuiz?.label){const a=el('a','','PCI DSS — '+n.relatedQuiz.label);a.href='pci-dss-numeric-quiz.html?requirement='+encodeURIComponent(n.relatedQuiz.requirement)+'#quiz';addReference(a);}if(Array.isArray(n.relatedGovernance)){for(const g of n.relatedGovernance){if(!/^GOV_[A-Za-z0-9_]+_JS_EN\.pdf$/.test(g.file)||!Number.isInteger(g.page)||g.page<1)continue;const a=el('a','',g.name+' — '+g.section);a.href='../pdf-viewer/index.html?file='+encodeURIComponent('category-3-governance/'+g.file)+'&v='+(g.file==='GOV_Cybersecurity_Policy_JS_EN.pdf'?'20270102-cybersecurity-v111':'20261226-precise-regulation-gutters-v2')+'#page='+g.page;a.target='_blank';a.rel='noopener noreferrer';addReference(a);}}if(n.relatedTrainingVideo==='ransomware'||/ransomware/i.test(n.title||'')){const a=el('a','','Awareness Training — No. 1 — Ransomware');a.href='awareness-training.html#level-video-panel';addReference(a);}if(links.children.length){references.append(links);article.append(references);}}appendFollowUps(article,n);return article;}
+if(!embedded){const references=el('section','related-exercise source-area');references.append(el('h3','','Reference from my documents'));const links=el('ul','source-list');const addReference=(a)=>{const li=el('li','');li.append(a);links.append(li);};for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);addReference(link);}if(!exercises.length&&n.relatedQuiz?.requirement&&n.relatedQuiz?.label){const a=el('a','','PCI DSS — '+n.relatedQuiz.label);a.href='pci-dss-numeric-quiz.html?requirement='+encodeURIComponent(n.relatedQuiz.requirement)+'#quiz';addReference(a);}if(Array.isArray(n.relatedGovernance)){for(const g of n.relatedGovernance){if(!/^GOV_[A-Za-z0-9_]+_JS_EN\.pdf$/.test(g.file)||!Number.isInteger(g.page)||g.page<1)continue;const a=el('a','',g.name+' — '+g.section);a.href='../pdf-viewer/index.html?file='+encodeURIComponent('category-3-governance/'+g.file)+'&v='+(g.file==='GOV_Cybersecurity_Policy_JS_EN.pdf'?'20270102-cybersecurity-v111':'20261226-precise-regulation-gutters-v2')+'#page='+g.page;a.target='_blank';a.rel='noopener noreferrer';addReference(a);}}if(n.relatedTrainingVideo==='laptop-theft'){const a=el('a','','Awareness for General Users — No. 2 — Laptop Theft in a Cafeteria');a.href='awareness-training.html#topic-2';addReference(a);const b=el('a','','Awareness for Admin — No. 3 — Lost or Stolen Device Response');b.href='pci-dss-numeric-quiz.html#topic-3';addReference(b);}if(n.relatedTrainingVideo==='ransomware'||/ransomware/i.test(n.title||'')){const a=el('a','','Awareness Training — No. 1 — Ransomware');a.href='awareness-training.html#level-video-panel';addReference(a);}if(links.children.length){references.append(links);article.append(references);}}appendFollowUps(article,n);return article;}
 window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=allNotices.find(item=>item.id===id)||allNotices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
 if(!root)return;
 const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
