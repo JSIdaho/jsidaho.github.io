@@ -1,6 +1,236 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "miura-overseas-group-intrusion-2025",
+    "title": "MIURA — Overseas Group Company Intrusion and Domestic Service Disruption",
+    "country": "Japan and overseas",
+    "japanImpactConfirmed": true,
+    "published": "Aug 15, 2025",
+    "initialDisclosure": "Aug 15, 2025",
+    "releaseDate": "Aug 15, 2025",
+    "releaseSortDate": "2025-08-15",
+    "summary": "MIURA announced that unauthorized access through an overseas group company caused a system failure and interruption of some MIURA services. The company reported to the PPC. Its May 2026 final report identified external leakage or possible leakage of a database containing encrypted personal information.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official disclosure (English)",
+        "url": "https://www.miuraz.co.jp/news/2025/08/news1851_en.pdf"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://www.miuraz.co.jp/news/newsrelease/2026/1956.php"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "aiphone-australia-intrusion-2026",
+    "title": "Aiphone — Australian Subsidiary System Intrusion",
+    "country": "Japan and Australia",
+    "japanImpactConfirmed": true,
+    "published": "Sep 29, 2026",
+    "initialDisclosure": "Sep 29, 2026",
+    "releaseDate": "Sep 29, 2026",
+    "releaseSortDate": "2026-09-29",
+    "summary": "Aiphone identified unauthorized access to its Australian sales subsidiary's business system running on Aiphone's servers. The company subsequently reported that other systems and locations showed no confirmed impact; it stopped the affected server and moved to a new system.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.aiphone.co.jp/docs/news/202611061330.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "toppan-singapore-ransomware-2025",
+    "title": "TOPPAN — Singapore Group Company Ransomware",
+    "country": "Japan and Singapore",
+    "japanImpactConfirmed": true,
+    "published": "Apr 8, 2025",
+    "initialDisclosure": "Apr 8, 2025",
+    "releaseDate": "Apr 8, 2025",
+    "releaseSortDate": "2025-04-08",
+    "summary": "TOPPAN Holdings publicly reported that its Singapore group company suffered ransomware encryption and possible customer data exposure. The company reported to Singaporean authorities; other group systems, including Japan, were not connected to the impacted network.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.holdings.toppan.com/ja/info/toppan_info20250408.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "semlink-thailand-ransomware-2025",
+    "title": "Semlinks — Thai Subsidiary Server Intrusion",
+    "country": "Japan and Thailand",
+    "japanImpactConfirmed": true,
+    "published": "Apr 18, 2025",
+    "initialDisclosure": "Apr 18, 2025",
+    "releaseDate": "Apr 18, 2025",
+    "releaseSortDate": "2025-04-18",
+    "summary": "Semlinks publicly reported unauthorized access apparently involving ransomware at its Thai subsidiary. It shut down affected servers; external data leakage was not confirmed in its initial announcement.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.sem.co.jp/news/2025/496/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "dnp-cmic-usa-ransomware-2025",
+    "title": "DNP / CMIC — U.S. Group Company Ransomware",
+    "country": "Japan and United States",
+    "japanImpactConfirmed": true,
+    "published": "May 30, 2025",
+    "initialDisclosure": "May 30, 2025",
+    "releaseDate": "May 30, 2025",
+    "releaseSortDate": "2025-05-30",
+    "summary": "DNP and CMIC disclosed ransomware at their U.S. group company CMIC CMO USA. Some customer and employee data may have been exposed. The companies reported no indication of impact to other group companies or customer systems in Japan.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.cmicgroup.com/news/20250530/"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://www.dnp.co.jp/securityincident20250530.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nec-contractor-intrusion-2026",
+    "title": "NEC — Contractor Credential Theft and Customer System Impact",
+    "country": "Japan",
+    "published": "Oct 20, 2026",
+    "initialDisclosure": "Oct 20, 2026",
+    "releaseDate": "Oct 20, 2026",
+    "releaseSortDate": "2026-10-20",
+    "summary": "NEC disclosed that a contractor suffered a cyberattack and stolen legitimate credentials were misused, causing unauthorized access and confirmed information leakage affecting multiple NEC customers. Files shared through cloud storage were also exposed.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://jpn.nec.com/news/info/20261020.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sompo-gion-contractor-ransomware-2025",
+    "title": "Sompo Japan — Records Storage Contractor Ransomware",
+    "country": "Japan",
+    "published": "May 1, 2025",
+    "initialDisclosure": "May 1, 2025",
+    "releaseDate": "May 1, 2025",
+    "releaseSortDate": "2025-05-01",
+    "summary": "Sompo Japan reported that its records storage contractor Gion suffered ransomware. Accident investigation information may have been exposed, although no leak or misuse was confirmed as of Apr. 30.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.sompo-japan.co.jp/announce/2025/202505_02/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "agc-polymer-contractor-leak-2025",
+    "title": "AGC Polymer Materials — Outsourced Customer Data Breach",
+    "country": "Japan",
+    "published": "Jul 15, 2025",
+    "initialDisclosure": "Jul 15, 2025",
+    "releaseDate": "Jul 15, 2025",
+    "releaseSortDate": "2025-07-15",
+    "summary": "AGC Polymer Materials reported customer personal information leakage from an outsourced contractor following an unauthorized access incident previously disclosed by the contractor’s parent company.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.agc-polymer.com/pdf/20250715.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sold-out-contractor-intrusion-2025",
+    "title": "SoldOut — Accounting Contractor System Compromise",
+    "country": "Japan",
+    "published": "Nov 25, 2025",
+    "initialDisclosure": "Nov 25, 2025",
+    "releaseDate": "Nov 25, 2025",
+    "releaseSortDate": "2025-11-25",
+    "summary": "SoldOut reported unauthorized access to its outsourced accounting provider, Accretive, and encryption of data including business partner information. Its own servers were not directly attacked.",
+    "risk": "Compromise of a group company or service provider can disrupt operations or expose entrusted information across organizational boundaries.",
+    "actions": [
+      "Review third-party access, security controls and incident notification obligations.",
+      "Report unexpected system disruptions or suspicious messages to the Service Desk.",
+      "Verify requests for sensitive information using independent official channels."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://sold-out.co.jp/news/topic_20251125"
+      }
+    ],
+    "addedAt": "2027-01-02T01:53:27.529Z",
+    "addedBy": "manual"
+  },
+  {
     "id": "kowa-emori-ransomware-2026",
     "title": "Kowa Emori — Ransomware and System Disruption",
     "country": "Japan",
