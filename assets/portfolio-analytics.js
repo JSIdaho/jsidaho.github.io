@@ -61,16 +61,19 @@ function countFor(key){
  return cache.get(key);
 }
 function addCount(container,key,label='Visitors'){
- if(!container||!key||container.querySelector(':scope > .portfolio-view-count'))return;
- const count=document.createElement('small');
+ if(!container||!key)return;
+ let count=container.querySelector(':scope > .portfolio-view-count');
+ if(count?.dataset.counterKey===key)return;
+ if(!count)count=document.createElement('small');
+ count.dataset.counterKey=key;
  count.className='portfolio-view-count';
  count.style.cssText='display:inline-block;white-space:nowrap;font-size:12px;font-weight:500;line-height:1.4;opacity:.85;font-variant-numeric:tabular-nums';
  count.textContent=label+': —';
  count.title='Cumulative recorded visits; counts are not unique lifetime individuals.';
  // Keep the visitor count immediately before a paired card speaker control.
  const speaker=container.querySelector(':scope > .card-audio-toggle');
- if(speaker)container.insertBefore(count,speaker);else container.append(count);
- countFor(key).then(value=>{count.textContent=label+': '+(value??'—');if(value===null)count.title='Visit count temporarily unavailable.'});
+ if(!count.isConnected){if(speaker)container.insertBefore(count,speaker);else container.append(count);}
+ countFor(key).then(value=>{if(count.dataset.counterKey!==key)return;count.textContent=label+': '+(value??'—');if(value===null)count.title='Visit count temporarily unavailable.'});
 }
 function decoratePage(){
  if(pagePath==='/')return; // Homepage categories and homepage remain unchanged.
@@ -107,9 +110,8 @@ function decorateEducation(){
  for(const [selector,id,title] of cards){
   for(const card of document.querySelectorAll('.level-card'+selector)){
    const top=card.querySelector('.level-top');if(!top)continue;
-   const key='education-view:'+id,item={key,title};
-   addCount(top,key,id==='awareness-video-1'?'Visitors (legacy)':'Visitors');
-   if(id==='awareness-video-1'){const mark=top.querySelector('.portfolio-view-count');if(mark)mark.title='Historical ransomware and Tokyo vlog views may have been combined; new views are separately tracked.'}
+   const key=id==='awareness-video-1'?'/training/awareness-training.html':'education-view:'+id,item={key,title};
+   addCount(top,key,'Visitors');
    if(entries.has(card))continue;
    entries.set(card,item);
    const video=card.querySelector('video');
@@ -127,15 +129,27 @@ function modalItem(){
  if(title){
   for(const item of entries.values()){
    if(item.title.toLowerCase()===title)return item;
-   if((item.key.endsWith(':awareness-video-1')&&/ransomware/.test(title))||(item.key.endsWith(':fde')&&/responsible ai|forward deployed/.test(title))||(item.key.endsWith(':study-tour')&&/iso\s*27001|singapore/.test(title))||(item.key.endsWith(':tokyo-vlog')&&/chestnut|tokyo/.test(title)))return item;
+   if(item.key==='/training/awareness-training.html'&&/ransomware/.test(title))return {key:'awareness-video:topic-1',title:'No. 1 — Ransomware'};
+   if((item.key.endsWith(':fde')&&/responsible ai|forward deployed/.test(title))||(item.key.endsWith(':study-tour')&&/iso\s*27001|singapore/.test(title))||(item.key.endsWith(':tokyo-vlog')&&/chestnut|tokyo/.test(title)))return item;
   }
  }
  return selectedVideo;
 }
 const player=document.querySelector('#awareness-modal video');
-if(player)player.addEventListener('playing',()=>track(modalItem()));
+if(player){
+ const modal=player.closest('#awareness-modal');
+ const refreshModalCount=()=>{
+  if(!modal?.open)return;
+  const item=modalItem();
+  if(item){const area=modal.querySelector('.video-capstone-purpose')||modal.querySelector('.awareness-modal-head');addCount(area,item.key);const label=area?.querySelector('.portfolio-view-count');if(label)label.style.marginInlineStart='6px';}
+ };
+ player.addEventListener('playing',()=>{track(modalItem());refreshModalCount()});
+ const heading=modal?.querySelector('#awareness-modal-title');
+ if(heading)new MutationObserver(refreshModalCount).observe(heading,{childList:true,subtree:true,characterData:true});
+ if(modal)new MutationObserver(refreshModalCount).observe(modal,{attributes:true,attributeFilter:['open']});
+}
 const nativeLink=document.querySelector('#awareness-modal .native-video-link');
-if(nativeLink){nativeLink.addEventListener('click',()=>track(modalItem()));nativeLink.addEventListener('auxclick',e=>{if(e.button===1)track(modalItem())})}
+// Smartphone fullscreen uses the same playing event; opening the player alone is not a video view.
 const seenNotices=new WeakSet();
 const noticeObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
  for(const entry of entries){
@@ -152,14 +166,28 @@ function decorateNotices(){
   if(!seenNotices.has(card)){seenNotices.add(card);const heading=card.querySelector('h2');if(heading)noticeObserver?.observe(heading);}
  }
 }
+function trainingVideoItem(panel){
+ if(pagePath==='/training/awareness-training.html'){
+  const selected=document.querySelector('.awareness-number-switcher [data-topic][aria-current="page"]');
+  const topic=selected?.dataset.topic||'1';
+  if(!/^[1-9]$|^10$/.test(topic))return null;
+  return {key:'awareness-video:topic-'+topic,title:panel.querySelector('h2')?.textContent||'Awareness Training No. '+topic};
+ }
+ if(pagePath==='/training/ai-training.html')return panel.id==='level-video-panel'?{key:'education-view:fde',title:'AI Training & Exams - Responsible AI'}:{key:'ai-training-video:'+panel.id,title:panel.querySelector('h2,h3')?.textContent||'AI Training video'};
+ return {key:'secure-coding-video:'+panel.id,title:panel.querySelector('h2,h3')?.textContent||'Secure Coding Training video'};
+}
 function decorateTrainingVideos(){
  for(const panel of document.querySelectorAll('.level-video-panel[id]')){
   if(!/^[a-z0-9-]{1,80}$/.test(panel.id))continue;
-  const item=pagePath==='/training/awareness-training.html'?{key:'education-view:awareness-video-1',title:'Awareness Training'}:pagePath==='/training/ai-training.html'?{key:'education-view:fde',title:'AI Training & Exams - Responsible AI'}:{key:'secure-coding-video:'+panel.id,title:'Python training video'};
+  const item=trainingVideoItem(panel);if(!item)continue;
   addCount(panel.querySelector('.training-video-controls')||panel,item.key,'Visitors');
-  if(entries.has(panel))continue;entries.set(panel,item);panel.querySelector('video')?.addEventListener('playing',()=>track(item));
+  if(entries.has(panel))continue;
+  entries.set(panel,item);
+  panel.querySelector('video')?.addEventListener('playing',()=>track(trainingVideoItem(panel)));
  }
 }
+const topicSwitcher=document.querySelector('.awareness-number-switcher');
+if(topicSwitcher)new MutationObserver(decorateTrainingVideos).observe(topicSwitcher,{subtree:true,attributes:true,attributeFilter:['aria-current']});
 decoratePage();decorateResources();decorateEducation();decorateNotices();decorateTrainingVideos();showOwnerStatus();
 const noticesRoot=document.querySelector('#notices');if(noticesRoot)new MutationObserver(decorateNotices).observe(noticesRoot,{childList:true,subtree:true});
 const documentList=document.querySelector('#document-list');
