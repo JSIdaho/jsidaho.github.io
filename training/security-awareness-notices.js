@@ -3980,7 +3980,7 @@ window.addEventListener('hashchange',followHash);followHash();
     if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
   }
   for(let year=2026;year>=1999;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'Recent':year===1999?'Old':String(year);if(year===2026)b.title='2026 and later';if(year===1999)b.title='1999 and earlier';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'Recent':year===1999?'Old':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent=String(total);counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===1999)b.title='1999 and earlier';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
     b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
   }
   root.before(nav);
