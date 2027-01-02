@@ -7481,7 +7481,7 @@ window.addEventListener('hashchange',followHash);followHash();
           for(const {card,record,latest} of updates){
             const item=document.createElement('li');item.className='awareness-index-update-entry';
             const link=document.createElement('a');link.href='#'+encodeURIComponent(card.id);const title=document.createElement('span');title.textContent=record.title;link.append(title);
-            if(latest.date){const date=document.createElement('small');date.className='awareness-index-update-date';date.textContent=latest.date;link.append(date);}
+            const release=record.releaseSortDate||record.releaseDate||record.initialDisclosure||record.published;if(release){const date=document.createElement('small');date.className='awareness-index-update-date';date.textContent=release;date.title='Initial release date';link.append(date);}
             link.addEventListener('click',event=>{event.preventDefault();select(bucket(card),{selectedCard:card});try{history.replaceState(null,'',link.href);}catch{}requestAnimationFrame(()=>{(card.querySelector('.follow-up-area')||card).scrollIntoView({block:'start'});});});
             item.append(link);indexList.append(item);
           }
