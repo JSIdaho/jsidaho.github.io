@@ -77,6 +77,19 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
 .item a.document-thumbnail img,.item a.document-thumbnail iframe,.item a.document-thumbnail>*{pointer-events:none}
 .item a.document-thumbnail:hover,.item a.document-thumbnail:focus-visible{outline:2px solid #a88b55;outline-offset:2px}
 .level-description{max-width:none!important}
+
+/* Compact category cards: match the Education overview. */
+#document-list{gap:8px;grid-auto-rows:1fr;align-items:stretch}
+#document-list>.item{min-height:180px;padding:10px 12px;column-gap:8px;row-gap:6px;grid-template-rows:auto auto auto minmax(72px,1fr)}
+#document-list>.item>.item-top{flex-wrap:wrap;gap:6px;min-height:0}
+#document-list>.item>h3{font-size:15px;line-height:1.3}
+#document-list>.item>.document-description{line-height:1.4}
+#document-list>.item>.item-top>.type{padding:3px 6px}
+#document-list>.item>.actions{gap:6px}
+@media(min-width:1000px){#document-list{grid-template-columns:repeat(3,minmax(0,1fr))}#document-list>.item.template-card{grid-column:3}}
+@media(min-width:621px) and (max-width:999px){#document-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#document-list{grid-template-columns:1fr}#document-list>.item{min-height:0}}
+@media(max-width:360px){#document-list>.item{grid-template-rows:auto auto auto 1fr auto}}
 </style>
 
 <link rel="stylesheet" href="/assets/portfolio-nav.css?v=20261227-unified-category"><script defer src="/assets/portfolio-nav.js?v=20261227-unified-category"></script><script defer src="/assets/portfolio-analytics.js?v=20261229-public-content-visitors"></script><link rel="stylesheet" href="/assets/capstone-purpose.css?v=20261228-core591-15px-regular"></head>
