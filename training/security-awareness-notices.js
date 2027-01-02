@@ -4965,10 +4965,11 @@ window.addEventListener('hashchange',followHash);followHash();
   }
   for(const card of cards){if(bucket(card)!==2026)for(const control of card.querySelectorAll('.awareness-updates-toggle'))control.hidden=true;}
   for(let year=2026;year>=2000;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'2026 and later':year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent='['+total+']';counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
-    b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'2026 and later':year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent=total+(total===1?' case':' cases');counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{select(year,{clearHash:true});window.scrollTo({top:0,behavior:'auto'});});buttons.set(year,b);track.append(b);
   }
-  index.before(nav);
+  const stickyHeader=document.querySelector('header.page-header');
+  if(stickyHeader){stickyHeader.append(nav);const updateStickyHeight=()=>document.documentElement.style.setProperty('--awareness-sticky-height',Math.ceil(stickyHeader.getBoundingClientRect().height)+'px');updateStickyHeight();if('ResizeObserver' in window){new ResizeObserver(updateStickyHeight).observe(stickyHeader);}else window.addEventListener('resize',updateStickyHeight);}else index.before(nav);
   function revealHash(){
     let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return false;}
     const target=document.getElementById(id);const card=target?.closest('article.notice');
