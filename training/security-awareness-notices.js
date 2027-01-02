@@ -1,6 +1,1500 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "sharp-cocoro-store-forms-breach-2026",
+    "title": "Sharp — COCORO STORE Form Data Breach",
+    "country": "Japan",
+    "published": "Dec. 29, 2026",
+    "initialDisclosure": "Dec. 29, 2026",
+    "releaseDate": "Dec. 29, 2026",
+    "releaseSortDate": "2026-12-29",
+    "eventDate": "Dec. 27, 2026 (detected)",
+    "eventSortDate": "2026-12-27",
+    "summary": "Sharp confirmed unauthorized access to application and survey forms in its COCORO STORE e-commerce system. Data relating to 198,466 people was exposed: 197,279 members and 1,187 nonmembers. Data varies by person and includes contact information, questionnaire responses and some order details. Credit card information and passwords were outside the confirmed scope. The store was suspended.",
+    "risk": "Customer details may be used to create convincing fake delivery, refund or campaign messages.",
+    "actions": [
+      "Use the official store or support contact to verify unexpected requests.",
+      "Limit form access, test authorization and minimize stored responses and attachments.",
+      "Do not enter personal information or passwords through unsolicited links."
+    ],
+    "sources": [
+      {
+        "label": "Sharp — Official disclosure (Japanese)",
+        "url": "https://corporate.jp.sharp/info/notices/261229-a.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "ishioka-health-email-misdirected-2026",
+    "title": "Ishioka City — Misdirected Health Inquiry Email",
+    "country": "Japan",
+    "published": "Dec. 29, 2026",
+    "initialDisclosure": "Dec. 29, 2026",
+    "releaseDate": "Dec. 29, 2026",
+    "releaseSortDate": "2026-12-29",
+    "eventDate": "Dec. 28, 2026",
+    "eventSortDate": "2026-12-28",
+    "summary": "Ishioka City reported that an email relating to a resident’s health inquiry was sent to an unintended private email address. The message contained one resident’s name, address, telephone number, email address and inquiry details. The city requested deletion and apologized.",
+    "risk": "Even one misdirected message can disclose sensitive personal information, particularly when it concerns health.",
+    "actions": [
+      "Use approved systems to communicate personal information.",
+      "Check recipient addresses before sending or forwarding sensitive messages.",
+      "Immediately report a misdirected message and follow the approved incident-response procedure."
+    ],
+    "sources": [
+      {
+        "label": "Ishioka City — Official disclosure (Japanese)",
+        "url": "https://www.city.ishioka.lg.jp/kenko_fukushi/kenko_iryo/page013399.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "shogakukan-id-possible-data-breach-2026",
+    "title": "Shogakukan — Account System Data Exposure",
+    "country": "Japan",
+    "published": "Dec. 29, 2026",
+    "initialDisclosure": "Dec. 29, 2026",
+    "releaseDate": "Dec. 29, 2026",
+    "releaseSortDate": "2026-12-29",
+    "eventDate": "Dec. 25, 2026 (detected)",
+    "eventSortDate": "2026-12-25",
+    "summary": "Japanese publisher Shogakukan reported unauthorized access to its Shogakukan ID and related service systems. The company estimated about 2.28 million potentially affected customers, not a confirmed leakage count. Names, emails and some purchase or delivery information may be involved; credit card information was not leaked. Investigation was continuing.",
+    "risk": "Account and delivery details can make phishing and fake order or refund requests more convincing.",
+    "actions": [
+      "Use the official account pages for password changes and service notices.",
+      "Do not open unexpected delivery or refund links.",
+      "Restrict access to account and purchase records and monitor unusual access."
+    ],
+    "sources": [
+      {
+        "label": "Shogakukan — Official disclosure (Japanese)",
+        "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "obayashi-multisoup-dev-server-breach-2026",
+    "title": "Obayashi / Multisoup — Development Server Data Breach",
+    "country": "Japan",
+    "published": "Dec. 28, 2026",
+    "initialDisclosure": "Dec. 28, 2026",
+    "releaseDate": "Dec. 28, 2026",
+    "releaseSortDate": "2026-12-28",
+    "eventDate": "Dec. 21, 2026 (vendor notification)",
+    "eventSortDate": "2026-12-21",
+    "summary": "Obayashi learned that a system development contractor, Multisoup, had suffered unauthorized access. Information supplied for development in approximately 2013 and 2021 was confirmed leaked, including personal information related to construction records. The company began measures to limit impact and manage the contractor. Reporting to the PPC was planned in the notice.",
+    "risk": "Production information retained in development environments can remain exposed long after its original purpose ends.",
+    "actions": [
+      "Use anonymized or synthetic data for development wherever feasible.",
+      "Define secure retention and deletion requirements in outsourcing agreements.",
+      "Require immediate vendor breach notification and validate access controls."
+    ],
+    "sources": [
+      {
+        "label": "Obayashi — Official disclosure (Japanese)",
+        "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "benesse-membership-site-breach-2026",
+    "title": "Benesse — Membership Site Data Breach",
+    "country": "Japan",
+    "published": "Dec. 24, 2026",
+    "initialDisclosure": "Dec. 24, 2026",
+    "releaseDate": "Dec. 24, 2026",
+    "releaseSortDate": "2026-12-24",
+    "eventDate": "Dec. 24, 2026 (confirmed)",
+    "eventSortDate": "2026-12-24",
+    "summary": "Benesse suspended digital services after detecting unauthorized access to its junior-high correspondence course membership site. A program vulnerability allowed unauthorized viewing of member information. The company reported the matter to the PPC and consulted police. Other services were paused for safety checks, not because breaches of all services were confirmed.",
+    "risk": "Weak authorization can expose student and parent data or let attackers take over accounts.",
+    "actions": [
+      "Apply server-side authorization and test access to individual records.",
+      "Reset compromised accounts and use unique passwords.",
+      "Verify any message claiming to be from the education provider through its official site."
+    ],
+    "sources": [
+      {
+        "label": "Benesse — Initial suspension notice (Japanese)",
+        "url": "https://company.benesse.co.jp/notice/post.html"
+      },
+      {
+        "label": "Benesse — PPC report and details (Japanese)",
+        "url": "https://company.benesse.co.jp/notice/007.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "followUps": [
+      {
+        "date": "2026-12-30",
+        "summary": "Benesse began restoring services individually following safety checks and established a service status page.",
+        "sources": [
+          {
+            "label": "Benesse — Third report (Japanese)",
+            "url": "https://company.benesse.co.jp/notice/008.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-12-28",
+        "summary": "22,863 membership numbers were targeted; 22,690 involved numbers only. Other personal information may have been viewed in 114 cases, and 61 passwords were changed without authorization and reset. Some categories overlap. Secondary misuse was not confirmed.",
+        "sources": [
+          {
+            "label": "Benesse — Second report (Japanese)",
+            "url": "https://company.benesse.co.jp/notice/007.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "alpha-campaign-system-breach-2026",
+    "title": "Alpha — Campaign System Data Breach",
+    "country": "Japan",
+    "published": "Dec. 21, 2026",
+    "initialDisclosure": "Dec. 21, 2026",
+    "releaseDate": "Dec. 21, 2026",
+    "releaseSortDate": "2026-12-21",
+    "eventDate": "Dec. 16, 2026 (attack)",
+    "eventSortDate": "2026-12-16",
+    "summary": "Alpha disclosed unauthorized access to its promotional campaign system and suspended the service. Initially it suspected exposure of applicant information and electronic gift codes. Subsequent investigation confirmed personal data and gift-code theft, including some unauthorized gift redemptions.",
+    "risk": "Stolen campaign details can enable convincing prize scams, and exposed service credentials can affect multiple clients.",
+    "actions": [
+      "Verify prize notices through the campaign organizer’s official website; never provide passwords or verification codes in response.",
+      "Patch public-facing services, separate client data, rotate exposed keys and monitor gift-code redemption.",
+      "Retain only necessary applicant information and review outsourced campaign platforms."
+    ],
+    "sources": [
+      {
+        "label": "Alpha — Initial notice (Japanese)",
+        "url": "https://www.popalpha.co.jp/news/post-5324/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "External forensic findings identified 30,340 affected people across 249 campaigns after deduplication, 31,759 stolen gift codes and confirmed unauthorized use of some codes. Contact details, uploaded receipt images and other campaign data varied by applicant. Payment data was not held. Further investigation and credential rotation continued.",
+        "sources": [
+          {
+            "label": "Alpha — Third report (Japanese)",
+            "url": "https://www.popalpha.co.jp/news/post-5366/"
+          },
+          {
+            "label": "Oenon — Affected campaign (Japanese)",
+            "url": "https://www.oenon.jp/news/2026/1222-1.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-12-24",
+        "summary": "The second report confirmed acquisition of application data and gift codes, correcting the initial possible-exposure assessment. Nagatanien identified 568 affected people in its own campaign.",
+        "sources": [
+          {
+            "label": "Alpha — Second report (Japanese)",
+            "url": "https://www.popalpha.co.jp/news/post-5335/"
+          },
+          {
+            "label": "Nagatanien — Client notice (Japanese)",
+            "url": "https://www.nagatanien.co.jp/a.php?id=2140"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "mindfree-geppy-form-breach-2026",
+    "title": "MindFree / GEPPY — Form Data Breach",
+    "country": "Japan",
+    "published": "Dec. 18, 2026",
+    "initialDisclosure": "Dec. 18, 2026",
+    "releaseDate": "Dec. 18, 2026",
+    "releaseSortDate": "2026-12-18",
+    "eventDate": "Dec. 13–14, 2026 (unauthorized access)",
+    "eventSortDate": "2026-12-14",
+    "summary": "MindFree reported a breach of its GEPPY customer form service. An authentication vulnerability exposed database credentials, enabling access to information submitted through client forms. The provider submitted a preliminary report to Japan’s Personal Information Protection Commission (PPC) on Dec. 17.",
+    "risk": "A weakness in a shared vendor platform can expose many organizations' records and make fraudulent customer messages more credible.",
+    "actions": [
+      "Use strong server-side authentication and isolate stored service credentials.",
+      "Review third-party form providers and their notification and data-retention practices.",
+      "Confirm unexpected campaign communications independently rather than opening links or attachments."
+    ],
+    "sources": [
+      {
+        "label": "MindFree — Initial notice (Japanese)",
+        "url": "https://mindfree.jp/news/98089/"
+      },
+      {
+        "label": "MindFree — Confirmed PPC report and investigation (Japanese)",
+        "url": "https://mindfree.jp/news/98120/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "followUps": [
+      {
+        "date": "2026-12-25",
+        "summary": "Takara Shuzo confirmed its LINE campaign data was affected, with no secondary harm identified, and confirmed a joint PPC report with MindFree.",
+        "sources": [
+          {
+            "label": "Takara Shuzo — Client disclosure (Japanese)",
+            "url": "https://www.takarashuzo.co.jp/news/1188800_1999.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-12-24",
+        "summary": "MindFree confirmed acquisition of 166,831 records across 67 forms, including 45,199 records containing specified personal information, 244 attached images and 53,220 gift-code entries. The provider invalidated leaked credentials and confirmed no further unauthorized database access after remediation.",
+        "sources": [
+          {
+            "label": "MindFree — Second report (Japanese)",
+            "url": "https://mindfree.jp/news/98120/"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "sbi-neobanking-app-logs-breach-2026",
+    "title": "SBI Neo Banking System — Banking App Data Breach",
+    "country": "Japan",
+    "published": "Dec. 17, 2026",
+    "initialDisclosure": "Dec. 17, 2026",
+    "releaseDate": "Dec. 17, 2026",
+    "releaseSortDate": "2026-12-17",
+    "eventDate": "Dec. 16, 2026 (detected)",
+    "eventSortDate": "2026-12-16",
+    "summary": "SBI Neo Banking System confirmed unauthorized acquisition of server logs from a development management system used for banking apps. Logs contained some customers' personal information. The provider detected misuse of stolen token information to attempt unauthorized access. Some financial institution systems were stopped; no unauthorized outflow of funds was confirmed at disclosure.",
+    "risk": "Exposed logs and service tokens can reveal sensitive information and permit further unauthorized access.",
+    "actions": [
+      "Keep sensitive customer data and credentials out of logs.",
+      "Revoke exposed tokens and apply verified patches across affected systems.",
+      "Use official banking channels and report unexpected transactions promptly."
+    ],
+    "sources": [
+      {
+        "label": "SBI Neo Banking System — Initial disclosure (Japanese)",
+        "url": "https://www.sbineobanking.co.jp/news/20261217"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "The company provided a staged recovery outlook for banking apps, subject to verification of safety with each financial institution.",
+        "sources": [
+          {
+            "label": "SBI Neo Banking System — Recovery outlook (Japanese)",
+            "url": "https://www.sbineobanking.co.jp/news/20261228"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-12-18",
+        "summary": "The provider identified a vulnerability in the Volt MX Development Platform supplied by SoftBank and HCL as the origin of the intrusion.",
+        "sources": [
+          {
+            "label": "SBI Neo Banking System — Cause identified (Japanese)",
+            "url": "https://www.sbineobanking.co.jp/news/20261218"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "obayashi-two-systems-intrusion-2026",
+    "title": "Obayashi — Two Business Systems Cyberattack",
+    "country": "Japan",
+    "published": "Dec. 16, 2026",
+    "initialDisclosure": "Dec. 16, 2026",
+    "releaseDate": "Dec. 16, 2026",
+    "releaseSortDate": "2026-12-16",
+    "eventDate": "Dec. 10–11, 2026 (detected)",
+    "eventSortDate": "2026-12-11",
+    "summary": "Obayashi detected external attacks on two domestic business systems and immediately isolated affected servers. The company suspected exploitation of a recently disclosed software vulnerability. Up to 462 partner contact emails could be accessed through one system; the other also handled information about vehicle entry. Leakage was possible but not established at the time of the disclosure.",
+    "risk": "Public-facing business systems with links to internal data can increase the impact of a single vulnerability.",
+    "actions": [
+      "Apply vendor patches promptly and isolate vulnerable services when necessary.",
+      "Restrict application access to core databases and monitor abnormal queries.",
+      "Report suspicious messages and keep alternative business processes ready."
+    ],
+    "sources": [
+      {
+        "label": "Obayashi — Official disclosure (Japanese)",
+        "url": "https://www.obayashi.co.jp/news/detail/news20261216_1.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "gmo-onamae-conoha-hosting-intrusion-2026",
+    "title": "GMO Internet — Onamae.com and ConoHa Hosting Intrusion",
+    "country": "Japan",
+    "published": "Dec. 14, 2026",
+    "initialDisclosure": "Dec. 14, 2026",
+    "releaseDate": "Dec. 14, 2026",
+    "releaseSortDate": "2026-12-14",
+    "eventDate": "Dec. 12–13, 2026 (detected and confirmed)",
+    "eventSortDate": "2026-12-13",
+    "summary": "GMO Internet detected suspicious access on its Onamae.com rental hosting servers on Dec. 12 and confirmed unauthorized access the following day. It suspended affected Onamae.com and ConoHa WING services. This incident affected web hosting availability; emergency maintenance was announced on Dec. 13 before the incident disclosure on Dec. 14.",
+    "risk": "Hosting attacks can disrupt customer websites and email, making backup and recovery essential.",
+    "actions": [
+      "Maintain independent backups and verify restored website files.",
+      "Monitor hosting provider notices; check website integrity after restoration.",
+      "Use unique administrative credentials and secure configurations."
+    ],
+    "sources": [
+      {
+        "label": "GMO Internet — Initial incident disclosure (Japanese)",
+        "url": "https://internet.gmo/info/news/3/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-20",
+        "summary": "GMO Internet completed restoration of all servers using backups created before the affected period, verified sites and strengthened its monitoring.",
+        "sources": [
+          {
+            "label": "GMO Internet — Restoration report (Japanese)",
+            "url": "https://internet.gmo/info/news/6"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "wantedly-recruiting-service-breach-2026",
+    "title": "Wantedly — Recruiting Platform Data Breach",
+    "country": "Japan",
+    "published": "Dec. 13, 2026",
+    "initialDisclosure": "Dec. 13, 2026",
+    "releaseDate": "Dec. 13, 2026",
+    "releaseSortDate": "2026-12-13",
+    "eventDate": "Dec. 13, 2026",
+    "eventSortDate": "2026-12-13",
+    "summary": "Wantedly confirmed attackers exploited a service vulnerability, obtained system credentials and accessed its cloud environment. The recruiting platform investigated records acquired and began contacting affected users. The findings changed as access logs were analyzed.",
+    "risk": "Recruitment profiles can enable targeted hiring fraud, impersonation and malicious outreach.",
+    "actions": [
+      "Verify recruiter messages directly with the firm and do not share verification codes.",
+      "Rotate exposed credentials and enforce least privilege across cloud resources.",
+      "Test application vulnerabilities and monitor large or unexpected data reads."
+    ],
+    "sources": [
+      {
+        "label": "Wantedly — Initial disclosure (Japanese)",
+        "url": "https://wantedlyinc.com/news/entries/end46skejd2/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-25",
+        "summary": "The sixth report corrected the service categories and added findings. One category included 6,348 name records and 5,491 email-address records; other user and recruiter information was separately identified. These are field counts, not a total victim count. Wantedly Hire resumed on Dec. 21 with some features still being restored. No secondary harm was confirmed.",
+        "sources": [
+          {
+            "label": "Wantedly — Sixth report (Japanese)",
+            "url": "https://wantedlyinc.com/news/entries/7rnr985r-6/"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "bravesoft-eventos-breach-2026",
+    "title": "bravesoft / eventos — Event Registration Data Breach",
+    "country": "Japan",
+    "published": "Dec. 11, 2026",
+    "initialDisclosure": "Dec. 11, 2026",
+    "releaseDate": "Dec. 11, 2026",
+    "releaseSortDate": "2026-12-11",
+    "eventDate": "Dec. 8–9, 2026 (unauthorized logins)",
+    "eventSortDate": "2026-12-09",
+    "summary": "bravesoft detected unauthorized administrative access to its eventos event management platform. It initially estimated approximately 1.98 million potentially exposed personal information records. The incident affected event organizers and their participants. The provider reported to the PPC on Dec. 14.",
+    "risk": "A weak administrator login can expose event records belonging to many organizations at once.",
+    "actions": [
+      "Require multi-factor authentication for administrative access and monitor failed logins.",
+      "Minimize event registration data and review provider security.",
+      "Verify unsolicited event or registration messages using official channels."
+    ],
+    "sources": [
+      {
+        "label": "bravesoft — Initial disclosure (Japanese)",
+        "url": "https://bravesoft.co.jp/news/20261211/"
+      },
+      {
+        "label": "eventos — Investigation and PPC update (Japanese)",
+        "url": "https://eventos.tokyo/information/20261217/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "followUps": [
+      {
+        "date": "2026-12-18",
+        "summary": "KDDI confirmed exposure of up to 12,887 participant records from its October summit. Passwords were not leaked; some survey and viewing details may have been exposed. KDDI's telecommunications infrastructure was unaffected.",
+        "sources": [
+          {
+            "label": "KDDI — Client disclosure (Japanese)",
+            "url": "https://www.kddi.com/important-news/20261217"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "jetro-registration-data-breach-2026",
+    "title": "JETRO — Customer Registration Data Exposure",
+    "country": "Japan",
+    "published": "Dec. 10, 2026",
+    "initialDisclosure": "Dec. 10, 2026",
+    "releaseDate": "Dec. 10, 2026",
+    "releaseSortDate": "2026-12-10",
+    "eventDate": "Nov. 15, 2026 (unauthorized access)",
+    "eventSortDate": "2026-11-15",
+    "summary": "The Japan External Trade Organization (JETRO) identified evidence of unauthorized viewing of personal information relating to 16,215 people on its customer registration and account-update page. Information varied by customer and included names, corporate contact details, positions and phone numbers. JETRO suspended the page and reported to the PPC and police. No secondary harm was identified at disclosure.",
+    "risk": "Business contact information may help attackers imitate trusted organizations or colleagues.",
+    "actions": [
+      "Verify requests for business information or payments through an independent contact.",
+      "Enforce authorization on profile pages and monitor unusual record access.",
+      "Maintain alternative registration procedures during security investigations."
+    ],
+    "sources": [
+      {
+        "label": "JETRO — Official disclosure and PPC report (Japanese)",
+        "url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "nagashima-law-firm-systems-breach-2026",
+    "title": "Nagashima Ohno & Tsunematsu — Web Systems Data Breach",
+    "country": "Japan",
+    "published": "Nov. 20, 2026",
+    "initialDisclosure": "Nov. 20, 2026",
+    "releaseDate": "Nov. 20, 2026",
+    "releaseSortDate": "2026-11-20",
+    "eventDate": "Nov. 9–10, 2026 (unauthorized access)",
+    "summary": "Nagashima Ohno & Tsunematsu confirmed that a vulnerability affecting four shared web applications caused leakage of personal information. The law firm detected the intrusion on Nov. 10 and stopped the affected membership, recruitment and mailing systems. Its separate case-management system was not identified as compromised. Tokyo Electric Power Company (TEPCO) subsequently confirmed that survey participant contact information had leaked.",
+    "risk": "A supplier compromise may expose professional and employee records retained for years, enabling targeted impersonation.",
+    "actions": [
+      "Review outsourced data retention and delete records no longer needed.",
+      "Verify unexpected legal or corporate messages using independent contacts.",
+      "Require suppliers to notify customers promptly and strengthen application security."
+    ],
+    "sources": [
+      {
+        "label": "Nagashima Ohno & Tsunematsu — Official initial disclosure (Japanese)",
+        "url": "https://www.nagashima.com/topics/topic20261120/"
+      },
+      {
+        "label": "TEPCO — Official affected organization disclosure (Japanese)",
+        "url": "https://www4.tepco.co.jp/press/news/2026/1673825_21538.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2026-12-18",
+        "summary": "TEPCO confirmed exposure of names and email addresses of people surveyed by an independent nuclear material protection verification committee in 2021. It began individual notifications and stated that the survey responses were not confirmed exposed.",
+        "sources": [
+          {
+            "label": "TEPCO — Official notice (Japanese)",
+            "url": "https://www4.tepco.co.jp/press/news/2026/1673825_21538.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "eventSortDate": "2026-11-10",
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "iris-plaza-ecs-breach-2026",
+    "title": "Iris Plaza — Online Store Unauthorized Access",
+    "country": "Japan",
+    "published": "Oct. 29, 2026",
+    "initialDisclosure": "Oct. 29, 2026",
+    "releaseDate": "Oct. 29, 2026",
+    "releaseSortDate": "2026-10-29",
+    "eventDate": "Oct. 28, 2026 (detected)",
+    "eventSortDate": "2026-10-28",
+    "summary": "Iris Plaza detected a suspicious file in its cloud environment and suspended its shopping site and related systems. The company confirmed unauthorized access and reported it to police and the PPC on Oct. 29. Later investigation found a much broader possible exposure affecting its online store and the Unidy home improvement website.",
+    "risk": "A compromised online shop can expose contact and account data and create phishing or password-reuse risks.",
+    "actions": [
+      "Change reused passwords and follow official account-reset instructions.",
+      "Verify delivery or refund messages through the retailer’s official site.",
+      "Test public applications for vulnerabilities and maintain secure cloud configurations."
+    ],
+    "sources": [
+      {
+        "label": "Iris Ohyama — Initial notice (Japanese)",
+        "url": "https://www.irisohyama.co.jp/news/2026/?date=1029"
+      },
+      {
+        "label": "Iris Ohyama — Investigation and PPC report (Japanese)",
+        "url": "https://www.irisohyama.co.jp/news/2026/?date=1224"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "followUps": [
+      {
+        "date": "2026-12-24",
+        "summary": "Forensics and internal review identified up to about 8.75 million potentially affected records across Iris Plaza and Unidy, including contact details and some member passwords. This is a maximum estimate, not a confirmed unique victim count. Credit card data was unaffected; no misuse or financial loss had been reported.",
+        "sources": [
+          {
+            "label": "Iris Ohyama — Third report (Japanese)",
+            "url": "https://www.irisohyama.co.jp/news/2026/?date=1224"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "jetro-e-venue-data-exposure-2026",
+    "title": "JETRO — e-Venue Business Matching Data Exposure",
+    "country": "Japan",
+    "published": "Oct. 27, 2026",
+    "initialDisclosure": "Oct. 27, 2026",
+    "releaseDate": "Oct. 27, 2026",
+    "releaseSortDate": "2026-10-27",
+    "eventDate": "Sept. 24–Oct. 14, 2026 (unauthorized access)",
+    "eventSortDate": "2026-10-14",
+    "summary": "The Japan External Trade Organization (JETRO) investigated unauthorized access to its outsourced e-Venue business matching platform on Sept. 24, Sept. 25 and Oct. 14. Up to 133 personal information records may have been exposed, including names and telephone, email and fax details not intended to be public.",
+    "risk": "Business directories may expose private contact fields if access control is incomplete.",
+    "actions": [
+      "Test access to non-public profile fields.",
+      "Review supplier security and data visibility settings.",
+      "Verify unexpected business proposals or payment requests independently."
+    ],
+    "sources": [
+      {
+        "label": "JETRO — Official disclosure (Japanese)",
+        "url": "https://www.jetro.go.jp/news/announcement/2026/5eebe72f41bc2230.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "relatedReferences": [
+      {
+        "label": "PPC — Related guidance: personal data breach response (Japanese)",
+        "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "ntt-docomo-contractor-insider-2012",
+    "title": "NTT DOCOMO — Suspected Insider Disclosure",
+    "country": "Japan",
+    "published": "July 31, 2012",
+    "initialDisclosure": "July 31, 2012",
+    "releaseDate": "July 31, 2012",
+    "releaseSortDate": "2012-07-31",
+    "eventDate": "Incident date not confirmed",
+    "summary": "NTT DOCOMO identified a suspected unauthorized customer information search by a former temporary employee of a contractor. Landline contact numbers belonging to three customers may have been disclosed outside the organization. DOCOMO strengthened its access-log checking methods following the incident.",
+    "risk": "Insiders with legitimate system access may misuse that access for unauthorized purposes.",
+    "actions": [
+      "Limit customer-record searches to legitimate business needs.",
+      "Monitor access logs for unusual searches and review contractor privileges.",
+      "Remove access promptly when employees or contractors leave."
+    ],
+    "sources": [
+      {
+        "label": "NTT DOCOMO — Official disclosure (Japanese)",
+        "url": "https://www.docomo.ne.jp/info/news_release/2012/07/31_00.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "hokkaido-electric-paper-loss-2010",
+    "title": "Hokkaido Electric Power — Lost Customer Documents",
+    "country": "Japan",
+    "published": "Dec. 2, 2010",
+    "initialDisclosure": "Dec. 2, 2010",
+    "releaseDate": "Dec. 2, 2010",
+    "releaseSortDate": "2010-12-02",
+    "eventDate": "Dec. 1, 2010",
+    "eventSortDate": "2010-12-01",
+    "summary": "Hokkaido Electric Power disclosed that a group company worker lost 15 paper sheets while working on electricity meters in Sapporo. The documents contained 15 customers’ names, addresses and electricity charge details. The company began notifying and apologizing to affected customers.",
+    "risk": "Field workers can unintentionally disclose confidential customer records if paper documents are not securely controlled.",
+    "actions": [
+      "Carry only the records needed for each assignment and account for them before and after field work.",
+      "Use approved secure transport and storage.",
+      "Report missing documents immediately and review contractor handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Hokkaido Electric Power — Official disclosure (Japanese)",
+        "url": "https://www.hepco.co.jp/info/2010/1187341_1424.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "rakuten-bank-misdirected-email-2010",
+    "title": "Rakuten Bank — Misdirected Customer Email",
+    "country": "Japan",
+    "published": "July 14, 2010",
+    "initialDisclosure": "July 14, 2010",
+    "releaseDate": "July 14, 2010",
+    "releaseSortDate": "2010-07-14",
+    "eventDate": "July 12, 2010",
+    "eventSortDate": "2010-07-12",
+    "summary": "Rakuten Bank reported that an email operation error sent customer information relating to 40 people to 39 other customers. The bank contacted affected customers and recipients, requested deletion and reported to its supervisory authority. The disclosure did not identify an external intrusion.",
+    "risk": "A single distribution error can expose customer banking and contact details without any cyberattack.",
+    "actions": [
+      "Use approved customer communication systems that isolate each recipient’s data.",
+      "Verify recipient lists and attachments before bulk mailings.",
+      "Report errors immediately and request secure deletion of incorrectly sent information."
+    ],
+    "sources": [
+      {
+        "label": "Rakuten Bank — Official disclosure (Japanese)",
+        "url": "https://www.rakuten-bank.co.jp/info/2010/100714-2.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "japan-post-insurance-winny-leak-2009",
+    "title": "Japan Post Insurance — Contractor Personal PC Data Leak",
+    "country": "Japan",
+    "published": "Oct. 8, 2009",
+    "initialDisclosure": "Oct. 8, 2009",
+    "releaseDate": "Oct. 8, 2009",
+    "releaseSortDate": "2009-10-08",
+    "eventDate": "Oct. 4–7, 2009 (exposure and detection)",
+    "eventSortDate": "2009-10-07",
+    "summary": "Japan Post Insurance confirmed leakage of records relating to 13,574 life insurance customers. A contractor employee’s privately owned computer had been infected with malware, exposing information via the Winny file-sharing network. The computer was disconnected and recovered after discovery. No secondary misuse had been identified.",
+    "risk": "Outsourced development records on unmanaged devices can expose sensitive financial customer data.",
+    "actions": [
+      "Prohibit transferring production data to personal computers.",
+      "Audit supplier compliance and minimize development datasets.",
+      "Report unusual outbound data flows and isolate affected devices quickly."
+    ],
+    "sources": [
+      {
+        "label": "Japan Post Insurance — Official disclosure (Japanese)",
+        "url": "https://www.jp-life.japanpost.jp/information/press/2009/abt_prs_id000169.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "kyoto-university-hospital-usb-theft-2008",
+    "title": "Kyoto University Hospital — Stolen USB Drive",
+    "country": "Japan",
+    "published": "Oct. 6, 2008",
+    "initialDisclosure": "Oct. 6, 2008",
+    "releaseDate": "Oct. 6, 2008",
+    "releaseSortDate": "2008-10-06",
+    "eventDate": "Oct. 1, 2008",
+    "eventSortDate": "2008-10-01",
+    "summary": "Kyoto University disclosed that a graduate student's bag containing a USB drive was stolen. It held hospital patient information and clinical data. Police were notified and the device had not been recovered at disclosure. Unauthorized reading of the information was not confirmed.",
+    "risk": "Clinical records on portable devices can expose patients to serious privacy harm if lost or stolen.",
+    "actions": [
+      "Avoid taking patient records outside approved systems.",
+      "Encrypt removable media and use only authorized, logged storage devices.",
+      "Report theft immediately and follow the medical organization’s privacy incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Kyoto University — Official disclosure (Japanese)",
+        "url": "https://www.kyoto-u.ac.jp/ja/archive/prev/news_data/h/h1/news7/2008/081007_2"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "mynet-commuter-laptop-loss-2007",
+    "title": "MyNet — Business Laptop Loss",
+    "country": "Japan",
+    "published": "Nov. 6, 2007",
+    "initialDisclosure": "Nov. 6, 2007",
+    "releaseDate": "Nov. 6, 2007",
+    "releaseSortDate": "2007-11-06",
+    "eventDate": "Nov. 2, 2007",
+    "eventSortDate": "2007-11-02",
+    "summary": "MyNet reported that a company laptop bag was lost on Tokyo’s Yamanote Line. The company identified 2,585 personal information records, including business contacts. Personal information of users of its operated online services was not included. It immediately notified the railway company and police and searched for the device.",
+    "risk": "A laptop lost during travel can expose customer or business contact information.",
+    "actions": [
+      "Use encrypted managed devices and avoid keeping unnecessary personal data locally.",
+      "Keep bags containing work devices under personal control during travel.",
+      "Report missing equipment immediately to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "MyNet — Official disclosure (Japanese)",
+        "url": "https://www.mynet.co.jp/news/info/20071106"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "daihatsu-company-phone-loss-2006",
+    "title": "Daihatsu — Lost Company Mobile Phone",
+    "country": "Japan",
+    "published": "Dec. 28, 2006",
+    "initialDisclosure": "Dec. 28, 2006",
+    "releaseDate": "Dec. 28, 2006",
+    "releaseSortDate": "2006-12-28",
+    "eventDate": "Dec. 27, 2006",
+    "eventSortDate": "2006-12-27",
+    "summary": "Daihatsu reported the loss of a company mobile phone containing up to 30 contact records. The device was later returned through police and the company confirmed that it contained 25 name and mobile-number records. No misuse was reported when the follow-up was issued.",
+    "risk": "A lost phone may reveal contact data and enable impersonation, even if it is eventually recovered.",
+    "actions": [
+      "Lock company phones with strong authentication and use approved device management.",
+      "Minimize locally stored contact information.",
+      "Report a missing phone immediately through the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Daihatsu — Official follow-up confirming original disclosure date (Japanese)",
+        "url": "https://www.daihatsu.com/jp/news/2007/20070201-01.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2007-02-01",
+        "summary": "Daihatsu reported that police recovered the missing company phone. It contained 25 name and mobile-number records, correcting the initial maximum estimate of 30. No misuse had been reported.",
+        "sources": [
+          {
+            "label": "Daihatsu — Official follow-up (Japanese)",
+            "url": "https://www.daihatsu.com/jp/news/2007/20070201-01.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "nttdata-winny-research-data-leak-2006",
+    "title": "NTT DATA — Research Data Leak via Personal PC",
+    "country": "Japan",
+    "published": "Sept. 13, 2006",
+    "initialDisclosure": "Sept. 13, 2006",
+    "releaseDate": "Sept. 13, 2006",
+    "releaseSortDate": "2006-09-13",
+    "eventDate": "Sept. 7, 2006 (detected)",
+    "eventSortDate": "2006-09-07",
+    "summary": "NTT DATA confirmed that research-related data had leaked from an employee’s personal computer through the Winny peer-to-peer file-sharing network after malware infection. The data included researchers’ personal details and 431 technical documents. The employee had taken business files home using removable media; no misuse was confirmed at disclosure.",
+    "risk": "Protection on corporate systems cannot protect sensitive information copied to unmanaged personal computers.",
+    "actions": [
+      "Use only company-approved devices for work and restrict removable media.",
+      "Do not install unapproved peer-to-peer software on work systems.",
+      "Monitor and prevent unauthorized copying of research files."
+    ],
+    "sources": [
+      {
+        "label": "NTT DATA — Official disclosure (Japanese)",
+        "url": "https://www.nttdata.com/global/ja/news/release/2006/091300/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "astrazeneca-fukuoka-paper-disposal-2005",
+    "title": "AstraZeneca Japan — Improper Document Disposal",
+    "country": "Japan",
+    "published": "July 29, 2005",
+    "initialDisclosure": "July 29, 2005",
+    "releaseDate": "July 29, 2005",
+    "releaseSortDate": "2005-07-29",
+    "eventDate": "July 22, 2005 (confirmed)",
+    "eventSortDate": "2005-07-22",
+    "summary": "AstraZeneca Japan confirmed that documents containing 85 records about physicians and pharmaceutical wholesaler employees had been mistakenly mixed with brochures and discarded in a public collection bin. A third party contacted the company. The documents had not been returned when the incident was disclosed; no misuse had been reported.",
+    "risk": "Sensitive paper records may be exposed even without a network intrusion.",
+    "actions": [
+      "Separate confidential records from ordinary waste and use approved secure disposal.",
+      "Check document bundles before disposal and verify contracted destruction.",
+      "Report discarded or missing records immediately."
+    ],
+    "sources": [
+      {
+        "label": "AstraZeneca Japan — Official disclosure (Japanese)",
+        "url": "https://www.astrazeneca.co.jp/news/press-releases1/2005/20050729.html"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
+    "id": "nttdata-home4u-laptop-loss-2003",
+    "title": "NTT DATA / HOME4U — Contractor Laptop Loss",
+    "country": "Japan",
+    "published": "Dec. 10, 2003",
+    "initialDisclosure": "Dec. 10, 2003",
+    "releaseDate": "Dec. 10, 2003",
+    "releaseSortDate": "2003-12-10",
+    "eventDate": "Nov. 27, 2003",
+    "eventSortDate": "2003-11-27",
+    "summary": "NTT DATA disclosed that an employee of its website operator, Next, lost a laptop on the commute. The device held appraisal request information from 4,312 customers of the HOME4U real estate website, including contact and property details. The data had been passed to an employee without the authorized access rights. No misuse was confirmed at disclosure.",
+    "risk": "Contractors carrying copies of customer records can defeat otherwise valid system access controls.",
+    "actions": [
+      "Do not copy customer records to unauthorized devices.",
+      "Use centrally managed, encrypted laptops and minimize stored records.",
+      "Report lost equipment immediately and enforce supplier access restrictions."
+    ],
+    "sources": [
+      {
+        "label": "NTT DATA — Official disclosure (Japanese)",
+        "url": "https://www.nttdata.com/global/ja/news/release/2003/121000/"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
+    "addedAt": "2027-01-02T08:09:16.000Z",
+    "addedBy": "automatic"
+  },
+  {
     "id": "jpx-tse-visit-booking-2026",
     "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
     "title": "Tokyo Stock Exchange — Visit Booking Data Exposure",
@@ -193,7 +1687,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "plaid-karte-data-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "PLAID / KARTE — Customer Engagement SaaS Data Breach",
     "country": "Japan",
     "published": "Nov 13, 2026",
@@ -222,7 +1729,33 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "addedAt": "2027-01-02T03:24:27.164Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "followUps": [
+      {
+        "date": "2026-12-28",
+        "summary": "Sharp confirmed unauthorized acquisition of 18 internal customer IDs. Up to 3,264,835 distinct IDs may have been affected; that figure is not the confirmed acquisition count. Other data acquisition attempts were observed. Passwords and credit card data were not connected to KARTE, and no concrete harm was reported.",
+        "sources": [
+          {
+            "label": "Sharp — KARTE investigation results (Japanese)",
+            "url": "https://corporate.jp.sharp/info/notices/261228-a.html"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-11-27",
+        "summary": "Tokio Marine & Nichido and Tokio Marine & Nichido Life confirmed that some internal customer IDs were exposed through KARTE. The maximum potentially affected count was 2,472, not the confirmed leakage count. No secondary harm was identified.",
+        "sources": [
+          {
+            "label": "Tokio Marine — Official client disclosure (Japanese)",
+            "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261127_01.pdf"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ]
   },
   {
     "id": "cyber-records-municipal-chat-breach-2026",
@@ -390,7 +1923,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "notion-fireworks-ai-vendor-exposure-2026",
-    "relatedGovernance": [{"name":"AI Acceptable Use Policy","file":"GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Input Information and Protection of Personal Information"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "AI Acceptable Use Policy",
+        "file": "GOV_AI_Acceptable_Use_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Input Information and Protection of Personal Information"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Notion / Fireworks AI — Third-Party AI Data Exposure",
     "country": "Japan / Global",
     "published": "Nov 12, 2026",
@@ -412,11 +1964,42 @@ window.SECURITY_AWARENESS_NOTICES = [
       {
         "label": "Tenchijin — Official Japanese impact notice (Japanese)",
         "url": "https://tenchijin.co.jp/ja/notice/bf265291-3e46-4ee3-ba9b-a8e357815ff3/"
+      },
+      {
+        "label": "Timee — Initial notice and PPC report (Japanese)",
+        "url": "https://corp.timee.co.jp/news/detail-7478/"
       }
     ],
     "addedAt": "2027-01-02T03:24:27.164Z",
     "addedBy": "manual",
-    "japanImpactConfirmed": true
+    "japanImpactConfirmed": true,
+    "followUps": [
+      {
+        "date": "2026-12-11",
+        "summary": "Timee identified five additional affected jobseekers, including names, contacts, addresses, some work history and profile-management URLs. No secondary misuse had been confirmed; the company continued individual notifications.",
+        "sources": [
+          {
+            "label": "Timee — Second report (Japanese)",
+            "url": "https://corp.timee.co.jp/news/detail-7553/"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      },
+      {
+        "date": "2026-11-27",
+        "summary": "Timee confirmed that employee Notion AI chat records were leaked. Affected business contacts and employees included up to 4,124 Japanese-script name entries and 1,492 Roman-script entries (duplicates possible), 334 business-contact emails, 410 business-contact phone numbers and 1,153 employee emails. Timee reported to the PPC on Nov. 13 and removed exposed access keys.",
+        "sources": [
+          {
+            "label": "Timee — Initial notice and PPC report (Japanese)",
+            "url": "https://corp.timee.co.jp/news/detail-7478/"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
+      }
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "google-gemini4-code-theft-2026",
@@ -1583,7 +3166,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "weins-beds24-guest-data-breach",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "WeIns / Beds24 — Guest Data Breach and Impersonation",
     "country": "Japan",
     "published": "Dec. 29, 2026",
@@ -1619,6 +3221,18 @@ window.SECURITY_AWARENESS_NOTICES = [
         ],
         "addedAt": "2027-01-02T00:28:05.159Z",
         "addedBy": "manual"
+      },
+      {
+        "date": "2026-12-30",
+        "summary": "WeIns confirmed that accommodation staff login email addresses and encrypted Yadminn passwords were also exposed. It advised changing matching passwords on other services and sent affected booking lists and reporting instructions to accommodation providers.",
+        "sources": [
+          {
+            "label": "WeIns — Additional affected information (Japanese)",
+            "url": "https://co-reception.com/%E3%80%90%E7%B6%9A%E5%A0%B1%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+          }
+        ],
+        "addedAt": "2027-01-02T08:09:16.000Z",
+        "addedBy": "automatic"
       }
     ],
     "ppcReportConfirmed": true,
