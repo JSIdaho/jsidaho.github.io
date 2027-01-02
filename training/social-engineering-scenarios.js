@@ -1,6 +1,59 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "pension-malicious-attachment-2015",
+    "newSince": "2027-01-02T00:44:16.350Z",
+    "category": [
+      "Email · Malicious attachment",
+      "Email · Malicious attachment"
+    ],
+    "label": [
+      "Unexpected work attachment",
+      "Unexpected work attachment"
+    ],
+    "subject": [
+      "Updated business records — please review",
+      "Updated business records — please review"
+    ],
+    "name": [
+      "Aoi Office Services",
+      "Aoi Office Services"
+    ],
+    "email": "office@aoi-support.example",
+    "replyTo": "office@aoi-support.example",
+    "time": "10:05",
+    "phishing": true,
+    "body": [
+      [
+        "Please review the attached records before processing the request.",
+        "Please review the attached records before processing the request."
+      ]
+    ],
+    "attachment": "Updated_Records.exe",
+    "attachmentIcon": "pdf",
+    "kind": "executable",
+    "signature": [
+      "Aoi Office Services",
+      "Aoi Office Services"
+    ],
+    "explain": [
+      "This is a fictional example of an unexpected work email attachment. Do not run an executable disguised as an office document; verify requests using known contact details and report suspicious mail to the Service Desk. If already opened, follow the organization's incident-response procedure.",
+      "This is a fictional example of an unexpected work email attachment. Do not run an executable disguised as an office document; verify requests using known contact details and report suspicious mail to the Service Desk. If already opened, follow the organization's incident-response procedure."
+    ],
+    "clues": [],
+    "awarenessArticleId": "japan-pension-service-breach-2015",
+    "relatedIncident": {
+      "title": "Japan Pension Service — malicious email attachment",
+      "date": "June 1, 2015 (published)",
+      "kind": "Documented actual incident",
+      "summary": "The Japan Pension Service reported that opening a malicious email attachment enabled unauthorized access and personal information leakage.",
+      "relevance": "The fictional business email illustrates the risk of opening an unexpected attachment; its file name and extension are illustrative, not a reproduction of the actual email.",
+      "sourceLabel": "Japan Pension Service / MHLW — Initial announcement (Japanese)",
+      "sourceUrl": "https://www.mhlw.go.jp/kinkyu/dl/houdouhappyou_jps_150601-01.pdf#page=1",
+      "location": "Japan"
+    }
+  },
+  {
     "id": "weins-hotel-booking-impersonation",
     "newSince": "2027-01-02T00:28:05.159Z",
     "addedBy": "manual",
