@@ -1527,8 +1527,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "JPX — Official disclosure (Japanese)",
-        "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html"
+        "label": "JPX — Official disclosure (English)",
+        "url": "https://www.jpx.co.jp/english/corporate/news/news-releases/0060/20261229-01.html"
       }
     ],
     "addedAt": "2027-01-02T03:24:27.164Z",
@@ -1619,8 +1619,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "Tenchijin — Official investigation update (Japanese)",
-        "url": "https://tenchijin.co.jp/ja/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+        "label": "Tenchijin — Official investigation update (English)",
+        "url": "https://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
       },
       {
         "label": "Shiga Prefecture — Official follow-up (Japanese)",
@@ -2750,8 +2750,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "Official organization disclosure (Japanese)",
-        "url": "https://www.advantest.com/ja/news/2026/20260219.html"
+        "label": "Official organization disclosure (English)",
+        "url": "https://www.advantest.com/en/news/2026/20260219.html"
       }
     ],
     "addedAt": "2027-01-02T01:48:31.061Z",
@@ -2820,8 +2820,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "Official organization disclosure (Japanese)",
-        "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202603/260319b.pdf"
+        "label": "Official organization disclosure (English)",
+        "url": "https://newsroom.mazda.com/en/publicity/release/2026/202603/260319b.pdf"
       }
     ],
     "ppcReportConfirmed": true,
@@ -2895,8 +2895,8 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "sources": [
       {
-        "label": "Official organization disclosure (Japanese)",
-        "url": "https://www.nyk.com/news/2026/20260409_01.html"
+        "label": "Official organization disclosure (English)",
+        "url": "https://www.nyk.com/english/news/2026/20260409_01.html"
       }
     ],
     "ppcReportConfirmed": true,
