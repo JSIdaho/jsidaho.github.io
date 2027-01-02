@@ -3984,7 +3984,7 @@ window.addEventListener('hashchange',followHash);followHash();
     requestAnimationFrame(syncArrows);
   }
   for(let year=2026;year>=1999;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'2026 and later':year===1999?'1999 and earlier':String(year);b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'Recent':year===1999?'Old':String(year);if(year===2026)b.title='2026 and later';if(year===1999)b.title='1999 and earlier';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
     const offset=2026-year;b.style.gridRow=String(Math.floor(offset/14)+1);b.style.gridColumn=String(offset%14+1);b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
   }
   root.before(nav);
