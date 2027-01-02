@@ -6775,13 +6775,13 @@ window.addEventListener('hashchange',followHash);followHash();
   const buttons=new Map();
   const controls=document.createElement('div');controls.className='awareness-archive-controls';
   const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.append(contentsButton);nav.append(controls);
-  const recentYear=year=>year>=2026;
+  const recentYear=year=>year>=2027;
   const newestYear=Math.max(2027,...cards.map(bucket));
   let activeYear=2026,contentsOpen=false;
-  contentsButton.addEventListener('click',()=>{if(recentYear(activeYear)){const update=cards.find(c=>bucket(c)===activeYear)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:!contentsOpen});window.scrollTo({top:0,behavior:'auto'});});
+  contentsButton.addEventListener('click',()=>{if(recentYear(activeYear)){const update=cards.find(c=>bucket(c)===activeYear)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:true,clearHash:true});window.scrollTo({top:0,behavior:'auto'});});
   function select(year,{reveal=false,clearHash=false,selectedCard=null,showContents=false}={}){
     activeYear=year;contentsOpen=!recentYear(year)&&showContents;
-    contentsButton.textContent=recentYear(year)?'View Updates':contentsOpen?'View Cards':'View Contents';
+    contentsButton.textContent=recentYear(year)?'View Updates':'View Contents';
     contentsButton.setAttribute('aria-controls',recentYear(year)?'all-awareness-updates':'awareness-archive-index');
     contentsButton.setAttribute('aria-expanded',String(contentsOpen));
     const matches=cards.filter(card=>bucket(card)===year);
@@ -6807,7 +6807,17 @@ window.addEventListener('hashchange',followHash);followHash();
     if(clearHash&&location.hash)try{history.replaceState(null,'',location.pathname+location.search);}catch{}
     if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
   }
-  for(const card of cards){if(!recentYear(bucket(card)))for(const control of card.querySelectorAll('.awareness-updates-toggle'))control.hidden=true;}
+  for(const card of cards){
+    if(recentYear(bucket(card)))continue;
+    for(const control of card.querySelectorAll('.awareness-updates-toggle')){
+      const contents=control.cloneNode(false);
+      contents.textContent='View Contents';
+      contents.removeAttribute('aria-haspopup');
+      contents.setAttribute('aria-controls','awareness-archive-index');
+      contents.addEventListener('click',()=>{select(bucket(card),{showContents:true,clearHash:true});window.scrollTo({top:0,behavior:'auto'});});
+      control.replaceWith(contents);
+    }
+  }
   for(let year=newestYear;year>=2000;year--){
     const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent=total+(total===1?' case':' cases');counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
     b.addEventListener('click',()=>{select(year,{clearHash:true});window.scrollTo({top:0,behavior:'auto'});});buttons.set(year,b);track.append(b);
