@@ -3749,6 +3749,455 @@ window.SECURITY_AWARENESS_NOTICES = [
     "addedAt": "2027-01-02T00:44:16.350Z",
     "addedBy": "manual",
     "relatedTrainingVideo": "ransomware"
+  },
+  {
+    "id": "moj-email-address-disclosure-2001",
+    "title": "Ministry of Justice — Email Address Disclosure",
+    "country": "Japan",
+    "published": "Nov. 7, 2001",
+    "initialDisclosure": "Nov. 7, 2001",
+    "releaseDate": "Nov. 7, 2001",
+    "releaseSortDate": "2001-11-07",
+    "summary": "A contemporary JNSA seminar documented an erroneous mailing to approximately 5,000 registered recipients; groups of recipient addresses were visible to one another.",
+    "risk": "Email addresses can be exposed through bulk mailing errors.",
+    "actions": [
+      "Use approved mailing-list software or BCC.",
+      "Check recipient fields before sending.",
+      "Report misdirected messages immediately."
+    ],
+    "sources": [
+      {
+        "label": "JNSA — Historical incident review (Japanese)",
+        "url": "https://www.jnsa.org/result/closed/seminar/2002/2002-045.pdf#page=11"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kokunaisen-email-disclosure-2001",
+    "title": "Kokunaisen.com — Bulk Email Disclosure",
+    "country": "Japan",
+    "published": "Oct. 25, 2001",
+    "initialDisclosure": "Oct. 25, 2001",
+    "releaseDate": "Oct. 25, 2001",
+    "releaseSortDate": "2001-10-25",
+    "summary": "JNSA documented an advertising email sent by the domestic flight-booking service with approximately 4,000 member email addresses visible.",
+    "risk": "Bulk messages can expose membership information.",
+    "actions": [
+      "Use a controlled distribution platform.",
+      "Test the audience and recipient visibility.",
+      "Escalate erroneous disclosures promptly."
+    ],
+    "sources": [
+      {
+        "label": "JNSA — Historical incident review (Japanese)",
+        "url": "https://www.jnsa.org/result/closed/seminar/2002/2002-045.pdf#page=11"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tbc-web-data-leak-2002",
+    "title": "TBC — Customer Data Exposure",
+    "country": "Japan",
+    "published": "May 26, 2002",
+    "initialDisclosure": "May 26, 2002",
+    "releaseDate": "May 26, 2002",
+    "releaseSortDate": "2002-05-26",
+    "summary": "Customer information submitted through the TBC website became publicly accessible. A subsequent privacy lawsuit resulted in a 2007 Tokyo District Court compensation ruling.",
+    "risk": "Sensitive customer interests and contact information require protection against public access.",
+    "actions": [
+      "Test access controls on web-facing data.",
+      "Keep survey responses out of public directories.",
+      "Restrict access to sensitive records."
+    ],
+    "sources": [
+      {
+        "label": "JNSA — Incident chronology (Japanese)",
+        "url": "https://www.jnsa.org/result/closed/seminar/2002/2002-045.pdf#page=11"
+      },
+      {
+        "label": "ITmedia — Contemporary litigation report (Japanese)",
+        "url": "https://www.itmedia.co.jp/news/0212/19/njbt_05.html"
+      },
+      {
+        "label": "@IT — Court ruling (Japanese)",
+        "url": "https://atmarkit.itmedia.co.jp/news/200702/08/tbc.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fukagawa-computer-theft-2002",
+    "title": "Fukagawa City — Computer Theft",
+    "country": "Japan",
+    "published": "Jul. 6, 2002",
+    "initialDisclosure": "Jul. 6, 2002",
+    "releaseDate": "Jul. 6, 2002",
+    "releaseSortDate": "2002-07-06",
+    "summary": "A computer containing approximately 1,900 personal information records was stolen in connection with the city's multimedia center, according to JNSA's contemporary case review.",
+    "risk": "Unprotected devices can expose personal information if stolen.",
+    "actions": [
+      "Encrypt devices containing personal information.",
+      "Secure computers physically and maintain an inventory.",
+      "Report theft rapidly and assess data exposure."
+    ],
+    "sources": [
+      {
+        "label": "JNSA — Historical incident review (Japanese)",
+        "url": "https://www.jnsa.org/result/closed/seminar/2002/2002-045.pdf#page=12"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "lawson-membership-data-leak-2003",
+    "title": "Lawson — Membership Data Leak",
+    "country": "Japan",
+    "published": "Jun. 2003",
+    "initialDisclosure": "Jun. 2003",
+    "releaseDate": "Jun. 2003",
+    "releaseSortDate": "2003-06",
+    "summary": "Lawson announced that approximately 560,000 membership-card customer records had leaked. An August investigation concluded deliberate extraction was highly likely but did not identify the responsible person.",
+    "risk": "Large customer databases may be targeted for unauthorized copying.",
+    "actions": [
+      "Restrict and log bulk data exports.",
+      "Investigate unusual access.",
+      "Review access held by external service providers."
+    ],
+    "sources": [
+      {
+        "label": "ITmedia — Original investigation coverage (Japanese)",
+        "url": "https://www.itmedia.co.jp/news/0308/06/njbt_08.html"
+      },
+      {
+        "label": "ITmedia — Retrospective on the initial disclosure (Japanese)",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/0502/01/news001_3.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kakaku-web-compromise-2005",
+    "title": "Kakaku.com — Website Compromise",
+    "country": "Japan",
+    "published": "May 15, 2005",
+    "initialDisclosure": "May 15, 2005",
+    "releaseDate": "May 15, 2005",
+    "releaseSortDate": "2005-05-15",
+    "summary": "Kakaku.com announced a website compromise and temporarily suspended service. Website visitors were at risk of malware infection.",
+    "risk": "A trusted website can become a malware distribution channel.",
+    "actions": [
+      "Maintain browser and endpoint security updates.",
+      "Investigate unusual changes to website files.",
+      "Notify users of confirmed exposure and recovery guidance."
+    ],
+    "sources": [
+      {
+        "label": "Internet Watch — Incident report (Japanese)",
+        "url": "https://internet.watch.impress.co.jp/cda/news/2005/05/16/7599.html"
+      },
+      {
+        "label": "Enterprise Watch — Incident investigation (Japanese)",
+        "url": "https://enterprise.watch.impress.co.jp/cda/security/2005/05/18/5281.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "jmsdf-winny-leak-2006",
+    "title": "Japan Maritime Self-Defense Force — File-Sharing Data Leak",
+    "country": "Japan",
+    "published": "Feb. 23, 2006",
+    "initialDisclosure": "Feb. 23, 2006",
+    "releaseDate": "Feb. 23, 2006",
+    "releaseSortDate": "2006-02-23",
+    "summary": "The Defense Agency disclosed an investigation into work-related documents leaked from a personal computer through the Winny file-sharing network following a malware infection.",
+    "risk": "Unmanaged computers and file-sharing applications can expose restricted work information.",
+    "actions": [
+      "Do not transfer restricted data to personal devices.",
+      "Use approved storage and remote access.",
+      "Report suspected malware and unauthorized sharing."
+    ],
+    "sources": [
+      {
+        "label": "Internet Watch — Defense Agency investigation (Japanese)",
+        "url": "https://internet.watch.impress.co.jp/cda/news/2006/02/23/10993.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "dnp-outsourced-data-theft-2007",
+    "title": "Dai Nippon Printing — Outsourced Customer Data Theft",
+    "country": "Japan",
+    "published": "Mar. 12, 2007",
+    "initialDisclosure": "Mar. 12, 2007",
+    "releaseDate": "Mar. 12, 2007",
+    "releaseSortDate": "2007-03-12",
+    "summary": "An employee of a subcontractor took data belonging to DNP clients. KDDI disclosed that 113,696 of its customer records were involved; the recovered KDDI data had no reported misuse at the time of disclosure.",
+    "risk": "Data entrusted to vendors remains vulnerable to unauthorized copying by personnel.",
+    "actions": [
+      "Limit subcontractor access to necessary records.",
+      "Log and review data extraction.",
+      "Verify vendor controls and incident notification arrangements."
+    ],
+    "sources": [
+      {
+        "label": "KDDI — Official disclosure (Japanese)",
+        "url": "https://www.kddi.com/corporate/news_release/2007/0312/"
+      },
+      {
+        "label": "Mitsubishi UFJ NICOS — Official disclosure (Japanese)",
+        "url": "https://www.cr.mufg.jp/corporate/news/2007/070312_01.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "hitachi-sankyo-file-sharing-leak-2008",
+    "title": "Hitachi — Customer Employee Data Leak",
+    "country": "Japan",
+    "published": "Feb. 19, 2008",
+    "initialDisclosure": "Feb. 19, 2008",
+    "releaseDate": "Feb. 19, 2008",
+    "releaseSortDate": "2008-02-19",
+    "summary": "Hitachi reported that work files and an employee directory for the former Sankyo company, containing information on approximately 6,000 people, leaked through file-sharing software on a privately owned computer.",
+    "risk": "Customer and employee information can escape through unauthorized personal computing.",
+    "actions": [
+      "Use managed devices for client work.",
+      "Prohibit unapproved file-sharing software for business data.",
+      "Minimize retained client records."
+    ],
+    "sources": [
+      {
+        "label": "Hitachi — Official disclosure (Japanese)",
+        "url": "https://www.hitachi.com/ja-jp/press/articles/2008/02/0219a/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kepco-winny-leak-2008",
+    "title": "Kansai Electric Power — Work Information Leak",
+    "country": "Japan",
+    "published": "Mar. 25, 2008",
+    "initialDisclosure": "Mar. 25, 2008",
+    "releaseDate": "Mar. 25, 2008",
+    "releaseSortDate": "2008-03-25",
+    "summary": "Kansai Electric Power reported that a staff member's privately owned computer became infected and work-related documents were shared through Winny.",
+    "risk": "Malware on unmanaged devices can compromise operational information.",
+    "actions": [
+      "Use company-approved storage and devices.",
+      "Prevent unauthorized data transfers.",
+      "Report infections and review affected records."
+    ],
+    "sources": [
+      {
+        "label": "Kansai Electric Power — Official disclosure (Japanese)",
+        "url": "https://www.kepco.co.jp/corporate/pr/2008/0325-2j.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "starbucks-japan-laptop-theft-2008",
+    "title": "Starbucks Coffee Japan — Laptop Theft",
+    "country": "Japan",
+    "published": "Apr. 20, 2008",
+    "initialDisclosure": "Apr. 20, 2008",
+    "releaseDate": "Apr. 20, 2008",
+    "releaseSortDate": "2008-04-20",
+    "summary": "Starbucks Coffee Japan disclosed the loss of a laptop containing applicant and employee information; approximately 5,700 people were affected according to contemporaneous coverage.",
+    "risk": "Portable computers containing recruitment or employment information can be lost or stolen.",
+    "actions": [
+      "Encrypt portable computers.",
+      "Avoid leaving devices unattended in public places.",
+      "Keep only necessary data on laptops."
+    ],
+    "sources": [
+      {
+        "label": "ITmedia — Contemporary report (Japanese)",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/0804/21/news094.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "moe-health-survey-leak-2009",
+    "title": "Ministry of the Environment — Health Survey Data Leak",
+    "country": "Japan",
+    "published": "Jan. 8, 2009",
+    "initialDisclosure": "Jan. 8, 2009",
+    "releaseDate": "Jan. 8, 2009",
+    "releaseSortDate": "2009-01-08",
+    "summary": "The Ministry disclosed that health survey information leaked through the Share file-sharing application on a subcontracted data-entry computer. The next day's update identified 1,321 affected records.",
+    "risk": "Sensitive survey data can be exposed through subcontracting and inappropriate devices.",
+    "actions": [
+      "Control subcontracting and approved processing environments.",
+      "Restrict storage and sharing of health information.",
+      "Require incident reporting and verify vendor safeguards."
+    ],
+    "sources": [
+      {
+        "label": "Ministry of the Environment — Initial disclosure (Japanese)",
+        "url": "https://www.env.go.jp/press/10622.html"
+      },
+      {
+        "label": "Ministry of the Environment — Update (Japanese)",
+        "url": "https://www.env.go.jp/press/10623.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gumblar-japan-2010",
+    "title": "Gumblar — Website Compromise Campaign in Japan",
+    "country": "Japan",
+    "published": "Jan. 7, 2010",
+    "initialDisclosure": "Jan. 7, 2010",
+    "releaseDate": "Jan. 7, 2010",
+    "releaseSortDate": "2010-01-07",
+    "summary": "JPCERT/CC reported observed website compromises associated with the Gumblar campaign. The attacks created malware exposure risks for visitors to affected sites.",
+    "risk": "Compromised websites can infect visitors and enable further credential theft.",
+    "actions": [
+      "Keep software patched.",
+      "Monitor website modifications and account access.",
+      "Investigate suspected compromises promptly."
+    ],
+    "sources": [
+      {
+        "label": "JPCERT/CC — Initial advisory (Japanese)",
+        "url": "https://www.jpcert.or.jp/at/2010/at100001.html"
+      },
+      {
+        "label": "JPCERT/CC — Follow-up advisory (English)",
+        "url": "https://www.jpcert.or.jp/english/at/2010/at100011.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "calpis-campaign-data-exposure-2012",
+    "title": "Calpis — Campaign Customer Data Exposure",
+    "country": "Japan",
+    "published": "Jul. 13, 2012",
+    "initialDisclosure": "Jul. 13, 2012",
+    "releaseDate": "Jul. 13, 2012",
+    "releaseSortDate": "2012-07-13",
+    "summary": "Calpis disclosed possible exposure of approximately 100,000 customer records associated with a campaign handled by a service provider, according to contemporary reporting.",
+    "risk": "Marketing data held by external providers may remain accessible beyond its intended purpose.",
+    "actions": [
+      "Verify vendor access restrictions.",
+      "Delete campaign records when no longer required.",
+      "Investigate unauthorized access and report exposure."
+    ],
+    "sources": [
+      {
+        "label": "ITmedia — Contemporary disclosure coverage (Japanese)",
+        "url": "https://www.itmedia.co.jp/news/article/1207/13/1120713075/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "yahoo-japan-id-breach-2013",
+    "title": "Yahoo! JAPAN — Account Data Compromise",
+    "country": "Japan",
+    "published": "May 17, 2013",
+    "initialDisclosure": "May 17, 2013",
+    "releaseDate": "May 17, 2013",
+    "releaseSortDate": "2013-05-17",
+    "summary": "Yahoo! JAPAN disclosed possible exposure of up to 22 million account IDs. A May 24 investigation update found that approximately 1.486 million accounts may also have had hashed passwords and some password-reset information exposed.",
+    "risk": "Compromised account information may facilitate account takeover.",
+    "actions": [
+      "Change affected or reused passwords.",
+      "Enable available multifactor authentication.",
+      "Monitor unexpected login and password reset notices."
+    ],
+    "sources": [
+      {
+        "label": "Yahoo! JAPAN — Follow-up disclosure (Japanese)",
+        "url": "https://info-box.yahoo.co.jp/notice/importance/2013052401.html"
+      },
+      {
+        "label": "Mynavi News — Initial disclosure coverage (Japanese)",
+        "url": "https://news.mynavi.jp/article/20130518-a056/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ntt-com-unauthorized-access-2020",
+    "title": "NTT Communications — Unauthorized Access",
+    "country": "Japan",
+    "published": "May 28, 2020",
+    "initialDisclosure": "May 28, 2020",
+    "releaseDate": "May 28, 2020",
+    "releaseSortDate": "2020-05-28",
+    "summary": "NTT Communications disclosed unauthorized access detected on May 7 and possible information leakage involving internal and service-management servers.",
+    "risk": "Compromised enterprise systems can expose customer and business information.",
+    "actions": [
+      "Limit administrative access.",
+      "Monitor internal server activity and investigate anomalies.",
+      "Contain affected systems and notify impacted customers."
+    ],
+    "sources": [
+      {
+        "label": "NTT Communications — Official disclosure (Japanese)",
+        "url": "https://www.ntt.com/about-us/press-releases/news/article/2020/0528.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nagoya-port-ransomware-2023",
+    "title": "Port of Nagoya — Ransomware Disruption",
+    "country": "Japan",
+    "published": "Jul. 5, 2023",
+    "initialDisclosure": "Jul. 5, 2023",
+    "releaseDate": "Jul. 5, 2023",
+    "releaseSortDate": "2023-07-05",
+    "summary": "Ransomware disabled the unified container-terminal system on July 4, disrupting container handling and logistics. Work resumed at all terminals on July 6. The incident is documented in a subsequent government review.",
+    "risk": "Ransomware can interrupt critical infrastructure and supply chains.",
+    "actions": [
+      "Maintain tested offline backups and continuity procedures.",
+      "Segment critical operational networks.",
+      "Report incidents promptly and coordinate recovery."
+    ],
+    "sources": [
+      {
+        "label": "Reuters — Initial disclosure coverage (Japanese)",
+        "url": "https://www.newsweekjapan.jp/articles/-/241965"
+      },
+      {
+        "label": "Government incident response review (Japanese)",
+        "url": "https://www.nisc.go.jp/pdf/policy/infra/shiryo2.pdf"
+      },
+      {
+        "label": "Nagoya Chamber of Commerce — Incident and resilience request (Japanese)",
+        "url": "https://www.nagoya-cci.or.jp/koho/iken/230714-1.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:21:06.998Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "ransomware"
   }
 ];
 // Security Awareness uses non-YouTube references only.
@@ -3877,6 +4326,23 @@ articleIllustrations.set("jtb-targeted-email-2016",{label:'Security incident ill
 articleIllustrations.set("coincheck-crypto-theft-2018",{label:'Security incident illustration',index:1});
 articleIllustrations.set("seven-pay-account-takeover-2019",{label:'Security incident illustration',index:1});
 articleIllustrations.set("osaka-hospital-ransomware-2022",{label:'Security incident illustration',index:7});
+articleIllustrations.set("moj-email-address-disclosure-2001",{label:'Security incident illustration',index:3});
+articleIllustrations.set("kokunaisen-email-disclosure-2001",{label:'Security incident illustration',index:3});
+articleIllustrations.set("tbc-web-data-leak-2002",{label:'Security incident illustration',index:3});
+articleIllustrations.set("fukagawa-computer-theft-2002",{label:'Security incident illustration',index:5});
+articleIllustrations.set("lawson-membership-data-leak-2003",{label:'Security incident illustration',index:3});
+articleIllustrations.set("kakaku-web-compromise-2005",{label:'Security incident illustration',index:7});
+articleIllustrations.set("jmsdf-winny-leak-2006",{label:'Security incident illustration',index:3});
+articleIllustrations.set("dnp-outsourced-data-theft-2007",{label:'Security incident illustration',index:5});
+articleIllustrations.set("hitachi-sankyo-file-sharing-leak-2008",{label:'Security incident illustration',index:3});
+articleIllustrations.set("kepco-winny-leak-2008",{label:'Security incident illustration',index:3});
+articleIllustrations.set("starbucks-japan-laptop-theft-2008",{label:'Security incident illustration',index:5});
+articleIllustrations.set("moe-health-survey-leak-2009",{label:'Security incident illustration',index:3});
+articleIllustrations.set("gumblar-japan-2010",{label:'Security incident illustration',index:3});
+articleIllustrations.set("calpis-campaign-data-exposure-2012",{label:'Security incident illustration',index:3});
+articleIllustrations.set("yahoo-japan-id-breach-2013",{label:'Security incident illustration',index:3});
+articleIllustrations.set("ntt-com-unauthorized-access-2020",{label:'Security incident illustration',index:7});
+articleIllustrations.set("nagoya-port-ransomware-2023",{label:'Security incident illustration',index:7});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
