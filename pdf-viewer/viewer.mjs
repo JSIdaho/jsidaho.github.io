@@ -144,7 +144,8 @@ for(const event of ['contextmenu','copy','cut','selectstart','dragstart'])docume
 document.addEventListener('keydown',e=>{
  if((e.ctrlKey||e.metaKey)&&['p','s','c','x','a'].includes(e.key.toLowerCase())){e.preventDefault();e.stopPropagation();}
 },true);
-let pdf=null,current=1,scale=1.23,fitWidth=true,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
+const initialScale=1.25;
+let pdf=null,current=1,scale=initialScale,fitWidth=true,defaultView=true,slots=[],version=0,active=null,scheduled=false,layoutReady=false;
 const pageFromHash=()=>Number(new URLSearchParams(location.hash.slice(1)).get('page'))||1;
 const clamp=page=>Math.min(pdf.numPages,Math.max(1,Math.trunc(Number(page)||1)));
 const headerBottom=()=>document.querySelector('header').getBoundingClientRect().bottom;
@@ -365,7 +366,7 @@ function layout(keepPage=true){
  layoutReady=false;version++;cancelActive();
  if(isRegulationDocument){
    const limit=regulationScaleLimit(fitWidth);
-   scale=fitWidth?(isFourCmTrial?limit:Math.min(defaultView?1.23:2,limit)):Math.min(scale,limit);
+   scale=fitWidth?(defaultView?Math.min(initialScale,limit):isFourCmTrial?limit:Math.min(2,limit)):Math.min(scale,limit);
    $('reading').scrollLeft=0;
  }else if(fitWidth){
    const maxWidth=Math.max(...slots.map(s=>s.original.width));
@@ -374,8 +375,8 @@ function layout(keepPage=true){
    const reading=$('reading');
    const available=Math.max(1,reading.clientWidth*.60-2);
    const fit=available/maxWidth;
-   // Default to 123% only while the configured gutters can remain visible.
-   scale=Math.min(defaultView?1.23:2,fit);
+   // Default to 125% only while the configured gutters can remain visible.
+   scale=Math.min(defaultView?initialScale:2,fit);
    reading.scrollLeft=0;
  }
  for(const slot of slots){
