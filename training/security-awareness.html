@@ -73,6 +73,8 @@ main{max-width:680px}
 /* Compact archive header and explicitly stacked year counts. */
 main{padding-top:4px!important}header.page-header{margin-bottom:4px!important}header.page-header h1{margin:0!important}.awareness-year-nav{margin:0 0 8px!important}.awareness-year-track{padding:0 0 3px!important}.awareness-year-track>.awareness-year-button{display:grid!important;grid-template-rows:auto auto!important;grid-template-columns:1fr!important;align-content:center!important;justify-items:center!important;gap:1px!important;padding:3px 1px!important}.awareness-year-track>.awareness-year-button>.awareness-year-label,.awareness-year-track>.awareness-year-button>.awareness-year-count{display:block!important;text-align:center!important;white-space:nowrap!important}.awareness-year-track>.awareness-year-button>.awareness-year-count{font-size:11px!important;line-height:1.05!important}
 .awareness-year-track>.awareness-year-button>.awareness-year-count{color:#b91c1c!important;opacity:1!important;font-weight:650!important}.awareness-year-track>.awareness-year-button[aria-pressed="true"]>.awareness-year-count{color:#fca5a5!important}
+/* Show all 28 year tabs in two rows on desktop. */
+@media(min-width:900px){main{max-width:1180px!important}.awareness-year-track{grid-template-columns:repeat(14,minmax(0,1fr))!important}#notices,.awareness-archive-index{width:100%;max-width:1000px;margin-left:auto;margin-right:auto}}
 </style>
 <link rel="stylesheet" href="security-awareness-article.css?v=20261230-shared-awareness">
 <script defer src="security-awareness-notices.js?v=20270102-bracketed-counts-compact"></script>
