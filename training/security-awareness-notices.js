@@ -15690,6 +15690,3964 @@ window.SECURITY_AWARENESS_NOTICES = [
     "addedAt": "2027-01-02T09:42:31.181Z",
     "addedBy": "manual",
     "relatedTrainingVideo": "ransomware"
+  },
+  {
+    "id": "tokyo-big-sight-contractor-health-information-emailed-to-wrong-recipient-2021",
+    "title": "Tokyo Big Sight — Contractor health information emailed to wrong recipient",
+    "country": "Japan",
+    "published": "Sep 10, 2021",
+    "initialDisclosure": "Sep 10, 2021",
+    "releaseDate": "Sep 10, 2021",
+    "releaseSortDate": "2021-09-10",
+    "summary": "A staff member forwarding a contractor’s infection report selected an outside contact with the same surname. The company requested deletion and notified the contractor.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/09/17/46311.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "toyono-town-applicant-document-misdelivery-2022",
+    "title": "Toyono Town — Applicant document misdelivery",
+    "country": "Japan",
+    "published": "Mar 8, 2022",
+    "initialDisclosure": "Mar 8, 2022",
+    "releaseDate": "Mar 8, 2022",
+    "releaseSortDate": "2022-03-08",
+    "summary": "A welfare department employee emailed a PDF of an applicant’s documents to the wrong address.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/04/05/47411.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-prefecture-arts-subsidy-notification-misdelivery-2022",
+    "title": "Osaka Prefecture — Arts subsidy notification misdelivery",
+    "country": "Japan",
+    "published": "Jan 24, 2022",
+    "initialDisclosure": "Jan 24, 2022",
+    "releaseDate": "Jan 24, 2022",
+    "releaseSortDate": "2022-01-24",
+    "summary": "A contractor mistyped a grant applicant’s email address and sent a subsidy notification containing personal information to another recipient.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/02/01/47049.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "saga-prefecture-seminar-participant-list-misdelivery-2021",
+    "title": "Saga Prefecture — Seminar participant list misdelivery",
+    "country": "Japan",
+    "published": "Aug 30, 2021",
+    "initialDisclosure": "Aug 30, 2021",
+    "releaseDate": "Aug 30, 2021",
+    "releaseSortDate": "2021-08-30",
+    "summary": "A cosmetics research seminar contractor attached the participant list instead of lecture materials. Details of 130 attendees were disclosed.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/09/02/46230.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "chiba-city-after-school-health-report-misdelivery-2022",
+    "title": "Chiba City — After-school health report misdelivery",
+    "country": "Japan",
+    "published": "Feb 13, 2022",
+    "initialDisclosure": "Feb 13, 2022",
+    "releaseDate": "Feb 13, 2022",
+    "releaseSortDate": "2022-02-13",
+    "summary": "Reports on children with COVID-19 were sent to an incorrect personal email address intended for a manager.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/02/17/47152.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "niigata-prefecture-unauthorized-private-email-forwarding-2022",
+    "title": "Niigata Prefecture — Unauthorized private email forwarding",
+    "country": "Japan",
+    "published": "Apr 16, 2022",
+    "initialDisclosure": "Apr 16, 2022",
+    "releaseDate": "Apr 16, 2022",
+    "releaseSortDate": "2022-04-16",
+    "summary": "An employee forwarded documents to an incorrectly entered personal address without authorization to work on them at home.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/04/19/47485.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-road-maintenance-corporation-mistyped-email-domain-2021",
+    "title": "Tokyo Road Maintenance Corporation — Mistyped email domain",
+    "country": "Japan",
+    "published": "May 18, 2021",
+    "initialDisclosure": "May 18, 2021",
+    "releaseDate": "May 18, 2021",
+    "releaseSortDate": "2021-05-18",
+    "summary": "A property acquisition email was sent to a mistaken domain, exposing information relating to rights holders.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/05/20/45697.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "niigata-prefecture-agricultural-survey-email-misdelivery-2022",
+    "title": "Niigata Prefecture — Agricultural survey email misdelivery",
+    "country": "Japan",
+    "published": "Nov 13, 2022",
+    "initialDisclosure": "Nov 13, 2022",
+    "releaseDate": "Nov 13, 2022",
+    "releaseSortDate": "2022-11-13",
+    "summary": "The Tokamachi agricultural office mistyped a recipient address when sending survey results to nine stakeholders.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/11/28/48555.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "takeo-city-unintended-email-forwarding-2022",
+    "title": "Takeo City — Unintended email forwarding",
+    "country": "Japan",
+    "published": "Dec 28, 2022",
+    "initialDisclosure": "Dec 28, 2022",
+    "releaseDate": "Dec 28, 2022",
+    "releaseSortDate": "2022-12-28",
+    "summary": "An email was forwarded without removing an unnecessary address, causing personal information disclosure.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/01/26/48827.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "niigata-prefecture-personal-email-forwarding-incident-2021",
+    "title": "Niigata Prefecture — Personal email forwarding incident",
+    "country": "Japan",
+    "published": "Nov 27, 2021",
+    "initialDisclosure": "Nov 27, 2021",
+    "releaseDate": "Nov 27, 2021",
+    "releaseSortDate": "2021-11-27",
+    "summary": "A Nagaoka regional office employee forwarded personal information to a mistyped private email domain without permission.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/12/08/46777.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "senboku-high-school-web-form-access-misconfiguration-2021",
+    "title": "Senboku High School — Web form access misconfiguration",
+    "country": "Japan",
+    "published": "Oct 1, 2021",
+    "initialDisclosure": "Oct 1, 2021",
+    "releaseDate": "Oct 1, 2021",
+    "releaseSortDate": "2021-10-01",
+    "summary": "A teacher configured form access incorrectly and emailed an editing link, allowing personal information to be viewed.",
+    "risk": "Incorrect sharing permissions can expose information beyond its intended audience.",
+    "actions": [
+      "Restrict sharing to specific authorized users.",
+      "Test access using a non-privileged account before distributing links.",
+      "Review sharing logs and revoke unintended permissions promptly."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/10/06/46406.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-prefecture-seminar-invitation-misdelivery-2023",
+    "title": "Osaka Prefecture — Seminar invitation misdelivery",
+    "country": "Japan",
+    "published": "Sep 25, 2023",
+    "initialDisclosure": "Sep 25, 2023",
+    "releaseDate": "Sep 25, 2023",
+    "releaseSortDate": "2023-09-25",
+    "summary": "A contractor failed to update names correctly in an invitation list and sent information to unintended recipients.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/10/12/50071.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-city-ikuno-ward-repeat-email-exposure-2022",
+    "title": "Osaka City, Ikuno Ward — Repeat email exposure",
+    "country": "Japan",
+    "published": "Apr 25, 2022",
+    "initialDisclosure": "Apr 25, 2022",
+    "releaseDate": "Apr 25, 2022",
+    "releaseSortDate": "2022-04-25",
+    "summary": "A further misdelivery exposed 52 email addresses despite preventive measures following an earlier incident.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/05/06/47557.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "saitama-prefecture-childcare-career-training-email-exposure-2022",
+    "title": "Saitama Prefecture — Childcare career-training email exposure",
+    "country": "Japan",
+    "published": "Jan 12, 2022",
+    "initialDisclosure": "Jan 12, 2022",
+    "releaseDate": "Jan 12, 2022",
+    "releaseSortDate": "2022-01-12",
+    "summary": "A subcontractor, Saitama Shimbun, sent training-related emails incorrectly, exposing applicant information.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/01/19/46971.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fukuoka-prefecture-unauthorized-document-forwarding-2022",
+    "title": "Fukuoka Prefecture — Unauthorized document forwarding",
+    "country": "Japan",
+    "published": "Feb 22, 2022",
+    "initialDisclosure": "Feb 22, 2022",
+    "releaseDate": "Feb 22, 2022",
+    "releaseSortDate": "2022-02-22",
+    "summary": "Personal information taken outside approved procedures was sent to a mistaken email domain.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/02/28/47195.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-city-ikuno-ward-coming-of-age-participant-list-misdelivery-2021",
+    "title": "Osaka City, Ikuno Ward — Coming-of-age participant list misdelivery",
+    "country": "Japan",
+    "published": "Dec 27, 2021",
+    "initialDisclosure": "Dec 27, 2021",
+    "releaseDate": "Dec 27, 2021",
+    "releaseSortDate": "2021-12-27",
+    "summary": "A wrongly entered email address caused disclosure of a list of new adults.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/01/07/46915.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-city-higashisumiyoshi-ward-after-school-tuition-applicant-list-misdelivery-2022",
+    "title": "Osaka City, Higashisumiyoshi Ward — After-school tuition applicant list misdelivery",
+    "country": "Japan",
+    "published": "Nov 2, 2022",
+    "initialDisclosure": "Nov 2, 2022",
+    "releaseDate": "Nov 2, 2022",
+    "releaseSortDate": "2022-11-02",
+    "summary": "An email containing applicants’ records was sent to the wrong recipient without the required authorization.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/11/24/48537.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-city-dementia-support-email-misdelivery-2022",
+    "title": "Osaka City — Dementia support email misdelivery",
+    "country": "Japan",
+    "published": "Aug 15, 2022",
+    "initialDisclosure": "Aug 15, 2022",
+    "releaseDate": "Aug 15, 2022",
+    "releaseSortDate": "2022-08-15",
+    "summary": "A review following an earlier incident identified an incorrectly registered email address in a contractor-operated support program.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/08/26/48104.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mie-prefecture-agricultural-office-attachment-error-2023",
+    "title": "Mie Prefecture — Agricultural office attachment error",
+    "country": "Japan",
+    "published": "Apr 22, 2023",
+    "initialDisclosure": "Apr 22, 2023",
+    "releaseDate": "Apr 22, 2023",
+    "releaseSortDate": "2023-04-22",
+    "summary": "The Matsusaka agriculture and forestry office attached a file containing personal information to the wrong email.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/05/09/49315.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-prefecture-sme-application-link-misdelivery-2023",
+    "title": "Osaka Prefecture — SME application link misdelivery",
+    "country": "Japan",
+    "published": "Jun 20, 2023",
+    "initialDisclosure": "Jun 20, 2023",
+    "releaseDate": "Jun 20, 2023",
+    "releaseSortDate": "2023-06-20",
+    "summary": "A support program sent a company the electronic application URL intended for a different applicant.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/06/28/49586.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ueno-zoo-online-school-survey-misdelivery-2021",
+    "title": "Ueno Zoo — Online school survey misdelivery",
+    "country": "Japan",
+    "published": "Aug 3, 2021",
+    "initialDisclosure": "Aug 3, 2021",
+    "releaseDate": "Aug 3, 2021",
+    "releaseSortDate": "2021-08-03",
+    "summary": "The zoo’s designated operator disclosed personal information through an incorrectly sent survey email.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/08/05/46078.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-metropolitan-government-park-volunteer-roster-misdelivery-2022",
+    "title": "Tokyo Metropolitan Government — Park volunteer roster misdelivery",
+    "country": "Japan",
+    "published": "Dec 5, 2022",
+    "initialDisclosure": "Dec 5, 2022",
+    "releaseDate": "Dec 5, 2022",
+    "releaseSortDate": "2022-12-05",
+    "summary": "A contractor converted an unrelated volunteer roster into PDF and attached it instead of the intended document.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/12/16/48645.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "niigata-prefecture-tsunami-summit-teacher-email-exposure-2022",
+    "title": "Niigata Prefecture — Tsunami summit teacher email exposure",
+    "country": "Japan",
+    "published": "Sep 8, 2022",
+    "initialDisclosure": "Sep 8, 2022",
+    "releaseDate": "Sep 8, 2022",
+    "releaseSortDate": "2022-09-08",
+    "summary": "A contractor handling a high school summit misdirected an email and exposed teachers’ addresses.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/09/14/48186.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tohoku-gakuin-email-server-intrusion-2023",
+    "title": "Tohoku Gakuin — Email server intrusion",
+    "country": "Japan",
+    "published": "Aug 3, 2023",
+    "initialDisclosure": "Aug 3, 2023",
+    "releaseDate": "Aug 3, 2023",
+    "releaseSortDate": "2023-08-03",
+    "summary": "Unauthorized access to staff email accounts resulted in spam sent from the institution’s system and personal information exposure.",
+    "risk": "A compromised account can expose stored correspondence and enable trusted impersonation.",
+    "actions": [
+      "Use multi-factor authentication and independently verify unexpected login prompts.",
+      "Monitor suspicious sign-ins, unusual sending and mailbox forwarding rules.",
+      "Revoke compromised credentials and sessions and investigate affected records."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/08/16/49818.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-metropolitan-government-recidivism-seminar-email-exposure-2023",
+    "title": "Tokyo Metropolitan Government — Recidivism seminar email exposure",
+    "country": "Japan",
+    "published": "Jan 11, 2023",
+    "initialDisclosure": "Jan 11, 2023",
+    "releaseDate": "Jan 11, 2023",
+    "releaseSortDate": "2023-01-11",
+    "summary": "A seminar announcement exposed email addresses after the address was placed in the subject field, bypassing a check.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/01/27/48839.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "national-museum-of-nature-and-science-email-system-intrusion-2023",
+    "title": "National Museum of Nature and Science — Email system intrusion",
+    "country": "Japan",
+    "published": "Oct 19, 2023",
+    "initialDisclosure": "Oct 19, 2023",
+    "releaseDate": "Oct 19, 2023",
+    "releaseSortDate": "2023-10-19",
+    "summary": "The museum reported unauthorized access to its email-related system; an unrecognized vulnerability was implicated.",
+    "risk": "A compromised account can expose stored correspondence and enable trusted impersonation.",
+    "actions": [
+      "Use multi-factor authentication and independently verify unexpected login prompts.",
+      "Monitor suspicious sign-ins, unusual sending and mailbox forwarding rules.",
+      "Revoke compromised credentials and sessions and investigate affected records."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/10/26/50151.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gaspal-gaspal-chugoku-customer-data-attachment-error-2022",
+    "title": "Gaspal / Gaspal Chugoku — Customer data attachment error",
+    "country": "Japan",
+    "published": "Apr 8, 2022",
+    "initialDisclosure": "Apr 8, 2022",
+    "releaseDate": "Apr 8, 2022",
+    "releaseSortDate": "2022-04-08",
+    "summary": "An employee accidentally sent unrelated customer information to a contracted gas-equipment service provider.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/04/28/47534.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ministry-of-internal-affairs-and-communications-public-consultation-mailing-list-exposure-2021",
+    "title": "Ministry of Internal Affairs and Communications — Public consultation mailing list exposure",
+    "country": "Japan",
+    "published": "Jul 8, 2021",
+    "initialDisclosure": "Jul 8, 2021",
+    "releaseDate": "Jul 8, 2021",
+    "releaseSortDate": "2021-07-08",
+    "summary": "A distribution list for cybersecurity consultations included three contractors not intended to receive respondents’ personal details.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/07/12/45960.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "montedio-yamagata-stadium-promotion-email-exposure-2023",
+    "title": "Montedio Yamagata — Stadium promotion email exposure",
+    "country": "Japan",
+    "published": "May 25, 2023",
+    "initialDisclosure": "May 25, 2023",
+    "releaseDate": "May 25, 2023",
+    "releaseSortDate": "2023-05-25",
+    "summary": "A contractor accidentally placed 152 email addresses in the body of a promotional email sent to 500 recipients.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/06/01/49452.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nagoya-university-staff-email-account-intrusion-2023",
+    "title": "Nagoya University — Staff email account intrusion",
+    "country": "Japan",
+    "published": "Apr 28, 2023",
+    "initialDisclosure": "Apr 28, 2023",
+    "releaseDate": "Apr 28, 2023",
+    "releaseSortDate": "2023-04-28",
+    "summary": "The university disclosed two personal information incidents involving unauthorized access; unusual mass sending alerted staff to one compromised account.",
+    "risk": "A compromised account can expose stored correspondence and enable trusted impersonation.",
+    "actions": [
+      "Use multi-factor authentication and independently verify unexpected login prompts.",
+      "Monitor suspicious sign-ins, unusual sending and mailbox forwarding rules.",
+      "Revoke compromised credentials and sessions and investigate affected records."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/05/09/49316.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-prefecture-izumisano-health-center-patient-information-misdelivery-2021",
+    "title": "Osaka Prefecture, Izumisano Health Center — Patient information misdelivery",
+    "country": "Japan",
+    "published": "Feb 16, 2021",
+    "initialDisclosure": "Feb 16, 2021",
+    "releaseDate": "Feb 16, 2021",
+    "releaseSortDate": "2021-02-16",
+    "summary": "A patient's care instructions were sent to a family member’s employer rather than the intended recipient.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/02/22/45225.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "dentsply-sirona-japan-delivery-impersonation-phishing-2023",
+    "title": "Dentsply Sirona Japan — Delivery impersonation phishing",
+    "country": "Japan",
+    "published": "Feb 7, 2023",
+    "initialDisclosure": "Feb 7, 2023",
+    "releaseDate": "Feb 7, 2023",
+    "releaseSortDate": "2023-02-07",
+    "summary": "An employee entered business smartphone account credentials on a fraudulent delivery-company login page, leading to unauthorized login and possible information exposure.",
+    "risk": "A compromised account can expose stored correspondence and enable trusted impersonation.",
+    "actions": [
+      "Use multi-factor authentication and independently verify unexpected login prompts.",
+      "Monitor suspicious sign-ins, unusual sending and mailbox forwarding rules.",
+      "Revoke compromised credentials and sessions and investigate affected records."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/02/15/48920.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ujiyamada-high-school-repeated-email-address-exposure-2023",
+    "title": "Ujiyamada High School — Repeated email address exposure",
+    "country": "Japan",
+    "published": "Sep 27, 2023",
+    "initialDisclosure": "Sep 27, 2023",
+    "releaseDate": "Sep 27, 2023",
+    "releaseSortDate": "2023-09-27",
+    "summary": "A vice principal put addresses of course registrants in the visible recipient field; a mistaken attempt to recall the message led to further exposure.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/10/17/50099.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ministry-of-internal-affairs-and-communications-meeting-registration-mailing-list-error-2020",
+    "title": "Ministry of Internal Affairs and Communications — Meeting registration mailing list error",
+    "country": "Japan",
+    "published": "Dec 28, 2020",
+    "initialDisclosure": "Dec 28, 2020",
+    "releaseDate": "Dec 28, 2020",
+    "releaseSortDate": "2020-12-28",
+    "summary": "A wrongly configured mailing list sent meeting registration emails to two contractor staff assigned to unrelated work.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/01/12/45036.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "smart-value-investor-notification-address-disclosure-2021",
+    "title": "Smart Value — Investor notification address disclosure",
+    "country": "Japan",
+    "published": "Jun 10, 2021",
+    "initialDisclosure": "Jun 10, 2021",
+    "releaseDate": "Jun 10, 2021",
+    "releaseSortDate": "2021-06-10",
+    "summary": "The company sent a disclosure-information email in a format exposing the recipients' addresses.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/06/17/45828.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-prefecture-patient-transport-email-misdelivery-2021",
+    "title": "Osaka Prefecture — Patient transport email misdelivery",
+    "country": "Japan",
+    "published": "May 21, 2021",
+    "initialDisclosure": "May 21, 2021",
+    "releaseDate": "May 21, 2021",
+    "releaseSortDate": "2021-05-21",
+    "summary": "A search for a recipient selected another person with the same surname, exposing patient transport information.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/05/25/45712.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fruitya-foods-mail-distribution-system-malfunction-2021",
+    "title": "Fruitya Foods — Mail distribution system malfunction",
+    "country": "Japan",
+    "published": "Dec 2021",
+    "initialDisclosure": "Dec 2021",
+    "releaseDate": "Dec 2021",
+    "releaseSortDate": "2021-12",
+    "summary": "After a system update, marketing emails displayed other customers’ names and addresses during a mass distribution.",
+    "risk": "Misdirected messages can disclose personal or confidential information to unintended recipients.",
+    "actions": [
+      "Verify the full recipient address, including the domain, before sending.",
+      "Check attachments and recipient visibility; use approved secure sharing for sensitive files.",
+      "Report misdelivery immediately and request deletion through the incident-response process."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/12/08/46775.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "abecho-shoten-ransomware-and-encrypted-business-data-2021",
+    "title": "Abecho Shoten — Ransomware and encrypted business data",
+    "country": "Japan",
+    "published": "Aug 30, 2021",
+    "initialDisclosure": "Aug 30, 2021",
+    "releaseDate": "Aug 30, 2021",
+    "releaseSortDate": "2021-08-30",
+    "summary": "Unauthorized access encrypted company business records and personal information.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/09/08/46258.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nosh-ransomware-and-possible-customer-data-exposure-2023",
+    "title": "Nosh — Ransomware and possible customer data exposure",
+    "country": "Japan",
+    "published": "Jan 4, 2023",
+    "initialDisclosure": "Jan 4, 2023",
+    "releaseDate": "Jan 4, 2023",
+    "releaseSortDate": "2023-01-04",
+    "summary": "The food company reported encryption of customer data and could not entirely exclude external disclosure.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/01/10/48736.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "stores-mk-system-outsourced-hr-ransomware-incident-2023",
+    "title": "STORES / MK System — Outsourced HR ransomware incident",
+    "country": "Japan",
+    "published": "Jun 15, 2023",
+    "initialDisclosure": "Jun 15, 2023",
+    "releaseDate": "Jun 15, 2023",
+    "releaseSortDate": "2023-06-15",
+    "summary": "STORES disclosed that its payroll and personnel service provider suffered ransomware, potentially exposing current or former employees’ data.",
+    "risk": "A supplier compromise can expose entrusted records or disrupt contracted services.",
+    "actions": [
+      "Define security, retention and incident-notification requirements in supplier agreements.",
+      "Limit supplier access to information necessary for the service.",
+      "Verify the supplier’s response, assess affected data and prepare continuity measures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/06/22/49553.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sankei-eye-ransomware-related-system-outage-2023",
+    "title": "Sankei Eye — Ransomware-related system outage",
+    "country": "Japan",
+    "published": "Apr 4, 2023",
+    "initialDisclosure": "Apr 4, 2023",
+    "releaseDate": "Apr 4, 2023",
+    "releaseSortDate": "2023-04-04",
+    "summary": "The Fuji Sankei group company disclosed unauthorized access that caused a system outage; services were restored within a day.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/04/25/49258.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-kikai-seisakusho-subsidiary-ransomware-attack-2023",
+    "title": "Tokyo Kikai Seisakusho — Subsidiary ransomware attack",
+    "country": "Japan",
+    "published": "Jan 30, 2023",
+    "initialDisclosure": "Jan 30, 2023",
+    "releaseDate": "Jan 30, 2023",
+    "releaseSortDate": "2023-01-30",
+    "summary": "The printing equipment company reported unauthorized access at a consolidated subsidiary and possible personal information exposure.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/02/03/48866.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "zeon-server-compromise-2023",
+    "title": "Zeon — Server compromise",
+    "country": "Japan",
+    "published": "Aug 23, 2023",
+    "initialDisclosure": "Aug 23, 2023",
+    "releaseDate": "Aug 23, 2023",
+    "releaseSortDate": "2023-08-23",
+    "summary": "The chemical manufacturer disclosed unauthorized access to server equipment and subsequently reported the results of an external investigation.",
+    "risk": "Unauthorized access can compromise information confidentiality, integrity and availability.",
+    "actions": [
+      "Patch internet-facing systems and restrict administrative access.",
+      "Monitor security logs and investigate unauthorized changes.",
+      "Contain affected systems, assess exposed information and follow incident-response procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/11/01/50177.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kawamura-electric-group-ransomware-and-unrecoverable-data-2022",
+    "title": "Kawamura Electric — Group ransomware and unrecoverable data",
+    "country": "Japan",
+    "published": "Apr 27, 2022",
+    "initialDisclosure": "Apr 27, 2022",
+    "releaseDate": "Apr 27, 2022",
+    "releaseSortDate": "2022-04-27",
+    "summary": "Ransomware affected the company and four subsidiaries. A later report said some employee information could not be restored.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/07/14/47899.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "cis-jb-group-ransomware-and-leaked-business-data-2023",
+    "title": "CIS (JB Group) — Ransomware and leaked business data",
+    "country": "Japan",
+    "published": "Jun 29, 2023",
+    "initialDisclosure": "Jun 29, 2023",
+    "releaseDate": "Jun 29, 2023",
+    "releaseSortDate": "2023-06-29",
+    "summary": "The enterprise IT service provider reported server intrusion and leakage of some personal and corporate information.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/07/05/49630.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sports-club-nas-membership-management-outage-2021",
+    "title": "Sports Club NAS — Membership management outage",
+    "country": "Japan",
+    "published": "Jun 16, 2021",
+    "initialDisclosure": "Jun 16, 2021",
+    "releaseDate": "Jun 16, 2021",
+    "releaseSortDate": "2021-06-16",
+    "summary": "Ransomware disrupted membership management at some branches; a subsequent investigation reported no leakage.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/06/18/45835.html"
+      },
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/11/29/46705.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "capcom-ransomware-and-customer-information-incident-2020",
+    "title": "Capcom — Ransomware and customer information incident",
+    "country": "Japan",
+    "published": "Nov 4, 2020",
+    "initialDisclosure": "Nov 4, 2020",
+    "releaseDate": "Nov 4, 2020",
+    "releaseSortDate": "2020-11-04",
+    "summary": "The game developer disclosed unauthorized access and later identified an outdated emergency remote-access device at its North American subsidiary as the attack target.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/04/15/45526.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kurabun-targeted-ransomware-and-possible-document-exposure-2022",
+    "title": "Kurabun — Targeted ransomware and possible document exposure",
+    "country": "Japan",
+    "published": "Mar 22, 2022",
+    "initialDisclosure": "Mar 22, 2022",
+    "releaseDate": "Mar 22, 2022",
+    "releaseSortDate": "2022-03-22",
+    "summary": "The office equipment supplier reported ransomware that encrypted servers and computers; customer and development information may have been exposed.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/03/28/47363.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sumiwa-koun-ransomware-and-inaccessible-server-records-2022",
+    "title": "Sumiwa Koun — Ransomware and inaccessible server records",
+    "country": "Japan",
+    "published": "Aug 5, 2022",
+    "initialDisclosure": "Aug 5, 2022",
+    "releaseDate": "Aug 5, 2022",
+    "releaseSortDate": "2022-08-05",
+    "summary": "The port logistics company reported that ransomware encrypted server data and made it unavailable.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/08/15/48049.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "viax-hr-server-ransomware-2022",
+    "title": "Viax — HR server ransomware",
+    "country": "Japan",
+    "published": "Jun 1, 2022",
+    "initialDisclosure": "Jun 1, 2022",
+    "releaseDate": "Jun 1, 2022",
+    "releaseSortDate": "2022-06-01",
+    "summary": "A timekeeping and payroll server suffered unauthorized access and ransomware encryption.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/06/10/47713.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "panasonic-file-server-intrusion-2021",
+    "title": "Panasonic — File server intrusion",
+    "country": "Japan",
+    "published": "Nov 26, 2021",
+    "initialDisclosure": "Nov 26, 2021",
+    "releaseDate": "Nov 26, 2021",
+    "releaseSortDate": "2021-11-26",
+    "summary": "Panasonic disclosed unauthorized access to a file server. Subsequent investigation identified internship applicant information among the affected files.",
+    "risk": "Unauthorized access can compromise information confidentiality, integrity and availability.",
+    "actions": [
+      "Patch internet-facing systems and restrict administrative access.",
+      "Monitor security logs and investigate unauthorized changes.",
+      "Contain affected systems, assess exposed information and follow incident-response procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/06/08/47703.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "yagami-medical-equipment-supplier-ransomware-2021",
+    "title": "Yagami — Medical equipment supplier ransomware",
+    "country": "Japan",
+    "published": "Sep 1, 2021",
+    "initialDisclosure": "Sep 1, 2021",
+    "releaseDate": "Sep 1, 2021",
+    "releaseSortDate": "2021-09-01",
+    "summary": "The medical equipment supplier shut down servers after unauthorized access and began recovery.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/09/06/46249.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nippon-concrete-industries-ransomware-and-unrecoverable-servers-2023",
+    "title": "Nippon Concrete Industries — Ransomware and unrecoverable servers",
+    "country": "Japan",
+    "published": "May 9, 2023",
+    "initialDisclosure": "May 9, 2023",
+    "releaseDate": "May 9, 2023",
+    "releaseSortDate": "2023-05-09",
+    "summary": "The company disclosed ransomware encryption. The July investigation report said 11 servers could not be decrypted.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/05/16/49364.html"
+      },
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/07/13/49671.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nihonsakari-ransomware-and-possible-card-exposure-2022",
+    "title": "Nihonsakari — Ransomware and possible card exposure",
+    "country": "Japan",
+    "published": "Sep 20, 2022",
+    "initialDisclosure": "Sep 20, 2022",
+    "releaseDate": "Sep 20, 2022",
+    "releaseSortDate": "2022-09-20",
+    "summary": "The sake maker disclosed server intrusion; its later investigation found potential card information exposure.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/04/06/49174.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "audio-technica-ransomware-and-service-disruption-2023",
+    "title": "Audio-Technica — Ransomware and service disruption",
+    "country": "Japan",
+    "published": "Mar 7, 2023",
+    "initialDisclosure": "Mar 7, 2023",
+    "releaseDate": "Mar 7, 2023",
+    "releaseSortDate": "2023-03-07",
+    "summary": "The audio equipment manufacturer reported unauthorized access and possible leakage. Its telephone system was initially the only service restored.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/03/10/49044.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kaneda-internal-system-ransomware-2021",
+    "title": "Kaneda — Internal system ransomware",
+    "country": "Japan",
+    "published": "Jun 7, 2021",
+    "initialDisclosure": "Jun 7, 2021",
+    "releaseDate": "Jun 7, 2021",
+    "releaseSortDate": "2021-06-07",
+    "summary": "The supplier of food and cosmetic ingredients reported ransomware intrusion into its internal systems on June 2.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/06/10/45796.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "muto-medical-supplier-ransomware-2021",
+    "title": "Muto — Medical supplier ransomware",
+    "country": "Japan",
+    "published": "Aug 31, 2021",
+    "initialDisclosure": "Aug 31, 2021",
+    "releaseDate": "Aug 31, 2021",
+    "releaseSortDate": "2021-08-31",
+    "summary": "The medical services and equipment company disclosed server intrusion and began recovery efforts.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/09/03/46243.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "healthcare-isac-website-intrusion-and-file-tampering-2023",
+    "title": "Healthcare ISAC — Website intrusion and file tampering",
+    "country": "Japan",
+    "published": "Aug 7, 2023",
+    "initialDisclosure": "Aug 7, 2023",
+    "releaseDate": "Aug 7, 2023",
+    "releaseSortDate": "2023-08-07",
+    "summary": "The organization found unauthorized additions and alterations to files on its website.",
+    "risk": "Unauthorized access can compromise information confidentiality, integrity and availability.",
+    "actions": [
+      "Patch internet-facing systems and restrict administrative access.",
+      "Monitor security logs and investigate unauthorized changes.",
+      "Contain affected systems, assess exposed information and follow incident-response procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/08/17/49824.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gmb-suspected-ransomware-intrusion-2022",
+    "title": "GMB — Suspected ransomware intrusion",
+    "country": "Japan",
+    "published": "Mar 1, 2022",
+    "initialDisclosure": "Mar 1, 2022",
+    "releaseDate": "Mar 1, 2022",
+    "releaseSortDate": "2022-03-01",
+    "summary": "The automotive parts manufacturer reported server intrusion believed to involve ransomware; a later report described limited financial impact.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/05/25/47637.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "keisei-construction-server-ransomware-and-encryption-2022",
+    "title": "Keisei Construction — Server ransomware and encryption",
+    "country": "Japan",
+    "published": "Apr 18, 2022",
+    "initialDisclosure": "Apr 18, 2022",
+    "releaseDate": "Apr 18, 2022",
+    "releaseSortDate": "2022-04-18",
+    "summary": "The construction company disclosed unauthorized server access that encrypted some data.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/04/21/47496.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sanoh-industrial-u-s-subsidiary-ransomware-2022",
+    "title": "Sanoh Industrial — U.S. subsidiary ransomware",
+    "country": "Japan",
+    "published": "Mar 24, 2022",
+    "initialDisclosure": "Mar 24, 2022",
+    "releaseDate": "Mar 24, 2022",
+    "releaseSortDate": "2022-03-24",
+    "summary": "The Japanese automotive parts maker reported ransomware-like access to Sanoh America and possible information exposure.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/03/28/47361.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "okano-valve-group-cyberattack-2021",
+    "title": "Okano Valve — Group cyberattack",
+    "country": "Japan",
+    "published": "Apr 26, 2021",
+    "initialDisclosure": "Apr 26, 2021",
+    "releaseDate": "Apr 26, 2021",
+    "releaseSortDate": "2021-04-26",
+    "summary": "The industrial valve manufacturer disclosed a cyberattack on its group systems and later reported its investigation and preventive measures.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/06/21/45840.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "riken-ransomware-and-personal-data-leakage-2022",
+    "title": "Riken — Ransomware and personal data leakage",
+    "country": "Japan",
+    "published": "Jul 19, 2022",
+    "initialDisclosure": "Jul 19, 2022",
+    "releaseDate": "Jul 19, 2022",
+    "releaseSortDate": "2022-07-19",
+    "summary": "Riken disclosed unauthorized server access; the August 30 report confirmed exposure of about 6,000 personal information records.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/09/14/48188.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ntt-plala-ntt-logisco-logistics-contractor-intrusion-2021",
+    "title": "NTT Plala / NTT Logisco — Logistics contractor intrusion",
+    "country": "Japan",
+    "published": "Jul 2, 2021",
+    "initialDisclosure": "Jul 2, 2021",
+    "releaseDate": "Jul 2, 2021",
+    "releaseSortDate": "2021-07-02",
+    "summary": "NTT Plala disclosed potential personal data exposure after unauthorized access to its equipment delivery contractor, affecting a potentially large data set.",
+    "risk": "A supplier compromise can expose entrusted records or disrupt contracted services.",
+    "actions": [
+      "Define security, retention and incident-notification requirements in supplier agreements.",
+      "Limit supplier access to information necessary for the service.",
+      "Verify the supplier’s response, assess affected data and prepare continuity measures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/07/05/45912.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fuji-soft-internal-systems-intrusion-2023",
+    "title": "Fuji Soft — Internal systems intrusion",
+    "country": "Japan",
+    "published": "Sep 27, 2023",
+    "initialDisclosure": "Sep 27, 2023",
+    "releaseDate": "Sep 27, 2023",
+    "releaseSortDate": "2023-09-27",
+    "summary": "The software company reported compromised internal systems and assessed the impact as limited.",
+    "risk": "Unauthorized access can compromise information confidentiality, integrity and availability.",
+    "actions": [
+      "Patch internet-facing systems and restrict administrative access.",
+      "Monitor security logs and investigate unauthorized changes.",
+      "Contain affected systems, assess exposed information and follow incident-response procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/10/03/50021.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "idom-ransomware-and-potential-personal-data-access-2023",
+    "title": "IDOM — Ransomware and potential personal data access",
+    "country": "Japan",
+    "published": "Apr 3, 2023",
+    "initialDisclosure": "Apr 3, 2023",
+    "releaseDate": "Apr 3, 2023",
+    "releaseSortDate": "2023-04-03",
+    "summary": "The Gulliver used-car operator disclosed server intrusion and later could not rule out unauthorized viewing of personal data.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/06/09/49492.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "jaccs-ransomware-and-electronic-document-disruption-2023",
+    "title": "JACCS — Ransomware and electronic document disruption",
+    "country": "Japan",
+    "published": "Jul 28, 2023",
+    "initialDisclosure": "Jul 28, 2023",
+    "releaseDate": "Jul 28, 2023",
+    "releaseSortDate": "2023-07-28",
+    "summary": "The financial services company disclosed server intrusion and subsequently reported damage to electronic document service data.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/08/24/49858.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "restar-group-ransomware-and-information-leakage-2023",
+    "title": "Restar Group — Ransomware and information leakage",
+    "country": "Japan",
+    "published": "Dec 6, 2023",
+    "initialDisclosure": "Dec 6, 2023",
+    "releaseDate": "Dec 6, 2023",
+    "releaseSortDate": "2023-12-06",
+    "summary": "Unauthorized server access disrupted internal systems and customer shipments. Later disclosures confirmed further information leakage.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/12/20/50376.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nippn-group-cyberattack-and-system-encryption-2021",
+    "title": "Nippn — Group cyberattack and system encryption",
+    "country": "Japan",
+    "published": "Jul 9, 2021",
+    "initialDisclosure": "Jul 9, 2021",
+    "releaseDate": "Jul 9, 2021",
+    "releaseSortDate": "2021-07-09",
+    "summary": "The food company first disclosed an outage and later found encryption across core and data servers and possible corporate and personal information exposure.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/08/19/46145.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nittan-suspected-ransomware-and-server-outage-2022",
+    "title": "NITTAN — Suspected ransomware and server outage",
+    "country": "Japan",
+    "published": "Sep 13, 2022",
+    "initialDisclosure": "Sep 13, 2022",
+    "releaseDate": "Sep 13, 2022",
+    "releaseSortDate": "2022-09-13",
+    "summary": "The automotive component manufacturer disclosed unauthorized server access believed to involve ransomware and warned that restoration would take time.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/09/16/48206.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "jutech-container-manufacturer-ransomware-2023",
+    "title": "Jutech — Container manufacturer ransomware",
+    "country": "Japan",
+    "published": "Nov 8, 2023",
+    "initialDisclosure": "Nov 8, 2023",
+    "releaseDate": "Nov 8, 2023",
+    "releaseSortDate": "2023-11-08",
+    "summary": "The packaging manufacturer reported a ransomware attack and did not comply with the payment demand.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/11/16/50243.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "komori-corporation-u-s-subsidiary-ransomware-and-disclosure-2021",
+    "title": "Komori Corporation — U.S. subsidiary ransomware and disclosure",
+    "country": "Japan",
+    "published": "May 11, 2021",
+    "initialDisclosure": "May 11, 2021",
+    "releaseDate": "May 11, 2021",
+    "releaseSortDate": "2021-05-11",
+    "summary": "The printing equipment company reported unauthorized access at its U.S. subsidiary and confirmed publication of leaked files.",
+    "risk": "Ransomware may interrupt business operations, destroy accessible data and compromise confidential information.",
+    "actions": [
+      "Keep offline or immutable backups and test restoration.",
+      "Patch exposed systems, segment networks and protect remote access with multi-factor authentication.",
+      "Isolate affected systems promptly and follow incident-response and continuity procedures."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/05/17/45669.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "bioengineering-lab-email-account-intrusion-2021",
+    "title": "Bioengineering Lab — Email account intrusion",
+    "country": "Japan",
+    "published": "Mar 10, 2021",
+    "initialDisclosure": "Mar 10, 2021",
+    "releaseDate": "Mar 10, 2021",
+    "releaseSortDate": "2021-03-10",
+    "summary": "The company reported unauthorized access to an employee account, with about 2,500 emails exposed and spam sent.",
+    "risk": "A compromised account can expose stored correspondence and enable trusted impersonation.",
+    "actions": [
+      "Use multi-factor authentication and independently verify unexpected login prompts.",
+      "Monitor suspicious sign-ins, unusual sending and mailbox forwarding rules.",
+      "Revoke compromised credentials and sessions and investigate affected records."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/04/05/45462.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "harmonick-catalog-gift-store-card-exposure-2022",
+    "title": "Harmonick — Catalog gift store card exposure",
+    "country": "Japan",
+    "published": "Jul 13, 2022",
+    "initialDisclosure": "Jul 13, 2022",
+    "releaseDate": "Jul 13, 2022",
+    "releaseSortDate": "2022-07-13",
+    "summary": "Unauthorized access to the company’s catalog gift online store may have exposed payment card information for up to 28,700 people.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/07/15/47908.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "daito-diy-factory-business-payment-page-compromise-2022",
+    "title": "Daito — DIY Factory Business payment-page compromise",
+    "country": "Japan",
+    "published": "Aug 1, 2022",
+    "initialDisclosure": "Aug 1, 2022",
+    "releaseDate": "Aug 1, 2022",
+    "releaseSortDate": "2022-08-01",
+    "summary": "The company disclosed a breach of its business shopping site in which shoppers were directed to a fraudulent card entry page.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/08/04/48008.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gap-international-hair-bar-tokyo-online-payment-incident-2021",
+    "title": "Gap International — Hair Bar Tokyo online payment incident",
+    "country": "Japan",
+    "published": "Aug 18, 2021",
+    "initialDisclosure": "Aug 18, 2021",
+    "releaseDate": "Aug 18, 2021",
+    "releaseSortDate": "2021-08-18",
+    "summary": "The hair accessory shop operator reported possible exposure of 4,538 card records, including about 4,000 used for card validity checks.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/08/20/46158.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "oasis-coffee-online-coffee-store-card-exposure-2023",
+    "title": "Oasis Coffee — Online coffee store card exposure",
+    "country": "Japan",
+    "published": "Feb 28, 2023",
+    "initialDisclosure": "Feb 28, 2023",
+    "releaseDate": "Feb 28, 2023",
+    "releaseSortDate": "2023-02-28",
+    "summary": "The company disclosed unauthorized access to its coffee shopping site and reported 4,215 exposed card records.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/03/03/49004.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "minamoto-kitchoan-confectionery-online-shop-card-exposure-2022",
+    "title": "Minamoto Kitchoan — Confectionery online shop card exposure",
+    "country": "Japan",
+    "published": "May 24, 2022",
+    "initialDisclosure": "May 24, 2022",
+    "releaseDate": "May 24, 2022",
+    "releaseSortDate": "2022-05-24",
+    "summary": "Unauthorized access to the confectionery online shop potentially exposed card information for 14,127 customers.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/05/25/47641.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "machatt-apparel-online-store-card-exposure-2022",
+    "title": "MACHATT — Apparel online store card exposure",
+    "country": "Japan",
+    "published": "May 18, 2022",
+    "initialDisclosure": "May 18, 2022",
+    "releaseDate": "May 18, 2022",
+    "releaseSortDate": "2022-05-18",
+    "summary": "The apparel shop reported unauthorized access and potential exposure of payment card information for 16,093 people.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/05/20/47616.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "new-okubo-pasta-online-shop-card-exposure-2023",
+    "title": "New Okubo — Pasta online shop card exposure",
+    "country": "Japan",
+    "published": "Jun 13, 2023",
+    "initialDisclosure": "Jun 13, 2023",
+    "releaseDate": "Jun 13, 2023",
+    "releaseSortDate": "2023-06-13",
+    "summary": "The pasta manufacturer reported a breach of its online store involving card information for 1,830 customers.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/06/21/49550.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "candeal-design-pro-shop-takumi-card-exposure-2021",
+    "title": "Candeal Design — Pro Shop Takumi card exposure",
+    "country": "Japan",
+    "published": "Jul 20, 2021",
+    "initialDisclosure": "Jul 20, 2021",
+    "releaseDate": "Jul 20, 2021",
+    "releaseSortDate": "2021-07-20",
+    "summary": "The specialist repair-materials shop reported possible card information exposure spanning about two and a half years.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/07/21/46018.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "umano-chemical-container-former-online-shop-card-exposure-2022",
+    "title": "Umano Chemical Container — Former online shop card exposure",
+    "country": "Japan",
+    "published": "Jan 2022",
+    "initialDisclosure": "Jan 2022",
+    "releaseDate": "Jan 2022",
+    "releaseSortDate": "2022-01",
+    "summary": "The company disclosed unauthorized access to its former online shop and possible exposure of card information for 191 customers.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/01/14/46946.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "system-five-video-equipment-online-shop-card-exposure-2021",
+    "title": "System Five — Video equipment online shop card exposure",
+    "country": "Japan",
+    "published": "Jan 26, 2021",
+    "initialDisclosure": "Jan 26, 2021",
+    "releaseDate": "Jan 26, 2021",
+    "releaseSortDate": "2021-01-26",
+    "summary": "The video and audio equipment retailer reported unauthorized access and possible exposure of up to 3,812 card records.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/01/28/45108.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "flyway-birds-words-online-store-card-exposure-2022",
+    "title": "FLYWAY — Birds’ Words online store card exposure",
+    "country": "Japan",
+    "published": "Mar 7, 2022",
+    "initialDisclosure": "Mar 7, 2022",
+    "releaseDate": "Mar 7, 2022",
+    "releaseSortDate": "2022-03-07",
+    "summary": "The online household goods store reported potential exposure of payment card information for 2,763 customers.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/03/14/47295.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "vector-secondhand-fashion-store-data-breach-2022",
+    "title": "Vector — Secondhand fashion store data breach",
+    "country": "Japan",
+    "published": "Aug 20, 2022",
+    "initialDisclosure": "Aug 20, 2022",
+    "releaseDate": "Aug 20, 2022",
+    "releaseSortDate": "2022-08-20",
+    "summary": "The Vector Park online shop disclosed unauthorized access and payment card exposure after being contacted by police.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/08/22/48069.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "saito-saito-ham-online-shop-card-exposure-2023",
+    "title": "Saito — Saito Ham online shop card exposure",
+    "country": "Japan",
+    "published": "Jul 31, 2023",
+    "initialDisclosure": "Jul 31, 2023",
+    "releaseDate": "Jul 31, 2023",
+    "releaseSortDate": "2023-07-31",
+    "summary": "The company disclosed unauthorized access to its official online store and exposure of 4,034 card records.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/08/08/49789.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kanetaya-furniture-roomdeco-card-and-login-data-exposure-2021",
+    "title": "Kanetaya Furniture — ROOMDECO card and login data exposure",
+    "country": "Japan",
+    "published": "Oct 28, 2021",
+    "initialDisclosure": "Oct 28, 2021",
+    "releaseDate": "Oct 28, 2021",
+    "releaseSortDate": "2021-10-28",
+    "summary": "The furniture retailer reported unauthorized access to its online shop involving card information and login data.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/11/02/46574.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "casuca-jewelry-online-shop-card-exposure-2022",
+    "title": "CASUCA — Jewelry online shop card exposure",
+    "country": "Japan",
+    "published": "Sep 29, 2022",
+    "initialDisclosure": "Sep 29, 2022",
+    "releaseDate": "Sep 29, 2022",
+    "releaseSortDate": "2022-09-29",
+    "summary": "The accessories retailer reported a breach involving card information for 317 shoppers.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/10/07/48301.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tatsumura-textile-textile-online-shop-card-exposure-2021",
+    "title": "Tatsumura Textile — Textile online shop card exposure",
+    "country": "Japan",
+    "published": "Mar 11, 2021",
+    "initialDisclosure": "Mar 11, 2021",
+    "releaseDate": "Mar 11, 2021",
+    "releaseSortDate": "2021-03-11",
+    "summary": "The textile company reported unauthorized access and potential leakage of 941 card records.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/03/15/45337.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mount-haaf-japan-mhj-store-payment-card-exposure-2023",
+    "title": "Mount Haaf Japan — MHJ Store payment card exposure",
+    "country": "Japan",
+    "published": "Oct 11, 2023",
+    "initialDisclosure": "Oct 11, 2023",
+    "releaseDate": "Oct 11, 2023",
+    "releaseSortDate": "2023-10-11",
+    "summary": "The adult education provider reported intrusion into its online store and potential leakage of card information for 23,309 customers.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/10/20/50123.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "transic-first-trade-leather-goods-online-shop-card-exposure-2021",
+    "title": "TRANSIC / First Trade — Leather goods online shop card exposure",
+    "country": "Japan",
+    "published": "Jul 13, 2021",
+    "initialDisclosure": "Jul 13, 2021",
+    "releaseDate": "Jul 13, 2021",
+    "releaseSortDate": "2021-07-13",
+    "summary": "The operators reported potential card leakage affecting 1,074 customers after unauthorized access to their online store.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/07/15/45979.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "grant-mart-gr-outsourced-online-store-card-exposure-2021",
+    "title": "Grant Mart / GR — Outsourced online store card exposure",
+    "country": "Japan",
+    "published": "Sep 17, 2021",
+    "initialDisclosure": "Sep 17, 2021",
+    "releaseDate": "Sep 17, 2021",
+    "releaseSortDate": "2021-09-17",
+    "summary": "Grant Mart first reported unauthorized access to its shopping site in September and later reported investigation results involving a compromised service provider.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/11/18/46652.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tanax-motorcycle-accessories-online-shop-card-exposure-2021",
+    "title": "TANAX — Motorcycle accessories online shop card exposure",
+    "country": "Japan",
+    "published": "Oct 27, 2021",
+    "initialDisclosure": "Oct 27, 2021",
+    "releaseDate": "Oct 27, 2021",
+    "releaseSortDate": "2021-10-27",
+    "summary": "The company disclosed unauthorized access and possible leakage of card information, including 3-D Secure authentication details.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/10/29/46555.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "cosmos-pharmaceutical-online-store-card-exposure-2021",
+    "title": "Cosmos Pharmaceutical — Online store card exposure",
+    "country": "Japan",
+    "published": "Jul 12, 2021",
+    "initialDisclosure": "Jul 12, 2021",
+    "releaseDate": "Jul 12, 2021",
+    "releaseSortDate": "2021-07-12",
+    "summary": "The drugstore operator reported unauthorized access and possible leakage of 25,484 payment card records.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/07/14/45974.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kamei-proact-former-patrick-online-shop-compromise-2022",
+    "title": "Kamei Proact — Former PATRICK online shop compromise",
+    "country": "Japan",
+    "published": "Jul 7, 2022",
+    "initialDisclosure": "Jul 7, 2022",
+    "releaseDate": "Jul 7, 2022",
+    "releaseSortDate": "2022-07-07",
+    "summary": "The footwear retailer reported unauthorized access to its previous shopping site and possible exposure of credit card information.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/07/12/47886.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "reimei-r-mall-online-shop-card-exposure-2021",
+    "title": "Reimei — R Mall online shop card exposure",
+    "country": "Japan",
+    "published": "May 27, 2021",
+    "initialDisclosure": "May 27, 2021",
+    "releaseDate": "May 27, 2021",
+    "releaseSortDate": "2021-05-27",
+    "summary": "The beauty and wellness retailer disclosed unauthorized access and potential payment card leakage spanning about one year.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/05/31/45739.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kenko-ikiiki-club-health-foods-online-shop-card-exposure-2021",
+    "title": "Kenko Ikiiki Club — Health foods online shop card exposure",
+    "country": "Japan",
+    "published": "Mar 29, 2021",
+    "initialDisclosure": "Mar 29, 2021",
+    "releaseDate": "Mar 29, 2021",
+    "releaseSortDate": "2021-03-29",
+    "summary": "The health food retailer reported unauthorized access and possible leakage of roughly a year of payment information.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/03/31/45435.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "wacom-former-online-store-vulnerability-2022",
+    "title": "Wacom — Former online store vulnerability",
+    "country": "Japan",
+    "published": "Nov 21, 2022",
+    "initialDisclosure": "Nov 21, 2022",
+    "releaseDate": "Nov 21, 2022",
+    "releaseSortDate": "2022-11-21",
+    "summary": "Wacom disclosed card information exposure following unauthorized access exploiting a vulnerability in its former store system.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2022/11/24/48534.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "togyoku-doll-retailer-online-shop-card-exposure-2023",
+    "title": "Togyoku — Doll retailer online shop card exposure",
+    "country": "Japan",
+    "published": "Jul 25, 2023",
+    "initialDisclosure": "Jul 25, 2023",
+    "releaseDate": "Jul 25, 2023",
+    "releaseSortDate": "2023-07-25",
+    "summary": "The company disclosed possible payment card leakage; Credit Saison announced monitoring for fraudulent use.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2023/08/02/49757.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "endless-parts-club-online-payment-compromise-2021",
+    "title": "Endless — Parts Club online payment compromise",
+    "country": "Japan",
+    "published": "Nov 1, 2021",
+    "initialDisclosure": "Nov 1, 2021",
+    "releaseDate": "Nov 1, 2021",
+    "releaseSortDate": "2021-11-01",
+    "summary": "The accessories retailer reported possible card leakage after unauthorized network access and alteration of its online payment application.",
+    "risk": "Compromised online payment systems can expose card details and lead to fraudulent charges.",
+    "actions": [
+      "Monitor payment-page integrity, restrict administrative access and patch vulnerable components.",
+      "Contact the payment service provider promptly if suspicious activity is detected.",
+      "Customers should review card statements and promptly contact their issuer about unfamiliar charges."
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
+    "sources": [
+      {
+        "label": "ScanNetSecurity — Incident report (Japanese)",
+        "url": "https://scan.netsecurity.ne.jp/article/2021/11/04/46580.html"
+      }
+    ],
+    "addedAt": "2027-01-02T11:07:35.982Z",
+    "addedBy": "manual"
   }
 ];
 // Security Awareness uses non-YouTube references only.
