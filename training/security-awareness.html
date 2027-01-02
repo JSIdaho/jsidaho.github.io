@@ -83,8 +83,10 @@ main{max-width:1180px!important}
 header.page-header{position:sticky;top:0;z-index:20;background:var(--bg);padding:5px 0 6px;margin:0 0 8px!important;border-bottom:1px solid var(--line)}
 header.page-header h1{margin:0 0 7px!important}
 header.page-header .awareness-year-nav{margin:0!important;display:block;min-width:0}
-header.page-header .awareness-year-track{display:grid!important;grid-template-columns:repeat(14,minmax(48px,1fr))!important;grid-template-rows:repeat(2,47px);grid-auto-rows:47px;gap:4px;overflow-x:auto!important;overflow-y:hidden;padding:0 0 3px!important;overscroll-behavior-x:contain}
-header.page-header .awareness-year-button{height:47px!important;min-height:47px!important;min-width:48px!important;padding:3px 1px!important}
+header.page-header .awareness-year-track{display:grid!important;grid-template-columns:repeat(14,minmax(48px,1fr))!important;grid-template-rows:repeat(2,36px);grid-auto-rows:36px;gap:4px;max-width:1050px;margin-inline:auto;overflow-x:auto!important;overflow-y:hidden;padding:0 0 3px!important;overscroll-behavior-x:contain}
+header.page-header .awareness-year-button{height:36px!important;min-height:36px!important;min-width:48px!important;padding:1px!important}
+header.page-header .awareness-year-label{font-size:12px}
+@media(pointer:coarse){header.page-header .awareness-year-track{grid-template-rows:repeat(2,44px);grid-auto-rows:44px}header.page-header .awareness-year-button{height:44px!important;min-height:44px!important}}
 header.page-header .awareness-year-count{color:#b91c1c!important;font-size:11px!important;font-weight:700!important;opacity:1!important}
 header.page-header .awareness-year-button[aria-pressed="true"] .awareness-year-count{color:#fca5a5!important}
 .notice,.follow-up-item,.awareness-archive-index{scroll-margin-top:calc(var(--awareness-sticky-height,160px) + 10px)}
