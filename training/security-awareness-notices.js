@@ -7272,21 +7272,23 @@ window.addEventListener('hashchange',followHash);followHash();
     contentsButton.textContent='View All Contents';
     contentsButton.setAttribute('aria-controls','awareness-archive-index');
     contentsButton.setAttribute('aria-expanded',String(contentsOpen));
-    const matches=contentsOpen?cards.filter(card=>yearOf(card)>=1950&&yearOf(card)<=newestYear):cards.filter(card=>bucket(card)===year);
+    const matches=contentsOpen?cards:cards.filter(card=>bucket(card)===year);
     for(const card of cards)card.hidden=bucket(card)!==year||contentsOpen;
-    for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(key===year));
+    for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(!contentsOpen&&key===year));
     index.hidden=!contentsOpen||matches.length===0;
-    contentsButton.disabled=!cards.some(card=>yearOf(card)>=1950&&yearOf(card)<=newestYear);
+    contentsButton.disabled=cards.length===0;
     indexList.replaceChildren();
     if(!index.hidden){
-      indexHeading.textContent=newestYear+'–1950 — All Contents ('+matches.length+')';
+      indexHeading.textContent='All Contents ('+matches.length+')';
       const sorted=[...matches].sort((a,b)=>String(records.get(b.id)?.releaseSortDate||'').localeCompare(String(records.get(a.id)?.releaseSortDate||'')));
+      let previousYear=null;
       for(const card of sorted){
+        const group=bucket(card);
+        if(group!==previousYear){const divider=document.createElement('li');divider.className='awareness-index-year';const label=document.createElement('h3');label.textContent=group===2000?'2000 and older':Number.isFinite(group)?String(group):'Undated';divider.append(label);indexList.append(divider);previousYear=group;}
         const n=records.get(card.id);const li=document.createElement('li');
         const link=document.createElement('a');link.href='#'+encodeURIComponent(card.id);
-        const date=document.createElement('span');date.className='awareness-index-date';date.textContent=n.releaseDate||n.releaseSortDate||'';
         const title=document.createElement('span');title.textContent=n.title;
-        link.append(date,title);if(card===selectedCard)link.setAttribute('aria-current','location');
+        link.append(title);if(card===selectedCard)link.setAttribute('aria-current','location');
         link.addEventListener('click',event=>{event.preventDefault();select(bucket(card),{selectedCard:card});try{history.replaceState(null,'',link.href);}catch{}requestAnimationFrame(()=>{card.scrollIntoView({block:'start'});card.querySelector('h2')?.focus({preventScroll:true});});});
         li.append(link);indexList.append(li);
       }
