@@ -1,6 +1,151 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "weins-beds24-guest-data-breach",
+    "title": "WeIns / Beds24 — Guest Data Breach and Impersonation",
+    "country": "Japan",
+    "published": "Dec. 29, 2026",
+    "initialDisclosure": "Dec. 29, 2026",
+    "releaseDate": "Dec. 29, 2026",
+    "releaseSortDate": "2026-12-29",
+    "summary": "WeIns confirmed unauthorized access to two accommodation-management services and leakage of guest data, including contact details, passport numbers and booking-related information. Credit card data was not included; exposure of passport images remains under investigation. The company suspended the services, engaged external specialists and submitted a preliminary report to Japan’s Personal Information Protection Commission (PPC).",
+    "risk": "Fraudsters may impersonate hotels or booking platforms and exploit booking details to request payments.",
+    "actions": [
+      "Do not open links or make payments requested in unexpected booking messages.",
+      "Verify any request directly with the hotel or booking service through its official app or website.",
+      "If you have already entered card information or paid, contact your card issuer and police promptly."
+    ],
+    "sources": [
+      {
+        "label": "WeIns — Initial notice and PPC report (Japanese)",
+        "url": "https://co-reception.com/20261229-securityincident/"
+      }
+    ],
+    "relatedExercise": {
+      "id": "weins-hotel-booking-impersonation",
+      "label": "Hotel booking impersonation"
+    },
+    "followUps": [
+      {
+        "date": "2027-01-01",
+        "summary": "WeIns confirmed financial losses from messages impersonating accommodation providers or booking platforms, and identified additional affected reservations. Whether the fraudulent messages were linked to the breach remains under investigation.",
+        "sources": [
+          {
+            "label": "WeIns — Jan. 1 follow-up (Japanese)",
+            "url": "https://co-reception.com/%E3%80%90%E7%B6%9A%E5%A0%B1%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BA%8C%E6%AC%A1%E8%A2%AB%E5%AE%B3%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%8A/"
+          }
+        ],
+        "addedAt": "2027-01-02T00:28:05.159Z",
+        "addedBy": "manual"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T00:28:05.159Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "refasta-customer-data-breach-2026",
+    "title": "Refasta — Customer Data Breach",
+    "country": "Japan",
+    "published": "Dec. 31, 2026",
+    "initialDisclosure": "Dec. 31, 2026",
+    "releaseDate": "Dec. 31, 2026",
+    "releaseSortDate": "2026-12-31",
+    "summary": "Lounge Designers, operator of Refasta, disclosed unauthorized database access affecting up to 92,978 people. The company’s notice identified customer records, email records and purchase histories; the record counts overlap and should not be added together. Its report to Japan’s Personal Information Protection Commission (PPC) was made on Dec. 31.",
+    "risk": "Exposed contact and account information may enable targeted fraud or account misuse.",
+    "actions": [
+      "Change any reused passwords and enable multi-factor authentication where available.",
+      "Verify unexpected requests for payments or account details through official channels.",
+      "Restrict database access and audit service accounts."
+    ],
+    "sources": [
+      {
+        "label": "Refasta — Official notice and PPC report (Japanese)",
+        "url": "https://kinkaimasu.jp/information/detail/?id=1312"
+      }
+    ],
+    "followUps": [
+      {
+        "date": "2027-01-01",
+        "summary": "The company disclosed additional purchase-history fields and identified two previously unresolved login sources. It reported no evidence of misuse at that time.",
+        "sources": [
+          {
+            "label": "Refasta — Updated official notice (Japanese)",
+            "url": "https://kinkaimasu.jp/information/detail/?id=1312"
+          }
+        ],
+        "addedAt": "2027-01-02T00:28:05.159Z",
+        "addedBy": "manual"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T00:28:05.159Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kadokawa-ransomware-2024",
+    "title": "KADOKAWA — Ransomware and Data Leakage",
+    "country": "Japan",
+    "published": "June 8, 2024",
+    "initialDisclosure": "June 8, 2024",
+    "releaseDate": "June 8, 2024",
+    "releaseSortDate": "2024-06-08",
+    "summary": "A cyberattack disrupted KADOKAWA Group services including Niconico. The investigation confirmed ransomware and external leakage of 254,241 personal information records, including records associated with Dwango and schools. The company reported the results to Japan’s Personal Information Protection Commission (PPC) on Aug. 2, 2024. Stolen credentials were identified as a suspected root cause; the initial theft method was not established.",
+    "risk": "Compromised credentials can give attackers access to internal systems and expose sensitive data.",
+    "actions": [
+      "Report a suspected ransomware infection promptly to the Service Desk and isolate the affected device from the network.",
+      "Use multi-factor authentication, secure account management and tested offline backups.",
+      "Follow official notices and be cautious of unexpected messages claiming to offer support."
+    ],
+    "sources": [
+      {
+        "label": "KADOKAWA — Official ransomware data leakage announcement (Japanese)",
+        "url": "https://www.kadokawa.co.jp/topics/12088/"
+      },
+      {
+        "label": "KADOKAWA — 2024 integrated report, PPC report and response (Japanese)",
+        "url": "https://tp.kadokawa.co.jp/.assets/ir_integratedreport2024_ja.pdf#page=41"
+      }
+    ],
+    "relatedTrainingVideo": "ransomware",
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T00:28:05.159Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ly-corporation-line-data-breach-2023",
+    "title": "LY Corporation — LINE Data Leakage via Subcontractor",
+    "country": "Japan and global",
+    "published": "Nov. 27, 2023",
+    "initialDisclosure": "Nov. 27, 2023",
+    "releaseDate": "Nov. 27, 2023",
+    "releaseSortDate": "2023-11-27",
+    "summary": "Malware on a subcontractor employee’s computer in Korea enabled unauthorized access to LINE-related systems through a shared authentication environment. On Nov. 27, 2023, LY Corporation disclosed confirmed or possible exposure of user, business partner and personnel data, including 129,894 Japanese user records. Subsequent investigation revised the scope. The PPC received a report in December 2023 and issued a recommendation in March 2024.",
+    "risk": "Shared authentication and broad access between organizations can turn a supplier compromise into a wider breach.",
+    "actions": [
+      "Separate supplier and internal access; enforce multi-factor authentication and least privilege.",
+      "Review supplier security and monitor access from trusted networks.",
+      "Verify unexpected LINE messages through official channels."
+    ],
+    "sources": [
+      {
+        "label": "LY Corporation — Initial announcement (English)",
+        "url": "https://www.lycorp.co.jp/en/news/announcements/001003/"
+      },
+      {
+        "label": "LY Corporation — Final scope update (English)",
+        "url": "https://www.lycorp.co.jp/en/news/announcements/007715/"
+      },
+      {
+        "label": "PPC — Administrative response and received report (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/240327_shiryou-6-2.pdf#page=2"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T00:28:05.159Z",
+    "addedBy": "manual"
+  },
+  {
     "id": "honshu-shikoku-emergency-information-sharing-data-breach",
     "addedAt": "2027-01-01T08:08:00Z",
     "addedBy": "automatic",
@@ -3302,7 +3447,9 @@ function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('d
 // Order by the first verified public release date; incident and follow-up dates remain separate.
 const allNotices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
 // Exercise-only companion articles are rendered through the embedded API, not the main news list.
-const notices=allNotices.filter(n=>!n.id.startsWith('se-'));
+// Historical archive eligibility: verified direct PPC reporting and Japanese impact only.
+const legacyPpcConfirmed=new Set(['askul-ransomware-2025','asahi-group-ransomware-2025']);
+const notices=allNotices.filter(n=>{const year=Number(String(n.releaseSortDate||'').slice(0,4));return !n.id.startsWith('se-')&&(/\bJapan\b/i.test(n.country||'')||n.japanImpactConfirmed===true)&&year>=2000&&(year>=2026||n.ppcReportConfirmed===true||legacyPpcConfirmed.has(n.id));});
 /* Display-only summaries; original followUps remain unchanged for source links and history. */
 const followUpDigests={
   "estore-shopserve-dec-2026": [
@@ -3388,12 +3535,16 @@ articleIllustrations.set('tokium-invoice-upload-data-breach',{label:'Compromised
 articleIllustrations.set('mazda-authentication-system-possible-data-leak',{label:'Compromised authentication server and broken shield',index:5});
 articleIllustrations.set('honshu-shikoku-emergency-information-sharing-data-breach',{label:'Compromised emergency information system and broken shield',index:5});
 articleIllustrations.set('belc-arara-email-service-data-breach',{label:'Compromised email service and broken shield',index:5});
+articleIllustrations.set('weins-beds24-guest-data-breach',{label:'Guest data and protective shield',index:3});
+articleIllustrations.set('refasta-customer-data-breach-2026',{label:'Customer database security',index:5});
+articleIllustrations.set('kadokawa-ransomware-2024',{label:'Disrupted service',index:7});
+articleIllustrations.set('ly-corporation-line-data-breach-2023',{label:'Network and server security',index:5});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
 function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
-if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}appendFollowUps(article,n);return article;}
+if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}if(!embedded&&(n.relatedTrainingVideo==='ransomware'||/ransomware/i.test(n.title||''))){const video=el('section','related-exercise source-area');video.append(el('h3','','Related Awareness Training Video'));const a=el('a','','No. 1 — Ransomware');a.href='awareness-training.html#level-video-panel';video.append(a);article.append(video);}appendFollowUps(article,n);return article;}
 window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=allNotices.find(item=>item.id===id)||allNotices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
 if(!root)return;
 const cards=notices.map((n,i)=>render(n,i));root.replaceChildren(...cards);
@@ -3466,4 +3617,47 @@ setInterval(refreshOpen,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpen();});
 function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=allEntries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>{const target=document.getElementById(id);if(target){const details=target.closest('details');if(details)details.open=true;target.scrollIntoView({block:'start'});}});}
 window.addEventListener('hashchange',followHash);followHash();
+})();
+
+/* Public year archive: first release year; keep source records intact. */
+(() => {
+  'use strict';
+  const root=document.getElementById('notices');
+  if(!root)return;
+  const records=new Map((window.SECURITY_AWARENESS_NOTICES||[]).map(n=>[n.id,n]));
+  const cards=[...root.querySelectorAll('article.notice')];
+  const yearOf=card=>Number(String(records.get(card.id)?.releaseSortDate||'').slice(0,4));
+  const bucket=card=>yearOf(card)>=2026?2026:yearOf(card);
+  const nav=document.createElement('nav');nav.className='awareness-year-nav';nav.setAttribute('aria-label','Filter notices by publication year');
+  const track=document.createElement('div');track.className='awareness-year-track';track.setAttribute('role','group');track.setAttribute('aria-label','Publication years');
+  const arrow=(label,dir)=>{const b=document.createElement('button');b.type='button';b.className='awareness-year-arrow';b.setAttribute('aria-label',label);b.textContent=dir<0?'‹':'›';b.addEventListener('click',()=>track.scrollBy({left:dir*Math.max(120,track.clientWidth-70),behavior:'smooth'}));return b;};
+  const prev=arrow('Earlier in tab list',-1),next=arrow('Show older years',1);nav.append(prev,track,next);
+  const syncArrows=()=>{prev.disabled=track.scrollLeft<=1;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-1;};
+  track.addEventListener('scroll',syncArrows,{passive:true});window.addEventListener('resize',syncArrows);
+  const empty=document.createElement('p');empty.className='awareness-year-empty';empty.setAttribute('role','status');empty.hidden=true;root.append(empty);
+  let active=2026;const buttons=new Map();
+  function select(year,{reveal=false,clearHash=false}={}){
+    active=year;let count=0;
+    for(const card of cards){const visible=bucket(card)===year;card.hidden=!visible;if(visible)count++;}
+    for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(key===year));
+    empty.hidden=count>0;empty.textContent=count?'':year<2016?'The Personal Information Protection Commission (PPC) was established in 2016. No verified PPC-reported cases are listed for '+year+'.':'No verified PPC-reported cases are currently listed for '+year+'.';
+    if(clearHash&&location.hash)try{history.replaceState(null,'',location.pathname+location.search);}catch{}
+    if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
+    requestAnimationFrame(syncArrows);
+  }
+  for(let year=2026;year>=2000;year--){
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'2026 and later':String(year);b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
+  }
+  root.before(nav);
+  function revealHash(){
+    let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return false;}
+    const target=document.getElementById(id);const card=target?.closest('article.notice');
+    if(!card||!cards.includes(card))return false;
+    select(bucket(card),{reveal:true});
+    requestAnimationFrame(()=>{target.closest('details')?.setAttribute('open','');target.scrollIntoView({block:'start',behavior:'auto'});});return true;
+  }
+  if(!location.hash||!revealHash())select(2026);
+  window.addEventListener('hashchange',revealHash);
+  document.addEventListener('click',event=>{const link=event.target.closest?.('a.awareness-update-title');if(!link)return;const id=decodeURIComponent(link.hash.slice(1)),card=document.getElementById(id);if(card&&cards.includes(card))select(bucket(card),{reveal:true});},true);
 })();
