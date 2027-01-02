@@ -1,6 +1,36 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "google-gemini4-code-theft-2026",
+    "title": "Google — Gemini 4 Model Code Theft",
+    "country": "Global / United States",
+    "globalEducationRelevant": true,
+    "published": "Dec 29, 2026",
+    "initialDisclosure": "Dec 29, 2026",
+    "releaseDate": "Dec 29, 2026",
+    "releaseSortDate": "2026-12-29",
+    "eventDate": "Dec 24–25, 2026",
+    "summary": "Google disclosed that unauthorized access to a standalone cloud testing environment enabled an attacker to obtain copies of code associated with Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion involved an employee credential. Google blocked the access and reported no indication of model tampering, unauthorized access to customer or training data, or access to other models. Specific impact on Japan was not reported.",
+    "risk": "Compromised credentials and insufficiently protected AI development environments can expose valuable intellectual property and undermine trust in AI systems.",
+    "actions": [
+      "Apply least privilege and phishing-resistant MFA to access to AI development and testing environments.",
+      "Restrict and monitor access to model code, repositories and artifacts; investigate unusual downloads or transfers.",
+      "Isolate testing environments, revoke compromised credentials promptly and verify model integrity before release."
+    ],
+    "sources": [
+      {
+        "label": "Google official disclosure (English)",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "label": "Alphabet SEC Form 8-K filing (English)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm"
+      }
+    ],
+    "addedAt": "2027-01-02T03:18:21.935Z",
+    "addedBy": "manual"
+  },
+  {
     "id": "miura-overseas-group-intrusion-2025",
     "title": "MIURA — Overseas Group Company Intrusion and Domestic Service Disruption",
     "country": "Japan and overseas",
@@ -6558,7 +6588,7 @@ function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('d
 const allNotices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
 // Exercise-only companion articles are rendered through the embedded API, not the main news list.
 // Historical archive: verified sources, Japan impact, no PPC reporting prerequisite.
-const notices=allNotices.filter(n=>{const year=Number(String(n.releaseSortDate||'').slice(0,4));return !n.id.startsWith('se-')&&(/\bJapan\b/i.test(n.country||'')||n.japanImpactConfirmed===true)&&year>0;});
+const notices=allNotices.filter(n=>{const year=Number(String(n.releaseSortDate||'').slice(0,4));return !n.id.startsWith('se-')&&(/\bJapan\b/i.test(n.country||'')||n.japanImpactConfirmed===true||n.globalEducationRelevant===true)&&year>0;});
 /* Display-only summaries; original followUps remain unchanged for source links and history. */
 const followUpDigests={
   "estore-shopserve-dec-2026": [
@@ -6700,7 +6730,7 @@ const el=(tag,cls,value)=>{const node=document.createElement(tag);if(cls)node.cl
 const timestamp=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T/.test(v)&&Number.isFinite(Date.parse(v))?Date.parse(v):null;
 const ageLimit=48*60*60*1000;
 const isRecent=(time,now)=>time!==null&&time<=now&&now-time<ageLimit;
-const allEntries=[],controls=[];
+const allEntries=[],controls=[],revisionBadges=[];
 for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  const card=document.getElementById(n.id);
  if(!card||!card.classList.contains('notice'))continue;
@@ -6708,6 +6738,9 @@ for(const n of window.SECURITY_AWARENESS_NOTICES||[]){
  const added=timestamp(n.addedAt);
  if(added!==null)entries.push({kind:'New card',label:'NEW!',title:n.title,anchor:n.id,cardId:n.id,time:added,auto:n.addedBy==='automatic'});
  const updates=[...(n.followUps||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const revisedTime=Math.max(0,...updates.filter(f=>f.summary).map(f=>Math.max(timestamp(f.updatedAt)||0,timestamp(f.addedAt)||0)).filter(t=>t>0&&(added===null||t>added)));
+ const badge=el('span','notice-revised-marker','REVISED');badge.hidden=!isRecent(revisedTime,Date.now());
+ const meta=card.querySelector('.notice-meta');if(meta){meta.append(badge);revisionBadges.push({badge,time:revisedTime});}
  const rendered=card.querySelectorAll('.follow-up-item');
  updates.forEach((f,i)=>{
   if(!f.summary||!rendered[i])return;
@@ -6749,7 +6782,7 @@ function render({toggle,panel,list,entries}){
  list.replaceChildren(frag);
  if(!entries.length)list.append(el('li','','No recorded content updates.'));
 }
-function refreshOpen(){if(panel.open)render({toggle:controls[0],panel,list,entries});}
+function refreshOpen(){const now=Date.now();for(const {badge,time} of revisionBadges)badge.hidden=!isRecent(time,now);if(panel.open)render({toggle:controls[0],panel,list,entries});}
 setInterval(refreshOpen,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpen();});
 function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=allEntries.find(e=>e.anchor===id&&e.kind==='Follow-up');if(e)requestAnimationFrame(()=>{const target=document.getElementById(id);if(target){const details=target.closest('details');if(details)details.open=true;target.scrollIntoView({block:'start'});}});}
@@ -6773,15 +6806,18 @@ window.addEventListener('hashchange',followHash);followHash();
   const indexHeading=document.createElement('h2');indexHeading.id='awareness-archive-heading';
   const indexList=document.createElement('ul');index.append(indexHeading,indexList);root.before(index);
   const buttons=new Map();
-  const controls=document.createElement('div');controls.className='awareness-archive-controls';
-  const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.append(contentsButton);const titleRow=document.querySelector('.awareness-title-row');if(titleRow)titleRow.prepend(controls);else nav.prepend(controls);
+  const titleRow=document.querySelector('.awareness-title-row');
+  const controls=titleRow?.querySelector('.awareness-archive-controls')||document.createElement('div');controls.className='awareness-archive-controls';
+  const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.prepend(contentsButton);
+  if(!controls.querySelector('.awareness-category-back')){const home=document.createElement('a');home.className='notice-home awareness-category-back';home.href='../category-6-education/index.html';home.textContent='Go Home Category';controls.append(home);}
+  if(!controls.isConnected){if(titleRow)titleRow.prepend(controls);else nav.prepend(controls);}
   const recentYear=year=>year>=2027;
   const newestYear=Math.max(2027,...cards.map(bucket));
   let activeYear=2026,contentsOpen=false;
   contentsButton.addEventListener('click',()=>{if(recentYear(activeYear)){const update=cards.find(c=>bucket(c)===activeYear)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:true,clearHash:true});window.scrollTo({top:0,behavior:'auto'});});
   function select(year,{reveal=false,clearHash=false,selectedCard=null,showContents=false}={}){
     activeYear=year;contentsOpen=!recentYear(year)&&showContents;
-    contentsButton.textContent=recentYear(year)?'View Updates':'View Contents';
+    contentsButton.textContent=recentYear(year)?'View Updates':'View All Contents';
     contentsButton.setAttribute('aria-controls',recentYear(year)?'all-awareness-updates':'awareness-archive-index');
     contentsButton.setAttribute('aria-expanded',String(contentsOpen));
     const matches=cards.filter(card=>bucket(card)===year);
@@ -6810,12 +6846,7 @@ window.addEventListener('hashchange',followHash);followHash();
   for(const card of cards){
     if(recentYear(bucket(card)))continue;
     for(const control of card.querySelectorAll('.awareness-updates-toggle')){
-      const contents=control.cloneNode(false);
-      contents.textContent='View Contents';
-      contents.removeAttribute('aria-haspopup');
-      contents.setAttribute('aria-controls','awareness-archive-index');
-      contents.addEventListener('click',()=>{select(bucket(card),{showContents:true,clearHash:true});window.scrollTo({top:0,behavior:'auto'});});
-      control.replaceWith(contents);
+      control.remove();
     }
   }
   for(let year=newestYear;year>=2000;year--){
