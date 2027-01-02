@@ -1,6 +1,74 @@
 /* Fictional training scenarios; no real submissions. */
 window.EXERCISE_CASES = [
   {
+    "id": "weins-hotel-booking-impersonation",
+    "newSince": "2027-01-02T00:28:05.159Z",
+    "addedBy": "manual",
+    "sourceDiscovery": "WeIns official Jan. 1, 2027 follow-up confirms monetary losses from fraudulent messages impersonating hotels or booking services; link to data breach under investigation.",
+    "sourceFollowupUrls": [
+      "https://co-reception.com/%E3%80%90%E7%B6%9A%E5%A0%B1%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BA%8C%E6%AC%A1%E8%A2%AB%E5%AE%B3%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%8A/"
+    ],
+    "channel": "email",
+    "category": [
+      "Email · Hotel booking impersonation",
+      "Email · Hotel booking impersonation"
+    ],
+    "label": [
+      "Hotel booking verification",
+      "Hotel booking verification"
+    ],
+    "subject": [
+      "Action required: verify your hotel reservation",
+      "Action required: verify your hotel reservation"
+    ],
+    "name": [
+      "Aoi Stay Reservation Desk",
+      "Aoi Stay Reservation Desk"
+    ],
+    "email": "reservations@aoi-stay.invalid",
+    "replyTo": "reservations@aoi-stay.invalid",
+    "time": "09:15",
+    "phishing": true,
+    "body": [
+      [
+        "Thank you for your reservation in Kanazawa City. We need you to confirm your payment details to keep your booking.",
+        "Thank you for your reservation in Kanazawa City. We need you to confirm your payment details to keep your booking."
+      ],
+      [
+        "Please use the verification link. Do not reply with your card details.",
+        "Please use the verification link. Do not reply with your card details."
+      ]
+    ],
+    "signature": [
+      "Aoi Stay Reservation Desk",
+      "Aoi Stay Reservation Desk"
+    ],
+    "kind": "elementary",
+    "previewTitle": "Reservation verification",
+    "previewLines": [
+      "The sender claims to represent your accommodation and asks you to verify payment details through a message link.",
+      "The simulated page asks for card information. No real information is collected."
+    ],
+    "confirmLabel": "Verify my card",
+    "alert": "Payment details requested by an unverified sender!",
+    "explain": [
+      "Do not use links or make payments in unexpected reservation messages. Open the original booking app or contact the hotel through a number you independently verify. If you already entered payment information, contact your card issuer and police promptly. Report the suspicious message.",
+      "Do not use links or make payments in unexpected reservation messages. Open the original booking app or contact the hotel through a number you independently verify. If you already entered payment information, contact your card issuer and police promptly. Report the suspicious message."
+    ],
+    "clues": [],
+    "awarenessArticleId": "weins-beds24-guest-data-breach",
+    "relatedIncident": {
+      "title": "WeIns / Beds24 — Secondary fraud involving hotel and booking-site impersonation",
+      "date": "Jan. 1, 2027 (follow-up publication)",
+      "kind": "Confirmed impersonation fraud with financial losses; connection to breach under investigation",
+      "location": "Japan",
+      "summary": "WeIns confirmed that guests suffered financial loss after receiving suspicious messages that impersonated hotels or booking services. The relationship to the earlier unauthorized access remains under investigation.",
+      "relevance": "This simulated message teaches users to verify booking-related payment requests through independently accessed official channels.",
+      "sourceLabel": "WeIns — Official follow-up, Jan. 1, 2027",
+      "sourceUrl": "https://co-reception.com/%E3%80%90%E7%B6%9A%E5%A0%B1%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BA%8C%E6%AC%A1%E8%A2%AB%E5%AE%B3%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%8A/"
+    }
+  },
+  {
     "id": "digital-agency-mynaportal-phishing",
     "newSince": "2026-12-31T07:58:18Z",
     "addedBy": "automatic",
