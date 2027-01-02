@@ -6774,7 +6774,7 @@ window.addEventListener('hashchange',followHash);followHash();
   const indexList=document.createElement('ul');index.append(indexHeading,indexList);root.before(index);
   const buttons=new Map();
   const controls=document.createElement('div');controls.className='awareness-archive-controls';
-  const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.append(contentsButton);nav.append(controls);
+  const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.append(contentsButton);const titleRow=document.querySelector('.awareness-title-row');if(titleRow)titleRow.prepend(controls);else nav.prepend(controls);
   const recentYear=year=>year>=2027;
   const newestYear=Math.max(2027,...cards.map(bucket));
   let activeYear=2026,contentsOpen=false;
