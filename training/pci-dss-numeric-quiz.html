@@ -55,15 +55,14 @@ footer a{color:#806b3e}
 #quiz .feedback .reference{margin:6px 0;padding-top:0;border-top:0}
 
 /* Numbered quiz topics follow the Awareness Training selector layout. */
-.quiz-topic-switcher{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:12px 0 0}
-.quiz-topic-choice{min-width:0;min-height:40px;display:grid;align-content:center;gap:1px;padding:4px 6px;text-align:left;border:1px solid #d8dfe3;border-radius:5px;background:#fff;color:#263142;font:inherit}
-.quiz-topic-choice strong{font-size:12px;line-height:1.2;white-space:nowrap}
-.quiz-topic-choice span{font-size:10px;line-height:1.2;color:#596373}
+.quiz-topic-switcher{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin:8px 0 0;padding:5px 0}
+.quiz-topic-choice{min-width:0;min-height:42px;display:grid;align-content:center;gap:1px;padding:3px 4px;text-align:left;border:1px solid #d8dfe3;border-radius:4px;background:#fff;color:#263142;font:inherit}
+.quiz-topic-choice strong{font-size:11px;line-height:1.15;white-space:nowrap}
+.quiz-topic-choice span{font-size:10px;line-height:1.15;color:#596373;overflow-wrap:anywhere}
 .quiz-topic-choice[aria-current="page"]{background:#e8f6f1;border-color:#18776f;box-shadow:inset 0 0 0 1px #18776f;cursor:default}
 .quiz-topic-choice:disabled{background:#e9edf0;border-color:#d8dfe3;color:#75828c;opacity:1;cursor:not-allowed}
 .quiz-topic-choice:disabled span{color:#74808b}
-@media(max-width:900px){.quiz-topic-switcher{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media(max-width:420px){.quiz-topic-switcher{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.quiz-topic-switcher{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
 /* Keep question navigation visible at the bottom of the viewport, even with long explanations. */
 .quiz-navigation{position:sticky;bottom:0;z-index:5;background:#fff;border-top:1px solid var(--line);padding:10px 0 5px;flex-wrap:wrap;gap:8px;margin-top:14px}.quiz-navigation #next-hint{margin-right:auto;color:var(--muted);font-size:12px}.primary:disabled{opacity:.5;cursor:not-allowed}.primary:disabled:hover{background:var(--navy)}@media(max-width:600px){.quiz-navigation #next-hint{flex-basis:100%}.quiz-navigation{justify-content:flex-end}}
@@ -72,10 +71,9 @@ footer a{color:#806b3e}
 #quiz .quiz-navigation #next,#quiz .quiz-navigation>a.portfolio-back{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:160px!important;min-width:0!important;height:44px!important;min-height:44px!important;padding:8px 10px!important;border-radius:4px!important;font:600 14px/1.25 system-ui,sans-serif!important;text-align:center!important;white-space:normal!important;margin:0!important}
 @media(max-width:420px){#quiz .quiz-navigation #next,#quiz .quiz-navigation>a.portfolio-back{width:calc((100% - 8px)/2)!important;flex:1 1 0}}
 /* Keep the existing topic selector outside all quiz states and visible while scrolling through feedback. */
-.quiz-topic-switcher{position:sticky;top:0;z-index:10;background:var(--bg)}
-#question,#feedback,#result-heading{scroll-margin-top:56px}
-@media(max-width:900px){#question,#feedback,#result-heading{scroll-margin-top:104px}}
-@media(max-width:420px){#question,#feedback,#result-heading{scroll-margin-top:234px}}
+.quiz-topic-switcher{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:var(--bg);box-shadow:0 1px 0 var(--line)}
+#question,#feedback,#result-heading{scroll-margin-top:72px}
+@media(max-width:760px){#question,#feedback,#result-heading{scroll-margin-top:118px}}
 /* Topic learning goals match the compact roadmap used by other training pages. */
 .learning-roadmap{margin:12px 0 6px;border:1px solid var(--line);border-radius:6px;padding:8px 12px;background:#fff}.learning-roadmap summary{cursor:pointer;font-weight:650;font-size:14px;color:var(--ink)}.learning-roadmap ol{padding-left:20px;margin:9px 0 5px;list-style:none;font-size:13px;color:var(--muted)}.learning-roadmap li{padding:5px 0}.learning-roadmap p{font-size:12px;color:var(--muted);margin:5px 0}
 .quiz-level-title{margin:12px 0 0;padding:10px 15px;border-radius:5px;background:var(--navy);color:#fff;font:650 17px/1.3 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -87,7 +85,7 @@ footer a{color:#806b3e}
 <main>
 <header><div><h1>Awareness for Admin</h1></div><a class="portfolio-back" href="../category-6-education/index.html">Back to Category</a></header>
 
-<nav class="quiz-topic-switcher" aria-label="Awareness topics for administrators and developers"><button type="button" class="quiz-topic-choice" aria-current="page"><strong>▶ No. 1</strong><span>PCI DSS</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 2</strong><span>Ransomware Containment and Recovery</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 3</strong><span>Lost or Stolen Device Response</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 4</strong><span>Vulnerability and Patch Management</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 5</strong><span>Access Rights Management</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 6</strong><span>Security Logging and Monitoring</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 7</strong><span>Third-Party Access Management</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 8</strong><span>Backup and Restoration</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 9</strong><span>Cloud Service Continuity</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 10</strong><span>Secure Development and Deployment</span></button></nav>
+<nav class="quiz-topic-switcher" aria-label="Awareness topics for administrators and developers"><button type="button" class="quiz-topic-choice" aria-current="page"><strong>▶ No. 1</strong><span>PCI DSS</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 2</strong><span title="Ransomware Containment and Recovery">Ransomware</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 3</strong><span title="Lost or Stolen Device Response">Lost Devices</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 4</strong><span title="Vulnerability and Patch Management">Patch Mgmt</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 5</strong><span title="Access Rights Management">Access Rights</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 6</strong><span title="Security Logging and Monitoring">Log Monitoring</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 7</strong><span title="Third-Party Access Management">Vendor Access</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 8</strong><span title="Backup and Restoration">Backup &amp; Restore</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 9</strong><span title="Cloud Service Continuity">Cloud Continuity</span></button><button type="button" class="quiz-topic-choice" disabled><strong>No. 10</strong><span title="Secure Development and Deployment">Secure Dev &amp; Deploy</span></button></nav>
 <h2 class="quiz-level-title">Level 1: PCI DSS</h2>
 
 <noscript><p>JavaScript is required to take this quiz.</p></noscript>
