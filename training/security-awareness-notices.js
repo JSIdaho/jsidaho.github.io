@@ -193,7 +193,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "id": "exec-impersonation",
         "label": "Confidential report"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "mazda-authentication-system-possible-data-leak",
@@ -235,7 +236,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "id": "code",
         "label": "Helpdesk call"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "tokium-invoice-upload-data-breach",
@@ -277,7 +279,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "id": "cyber-records-trusted-business-chat",
         "label": "Trusted partner chat"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "aeon-net-supermarket-unauthorized-access",
@@ -413,7 +416,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: password reuse after a breach (Japanese)",
         "url": "https://www.ppc.go.jp/news/careful_information/pw_chuui/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "hama-gakuen-member-site-breach",
@@ -472,7 +476,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "addedAt": "2026-12-31T08:01:22Z",
         "addedBy": "automatic"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "springer-nature-cybersecurity-outage",
@@ -567,7 +572,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "id": "corporate-relief",
         "label": "Breach relief payment"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
@@ -783,7 +789,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "id": "code",
         "label": "Helpdesk call"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "estore-shopserve-dec-2026",
@@ -864,7 +871,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: responding to a supplier's data breach (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "2nd-street-checkout-payment-data-breach",
@@ -1067,7 +1075,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: personal data protection by cloud service providers (Japanese)",
         "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "unsupported-ios-mobile-banking",
@@ -1360,7 +1369,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: outsourced data breach reporting and supplier oversight (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "fake-executive-line-invitation",
@@ -1694,7 +1704,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       "2026-12-28",
       "Dec. 21–28, 2026",
       "The service remains suspended; Scala reported up to 28,299,546 records across eight clients (duplicates possible), with further forensic investigation planned. JACCS confirmed 32,622 leaked records including unfinished submissions and identity-document images, while Sompo Japan reported up to 11.62 million policyholder records and 960,000 survey text records, some potentially containing health information. These are separate client counts, not additional to Scala's total. No secondary harm had been confirmed. Minimize retained form data and incomplete submissions."
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "nhn-techorus-data-center-breach",
@@ -1748,7 +1759,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: least-privilege access and authorization testing (Japanese)",
         "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-18/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "digital-agency-gss-file-sharing-possible-leak",
@@ -1814,7 +1826,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: protection of personal information by administrative bodies (Japanese)",
         "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_administrative/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "prestige-roadside-assistance-breach",
@@ -1920,7 +1933,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: personal data protection by cloud service providers (Japanese)",
         "url": "https://www.ppc.go.jp/files/pdf/240325_alert_cloud_service_provider.pdf"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "belc-arara-email-service-data-breach",
@@ -1988,7 +2002,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "id": "corporate-relief",
         "label": "Breach relief payment"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "php-vulnerability-attacks-japan",
@@ -2180,7 +2195,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: outsourced data breach reporting and supplier oversight (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "fines-reservation-system-data-breach",
@@ -2238,7 +2254,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: outsourced data breach reporting and supplier oversight (Japanese)",
         "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q4/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "japan-publisher-ai-fabricated-citations",
@@ -2465,7 +2482,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: preventing and containing unauthorized access to personal data (Japanese)",
         "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "asahi-group-ransomware-2025",
@@ -2527,7 +2545,8 @@ window.SECURITY_AWARENESS_NOTICES = [
         "label": "PPC — Related guidance: preventing and containing unauthorized access to personal data (Japanese)",
         "url": "https://www.ppc.go.jp/all_faq_index/faq1-q10-7/"
       }
-    ]
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "apache-log4j-log4shell-japan",
@@ -3421,6 +3440,315 @@ window.SECURITY_AWARENESS_NOTICES = [
       "label": "Police investigation call"
     },
     "addedBy": "manual"
+  },
+  {
+    "id": "edogawa-health-check-data-leak-1994",
+    "title": "Edogawa Ward — Health Check Data Leak",
+    "country": "Japan",
+    "published": "Dec. 1994 (incident; initial public disclosure date not verified)",
+    "initialDisclosure": "Dec. 1994 (incident; initial public disclosure date not verified)",
+    "releaseDate": "Dec. 1994 (incident; initial public disclosure date not verified)",
+    "releaseSortDate": "1994-12",
+    "summary": "A 1999 Diet committee session described a December 1994 incident in which health-check data for approximately 80,000 people in Tokyo's Edogawa Ward reached a list broker. The available official record is retrospective.",
+    "risk": "Sensitive health information may be misused even when no network intrusion is involved.",
+    "actions": [
+      "Limit access to health information.",
+      "Control copying and transfers of personal data.",
+      "Report suspected unauthorized disclosure promptly."
+    ],
+    "sources": [
+      {
+        "label": "National Diet — Committee proceedings, Apr. 27, 1999 (Japanese)",
+        "url": "https://kokkai.ndl.go.jp/simple/detail?minId=114504720X01319990427"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "uji-resident-data-leak-1999",
+    "title": "Uji City — Resident Data Leak",
+    "country": "Japan",
+    "published": "Jun. 11, 1999 (verified city notice; earlier special issue referenced)",
+    "initialDisclosure": "Jun. 11, 1999 (verified city notice; earlier special issue referenced)",
+    "releaseDate": "Jun. 11, 1999 (verified city notice; earlier special issue referenced)",
+    "releaseSortDate": "1999-06-11",
+    "summary": "Uji City's official newsletter disclosed that a list containing resident information was advertised for sale online. The city identified the leaked file as part of its infant health-check system. JPCERT/CC later documented leakage of 217,617 resident records and the litigation that followed.",
+    "risk": "Contractor access and removable media can expose large volumes of personal data.",
+    "actions": [
+      "Restrict contractor access to necessary records.",
+      "Control and monitor removable media and data exports.",
+      "Escalate unauthorized copies or transfers."
+    ],
+    "sources": [
+      {
+        "label": "Uji City — Municipal newsletter, Jun. 11, 1999 (Japanese)",
+        "url": "https://www.city.uji.kyoto.jp/uploaded/attachment/2450.pdf#page=1"
+      },
+      {
+        "label": "JPCERT/CC — Historical case review (Japanese)",
+        "url": "https://www.jpcert.or.jp/wr/2007/wr071501.html"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "japan-government-website-defacement-2000",
+    "title": "Japan Government — Website Defacement",
+    "country": "Japan",
+    "published": "Jan. 24, 2000 (incident; first public disclosure date not independently verified)",
+    "initialDisclosure": "Jan. 24, 2000 (incident; first public disclosure date not independently verified)",
+    "releaseDate": "Jan. 24, 2000 (incident; first public disclosure date not independently verified)",
+    "releaseSortDate": "2000-01-24",
+    "summary": "The Science and Technology Agency's website was defaced on January 24, 2000. Other central government sites were affected that week; the government announced a specialist response team. JPCERT/CC retrospectively identifies this as an important early incident in Japan.",
+    "risk": "Public websites can lose integrity and public trust if unauthorized changes go unnoticed.",
+    "actions": [
+      "Harden web servers and restrict administrative access.",
+      "Monitor website integrity and investigate unexpected changes.",
+      "Maintain tested recovery procedures and incident escalation contacts."
+    ],
+    "sources": [
+      {
+        "label": "JPCERT/CC — History of central government website defacement (Japanese)",
+        "url": "https://www.jpcert.or.jp/tips/2007/wr071801.html"
+      },
+      {
+        "label": "The Japan Times — Government response, Jan. 26, 2000 (English)",
+        "url": "https://www.japantimes.co.jp/news/2000/01/26/national/government-to-set-up-antihacker-task-force/"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "yahoo-bb-data-leak-2004",
+    "title": "Yahoo! BB — Subscriber Data Leak",
+    "country": "Japan",
+    "published": "Jan. 23, 2004",
+    "initialDisclosure": "Jan. 23, 2004",
+    "releaseDate": "Jan. 23, 2004",
+    "releaseSortDate": "2004-01-23",
+    "summary": "SoftBank disclosed leakage of 242 customer records in January. In February the company confirmed a much larger breach involving approximately 4.5 million subscriber records, according to contemporaneous reporting. Names and contact details were affected; the initial investigation did not identify the leakage route.",
+    "risk": "Customer data can be used for impersonation, extortion and fraudulent contact.",
+    "actions": [
+      "Enforce least privilege and audit data exports.",
+      "Closely supervise service providers with access to subscriber data.",
+      "Verify unexpected requests through independent channels."
+    ],
+    "sources": [
+      {
+        "label": "SoftBank — Initial disclosure (Japanese)",
+        "url": "https://www.softbank.jp/corp/group/sbb/news/press/2004/20040123_01/"
+      },
+      {
+        "label": "The Japan Times — Expanded findings (English)",
+        "url": "https://www.japantimes.co.jp/news/2004/02/28/business/softbank-offers-500-yen-to-yahoo-bb-users-confirms-data-leak-on-millions/"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sony-psn-data-breach-2011",
+    "title": "Sony PlayStation Network — Unauthorized Access",
+    "country": "Japan",
+    "published": "Apr. 26, 2011",
+    "initialDisclosure": "Apr. 26, 2011",
+    "releaseDate": "Apr. 26, 2011",
+    "releaseSortDate": "2011-04-26",
+    "summary": "Sony announced that account information was compromised following unauthorized access to PlayStation Network and Qriocity. Service was suspended; Japanese services fully resumed on July 6 after investigations and security measures.",
+    "risk": "Compromised account data and service outages can affect users across countries.",
+    "actions": [
+      "Use unique passwords for each service.",
+      "Change affected credentials using official channels.",
+      "Monitor accounts and be cautious of messages claiming to offer account recovery."
+    ],
+    "sources": [
+      {
+        "label": "PlayStation — Data compromise notice (English)",
+        "url": "https://blog.playstation.com/2011/04/26/update-on-playstation-network-and-qriocity/"
+      },
+      {
+        "label": "Sony — Japan service restoration (Japanese)",
+        "url": "https://www.sony.com/ja/SonyInfo/News/Press/201107/11-0704/"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "benesse-data-leak-2014",
+    "title": "Benesse — Contractor and Customer Data Leak",
+    "country": "Japan",
+    "published": "Jul. 9, 2014",
+    "initialDisclosure": "Jul. 9, 2014",
+    "releaseDate": "Jul. 9, 2014",
+    "releaseSortDate": "2014-07-09",
+    "summary": "Benesse disclosed leakage of customer information. METI's subsequent review described the arrest of a systems engineer assigned to a contractor responsible for system maintenance. The company established an external investigation committee.",
+    "risk": "Excessive access and weak data-export controls can expose customer and children's information.",
+    "actions": [
+      "Grant contractor access only for approved duties.",
+      "Monitor and restrict bulk exports.",
+      "Remove access promptly when assignments end."
+    ],
+    "sources": [
+      {
+        "label": "Benesse — Investigation committee announcement referencing Jul. 9 disclosure (Japanese)",
+        "url": "https://www.benesse.co.jp/customer/dl/incident_20140715_release.pdf#page=1"
+      },
+      {
+        "label": "METI — Incident and regulatory response (Japanese)",
+        "url": "https://www.cao.go.jp/consumer/iinkai/2014/169/doc/140819_shiryou1_1.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "japan-pension-service-breach-2015",
+    "title": "Japan Pension Service — Malicious Email and Data Leak",
+    "country": "Japan",
+    "published": "Jun. 1, 2015",
+    "initialDisclosure": "Jun. 1, 2015",
+    "releaseDate": "Jun. 1, 2015",
+    "releaseSortDate": "2015-06-01",
+    "summary": "The Japan Pension Service reported that malware delivered through an email attachment enabled unauthorized access and leakage of approximately 1.25 million personal information records. Affected records included pension numbers and other identifying details.",
+    "risk": "Opening malicious attachments can compromise workplace devices and sensitive records.",
+    "actions": [
+      "Verify unexpected attachments with the sender independently.",
+      "Report suspected malware immediately and follow incident procedures.",
+      "Restrict sensitive data access and monitor unusual transfers."
+    ],
+    "sources": [
+      {
+        "label": "Japan Pension Service / MHLW — Initial announcement (Japanese)",
+        "url": "https://www.mhlw.go.jp/kinkyu/dl/houdouhappyou_jps_150601-01.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual",
+    "relatedExercise": {
+      "id": "pension-malicious-attachment-2015",
+      "label": "Unexpected work email attachment"
+    }
+  },
+  {
+    "id": "jtb-targeted-email-2016",
+    "title": "JTB — Targeted Email and Possible Data Leak",
+    "country": "Japan",
+    "published": "Jun. 14, 2016",
+    "initialDisclosure": "Jun. 14, 2016",
+    "releaseDate": "Jun. 14, 2016",
+    "releaseSortDate": "2016-06-14",
+    "summary": "JTB announced possible exposure of customer information after a targeted email attack against an online travel subsidiary. A PPC-commissioned historical study describes possible exposure of information for approximately 6.79 million people. Actual exfiltration was not established in the initial notice.",
+    "risk": "A message posing as a business partner can introduce malware and expose travel data.",
+    "actions": [
+      "Independently verify unexpected business attachments.",
+      "Report suspicious messages rather than opening files.",
+      "Treat messages claiming to offer breach compensation with caution."
+    ],
+    "sources": [
+      {
+        "label": "PPC — Historical study of privacy issues (Japanese)",
+        "url": "https://www.ppc.go.jp/files/pdf/shuyoukadai_report_R0512.pdf#page=21"
+      },
+      {
+        "label": "Tokyo Metropolitan Government — Consumer warning (Japanese)",
+        "url": "https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/kinkyu/160615.html"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual",
+    "relatedExercise": {
+      "id": "pension-malicious-attachment-2015",
+      "label": "Unexpected work email attachment"
+    }
+  },
+  {
+    "id": "coincheck-crypto-theft-2018",
+    "title": "Coincheck — Cryptocurrency Theft",
+    "country": "Japan",
+    "published": "Jan. 26, 2018",
+    "initialDisclosure": "Jan. 26, 2018",
+    "releaseDate": "Jan. 26, 2018",
+    "releaseSortDate": "2018-01-26",
+    "summary": "Coincheck announced service restrictions after unauthorized transfer of cryptocurrency. Japan's Financial Services Agency documented the loss of 523 million XEM, worth approximately JPY 58 billion at the time, and issued a business improvement order.",
+    "risk": "Online custody of valuable digital assets and compromised keys can cause major financial losses.",
+    "actions": [
+      "Limit exposure of private keys and segregate custody systems.",
+      "Monitor and independently approve unusual transfers.",
+      "Review custody controls before entrusting assets to a provider."
+    ],
+    "sources": [
+      {
+        "label": "Coincheck — Initial service restriction (Japanese)",
+        "url": "https://corporate.coincheck.com/press/nNL0aLUT"
+      },
+      {
+        "label": "FSA — Incident and regulatory actions (Japanese)",
+        "url": "https://www.fsa.go.jp/access/29/175a.html"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "seven-pay-account-takeover-2019",
+    "title": "7pay — Unauthorized Account Access",
+    "country": "Japan",
+    "published": "Jul. 4, 2019",
+    "initialDisclosure": "Jul. 4, 2019",
+    "releaseDate": "Jul. 4, 2019",
+    "releaseSortDate": "2019-07-04",
+    "summary": "Seven & i disclosed unauthorized access to customers' 7pay accounts; perpetrators impersonated users and charged registered payment cards, then made purchases. Charging and new registrations were suspended.",
+    "risk": "Account takeover can lead directly to unauthorized payments.",
+    "actions": [
+      "Use unique passwords and available multi-factor authentication.",
+      "Check payment notifications and report unknown charges quickly.",
+      "Design payment services with secure authentication and transaction monitoring."
+    ],
+    "sources": [
+      {
+        "label": "Seven & i — First incident disclosure (Japanese)",
+        "url": "https://www.sej.co.jp/company/important/20190704.html"
+      },
+      {
+        "label": "Seven & i — Initial announcement PDF (Japanese)",
+        "url": "https://www.7andi.com/library/dbps_data/_template_/_res/news/2019/20190704_01.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-hospital-ransomware-2022",
+    "title": "Osaka General Medical Center — Ransomware",
+    "country": "Japan",
+    "published": "Oct. 31, 2022",
+    "initialDisclosure": "Oct. 31, 2022",
+    "releaseDate": "Oct. 31, 2022",
+    "releaseSortDate": "2022-10-31",
+    "summary": "A ransomware attack disabled electronic medical records and other systems at Osaka General Medical Center, forcing major restrictions on medical services. The hospital used paper records and later published investigation findings.",
+    "risk": "Loss of clinical systems can disrupt patient care and critical business services.",
+    "actions": [
+      "Maintain isolated, tested backups and recovery plans.",
+      "Practice continuity procedures, including manual alternatives.",
+      "Report system anomalies quickly and follow approved response procedures."
+    ],
+    "sources": [
+      {
+        "label": "Hospital — Initial patient notice (Japanese)",
+        "url": "https://www.gh.opho.jp/pdf/obstacle20221031.pdf#page=1"
+      },
+      {
+        "label": "Hospital — Investigation report (Japanese)",
+        "url": "https://www.gh.opho.jp/incident/1.html"
+      }
+    ],
+    "addedAt": "2027-01-02T00:44:16.350Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "ransomware"
   }
 ];
 // Security Awareness uses non-YouTube references only.
@@ -3447,9 +3775,8 @@ function securityTopicDiagram(v){const f=el('figure','figure');const panel=el('d
 // Order by the first verified public release date; incident and follow-up dates remain separate.
 const allNotices=[...window.SECURITY_AWARENESS_NOTICES].filter(n=>n.id!=='tower-records-online-data-breach').sort((a,b)=>String(b.releaseSortDate||'').localeCompare(String(a.releaseSortDate||'')));
 // Exercise-only companion articles are rendered through the embedded API, not the main news list.
-// Historical archive eligibility: verified direct PPC reporting and Japanese impact only.
-const legacyPpcConfirmed=new Set(['askul-ransomware-2025','asahi-group-ransomware-2025']);
-const notices=allNotices.filter(n=>{const year=Number(String(n.releaseSortDate||'').slice(0,4));return !n.id.startsWith('se-')&&(/\bJapan\b/i.test(n.country||'')||n.japanImpactConfirmed===true)&&year>=2000&&(year>=2026||n.ppcReportConfirmed===true||legacyPpcConfirmed.has(n.id));});
+// Historical archive: verified sources, Japan impact, no PPC reporting prerequisite.
+const notices=allNotices.filter(n=>{const year=Number(String(n.releaseSortDate||'').slice(0,4));return !n.id.startsWith('se-')&&(/\bJapan\b/i.test(n.country||'')||n.japanImpactConfirmed===true)&&year>0;});
 /* Display-only summaries; original followUps remain unchanged for source links and history. */
 const followUpDigests={
   "estore-shopserve-dec-2026": [
@@ -3539,10 +3866,21 @@ articleIllustrations.set('weins-beds24-guest-data-breach',{label:'Guest data and
 articleIllustrations.set('refasta-customer-data-breach-2026',{label:'Customer database security',index:5});
 articleIllustrations.set('kadokawa-ransomware-2024',{label:'Disrupted service',index:7});
 articleIllustrations.set('ly-corporation-line-data-breach-2023',{label:'Network and server security',index:5});
+articleIllustrations.set("edogawa-health-check-data-leak-1994",{label:'Security incident illustration',index:3});
+articleIllustrations.set("uji-resident-data-leak-1999",{label:'Security incident illustration',index:3});
+articleIllustrations.set("japan-government-website-defacement-2000",{label:'Security incident illustration',index:5});
+articleIllustrations.set("yahoo-bb-data-leak-2004",{label:'Security incident illustration',index:3});
+articleIllustrations.set("sony-psn-data-breach-2011",{label:'Security incident illustration',index:5});
+articleIllustrations.set("benesse-data-leak-2014",{label:'Security incident illustration',index:3});
+articleIllustrations.set("japan-pension-service-breach-2015",{label:'Security incident illustration',index:4});
+articleIllustrations.set("jtb-targeted-email-2016",{label:'Security incident illustration',index:4});
+articleIllustrations.set("coincheck-crypto-theft-2018",{label:'Security incident illustration',index:1});
+articleIllustrations.set("seven-pay-account-takeover-2019",{label:'Security incident illustration',index:1});
+articleIllustrations.set("osaka-hospital-ransomware-2022",{label:'Security incident illustration',index:7});
 function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
-function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
+function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));if(n.ppcReportConfirmed===true&&!embedded){const ppc=el('span','ppc-report-icon','PPC');ppc.title='Reported to Japan’s Personal Information Protection Commission';ppc.setAttribute('aria-label','Confirmed PPC report');meta.append(ppc);}const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
 const exercises=[...new Map([n.relatedExercise,...(Array.isArray(n.relatedExercises)?n.relatedExercises:[])].filter(e=>e?.id&&e?.label).map(e=>[e.id,e])).values()];
 if(!embedded&&exercises.length){const related=el('section','related-exercise source-area');related.append(el('h3','','Related references for awareness'));const links=el('ul','source-list');for(const e of exercises){const link=el('a','','Social Engineering — '+e.label);link.href='social-engineering-exercise.html?case='+encodeURIComponent(e.id);const li=el('li','');li.append(link);links.append(li);}related.append(links);article.append(related);}if(!embedded&&(n.relatedTrainingVideo==='ransomware'||/ransomware/i.test(n.title||''))){const video=el('section','related-exercise source-area');video.append(el('h3','','Related Awareness Training Video'));const a=el('a','','No. 1 — Ransomware');a.href='awareness-training.html#level-video-panel';video.append(a);article.append(video);}appendFollowUps(article,n);return article;}
 window.renderSecurityAwarenessArticle=(id,caseId)=>{const n=allNotices.find(item=>item.id===id)||allNotices.find(item=>item.relatedExercise?.id===caseId);return n?render(n,0,{embedded:true}):null;};
@@ -3627,7 +3965,7 @@ window.addEventListener('hashchange',followHash);followHash();
   const records=new Map((window.SECURITY_AWARENESS_NOTICES||[]).map(n=>[n.id,n]));
   const cards=[...root.querySelectorAll('article.notice')];
   const yearOf=card=>Number(String(records.get(card.id)?.releaseSortDate||'').slice(0,4));
-  const bucket=card=>yearOf(card)>=2026?2026:yearOf(card);
+  const bucket=card=>yearOf(card)>=2026?2026:yearOf(card)<=1999?1999:yearOf(card);
   const nav=document.createElement('nav');nav.className='awareness-year-nav';nav.setAttribute('aria-label','Filter notices by publication year');
   const track=document.createElement('div');track.className='awareness-year-track';track.setAttribute('role','group');track.setAttribute('aria-label','Publication years');
   const arrow=(label,dir)=>{const b=document.createElement('button');b.type='button';b.className='awareness-year-arrow';b.setAttribute('aria-label',label);b.textContent=dir<0?'‹':'›';b.addEventListener('click',()=>track.scrollBy({left:dir*Math.max(120,track.clientWidth-70),behavior:'smooth'}));return b;};
@@ -3640,14 +3978,14 @@ window.addEventListener('hashchange',followHash);followHash();
     active=year;let count=0;
     for(const card of cards){const visible=bucket(card)===year;card.hidden=!visible;if(visible)count++;}
     for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(key===year));
-    empty.hidden=count>0;empty.textContent=count?'':year<2016?'The Personal Information Protection Commission (PPC) was established in 2016. No verified PPC-reported cases are listed for '+year+'.':'No verified PPC-reported cases are currently listed for '+year+'.';
+    empty.hidden=count>0;empty.textContent=count?'':'No verified incidents are currently listed for '+(year===1999?'1999 and earlier':year)+'.';
     if(clearHash&&location.hash)try{history.replaceState(null,'',location.pathname+location.search);}catch{}
     if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
     requestAnimationFrame(syncArrows);
   }
-  for(let year=2026;year>=2000;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'2026 and later':String(year);b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
-    b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
+  for(let year=2026;year>=1999;year--){
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'2026 and later':year===1999?'1999 and earlier':String(year);b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+    const offset=2026-year;b.style.gridRow=String(Math.floor(offset/14)+1);b.style.gridColumn=String(offset%14+1);b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
   }
   root.before(nav);
   function revealHash(){
