@@ -16,6 +16,64 @@ for(const [id,title] of [["level-video","Awareness Training"]]){
  play.addEventListener("click",()=>{if(v.paused||v.ended)v.play().catch(()=>{sync();document.getElementById("awareness-playback-status").hidden=false});else v.pause()});
  v.addEventListener("error",()=>{document.getElementById("awareness-playback-status").hidden=false});v.addEventListener("playing",()=>{document.getElementById("awareness-playback-status").hidden=true});
  for(const evt of ["play","pause","ended","emptied"])v.addEventListener(evt,sync);sync();
+
+ // The existing player serves each published topic; unpublished topics stay disabled.
+ const published={
+  1:{title:"Ransomware",src:"video-direct/awareness-video-1-device-removed.mp4"},
+  2:{title:"Laptop Theft in a Cafeteria",playlist:"video-direct/awareness-video-2-laptop-theft/index.m3u8"}
+ };
+ const topicButtons=[...document.querySelectorAll(".awareness-number-switcher [data-topic]")];
+ const status=document.getElementById("awareness-playback-status");
+ const heading=row.querySelector("h2");
+ let current=1, generation=0, objectURL=null;
+ const mime='video/mp4; codecs="avc1.4d401f, mp4a.40.2"';
+ function releaseURL(){if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null;}}
+ async function switchSource(t){
+  const token=++generation;
+  v.pause();v.removeAttribute("src");v.load();releaseURL();
+  if(t.src){v.src=t.src;v.load();return;}
+  const playlist=new URL(t.playlist,location.href);
+  const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error("Video segment unavailable: "+r.status);return r};
+  const manifest=async()=>{const txt=await(await get(playlist)).text();const init=txt.match(/#EXT-X-MAP:URI="([^"]+)"/);if(!init)throw Error("Video initialization missing");return [new URL(init[1],playlist),...txt.split(/\r?\n/).filter(x=>x.trim()&&!x.startsWith("#")).map(x=>new URL(x.trim(),playlist))]};
+  async function fallback(){
+   if(token!==generation)return;
+   try{const files=await manifest();const data=await Promise.all(files.map(async f=>(await get(f)).arrayBuffer()));
+    if(token!==generation)return;const autoplay=!v.paused;releaseURL();objectURL=URL.createObjectURL(new Blob(data,{type:"video/mp4"}));v.src=objectURL;v.load();status.hidden=true;if(autoplay)v.play().catch(()=>{});
+   }catch(e){if(token===generation)status.hidden=false;}
+  }
+  if(v.canPlayType("application/vnd.apple.mpegurl")){
+   v.addEventListener("error",()=>{if(token===generation)fallback();},{once:true});
+   v.src=playlist.href;v.load();return;
+  }
+  if(!window.MediaSource||!MediaSource.isTypeSupported(mime)){fallback();return;}
+  const ms=new MediaSource();objectURL=URL.createObjectURL(ms);v.src=objectURL;
+  ms.addEventListener("sourceopen",async()=>{
+   try{const sb=ms.addSourceBuffer(mime);
+    for(const f of await manifest()){
+     if(token!==generation)return;
+     const bytes=await(await get(f)).arrayBuffer();if(token!==generation)return;
+     await new Promise((resolve,reject)=>{const done=()=>{sb.removeEventListener("error",fail);resolve();};const fail=()=>{sb.removeEventListener("updateend",done);reject(Error("Segment append failed"));};sb.addEventListener("updateend",done,{once:true});sb.addEventListener("error",fail,{once:true});sb.appendBuffer(bytes);});
+    }
+    if(token===generation&&ms.readyState==="open")ms.endOfStream();
+   }catch(e){if(token===generation)fallback();}
+  },{once:true});
+ }
+ function selectTopic(n,updateURL=true){
+  const t=published[n];if(!t)return;
+  if(n!==current){current=n;switchSource(t);}
+  heading.textContent="No. "+n+" — "+t.title;
+  v.setAttribute("aria-label","Awareness Training — "+t.title);
+  v.parentElement.setAttribute("aria-label",t.title+" awareness training");
+  status.hidden=true;
+  for(const button of topicButtons){
+   const selected=Number(button.dataset.topic)===n;
+   if(selected)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");
+   button.querySelector("strong").textContent=(selected?"▶ ":"")+"No. "+button.dataset.topic;
+  }
+  if(updateURL){const url=new URL(location.href);if(n===1)url.searchParams.delete("topic");else url.searchParams.set("topic",String(n));history.replaceState(history.state,"",url);}
+ }
+ for(const button of topicButtons)button.addEventListener("click",()=>selectTopic(Number(button.dataset.topic)));
+ selectTopic(query.get("topic")==="2"?2:1,false);
  addEventListener("storage",e=>{if(e.key===key||e.key===master)use(read(key))});
 }
 })();
