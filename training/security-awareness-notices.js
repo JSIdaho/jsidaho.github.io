@@ -1,6 +1,850 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "kowa-emori-ransomware-2026",
+    "title": "Kowa Emori — Ransomware and System Disruption",
+    "country": "Japan",
+    "published": "Jan 8, 2026",
+    "initialDisclosure": "Jan 8, 2026",
+    "releaseDate": "Jan 8, 2026",
+    "releaseSortDate": "2026-01-08",
+    "summary": "The company announced a system disruption caused by ransomware. Subsequent investigation confirmed infection of an internal business server; as of Jan. 20, no evidence of data leakage had been identified.",
+    "risk": "Ransomware can interrupt essential services and expose sensitive data.",
+    "actions": [
+      "Immediately report suspected ransomware to the Service Desk.",
+      "Follow the incident response team’s isolation instructions; do not attempt unauthorized recovery.",
+      "Maintain tested, isolated backups and patch exposed systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.emori.co.jp/newsrelease/2026/2125"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://www.emori.co.jp/newsrelease/2026/2140"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "athome-moving-quote-breach-2026",
+    "title": "At Home — Moving Quote System Data Exposure",
+    "country": "Japan",
+    "published": "Feb 5, 2026",
+    "initialDisclosure": "Feb 5, 2026",
+    "releaseDate": "Feb 5, 2026",
+    "releaseSortDate": "2026-02-05",
+    "summary": "At Home announced unauthorized access to its moving-quote management system. Customer, real estate agency and business partner information may have been exposed.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gala-yuzawa-ransomware-2026",
+    "title": "GALA Yuzawa — Lift Ticket System Ransomware",
+    "country": "Japan",
+    "published": "Feb 12, 2026",
+    "initialDisclosure": "Feb 12, 2026",
+    "releaseDate": "Feb 12, 2026",
+    "releaseSortDate": "2026-02-12",
+    "summary": "Ransomware affected a lift-ticket server. Information of up to 1,518 season-pass purchasers may have leaked. The company reported the incident to the PPC on Feb. 7.",
+    "risk": "Ransomware can interrupt essential services and expose sensitive data.",
+    "actions": [
+      "Immediately report suspected ransomware to the Service Desk.",
+      "Follow the incident response team’s isolation instructions; do not attempt unauthorized recovery.",
+      "Maintain tested, isolated backups and patch exposed systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://gala.co.jp/information_post/60429/"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "advantest-ransomware-2026",
+    "title": "Advantest — Ransomware Incident",
+    "country": "Japan",
+    "published": "Feb 19, 2026",
+    "initialDisclosure": "Feb 19, 2026",
+    "releaseDate": "Feb 19, 2026",
+    "releaseSortDate": "2026-02-19",
+    "summary": "Advantest detected abnormal activity in its IT environment and disclosed a ransomware-related incident that may have affected part of its network. It isolated affected systems and investigated; information exposure was not confirmed in the initial announcement.",
+    "risk": "Ransomware can interrupt essential services and expose sensitive data.",
+    "actions": [
+      "Immediately report suspected ransomware to the Service Desk.",
+      "Follow the incident response team’s isolation instructions; do not attempt unauthorized recovery.",
+      "Maintain tested, isolated backups and patch exposed systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.advantest.com/ja/news/2026/20260219.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "saison-fundex-property-manager-ransomware-2026",
+    "title": "Saison Fundex — Property Management Contractor Ransomware",
+    "country": "Japan",
+    "published": "Mar 10, 2026",
+    "initialDisclosure": "Mar 10, 2026",
+    "releaseDate": "Mar 10, 2026",
+    "releaseSortDate": "2026-03-10",
+    "summary": "Saison Fundex announced that its property management contractor, Aoyama Main Kikaku, suffered ransomware and unauthorized access to servers containing personal data.",
+    "risk": "Ransomware can interrupt essential services and expose sensitive data.",
+    "actions": [
+      "Immediately report suspected ransomware to the Service Desk.",
+      "Follow the incident response team’s isolation instructions; do not attempt unauthorized recovery.",
+      "Maintain tested, isolated backups and patch exposed systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.fundex.co.jp/news/pdf/20260310_FUNDEX_notice.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mazda-parts-warehouse-breach-2026",
+    "title": "Mazda — Parts Warehouse System Data Exposure",
+    "country": "Japan",
+    "published": "Mar 19, 2026",
+    "initialDisclosure": "Mar 19, 2026",
+    "releaseDate": "Mar 19, 2026",
+    "releaseSortDate": "2026-03-19",
+    "summary": "Mazda identified unauthorized access to a warehouse management system used for parts sourced from Thailand. Employee and business partner personal data may have leaked; the system did not contain general customer information. Mazda reported to the PPC.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202603/260319b.pdf"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "campfire-github-breach-2026",
+    "title": "CAMPFIRE — GitHub and Customer Information Incident",
+    "country": "Japan",
+    "published": "Apr 3, 2026",
+    "initialDisclosure": "Apr 3, 2026",
+    "releaseDate": "Apr 3, 2026",
+    "releaseSortDate": "2026-04-03",
+    "summary": "CAMPFIRE detected unauthorized access to its GitHub account on April 3. Subsequent investigation found possible exposure of customer information in part of its systems; it later disclosed investigation results.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.campfire.co.jp/press/2026/04/24/campfire/"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://www.campfire.co.jp/press/2026/06/02/campfire/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nyk-fuel-procurement-breach-2026",
+    "title": "NYK — Ship Fuel Procurement System Data Breach",
+    "country": "Japan",
+    "published": "Apr 9, 2026",
+    "initialDisclosure": "Apr 9, 2026",
+    "releaseDate": "Apr 9, 2026",
+    "releaseSortDate": "2026-04-09",
+    "summary": "NYK reported unauthorized access to its group’s fuel procurement system and confirmed that some data including personal information had been taken outside the system. It isolated the system and reported to the PPC.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.nyk.com/news/2026/20260409_01.html"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "money-forward-github-breach-2026",
+    "title": "Money Forward — GitHub Repository Compromise",
+    "country": "Japan",
+    "published": "May 1, 2026",
+    "initialDisclosure": "May 1, 2026",
+    "releaseDate": "May 1, 2026",
+    "releaseSortDate": "2026-05-01",
+    "summary": "Money Forward reported that stolen GitHub credentials were used to copy repositories. It reported no confirmed leakage from its production customer database in the cited notice.",
+    "risk": "Compromised accounts can enable impersonation, phishing or unauthorized access.",
+    "actions": [
+      "Verify unexpected messages through a separate trusted channel.",
+      "Reset compromised credentials and enable multifactor authentication.",
+      "Report suspicious logins or messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://biz.moneyforward.com/support/news/20260501.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "icc-mail-server-breach-2026",
+    "title": "Ishikawa Computer Center — Mail Server Cyberattack",
+    "country": "Japan",
+    "published": "May 19, 2026",
+    "initialDisclosure": "May 19, 2026",
+    "releaseDate": "May 19, 2026",
+    "releaseSortDate": "2026-05-19",
+    "summary": "The company disclosed unauthorized access to its attachment-separation mail server. External specialists investigated and the company issued its final investigation report in June.",
+    "risk": "Compromised accounts can enable impersonation, phishing or unauthorized access.",
+    "actions": [
+      "Verify unexpected messages through a separate trusted channel.",
+      "Reset compromised credentials and enable multifactor authentication.",
+      "Report suspicious logins or messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.icc.co.jp/news/2026/20260629.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "icomsoft-server-breach-2026",
+    "title": "ICOMSOFT — Website and Mail Server Intrusion",
+    "country": "Japan",
+    "published": "May 27, 2026",
+    "initialDisclosure": "May 27, 2026",
+    "releaseDate": "May 27, 2026",
+    "releaseSortDate": "2026-05-27",
+    "summary": "ICOMSOFT disclosed unauthorized access to the server supporting its website and email. It disconnected the network and published its investigation results on June 22.",
+    "risk": "Compromised accounts can enable impersonation, phishing or unauthorized access.",
+    "actions": [
+      "Verify unexpected messages through a separate trusted channel.",
+      "Reset compromised credentials and enable multifactor authentication.",
+      "Report suspicious logins or messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.icomsoft.co.jp/news/info-news/entry-307.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "akishima-gas-contractor-2026",
+    "title": "Akishima Gas — Delivery Contractor Cyberattack",
+    "country": "Japan",
+    "published": "May 27, 2026",
+    "initialDisclosure": "May 27, 2026",
+    "releaseDate": "May 27, 2026",
+    "releaseSortDate": "2026-05-27",
+    "summary": "Akishima Gas reported a cyberattack disrupting a contractor group’s systems and confirmed that information of propane gas customers had leaked or may have been exposed.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/05/HP%E7%94%A8.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "visual-arts-cloud-breach-2026",
+    "title": "Visual Arts — Cloud Storage Credential Theft",
+    "country": "Japan",
+    "published": "Jun 4, 2026",
+    "initialDisclosure": "Jun 4, 2026",
+    "releaseDate": "Jun 4, 2026",
+    "releaseSortDate": "2026-06-04",
+    "summary": "Visual Arts reported that credentials for its cloud storage had been stolen. Pre-release game data was posted without authorization and other internal and personal information may have been taken.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://prtimes.com/main/html/rd/p/000000091.000147227.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "pickleball-one-plugin-breach-2026",
+    "title": "Pickleball One — Website Plugin Compromise",
+    "country": "Japan",
+    "published": "Jun 30, 2026",
+    "initialDisclosure": "Jun 30, 2026",
+    "releaseDate": "Jun 30, 2026",
+    "releaseSortDate": "2026-06-30",
+    "summary": "The company announced that an external party exploited a website plugin vulnerability and installed unauthorized software. Customer personal data in the website database may have leaked.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://company.pickle-one.com/news/20260630"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nihon-university-mail-compromise-2026",
+    "title": "Nihon University — Compromised Email Accounts",
+    "country": "Japan",
+    "published": "Jul 6, 2026",
+    "initialDisclosure": "Jul 6, 2026",
+    "releaseDate": "Jul 6, 2026",
+    "releaseSortDate": "2026-07-06",
+    "summary": "Nine student and alumni email accounts were misused to send suspicious messages. The university found no clear evidence of historical email access but could not fully rule out viewing of personal information.",
+    "risk": "Compromised accounts can enable impersonation, phishing or unauthorized access.",
+    "actions": [
+      "Verify unexpected messages through a separate trusted channel.",
+      "Reset compromised credentials and enable multifactor authentication.",
+      "Report suspicious logins or messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.nihon-u.ac.jp/hojin_news/others/20260706-267.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "frau-international-mail-breach-2026",
+    "title": "FRAU International — Outsourced Email Data Exposure",
+    "country": "Japan",
+    "published": "Jul 7, 2026",
+    "initialDisclosure": "Jul 7, 2026",
+    "releaseDate": "Jul 7, 2026",
+    "releaseSortDate": "2026-07-07",
+    "summary": "FRAU disclosed a compromise of its outsourced email service. Investigation found exported email content, potentially exposing 3,560 customer information records.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.frau-inter.co.jp/other/20260803_6519/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "chubu-electric-email-breach-2026",
+    "title": "Chubu Electric Power — Credential Misuse and Email Exposure",
+    "country": "Japan",
+    "published": "Aug 4, 2026",
+    "initialDisclosure": "Aug 4, 2026",
+    "releaseDate": "Aug 4, 2026",
+    "releaseSortDate": "2026-08-04",
+    "summary": "Chubu Electric disclosed that compromised credentials may have enabled unauthorized viewing of about 2,400 employee emails and group contact information. It reported no impact on electricity supply and no confirmed customer information leak.",
+    "risk": "Compromised accounts can enable impersonation, phishing or unauthorized access.",
+    "actions": [
+      "Verify unexpected messages through a separate trusted channel.",
+      "Reset compromised credentials and enable multifactor authentication.",
+      "Report suspicious logins or messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.chuden.co.jp/publicity/press/1218169_3273.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "harada-beer-community-intrusion-2026",
+    "title": "Harada Corporation — Beer Community Website Intrusion",
+    "country": "Japan",
+    "published": "Aug 18, 2026",
+    "initialDisclosure": "Aug 18, 2026",
+    "releaseDate": "Aug 18, 2026",
+    "releaseSortDate": "2026-08-18",
+    "summary": "Harada disclosed unauthorized access to its beer community website. A subsequent investigation found that a vulnerability had enabled unauthorized administrator access and malicious software; personal data may have been exposed.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.haradacorp.co.jp/news/detail.php?id=371"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "rohto-customer-system-breach-2026",
+    "title": "Rohto Pharmaceutical — Customer Service System Breach",
+    "country": "Japan",
+    "published": "Sep 11, 2026",
+    "initialDisclosure": "Sep 11, 2026",
+    "releaseDate": "Sep 11, 2026",
+    "releaseSortDate": "2026-09-11",
+    "summary": "Rohto reported an incident affecting phone and customer management systems used for mail-order customer support. Subsequent investigation confirmed unauthorized acquisition of some information.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.rohto.co.jp/news/whatsnew/2026/1106_01"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "commune-platform-breach-2026",
+    "title": "Commune — Community Platform Data Breach",
+    "country": "Japan",
+    "published": "Oct 9, 2026",
+    "initialDisclosure": "Oct 9, 2026",
+    "releaseDate": "Oct 9, 2026",
+    "releaseSortDate": "2026-10-09",
+    "summary": "Multiple companies disclosed a breach of the outsourced Commune platform. LINE Yahoo reported potential access to information of some DS.LAB users; Sansan confirmed exposure of some community member information. The incidents were linked to the same service provider.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/020892/"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://jp.corp-sansan.com/news/2026/1009.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "studio-platform-breach-2026",
+    "title": "Studio — Web Form Data Exposure Across Customers",
+    "country": "Japan",
+    "published": "Oct 16, 2026",
+    "initialDisclosure": "Oct 16, 2026",
+    "releaseDate": "Oct 16, 2026",
+    "releaseSortDate": "2026-10-16",
+    "summary": "Multiple Japanese organizations reported possible form-data exposure after a security incident at the Studio cloud website platform. Hakky, Dentsu, Pickleball One and RECEPTIONIST disclosed potential impacts on their own forms. Actual acquisition was not confirmed in Dentsu’s notice.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.about.st-hakky.com/news-2610"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://www.dentsu.co.jp/notice/003350.html"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://company.pickle-one.com/news/20261020"
+      },
+      {
+        "label": "Additional official disclosure (Japanese)",
+        "url": "https://receptionist.co.jp/news/20261022-notice"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "valuence-buyback-breach-2026",
+    "title": "Valuence Japan — Online Purchase System Intrusion",
+    "country": "Japan",
+    "published": "Oct 21, 2026",
+    "initialDisclosure": "Oct 21, 2026",
+    "releaseDate": "Oct 21, 2026",
+    "releaseSortDate": "2026-10-21",
+    "summary": "Valuence Japan disclosed unauthorized access to its online buyback system. Some customer personal information may have leaked.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.valuence.inc/news/2026/10/21/notice-regarding-unauthorized-access/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "treasure-factory-breach-2026",
+    "title": "Treasure Factory — Case Management System Data Breach",
+    "country": "Japan",
+    "published": "Oct 23, 2026",
+    "initialDisclosure": "Oct 23, 2026",
+    "releaseDate": "Oct 23, 2026",
+    "releaseSortDate": "2026-10-23",
+    "summary": "Treasure Factory confirmed that an intruder exploited a vulnerability in its management system for home purchases and moving services and acquired some customer information.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.treasure-f.com/info/detail/st825"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "lindt-futureshop-breach-2026",
+    "title": "Lindt Japan — Outsourced Online Shop Data Breach",
+    "country": "Japan",
+    "published": "Oct 23, 2026",
+    "initialDisclosure": "Oct 23, 2026",
+    "releaseDate": "Oct 23, 2026",
+    "releaseSortDate": "2026-10-23",
+    "summary": "Lindt Japan disclosed that unauthorized access to its outsourced e-commerce provider, FutureShop, resulted in exposure of member information for its online shop and official app.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.lindt.jp/contents/chocolat-cafe/notice_20261023/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "keyuca-contractor-breach-2026",
+    "title": "KEYUCA — Outsourced Order System Data Breach",
+    "country": "Japan",
+    "published": "Oct 28, 2026",
+    "initialDisclosure": "Oct 28, 2026",
+    "releaseDate": "Oct 28, 2026",
+    "releaseSortDate": "2026-10-28",
+    "summary": "Kawajun reported unauthorized access to a contractor-operated server for its KEYUCA business. Subsequent forensic investigation confirmed that some order-system customer data leaked or may have leaked.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.kawajun.co.jp/news/keyuca/notification-of-unauthorized-access-20261111/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "rainbowgate-ecommerce-breach-2026",
+    "title": "RainbowGate — Online Shop Compromise",
+    "country": "Japan",
+    "published": "Nov 1, 2026",
+    "initialDisclosure": "Nov 1, 2026",
+    "releaseDate": "Nov 1, 2026",
+    "releaseSortDate": "2026-11-01",
+    "summary": "RainbowGate disclosed unauthorized access to its website. Its investigation found malicious software that made member and order information accessible to an outside party.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.rainbowgate.jp/notice/leakageofpersonalinformation/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "teamspirit-development-server-breach-2026",
+    "title": "TeamSpirit — Development Server Data Breach",
+    "country": "Japan",
+    "published": "Nov 6, 2026",
+    "initialDisclosure": "Nov 6, 2026",
+    "releaseDate": "Nov 6, 2026",
+    "releaseSortDate": "2026-11-06",
+    "summary": "TeamSpirit disclosed unauthorized access to a software development server. Its December update identified 28,824 unique exposed personal information records.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mandom-logistics-contractor-breach-2026",
+    "title": "Mandom — Outsourced Logistics Data Exposure",
+    "country": "Japan",
+    "published": "Nov 20, 2026",
+    "initialDisclosure": "Nov 20, 2026",
+    "releaseDate": "Nov 20, 2026",
+    "releaseSortDate": "2026-11-20",
+    "summary": "Mandom disclosed that unauthorized access to a data analysis tool used by its online shop logistics contractor likely exposed customer information. Its own online shop systems were not directly compromised.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.mandom.co.jp/release/2026112001.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "united-arrows-online-store-breach-2026",
+    "title": "United Arrows — Online Store Management Data Breach",
+    "country": "Japan",
+    "published": "Dec 7, 2026",
+    "initialDisclosure": "Dec 7, 2026",
+    "releaseDate": "Dec 7, 2026",
+    "releaseSortDate": "2026-12-07",
+    "summary": "United Arrows reported an intrusion into a contractor-managed online store management and analytics system. Its subsequent investigation confirmed that some server data was taken.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.united-arrows.co.jp/news/16762/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "pal-closet-breach-2026",
+    "title": "PAL Group — PAL CLOSET Data Breach",
+    "country": "Japan",
+    "published": "Dec 8, 2026",
+    "initialDisclosure": "Dec 8, 2026",
+    "releaseDate": "Dec 8, 2026",
+    "releaseSortDate": "2026-12-08",
+    "summary": "PAL Group disclosed unauthorized access to the PAL CLOSET e-commerce system. It assessed that approximately 9.6 million member records were taken.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.palgroup.holdings/wp/wp-content/uploads/2026/12/9135dcaa02a132a5d949d1a7686a9acf.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gakken-id-breach-2026",
+    "title": "Gakken — Membership ID Data Breach",
+    "country": "Japan",
+    "published": "Dec. 10, 2026",
+    "initialDisclosure": "Dec. 10, 2026",
+    "releaseDate": "Dec. 10, 2026",
+    "releaseSortDate": "2026-12-10",
+    "summary": "Gakken reported unauthorized access to its shared membership ID service and confirmed leakage of up to 2,625,279 personal information records, including some minors. It reported the incident to the PPC.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.gakken.co.jp/ja/news/20269370289940480.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual",
+    "ppcReportConfirmed": true
+  },
+  {
+    "id": "credit-saison-breach-2026",
+    "title": "Credit Saison — Possible Customer Data Exposure",
+    "country": "Japan",
+    "published": "Dec 27, 2026",
+    "initialDisclosure": "Dec 27, 2026",
+    "releaseDate": "Dec 27, 2026",
+    "releaseSortDate": "2026-12-27",
+    "summary": "Credit Saison reported unauthorized access to part of its systems and possible leakage of customer personal information.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://www.saisoncard.co.jp/customer-support/information/20261227/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "globis-server-breach-2026",
+    "title": "GLOBIS — Personal Data Breach",
+    "country": "Japan",
+    "published": "Dec 28, 2026",
+    "initialDisclosure": "Dec 28, 2026",
+    "releaseDate": "Dec 28, 2026",
+    "releaseSortDate": "2026-12-28",
+    "summary": "GLOBIS announced unauthorized access to its server and confirmed that some personal information had leaked.",
+    "risk": "Exposure of personal or business information may enable targeted fraud and impersonation.",
+    "actions": [
+      "Verify unexpected payment or account requests through official channels.",
+      "Report suspected fraud or phishing to the Service Desk.",
+      "Limit access to sensitive data and monitor third-party systems."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://globis.co.jp/security-news/14017/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nix-japan-cloud-breach-2026",
+    "title": "NiX JAPAN — Local Government Cloud Account Data Breach",
+    "country": "Japan",
+    "published": "Dec 25, 2026",
+    "initialDisclosure": "Dec 25, 2026",
+    "releaseDate": "Dec 25, 2026",
+    "releaseSortDate": "2026-12-25",
+    "summary": "NiX JAPAN reported a data breach involving accounts for its cloud service used by local governments and others. Its Dec. 27 update listed 1,973 accounts including tests and duplicates.",
+    "risk": "Compromised accounts can enable impersonation, phishing or unauthorized access.",
+    "actions": [
+      "Verify unexpected messages through a separate trusted channel.",
+      "Reset compromised credentials and enable multifactor authentication.",
+      "Report suspicious logins or messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Official organization disclosure (Japanese)",
+        "url": "https://nix-japan.co.jp/news/20261227"
+      }
+    ],
+    "addedAt": "2027-01-02T01:48:31.061Z",
+    "addedBy": "manual"
+  },
+  {
     "id": "weins-beds24-guest-data-breach",
     "title": "WeIns / Beds24 — Guest Data Breach and Impersonation",
     "country": "Japan",
@@ -5690,7 +6534,7 @@ window.addEventListener('hashchange',followHash);followHash();
   const records=new Map((window.SECURITY_AWARENESS_NOTICES||[]).map(n=>[n.id,n]));
   const cards=[...root.querySelectorAll('article.notice')];
   const yearOf=card=>Number(String(records.get(card.id)?.releaseSortDate||'').slice(0,4));
-  const bucket=card=>yearOf(card)>=2026?2026:yearOf(card)<=2000?2000:yearOf(card);
+  const bucket=card=>yearOf(card)<=2000?2000:yearOf(card);
   const nav=document.createElement('nav');nav.className='awareness-year-nav';nav.setAttribute('aria-label','Filter notices by publication year');
   const track=document.createElement('div');track.className='awareness-year-track';track.setAttribute('role','group');track.setAttribute('aria-label','Publication years');
   nav.append(track);
@@ -5701,12 +6545,14 @@ window.addEventListener('hashchange',followHash);followHash();
   const buttons=new Map();
   const controls=document.createElement('div');controls.className='awareness-archive-controls';
   const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.append(contentsButton);nav.append(controls);
+  const recentYear=year=>year>=2026;
+  const newestYear=Math.max(2027,...cards.map(bucket));
   let activeYear=2026,contentsOpen=false;
-  contentsButton.addEventListener('click',()=>{if(activeYear===2026){const update=cards.find(c=>bucket(c)===2026)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:!contentsOpen});window.scrollTo({top:0,behavior:'auto'});});
+  contentsButton.addEventListener('click',()=>{if(recentYear(activeYear)){const update=cards.find(c=>bucket(c)===activeYear)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:!contentsOpen});window.scrollTo({top:0,behavior:'auto'});});
   function select(year,{reveal=false,clearHash=false,selectedCard=null,showContents=false}={}){
-    activeYear=year;contentsOpen=year!==2026&&showContents;
-    contentsButton.textContent=year===2026?'View Updates':contentsOpen?'View Cards':'View Contents';
-    contentsButton.setAttribute('aria-controls',year===2026?'all-awareness-updates':'awareness-archive-index');
+    activeYear=year;contentsOpen=!recentYear(year)&&showContents;
+    contentsButton.textContent=recentYear(year)?'View Updates':contentsOpen?'View Cards':'View Contents';
+    contentsButton.setAttribute('aria-controls',recentYear(year)?'all-awareness-updates':'awareness-archive-index');
     contentsButton.setAttribute('aria-expanded',String(contentsOpen));
     const matches=cards.filter(card=>bucket(card)===year);
     for(const card of cards)card.hidden=bucket(card)!==year||contentsOpen;
@@ -5731,9 +6577,9 @@ window.addEventListener('hashchange',followHash);followHash();
     if(clearHash&&location.hash)try{history.replaceState(null,'',location.pathname+location.search);}catch{}
     if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
   }
-  for(const card of cards){if(bucket(card)!==2026)for(const control of card.querySelectorAll('.awareness-updates-toggle'))control.hidden=true;}
-  for(let year=2026;year>=2000;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'2026 and later':year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent=total+(total===1?' case':' cases');counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+  for(const card of cards){if(!recentYear(bucket(card)))for(const control of card.querySelectorAll('.awareness-updates-toggle'))control.hidden=true;}
+  for(let year=newestYear;year>=2000;year--){
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent=total+(total===1?' case':' cases');counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
     b.addEventListener('click',()=>{select(year,{clearHash:true});window.scrollTo({top:0,behavior:'auto'});});buttons.set(year,b);track.append(b);
   }
   const stickyHeader=document.querySelector('header.page-header');
@@ -5745,7 +6591,7 @@ window.addEventListener('hashchange',followHash);followHash();
     select(bucket(card),{reveal:true,selectedCard:card});
     requestAnimationFrame(()=>{target.closest('details')?.setAttribute('open','');target.scrollIntoView({block:'start',behavior:'auto'});});return true;
   }
-  if(!location.hash||!revealHash())select(2026);
+  if(!location.hash||!revealHash())select(cards.some(c=>bucket(c)===newestYear)?newestYear:Math.max(2026,...cards.map(bucket)));
   window.addEventListener('hashchange',revealHash);
   document.addEventListener('click',event=>{const link=event.target.closest?.('a.awareness-update-title');if(!link)return;const id=decodeURIComponent(link.hash.slice(1)),card=document.getElementById(id);if(card&&cards.includes(card))select(bucket(card),{reveal:true,selectedCard:card});},true);
 })();
