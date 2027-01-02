@@ -4698,6 +4698,765 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "addedAt": "2027-01-02T01:32:02.899Z",
     "addedBy": "manual"
+  },
+  {
+    "id": "system-frontier-mail-2018",
+    "title": "System Frontier — Compromised Email Account",
+    "country": "Japan",
+    "published": "Aug 13, 2018",
+    "initialDisclosure": "Aug 13, 2018",
+    "releaseDate": "Aug 13, 2018",
+    "releaseSortDate": "2018-08-13",
+    "summary": "System Frontier reported an attack on its mail server, misuse of an employee mailbox, bulk spam and access to some received messages.",
+    "risk": "Compromised mailboxes can expose messages and allow convincing impersonation.",
+    "actions": [
+      "Enable multi-factor authentication and review unusual sign-ins.",
+      "Report unexpected messages through independent channels.",
+      "Revoke compromised sessions and inspect forwarding rules."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.sfrontier.co.jp/news/2018/08/13/post-414/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "asahi-light-metal-payment-2018",
+    "title": "Asahi Light Metal — Online Shop Payment Data Exposure",
+    "country": "Japan",
+    "published": "Aug 2, 2018",
+    "initialDisclosure": "Aug 2, 2018",
+    "releaseDate": "Aug 2, 2018",
+    "releaseSortDate": "2018-08-02",
+    "summary": "Asahi Light Metal announced unauthorized access to its shopping website and possible exposure of up to 77,198 credit card records.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.asahikei.co.jp/oshirase_o.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "porsche-japan-supplier-2018",
+    "title": "Porsche Japan — Outsourced Customer Data Breach",
+    "country": "Japan",
+    "published": "Feb 26, 2018",
+    "initialDisclosure": "Feb 26, 2018",
+    "releaseDate": "Feb 26, 2018",
+    "releaseSortDate": "2018-02-26",
+    "summary": "Porsche Japan confirmed that unauthorized access to its data management contractor's server exposed some customer information. A subsequent investigation report was published in April.",
+    "risk": "A supplier incident can expose customer or organizational information even when the customer is not directly attacked.",
+    "actions": [
+      "Assess supplier security and minimize shared data.",
+      "Require prompt reporting and verify remediation.",
+      "Prepare alternative processes for unavailable services."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.porsche.co.jp/news/20180226.pdf#page=1"
+      },
+      {
+        "label": "Company — Official investigation update (Japanese)",
+        "url": "https://www.porsche.co.jp/news/201804-001.php"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "morinaga-health-food-online-shop-2018",
+    "title": "Morinaga Milk Industry — Health Food Shop Data Exposure",
+    "country": "Japan",
+    "published": "May 9, 2018",
+    "initialDisclosure": "May 9, 2018",
+    "releaseDate": "May 9, 2018",
+    "releaseSortDate": "2018-05-09",
+    "summary": "Morinaga initially announced an investigation into possible payment card exposure. Its June 4 results identified up to 29,773 customers whose card or other personal information was considered exposed.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.morinagamilk.co.jp/release/newsentry-2899.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "beverly-shop-payment-2019",
+    "title": "Beverly — Online Shop Payment Data Exposure",
+    "country": "Japan",
+    "published": "Sep 9, 2019",
+    "initialDisclosure": "Sep 9, 2019",
+    "releaseDate": "Sep 9, 2019",
+    "releaseSortDate": "2019-09-09",
+    "summary": "Beverly disclosed that unauthorized access exploiting a website weakness may have exposed eight customer credit card records.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www2.be-en.co.jp/~upload/beverly_news190909.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "suwada-online-shop-payment-2019",
+    "title": "SUWADA — Online Shop Payment Data Leakage",
+    "country": "Japan",
+    "published": "Sep 6, 2019",
+    "initialDisclosure": "Sep 6, 2019",
+    "releaseDate": "Sep 6, 2019",
+    "releaseSortDate": "2019-09-06",
+    "summary": "SUWADA confirmed that payment card information entered into its shop between December 21, 2018 and April 15, 2019 was exposed through unauthorized access. It stopped the shop and investigated.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.suwada.co.jp/cms/wp-content/uploads/2019/09/news.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "resorttrust-email-attachment-2019",
+    "title": "Resorttrust — Misdirected Customer Data Attachment",
+    "country": "Japan",
+    "published": "Jul 18, 2019",
+    "initialDisclosure": "Jul 18, 2019",
+    "releaseDate": "Jul 18, 2019",
+    "releaseSortDate": "2019-07-18",
+    "summary": "Resorttrust reported that an employee at its XIV Naruto property emailed a file containing customer information to 464 customers in error. Recipients were asked to delete it.",
+    "risk": "Errors in sending email can disclose personal information to unintended recipients.",
+    "actions": [
+      "Verify recipients and attachments before sending.",
+      "Use appropriate mailing and secure transfer controls.",
+      "Report misdirected messages promptly and request deletion through established procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=0&NCODE=189#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "hokuyo-bank-insider-disclosure-2019",
+    "title": "Hokuyo Bank — Unauthorized Customer Information Disclosure",
+    "country": "Japan",
+    "published": "Dec 3, 2019",
+    "initialDisclosure": "Dec 3, 2019",
+    "releaseDate": "Dec 3, 2019",
+    "releaseSortDate": "2019-12-03",
+    "summary": "Hokuyo Bank announced that an employee disclosed another customer's information in response to a customer's request. It reported the matter to supervisory authorities and apologized to the affected customer.",
+    "risk": "Access granted for legitimate work can be misused to disclose confidential data.",
+    "actions": [
+      "Apply least privilege and review privileged activity.",
+      "Prohibit access for personal purposes and train staff.",
+      "Report suspicious data access through established channels."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.hokuyobank.co.jp/announcement/pdf/20191203_071674.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "rejob-recruitment-breach-2020",
+    "title": "Rejob — Recruitment Website Data Leakage",
+    "country": "Japan",
+    "published": "Apr 19, 2020",
+    "initialDisclosure": "Apr 19, 2020",
+    "releaseDate": "Apr 19, 2020",
+    "releaseSortDate": "2020-04-19",
+    "summary": "Rejob confirmed on April 17 that jobseeker information held by its recruitment website had leaked following unauthorized network access.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://rejob.co.jp/topics/2020041910295"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "all-connect-web-breach-2020",
+    "title": "ALL CONNECT — Website Customer Data Exposure",
+    "country": "Japan",
+    "published": "Feb 27, 2020",
+    "initialDisclosure": "Feb 27, 2020",
+    "releaseDate": "Feb 27, 2020",
+    "releaseSortDate": "2020-02-27",
+    "summary": "ALL CONNECT reported that unauthorized access to a server used by its website may have exposed some customer information. It began individually notifying potentially affected customers.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://all-connect.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ilovex-malware-2020",
+    "title": "ILOVEX — Malware and Potential Customer Source Code Exposure",
+    "country": "Japan",
+    "published": "Nov 30, 2020",
+    "initialDisclosure": "Nov 30, 2020",
+    "releaseDate": "Nov 30, 2020",
+    "releaseSortDate": "2020-11-30",
+    "summary": "ILOVEX disclosed unauthorized network access and malware infection, potentially affecting customers' source code and documentation. Its December 25 update said actual exfiltration had not been confirmed.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.ilovex.co.jp/event/2020/11/release20201130.html"
+      },
+      {
+        "label": "Company — Official investigation update (Japanese)",
+        "url": "https://www.ilovex.co.jp/event/20201225/ilovex20201225_release.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fukuya-online-shop-2021",
+    "title": "Fukuya — Online Shop Payment Data Exposure",
+    "country": "Japan",
+    "published": "Aug 16, 2021",
+    "initialDisclosure": "Aug 16, 2021",
+    "releaseDate": "Aug 16, 2021",
+    "releaseSortDate": "2021-08-16",
+    "summary": "Fukuya reported unauthorized access to its online shop and possible exposure of 1,779 credit card records.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.fancy-fukuya.co.jp/topics/news20210816/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kakiyasu-online-shop-2021",
+    "title": "Kakiyasu — Online Shop Payment Data Leakage",
+    "country": "Japan",
+    "published": "Jan 19, 2021",
+    "initialDisclosure": "Jan 19, 2021",
+    "releaseDate": "Jan 19, 2021",
+    "releaseSortDate": "2021-01-19",
+    "summary": "Kakiyasu confirmed that payment card information entered into its online shop from April 29 through September 30, 2020 was exposed. Some cards may have been used fraudulently.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.kakiyasuhonten.co.jp/files/news/Press/pdf/20210119_info.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "claudia-online-shop-2021",
+    "title": "Claudia — Website Payment Data Exposure",
+    "country": "Japan",
+    "published": "Jun 14, 2021",
+    "initialDisclosure": "Jun 14, 2021",
+    "releaseDate": "Jun 14, 2021",
+    "releaseSortDate": "2021-06-14",
+    "summary": "Claudia disclosed unauthorized access to its website and possible leakage of 8,644 credit card records. It announced individual notification of potentially affected customers.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.claudia.co.jp/assets/pdf/claudia_publish_20210614.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "hues-online-shop-2021",
+    "title": "HUES — Online Shop Payment Data Exposure",
+    "country": "Japan",
+    "published": "Feb 17, 2021",
+    "initialDisclosure": "Feb 17, 2021",
+    "releaseDate": "Feb 17, 2021",
+    "releaseSortDate": "2021-02-17",
+    "summary": "HUES reported unauthorized access to its online shop and possible exposure of 536 credit card records. The external investigation confirmed data leakage during 2020 and potential misuse of some cards.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://hues.co.jp/%E5%BC%8A%E7%A4%BE%E3%81%8C%E9%81%8B%E5%96%B6%E3%81%99%E3%82%8B%E3%80%8Chues-online%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "waseda-system-mail-2021",
+    "title": "Waseda System Development — Compromised Email Account",
+    "country": "Japan",
+    "published": "Sep 15, 2021",
+    "initialDisclosure": "Sep 15, 2021",
+    "releaseDate": "Sep 15, 2021",
+    "releaseSortDate": "2021-09-15",
+    "summary": "Waseda System Development reported that unauthorized access to a mailbox caused unintended mass email sending on August 31. A further investigation found no overlap with its employee address book.",
+    "risk": "Compromised mailboxes can expose messages and allow convincing impersonation.",
+    "actions": [
+      "Enable multi-factor authentication and review unusual sign-ins.",
+      "Report unexpected messages through independent channels.",
+      "Revoke compromised sessions and inspect forwarding rules."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.waseda.co.jp/news-release/20210915"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "e-na-kagu350-data-breach-2022",
+    "title": "E-NA / Kagu350 — Customer Inquiry Data Leakage",
+    "country": "Japan",
+    "published": "Aug 26, 2022",
+    "initialDisclosure": "Aug 26, 2022",
+    "releaseDate": "Aug 26, 2022",
+    "releaseSortDate": "2022-08-26",
+    "summary": "E-NA confirmed unauthorized access to its furniture website on July 1 and leakage of 1,317 customer inquiry records including names, email addresses and phone numbers. Payment card information was not included.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://e-n-a.co.jp/press/4168"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "crossplus-server-attack-2022",
+    "title": "Cross Plus — Server Attack and Potential Data Leakage",
+    "country": "Japan",
+    "published": "Jul 21, 2022",
+    "initialDisclosure": "Jul 21, 2022",
+    "releaseDate": "Jul 21, 2022",
+    "releaseSortDate": "2022-07-21",
+    "summary": "Cross Plus first disclosed unauthorized access on July 21. Its September 14 report said personal data leakage could not be ruled out after server data was encrypted and logs deleted; actual leakage had not been confirmed.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.crossplus.co.jp/wp/wp-content/uploads/2022/09/%E3%80%90HP%E9%96%8B%E7%A4%BA%E3%80%9120220914_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nextlinks-defacement-2022",
+    "title": "Nextlinks — Website Defacement and Potential Email Exposure",
+    "country": "Japan",
+    "published": "Oct 20, 2022",
+    "initialDisclosure": "Oct 20, 2022",
+    "releaseDate": "Oct 20, 2022",
+    "releaseSortDate": "2022-10-20",
+    "summary": "Nextlinks disclosed that its website had been defaced and used in an attempted phishing scheme. Mail hosted on the same server may also have been exposed; the company replaced the affected environment.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.nextlinks.co.jp/news/20221020034000.php"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "jctv-server-disruption-2022",
+    "title": "Japan Cable Television — Unauthorized Access and Data Unavailability",
+    "country": "Japan",
+    "published": "Nov 9, 2022",
+    "initialDisclosure": "Nov 9, 2022",
+    "releaseDate": "Nov 9, 2022",
+    "releaseSortDate": "2022-11-09",
+    "summary": "Japan Cable Television reported unauthorized access to file servers and business PCs, making stored data, including personal information, unavailable. It reported the incident to the Ministry of Internal Affairs and Communications.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.jctv.co.jp/wp-content/uploads/2022/11/Information20221109.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "casio-classpad-2023",
+    "title": "CASIO ClassPad.net — Education Application Data Leakage",
+    "country": "Japan",
+    "published": "Oct 18, 2023",
+    "initialDisclosure": "Oct 18, 2023",
+    "releaseDate": "Oct 18, 2023",
+    "releaseSortDate": "2023-10-18",
+    "summary": "CASIO confirmed that an attack against the development database of ClassPad.net exposed some domestic and international customer information. No intrusion into other environments had been identified.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.casio.co.jp/release/2023/1018-incident/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "spiral-property-ledger-exposure-2023",
+    "title": "SPIRAL / Daikyo Anabuki — Property Ledger Exposure",
+    "country": "Japan",
+    "published": "Oct 13, 2023",
+    "initialDisclosure": "Oct 13, 2023",
+    "releaseDate": "Oct 13, 2023",
+    "releaseSortDate": "2023-10-13",
+    "summary": "SPIRAL reported that a mistaken public access setting on a commissioned property ledger allowed third parties to view management company and contact information. This was a configuration error, not an attack on the SPIRAL service.",
+    "risk": "Overly broad sharing permissions may expose sensitive information without an external attack.",
+    "actions": [
+      "Use private-by-default sharing and least privilege.",
+      "Regularly audit permissions and test access settings.",
+      "Promptly restrict exposure and report suspected incidents."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.spiral-platform.co.jp/20231013/1255/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "seiko-group-ransomware-2023",
+    "title": "Seiko Group — Ransomware and Information Leakage",
+    "country": "Japan",
+    "published": "Aug 10, 2023",
+    "initialDisclosure": "Aug 10, 2023",
+    "releaseDate": "Aug 10, 2023",
+    "releaseSortDate": "2023-08-10",
+    "summary": "Seiko Group first announced unauthorized server access on August 10. Its August 22 update confirmed ransomware and leakage of some group employee and related-party information. The PPC report was confirmed.",
+    "risk": "Ransomware can make services and data unavailable and may expose confidential information.",
+    "actions": [
+      "Report suspicious activity and follow incident-response procedures.",
+      "Maintain tested offline backups and patch exposed systems.",
+      "Use multi-factor authentication and least privilege."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.npc.co.jp/news/1086"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kyocera-fenics-2023",
+    "title": "Fujitsu FENICS / Kyocera — Potential Email Data Exposure",
+    "country": "Japan",
+    "published": "Mar 10, 2023",
+    "initialDisclosure": "Mar 10, 2023",
+    "releaseDate": "Mar 10, 2023",
+    "releaseSortDate": "2023-03-10",
+    "summary": "Kyocera reported unauthorized access to Fujitsu's FENICS internet service and potential exposure of email data. It could not establish whether Kyocera group email was among the leaked data and confirmed reporting to the PPC.",
+    "risk": "A supplier incident can expose customer or organizational information even when the customer is not directly attacked.",
+    "actions": [
+      "Assess supplier security and minimize shared data.",
+      "Require prompt reporting and verify remediation.",
+      "Prepare alternative processes for unavailable services."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.kyocera.co.jp/newsroom/information/2023/002149.html"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ateam-cloud-sharing-2023",
+    "title": "Ateam — Cloud File Sharing Configuration Exposure",
+    "country": "Japan",
+    "published": "Dec 7, 2023",
+    "initialDisclosure": "Dec 7, 2023",
+    "releaseDate": "Dec 7, 2023",
+    "releaseSortDate": "2023-12-07",
+    "summary": "Ateam disclosed that some files containing personal information managed in its cloud storage were publicly accessible online. It restricted access and subsequently completed an investigation.",
+    "risk": "Overly broad sharing permissions may expose sensitive information without an external attack.",
+    "actions": [
+      "Use private-by-default sharing and least privilege.",
+      "Regularly audit permissions and test access settings.",
+      "Promptly restrict exposure and report suspected incidents."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.a-tm.co.jp/news/43858/"
+      },
+      {
+        "label": "Company — Official investigation update (Japanese)",
+        "url": "https://www.a-tm.co.jp/news/44238/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "netone-chieru-katsushika-2023",
+    "title": "Net One / CHIeru — School Student Information Leakage",
+    "country": "Japan",
+    "published": "Jul 24, 2023",
+    "initialDisclosure": "Jul 24, 2023",
+    "releaseDate": "Jul 24, 2023",
+    "releaseSortDate": "2023-07-24",
+    "summary": "Net One reported that student information from Katsushika municipal elementary and junior high schools had been unintentionally incorporated into an identity-integration software program used by its vendor.",
+    "risk": "A supplier incident can expose customer or organizational information even when the customer is not directly attacked.",
+    "actions": [
+      "Assess supplier security and minimize shared data.",
+      "Require prompt reporting and verify remediation.",
+      "Prepare alternative processes for unavailable services."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.netone.co.jp/news/information/20230724_news.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "trinus-online-store-2023",
+    "title": "TRINUS — Online Store Payment Data Exposure",
+    "country": "Japan",
+    "published": "Mar 22, 2023",
+    "initialDisclosure": "Mar 22, 2023",
+    "releaseDate": "Mar 22, 2023",
+    "releaseSortDate": "2023-03-22",
+    "summary": "TRINUS reported unauthorized access to its TRINUS STORE and possible leakage of 402 customer credit card records.",
+    "risk": "Exposed payment card information can enable fraudulent purchases.",
+    "actions": [
+      "Customers should monitor statements and contact their card issuer if suspicious charges appear.",
+      "Restrict access to payment systems and apply security updates promptly.",
+      "Avoid storing sensitive authentication data and review payment-page integrity."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://trinus.co.jp/blogs/news/apology-20230322"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "hokuto-bank-insider-2023",
+    "title": "Hokuto Bank — Employee Misuse of Customer Database",
+    "country": "Japan",
+    "published": "Jul 26, 2023",
+    "initialDisclosure": "Jul 26, 2023",
+    "releaseDate": "Jul 26, 2023",
+    "releaseSortDate": "2023-07-26",
+    "summary": "Hokuto Bank confirmed that an employee used the customer database for private purposes, disclosing the names and addresses of four customers to an attorney. Other information may have been disclosed.",
+    "risk": "Access granted for legitimate work can be misused to disclose confidential data.",
+    "actions": [
+      "Apply least privilege and review privileged activity.",
+      "Prohibit access for personal purposes and train staff.",
+      "Report suspicious data access through established channels."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.hokutobank.co.jp/cms_source/data/hokuto/info/files/info20230726.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "wecars-mobile-contact-2025",
+    "title": "WECARS — Potential Customer Contact Data Exposure",
+    "country": "Japan",
+    "published": "Jan 15, 2025",
+    "initialDisclosure": "Jan 15, 2025",
+    "releaseDate": "Jan 15, 2025",
+    "releaseSortDate": "2025-01-15",
+    "summary": "WECARS reported that a former employee's private and company phones were inadvertently synchronized, followed by access to a suspicious URL. Names and telephone numbers of 152 customers may have leaked. It reported to the PPC.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.wecars.co.jp/company/news/2025/20250115.html"
+      }
+    ],
+    "ppcReportConfirmed": true,
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gree-internal-access-2025",
+    "title": "GREE Holdings — Internal Access Control Misconfiguration",
+    "country": "Japan",
+    "published": "Oct 30, 2025",
+    "initialDisclosure": "Oct 30, 2025",
+    "releaseDate": "Oct 30, 2025",
+    "releaseSortDate": "2025-10-30",
+    "summary": "GREE disclosed that excessive internal permissions allowed group personnel to access folders containing personal data and Japanese personal identification numbers. External leakage and misuse had not been confirmed.",
+    "risk": "Overly broad sharing permissions may expose sensitive information without an external attack.",
+    "actions": [
+      "Use private-by-default sharing and least privilege.",
+      "Regularly audit permissions and test access settings.",
+      "Promptly restrict exposure and report suspected incidents."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.gree.co.jp/jp/ja/news/info/2025/1030-01.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "laurel-jijilla-ocr-2025",
+    "title": "Laurel Bank Machines — AI-OCR Service Unauthorized Access",
+    "country": "Japan",
+    "published": "Oct 16, 2025",
+    "initialDisclosure": "Oct 16, 2025",
+    "releaseDate": "Oct 16, 2025",
+    "releaseSortDate": "2025-10-16",
+    "summary": "Laurel Bank Machines initially disclosed unauthorized access to the Jijilla AI-OCR service server. Its January 9, 2026 update reported that unauthorized database intrusion was considered highly likely after forensic investigation.",
+    "risk": "Unauthorized access can threaten information confidentiality and system availability.",
+    "actions": [
+      "Enable multi-factor authentication and least privilege.",
+      "Patch exposed systems and monitor unusual access.",
+      "Report potential compromises promptly and maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Company — Official incident notice (Japanese)",
+        "url": "https://www.lbm.co.jp/news/2026/260109/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:39:55.349Z",
+    "addedBy": "manual"
   }
 ];
 // Security Awareness uses non-YouTube references only.
