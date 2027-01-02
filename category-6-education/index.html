@@ -202,6 +202,10 @@ main{width:100%;max-width:1000px;margin:0 auto;padding:24px}
  .exercise-levels{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;}
  .education-mobile:not([hidden]){display:contents;}
  .education-mobile>.level-card{grid-column:auto;min-width:0;}
+ .education-mobile>.fde-video-card{grid-column:1;grid-row:1;}
+ .education-mobile>.secure-coding-card{grid-column:1;grid-row:2;}
+ .education-mobile>.social-engineering-card{grid-column:2;grid-row:1;}
+ .education-mobile>.awareness-video-card{grid-column:2;grid-row:2;}
  .education-mobile>.pci-quiz-card{grid-column:3;grid-row:1;}
  .education-mobile>.security-awareness-card{grid-column:3;grid-row:2;}
  .exercise-levels .level-top{row-gap:5px;}
@@ -560,25 +564,28 @@ loadChunkedVideos();
     if(awareness&&pci){ordered.splice(ordered.indexOf(awareness),1);ordered.splice(ordered.indexOf(pci)+1,0,awareness);}
     return ordered;
   };
+  function mandatoryFirst(list) {
+    const mandatory=['fde-video-card','secure-coding-card'].map(name=>list.find(card=>card.classList.contains(name))).filter(Boolean);
+    return [...mandatory,...latest(list.filter(card=>!mandatory.includes(card)))];
+  }
   function place(parent,ordered) {
     ordered.forEach((card,i)=>{const at=parent.children[i];if(at!==card)parent.insertBefore(card,at||null);});
   }
   function arrange() {
     if (wide.matches) {
-      const v=latest(videoCards), p=latest(practiceCards), ordered=[];
-      for(let i=0;i<Math.max(v.length,p.length);i++){if(v[i])ordered.push(v[i]);if(p[i])ordered.push(p[i]);}
-      const pci=ordered.find(card=>card.classList.contains('pci-quiz-card'));
-      if(pci){ordered.splice(ordered.indexOf(pci),1);ordered.splice(Math.min(2,ordered.length),0,pci);}
+      const desktopOrder=['fde-video-card','social-engineering-card','pci-quiz-card','secure-coding-card','awareness-video-card','security-awareness-card'];
+      const ordered=desktopOrder.map(name=>cards.find(card=>card.classList.contains(name))).filter(Boolean);
+      ordered.push(...latest(cards.filter(card=>!ordered.includes(card))));
       mobile.hidden=false;
       place(mobile,ordered);
       videos.hidden=practice.hidden=true;
     } else if (narrow.matches) {
       mobile.hidden=false;
-      place(mobile,latest(cards));
+      place(mobile,mandatoryFirst(cards));
       videos.hidden=practice.hidden=true;
     } else {
       videos.hidden=practice.hidden=false;
-      place(videos,latest(videoCards));
+      place(videos,mandatoryFirst(videoCards));
       place(practice,latest(practiceCards));
       mobile.hidden=true;
     }
