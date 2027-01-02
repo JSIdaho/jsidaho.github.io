@@ -5695,15 +5695,24 @@ window.addEventListener('hashchange',followHash);followHash();
   const track=document.createElement('div');track.className='awareness-year-track';track.setAttribute('role','group');track.setAttribute('aria-label','Publication years');
   nav.append(track);
   const empty=document.createElement('p');empty.className='awareness-year-empty';empty.setAttribute('role','status');empty.hidden=true;root.append(empty);
-  const index=document.createElement('section');index.className='awareness-archive-index';index.hidden=true;index.setAttribute('aria-labelledby','awareness-archive-heading');
+  const index=document.createElement('section');index.className='awareness-archive-index';index.id='awareness-archive-index';index.hidden=true;index.setAttribute('aria-labelledby','awareness-archive-heading');
   const indexHeading=document.createElement('h2');indexHeading.id='awareness-archive-heading';
   const indexList=document.createElement('ul');index.append(indexHeading,indexList);root.before(index);
   const buttons=new Map();
-  function select(year,{reveal=false,clearHash=false,selectedCard=null}={}){
+  const controls=document.createElement('div');controls.className='awareness-archive-controls';
+  const contentsButton=document.createElement('button');contentsButton.type='button';contentsButton.className='notice-nav-button awareness-contents-button';controls.append(contentsButton);nav.append(controls);
+  let activeYear=2026,contentsOpen=false;
+  contentsButton.addEventListener('click',()=>{if(activeYear===2026){const update=cards.find(c=>bucket(c)===2026)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:!contentsOpen});window.scrollTo({top:0,behavior:'auto'});});
+  function select(year,{reveal=false,clearHash=false,selectedCard=null,showContents=false}={}){
+    activeYear=year;contentsOpen=year!==2026&&showContents;
+    contentsButton.textContent=year===2026?'View Updates':contentsOpen?'View Cards':'View Contents';
+    contentsButton.setAttribute('aria-controls',year===2026?'all-awareness-updates':'awareness-archive-index');
+    contentsButton.setAttribute('aria-expanded',String(contentsOpen));
     const matches=cards.filter(card=>bucket(card)===year);
-    for(const card of cards)card.hidden=bucket(card)!==year||(year!==2026&&card!==selectedCard);
+    for(const card of cards)card.hidden=bucket(card)!==year||contentsOpen;
     for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(key===year));
-    index.hidden=year===2026||matches.length===0;
+    index.hidden=!contentsOpen||matches.length===0;
+    contentsButton.disabled=matches.length===0;
     indexList.replaceChildren();
     if(!index.hidden){
       indexHeading.textContent=(year===2000?'2000 and older':String(year))+' — Incident Index ('+matches.length+')';
