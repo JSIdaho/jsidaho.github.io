@@ -285,3 +285,49 @@ dialog.incident-sequence .close-button{display:none!important}dialog.incident-se
 
 /* Social Engineering: keep the existing question navigation beside the live score. */
 .progress-row.quiz-navigation-row{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:12px;margin:12px 0 18px}.quiz-navigation-row .score{white-space:nowrap;flex:0 0 auto}.quiz-navigation-row .question-navigation{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}.quiz-navigation-row .question-navigation button{width:auto;min-width:68px;min-height:36px;margin:0}.quiz-navigation-row .question-navigation a.question-category-top{width:auto!important;min-height:36px!important;white-space:nowrap!important;margin:0!important}main:has(#exercise-view[hidden]) .quiz-navigation-row{display:none}@media(max-width:520px){.progress-row.quiz-navigation-row{justify-content:flex-start;gap:8px}.quiz-navigation-row .question-navigation{max-width:100%}}
+
+/* Outlook-inspired, original training mail reader; only email scenarios. */
+#exercise-view .mail[data-channel="email"]{
+  --mail-blue:#1466aa;--mail-dark:#17324a;--mail-muted:#52687a;
+  font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
+  color:#222b34;background:#fff;border:1px solid #bacbda;border-radius:8px;
+  box-shadow:0 3px 12px #17324a14;min-width:0;
+}
+#exercise-view .mail[data-channel="email"] .mail-toolbar{
+  background:#1466aa;color:#fff;border-bottom:3px solid #dceaf5;
+  padding:12px 20px;letter-spacing:.035em;font-size:13px;font-weight:600;
+}
+#exercise-view .mail[data-channel="email"] .mail-toolbar svg{
+  width:20px;height:20px;stroke:#fff;stroke-width:1.7;flex:none;
+}
+#exercise-view .mail[data-channel="email"] .mail-content{padding:22px 24px 26px}
+#exercise-view .mail[data-channel="email"] .subject-row h2{
+  font-size:20px;line-height:1.35;letter-spacing:0;font-weight:650;color:var(--mail-dark);overflow-wrap:anywhere;
+}
+#exercise-view .mail[data-channel="email"] .sender-row{margin-top:18px;gap:12px;flex-wrap:wrap}
+#exercise-view .mail[data-channel="email"] .avatar{
+  width:42px;height:42px;background:#e3eef8;color:#145c92;font-size:18px;font-weight:600;
+}
+#exercise-view .mail[data-channel="email"] .sender-info{flex:1;line-height:1.5}
+#exercise-view .mail[data-channel="email"] .sender-info strong{font-size:14px;color:#243647}
+#exercise-view .mail[data-channel="email"] .sender-info span{font-size:12px;color:var(--mail-muted)}
+#exercise-view .mail[data-channel="email"] .mail-time{display:block;color:var(--mail-muted);font-size:12px}
+#exercise-view .mail[data-channel="email"] .mail-to{
+  padding-left:54px;font-size:12px;color:var(--mail-muted);margin-top:5px;overflow-wrap:anywhere;
+}
+#exercise-view .mail[data-channel="email"] .text-button,#exercise-view .mail[data-channel="email"] .inspect-link{color:#125e9d}
+#exercise-view .mail[data-channel="email"] .details-panel{background:#f3f7fb;border-color:#d1e0ed;color:#26394a}
+#exercise-view .mail[data-channel="email"] .mail-rule{border-color:#dce4eb;margin:16px 0 20px}
+#exercise-view .mail[data-channel="email"] .mail-body{font-size:14px;line-height:1.65;color:#28333e}
+#exercise-view .mail[data-channel="email"] .mail-signature{color:#52687a;font-size:12px}
+#exercise-view .mail[data-channel="email"] .attachment{background:#f4f7fa;border-color:#c9d8e6}
+#exercise-view .mail[data-channel="email"] .mail-cta{background:#1466aa}
+#exercise-view .mail[data-channel="email"] .mail-cta:hover{background:#10548c}
+@media(max-width:520px){
+  #exercise-view .mail[data-channel="email"] .mail-toolbar{padding:10px 14px;font-size:12px}
+  #exercise-view .mail[data-channel="email"] .mail-content{padding:16px}
+  #exercise-view .mail[data-channel="email"] .subject-row h2{font-size:18px}
+  #exercise-view .mail[data-channel="email"] .mail-to{padding-left:0;margin-top:8px}
+  #exercise-view .mail[data-channel="email"] .sender-row{gap:8px}
+  #exercise-view .mail[data-channel="email"] .mail-time{font-size:11px}
+}
