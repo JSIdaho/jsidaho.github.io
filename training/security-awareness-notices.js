@@ -3968,10 +3968,7 @@ window.addEventListener('hashchange',followHash);followHash();
   const bucket=card=>yearOf(card)>=2026?2026:yearOf(card)<=1999?1999:yearOf(card);
   const nav=document.createElement('nav');nav.className='awareness-year-nav';nav.setAttribute('aria-label','Filter notices by publication year');
   const track=document.createElement('div');track.className='awareness-year-track';track.setAttribute('role','group');track.setAttribute('aria-label','Publication years');
-  const arrow=(label,dir)=>{const b=document.createElement('button');b.type='button';b.className='awareness-year-arrow';b.setAttribute('aria-label',label);b.textContent=dir<0?'‹':'›';b.addEventListener('click',()=>track.scrollBy({left:dir*Math.max(120,track.clientWidth-70),behavior:'smooth'}));return b;};
-  const prev=arrow('Earlier in tab list',-1),next=arrow('Show older years',1);nav.append(prev,track,next);
-  const syncArrows=()=>{prev.disabled=track.scrollLeft<=1;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-1;};
-  track.addEventListener('scroll',syncArrows,{passive:true});window.addEventListener('resize',syncArrows);
+  nav.append(track);
   const empty=document.createElement('p');empty.className='awareness-year-empty';empty.setAttribute('role','status');empty.hidden=true;root.append(empty);
   let active=2026;const buttons=new Map();
   function select(year,{reveal=false,clearHash=false}={}){
@@ -3981,11 +3978,10 @@ window.addEventListener('hashchange',followHash);followHash();
     empty.hidden=count>0;empty.textContent=count?'':'No verified incidents are currently listed for '+(year===1999?'1999 and earlier':year)+'.';
     if(clearHash&&location.hash)try{history.replaceState(null,'',location.pathname+location.search);}catch{}
     if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
-    requestAnimationFrame(syncArrows);
   }
   for(let year=2026;year>=1999;year--){
     const b=document.createElement('button');b.type='button';b.className='awareness-year-button';b.textContent=year===2026?'Recent':year===1999?'Old':String(year);if(year===2026)b.title='2026 and later';if(year===1999)b.title='1999 and earlier';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
-    const offset=2026-year;b.style.gridRow=String(Math.floor(offset/14)+1);b.style.gridColumn=String(offset%14+1);b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
+    b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
   }
   root.before(nav);
   function revealHash(){
