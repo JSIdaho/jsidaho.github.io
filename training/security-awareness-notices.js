@@ -4431,7 +4431,7 @@ window.addEventListener('hashchange',followHash);followHash();
   const records=new Map((window.SECURITY_AWARENESS_NOTICES||[]).map(n=>[n.id,n]));
   const cards=[...root.querySelectorAll('article.notice')];
   const yearOf=card=>Number(String(records.get(card.id)?.releaseSortDate||'').slice(0,4));
-  const bucket=card=>yearOf(card)>=2026?2026:yearOf(card)<=1999?1999:yearOf(card);
+  const bucket=card=>yearOf(card)>=2026?2026:yearOf(card)<=2000?2000:yearOf(card);
   const nav=document.createElement('nav');nav.className='awareness-year-nav';nav.setAttribute('aria-label','Filter notices by publication year');
   const track=document.createElement('div');track.className='awareness-year-track';track.setAttribute('role','group');track.setAttribute('aria-label','Publication years');
   nav.append(track);
@@ -4447,7 +4447,7 @@ window.addEventListener('hashchange',followHash);followHash();
     index.hidden=year===2026||matches.length===0;
     indexList.replaceChildren();
     if(!index.hidden){
-      indexHeading.textContent=(year===1999?'1999 and earlier':String(year))+' — Incident Index ('+matches.length+')';
+      indexHeading.textContent=(year===2000?'2000 and older':String(year))+' — Incident Index ('+matches.length+')';
       const sorted=[...matches].sort((a,b)=>String(records.get(b.id)?.releaseSortDate||'').localeCompare(String(records.get(a.id)?.releaseSortDate||'')));
       for(const card of sorted){
         const n=records.get(card.id);const li=document.createElement('li');
@@ -4459,13 +4459,13 @@ window.addEventListener('hashchange',followHash);followHash();
         li.append(link);indexList.append(li);
       }
     }
-    empty.hidden=matches.length>0;empty.textContent=matches.length?'':'No verified incidents are currently listed for '+(year===1999?'1999 and earlier':year)+'.';
+    empty.hidden=matches.length>0;empty.textContent=matches.length?'':'No verified incidents are currently listed for '+(year===2000?'2000 and older':year)+'.';
     if(clearHash&&location.hash)try{history.replaceState(null,'',location.pathname+location.search);}catch{}
     if(reveal)buttons.get(year)?.scrollIntoView({block:'nearest',inline:'nearest'});
   }
   for(const card of cards){if(bucket(card)!==2026)for(const control of card.querySelectorAll('.awareness-updates-toggle'))control.hidden=true;}
-  for(let year=2026;year>=1999;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'Recent':year===1999?'Old':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent='［'+total+'］';counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===1999)b.title='1999 and earlier';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+  for(let year=2026;year>=2000;year--){
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'2026 and later':year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent='［'+total+'］';counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
     b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
   }
   index.before(nav);
