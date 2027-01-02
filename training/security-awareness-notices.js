@@ -3162,7 +3162,21 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "addedAt": "2027-01-02T01:48:31.061Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "NiX JAPAN confirmed that the affected account count remained unchanged (1,973, including test and duplicate accounts). It separated test and production access permissions, blocked test access to critical production data, renewed intersystem credentials, and completed containment and password resets. No evidence of resident data acquisition or misuse had been identified; further investigation and monitoring improvements were ongoing.",
+        "sources": [
+          {
+            "label": "NiX JAPAN — December 29 follow-up (Japanese)",
+            "url": "https://nix-japan.co.jp/news/20261229"
+          }
+        ],
+        "addedAt": "2027-01-02T08:20:23.462Z",
+        "addedBy": "automatic"
+      }
+    ]
   },
   {
     "id": "weins-beds24-guest-data-breach",
