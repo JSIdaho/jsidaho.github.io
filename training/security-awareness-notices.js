@@ -1294,7 +1294,8 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "addedAt": "2027-01-02T08:09:16.000Z",
-    "addedBy": "automatic"
+    "addedBy": "automatic",
+    "relatedTrainingVideo": "laptop-theft"
   },
   {
     "id": "daihatsu-company-phone-loss-2006",
@@ -1492,11 +1493,25 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "addedAt": "2027-01-02T08:09:16.000Z",
-    "addedBy": "automatic"
+    "addedBy": "automatic",
+    "relatedTrainingVideo": "laptop-theft"
   },
   {
     "id": "jpx-tse-visit-booking-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "Tokyo Stock Exchange — Visit Booking Data Exposure",
     "country": "Japan",
     "published": "Dec 29, 2026",
@@ -1521,7 +1536,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "himeji-xid-points-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "Himeji City / xID — Digital Points Data Breach",
     "country": "Japan",
     "published": "Dec 25, 2026",
@@ -1550,7 +1584,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "tenchijin-water-gis-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "Tenchijin — Municipal Water Data Exposure",
     "country": "Japan",
     "published": "Dec 25, 2026",
@@ -1587,7 +1640,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "moact-credential-stuffing-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      }
+    ],
     "title": "Moact — Account Takeover via Credential Reuse",
     "country": "Japan",
     "published": "Dec 25, 2026",
@@ -1620,7 +1680,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "oro-applog-integration-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Non-human Credentials (4O4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Non-human Credentials (4O4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      }
+    ],
     "title": "Oro / applog — SaaS Integration Credential Exposure",
     "country": "Japan",
     "published": "Dec 7, 2026",
@@ -1649,7 +1722,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "teket-ticketing-breach-2026",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "teket — Electronic Ticketing Data Breach",
     "country": "Japan",
     "published": "Nov 8, 2026",
@@ -1759,7 +1851,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "cyber-records-municipal-chat-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Training and Awareness Policy","file":"GOV_Training_and_Awareness_Policy_JS_EN.pdf","page":7,"section":"Chapter 7 — Phishing Exercises and Incomplete Training"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Training and Awareness Policy",
+        "file": "GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 7 — Phishing Exercises and Incomplete Training"
+      }
+    ],
     "title": "Cyber Records — Municipal Donation Data Exposure",
     "country": "Japan",
     "published": "Dec 2, 2026",
@@ -1800,7 +1911,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "densan-system-payment-gateway-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Densan System — Electronic Barcode Payment Data Breach",
     "country": "Japan",
     "published": "Dec 15, 2026",
@@ -1833,7 +1957,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "zoho-customer-interaction-data-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Training and Awareness Policy","file":"GOV_Training_and_Awareness_Policy_JS_EN.pdf","page":7,"section":"Chapter 7 — Phishing Exercises and Incomplete Training"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Training and Awareness Policy",
+        "file": "GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 7 — Phishing Exercises and Incomplete Training"
+      }
+    ],
     "title": "Zoho — Customer Interaction Data Theft",
     "country": "Global / United States",
     "published": "Dec 30, 2026",
@@ -1859,7 +1996,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "ivanti-microsoft-itsm-integration-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Non-human Credentials (4O4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Non-human Credentials (4O4)"
+      }
+    ],
     "title": "Ivanti / Microsoft — ITSM Integration Credential Abuse",
     "country": "Global / United States",
     "published": "Dec 21, 2026",
@@ -1893,7 +2037,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hashicorp-terraform-ci-compromise-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Non-human Credentials (4O4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Non-human Credentials (4O4)"
+      }
+    ],
     "title": "HashiCorp — CI Automation Credential Compromise",
     "country": "Global / United States",
     "published": "Dec 7, 2026",
@@ -2003,7 +2154,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "google-gemini4-code-theft-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.8 — Additional Requirements for AI Development"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.8 — Additional Requirements for AI Development"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Google — Gemini 4 Model Code Theft",
     "country": "Global / United States",
     "globalEducationRelevant": true,
@@ -2034,7 +2204,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "miura-overseas-group-intrusion-2025",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 6 — Network Segmentation (6S1–6S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      }
+    ],
     "title": "MIURA — Overseas Group Company Intrusion and Domestic Service Disruption",
     "country": "Japan and overseas",
     "japanImpactConfirmed": true,
@@ -2065,7 +2248,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "aiphone-australia-intrusion-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 6 — Network Segmentation (6S1–6S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      }
+    ],
     "title": "Aiphone — Australian Subsidiary System Intrusion",
     "country": "Japan and Australia",
     "japanImpactConfirmed": true,
@@ -2091,7 +2281,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "toppan-singapore-ransomware-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "TOPPAN — Singapore Group Company Ransomware",
     "country": "Japan and Singapore",
     "japanImpactConfirmed": true,
@@ -2117,7 +2326,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "semlink-thailand-ransomware-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Semlinks — Thai Subsidiary Server Intrusion",
     "country": "Japan and Thailand",
     "japanImpactConfirmed": true,
@@ -2143,7 +2371,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "dnp-cmic-usa-ransomware-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "DNP / CMIC — U.S. Group Company Ransomware",
     "country": "Japan and United States",
     "japanImpactConfirmed": true,
@@ -2173,7 +2420,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nec-contractor-intrusion-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "NEC — Contractor Credential Theft and Customer System Impact",
     "country": "Japan",
     "published": "Oct 20, 2026",
@@ -2198,7 +2464,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "sompo-gion-contractor-ransomware-2025",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Sompo Japan — Records Storage Contractor Ransomware",
     "country": "Japan",
     "published": "May 1, 2025",
@@ -2223,7 +2508,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "agc-polymer-contractor-leak-2025",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "AGC Polymer Materials — Outsourced Customer Data Breach",
     "country": "Japan",
     "published": "Jul 15, 2025",
@@ -2248,7 +2546,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "sold-out-contractor-intrusion-2025",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "SoldOut — Accounting Contractor System Compromise",
     "country": "Japan",
     "published": "Nov 25, 2025",
@@ -2273,7 +2584,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kowa-emori-ransomware-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Kowa Emori — Ransomware and System Disruption",
     "country": "Japan",
     "published": "Jan 8, 2026",
@@ -2302,7 +2632,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "athome-moving-quote-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "At Home — Moving Quote System Data Exposure",
     "country": "Japan",
     "published": "Feb 5, 2026",
@@ -2327,7 +2670,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "gala-yuzawa-ransomware-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "GALA Yuzawa — Lift Ticket System Ransomware",
     "country": "Japan",
     "published": "Feb 12, 2026",
@@ -2353,7 +2715,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "advantest-ransomware-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Advantest — Ransomware Incident",
     "country": "Japan",
     "published": "Feb 19, 2026",
@@ -2378,7 +2759,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "saison-fundex-property-manager-ransomware-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      }
+    ],
     "title": "Saison Fundex — Property Management Contractor Ransomware",
     "country": "Japan",
     "published": "Mar 10, 2026",
@@ -2403,7 +2791,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mazda-parts-warehouse-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Mazda — Parts Warehouse System Data Exposure",
     "country": "Japan",
     "published": "Mar 19, 2026",
@@ -2429,7 +2830,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "campfire-github-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "CAMPFIRE — GitHub and Customer Information Incident",
     "country": "Japan",
     "published": "Apr 3, 2026",
@@ -2458,7 +2866,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nyk-fuel-procurement-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "NYK — Ship Fuel Procurement System Data Breach",
     "country": "Japan",
     "published": "Apr 9, 2026",
@@ -2484,7 +2905,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "money-forward-github-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Non-human Credentials (4O4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Non-human Credentials (4O4)"
+      }
+    ],
     "title": "Money Forward — GitHub Repository Compromise",
     "country": "Japan",
     "published": "May 1, 2026",
@@ -2509,7 +2937,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "icc-mail-server-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Ishikawa Computer Center — Mail Server Cyberattack",
     "country": "Japan",
     "published": "May 19, 2026",
@@ -2534,7 +2975,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "icomsoft-server-breach-2026",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "ICOMSOFT — Website and Mail Server Intrusion",
     "country": "Japan",
     "published": "May 27, 2026",
@@ -2559,7 +3013,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "akishima-gas-contractor-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Akishima Gas — Delivery Contractor Cyberattack",
     "country": "Japan",
     "published": "May 27, 2026",
@@ -2584,7 +3051,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "visual-arts-cloud-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "Visual Arts — Cloud Storage Credential Theft",
     "country": "Japan",
     "published": "Jun 4, 2026",
@@ -2609,7 +3089,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "pickleball-one-plugin-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Pickleball One — Website Plugin Compromise",
     "country": "Japan",
     "published": "Jun 30, 2026",
@@ -2634,7 +3127,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nihon-university-mail-compromise-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
     "title": "Nihon University — Compromised Email Accounts",
     "country": "Japan",
     "published": "Jul 6, 2026",
@@ -2659,7 +3165,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "frau-international-mail-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "FRAU International — Outsourced Email Data Exposure",
     "country": "Japan",
     "published": "Jul 7, 2026",
@@ -2684,7 +3203,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "chubu-electric-email-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
     "title": "Chubu Electric Power — Credential Misuse and Email Exposure",
     "country": "Japan",
     "published": "Aug 4, 2026",
@@ -2709,7 +3241,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "harada-beer-community-intrusion-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Harada Corporation — Beer Community Website Intrusion",
     "country": "Japan",
     "published": "Aug 18, 2026",
@@ -2734,7 +3279,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "rohto-customer-system-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Rohto Pharmaceutical — Customer Service System Breach",
     "country": "Japan",
     "published": "Sep 11, 2026",
@@ -2759,7 +3317,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "commune-platform-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Commune — Community Platform Data Breach",
     "country": "Japan",
     "published": "Oct 9, 2026",
@@ -2788,7 +3359,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "studio-platform-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "Studio — Web Form Data Exposure Across Customers",
     "country": "Japan",
     "published": "Oct 16, 2026",
@@ -2825,7 +3409,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "valuence-buyback-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Valuence Japan — Online Purchase System Intrusion",
     "country": "Japan",
     "published": "Oct 21, 2026",
@@ -2850,7 +3447,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "treasure-factory-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Treasure Factory — Case Management System Data Breach",
     "country": "Japan",
     "published": "Oct 23, 2026",
@@ -2875,7 +3485,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "lindt-futureshop-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Lindt Japan — Outsourced Online Shop Data Breach",
     "country": "Japan",
     "published": "Oct 23, 2026",
@@ -2900,7 +3529,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "keyuca-contractor-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "KEYUCA — Outsourced Order System Data Breach",
     "country": "Japan",
     "published": "Oct 28, 2026",
@@ -2925,7 +3567,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "rainbowgate-ecommerce-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "RainbowGate — Online Shop Compromise",
     "country": "Japan",
     "published": "Nov 1, 2026",
@@ -2950,7 +3605,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "teamspirit-development-server-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "TeamSpirit — Development Server Data Breach",
     "country": "Japan",
     "published": "Nov 6, 2026",
@@ -2990,7 +3652,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mandom-logistics-contractor-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Mandom — Outsourced Logistics Data Exposure",
     "country": "Japan",
     "published": "Nov 20, 2026",
@@ -3015,7 +3690,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "united-arrows-online-store-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "United Arrows — Online Store Management Data Breach",
     "country": "Japan",
     "published": "Dec 7, 2026",
@@ -3040,7 +3734,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "pal-closet-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "PAL Group — PAL CLOSET Data Breach",
     "country": "Japan",
     "published": "Dec 8, 2026",
@@ -3065,7 +3772,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "gakken-id-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "Gakken — Membership ID Data Breach",
     "country": "Japan",
     "published": "Dec. 10, 2026",
@@ -3091,7 +3811,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "credit-saison-breach-2026",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Credit Saison — Possible Customer Data Exposure",
     "country": "Japan",
     "published": "Dec 27, 2026",
@@ -3116,7 +3849,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "globis-server-breach-2026",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "GLOBIS — Personal Data Breach",
     "country": "Japan",
     "published": "Dec 28, 2026",
@@ -3141,7 +3887,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nix-japan-cloud-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "NiX JAPAN — Local Government Cloud Account Data Breach",
     "country": "Japan",
     "published": "Dec 25, 2026",
@@ -3255,7 +4014,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "refasta-customer-data-breach-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Refasta — Customer Data Breach",
     "country": "Japan",
     "published": "Dec. 31, 2026",
@@ -3295,7 +4073,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kadokawa-ransomware-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "KADOKAWA — Ransomware and Data Leakage",
     "country": "Japan",
     "published": "June 8, 2024",
@@ -3326,7 +4123,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "ly-corporation-line-data-breach-2023",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 6 — Network Segmentation (6S1–6S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      }
+    ],
     "title": "LY Corporation — LINE Data Leakage via Subcontractor",
     "country": "Japan and global",
     "published": "Nov. 27, 2023",
@@ -3360,7 +4176,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "honshu-shikoku-emergency-information-sharing-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "addedAt": "2027-01-01T08:08:00Z",
     "addedBy": "automatic",
     "title": "Honshu-Shikoku Bridge Expressway — Emergency Information-Sharing System Data Breach",
@@ -3412,7 +4241,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mazda-authentication-system-possible-data-leak",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "addedAt": "2026-12-31T20:12:59Z",
     "addedBy": "automatic",
     "title": "Mazda — Possible Account Data Breach",
@@ -3456,7 +4298,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "tokium-invoice-upload-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "addedAt": "2026-12-31T08:01:22Z",
     "addedBy": "automatic",
     "title": "TOKIUM — Invoice Upload Data Breach",
@@ -3500,7 +4361,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "aeon-net-supermarket-unauthorized-access",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "corporate-relief",
@@ -3557,7 +4437,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "growi-missing-authorization",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "GROWI — Missing Authorization Vulnerability",
     "country": "Japan",
     "published": "Dec. 28, 2026",
@@ -3588,7 +4487,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "jetro-outsourced-survey-data-breach",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "compromised-contact-form",
@@ -3640,7 +4552,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hama-gakuen-member-site-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "code",
@@ -3701,7 +4626,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "springer-nature-cybersecurity-outage",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "account",
@@ -3755,7 +4693,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fujicco-online-shopping-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "addedAt": "2026-12-30T08:03:29Z",
     "addedBy": "automatic",
     "title": "Fujicco — Online Shopping Data Breach",
@@ -3799,7 +4750,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-post-bank-remittance-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "bank-call",
@@ -3868,7 +4832,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mynaportal-personal-data-possible-leak",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "uec-android-insurance-app-refund",
@@ -3975,7 +4952,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fujita-health-university-research-data-breach",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "addedAt": "2026-12-30T20:09:39Z",
     "addedBy": "automatic",
     "title": "Fujita Health University — Research and Student Data Breach",
@@ -4019,7 +5015,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "estore-shopserve-dec-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "corporate-relief",
@@ -4102,8 +5117,30 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "2nd-street-checkout-payment-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
-    "relatedQuiz": {"requirement": "3.2.1", "label": "Account data retention"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "3.2.1",
+      "label": "Account data retention"
+    },
     "addedAt": "2026-12-27T22:07:12Z",
     "addedBy": "automatic",
     "title": "2nd STREET — Payment Data in System Logs",
@@ -4171,7 +5208,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kfc-japan-analytics-data-exposure",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "corporate-relief",
@@ -4214,7 +5270,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "polimill-qommonsai-surfvote-cloud-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Non-human Credentials (4O4)"},{"name":"AI Acceptable Use Policy","file":"GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Input Information and Protection of Personal Information"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.8 — Additional Requirements for AI Development"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Non-human Credentials (4O4)"
+      },
+      {
+        "name": "AI Acceptable Use Policy",
+        "file": "GOV_AI_Acceptable_Use_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Input Information and Protection of Personal Information"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.8 — Additional Requirements for AI Development"
+      }
+    ],
     "addedAt": "2026-12-29T08:04:12Z",
     "addedBy": "automatic",
     "title": "Polimill — Government AI Service Data Breach",
@@ -4310,7 +5385,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "unsupported-ios-mobile-banking",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 5 — Endpoints and Physical Security (5S1–5S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "addedAt": "2026-12-27T04:36:50.841Z",
     "addedBy": "manual",
     "title": "Unsupported Mobile OS",
@@ -4452,7 +5540,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "talentx-mytalent-crm-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "headhunter-impersonation",
@@ -4606,7 +5707,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fake-executive-line-invitation",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Training and Awareness Policy","file":"GOV_Training_and_Awareness_Policy_JS_EN.pdf","page":7,"section":"Chapter 7 — Phishing Exercises and Incomplete Training"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Training and Awareness Policy",
+        "file": "GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 7 — Phishing Exercises and Incomplete Training"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "exec-impersonation",
@@ -4706,7 +5820,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-year-end-cybersecurity-advisory-2026",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "addedAt": "2026-12-28T20:06:38Z",
     "addedBy": "automatic",
     "title": "Year-End Holiday — Cybersecurity Precautions",
@@ -4777,7 +5910,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "wordpress-hosting-wadax-japan",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "WordPress Hosting — Data Breach in Japan",
     "country": "Japan",
     "published": "Dec. 10, 2026",
@@ -4852,7 +5992,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "scala-i-entry-survey-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "compromised-contact-form",
@@ -4945,7 +6104,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nhn-techorus-data-center-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 6 — Network Segmentation (6S1–6S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "cyber-records-trusted-business-chat",
@@ -5001,7 +6173,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "digital-agency-gss-file-sharing-possible-leak",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "exec-impersonation",
@@ -5069,7 +6254,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "prestige-roadside-assistance-breach",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "international-scam-number",
@@ -5123,7 +6327,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "suntory-cloud-data-breach-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "headhunter-impersonation",
@@ -5178,7 +6401,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "belc-arara-email-service-data-breach",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      }
+    ],
     "addedAt": "2027-01-01T20:03:02Z",
     "addedBy": "automatic",
     "title": "Belc / Arara — Email Service Data Breach",
@@ -5264,7 +6506,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "php-vulnerability-attacks-japan",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "PHP — Critical Vulnerabilities and Attacks in Japan",
     "country": "Japan",
     "published": "Dec. 18, 2026 (latest advisory; incidents in 2024)",
@@ -5331,7 +6580,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "gmo-desktop-cloud-service-closure",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      }
+    ],
     "title": "Cloud Service Shutdown After a Cyberattack",
     "country": "Japan",
     "published": "Dec. 25, 2026",
@@ -5372,7 +6640,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "sagawa-express-shipment-tracking-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "delivery",
@@ -5476,7 +6757,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fines-reservation-system-data-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "exec-impersonation",
@@ -5536,7 +6830,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-publisher-ai-fabricated-citations",
-    "relatedGovernance": [{"name":"AI Acceptable Use Policy","file":"GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","page":8,"section":"Chapter 5 — Verification and Use of AI Outputs"}],
+    "relatedGovernance": [
+      {
+        "name": "AI Acceptable Use Policy",
+        "file": "GOV_AI_Acceptable_Use_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 5 — Verification and Use of AI Outputs"
+      }
+    ],
     "addedAt": "2026-12-29T03:22:58.061Z",
     "addedBy": "manual",
     "title": "Generative AI — Fabricated Legal Citations",
@@ -5577,7 +6878,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "claude-mythos-ai-cyber-risk-japan",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.8 — Additional Requirements for AI Development"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.8 — Additional Requirements for AI Development"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Claude Mythos — AI Cyber Risk and Japan's Response",
     "country": "Japan / International",
     "published": "Nov. 13, 2026 (IPA report)",
@@ -5660,7 +6974,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-scs-evaluation-policy-2026",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":3,"section":"Chapter 2 — Supplier Selection and Risk Assessment"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 3,
+        "section": "Chapter 2 — Supplier Selection and Risk Assessment"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      }
+    ],
     "addedAt": "2026-12-29T03:30:07.952Z",
     "addedBy": "manual",
     "title": "Japan — Supply Chain Security Evaluation (SCS)",
@@ -5707,7 +7040,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "askul-ransomware-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "relatedExercises": [
       {
         "id": "corporate-relief",
@@ -5768,7 +7120,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "asahi-group-ransomware-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "addedAt": "2026-12-29T03:30:07.952Z",
     "addedBy": "manual",
     "title": "Asahi Group — Ransomware and Data Exposure",
@@ -5832,7 +7203,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "apache-log4j-log4shell-japan",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Apache Log4j — Log4Shell Attacks in Japan",
     "country": "Japan / Global",
     "published": "Dec. 2021 (historical case)",
@@ -5891,8 +7269,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "apache-struts-2-japan-payment-breach",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Apache Struts 2 — Payment Data Breach in Japan",
     "country": "Japan",
     "published": "Mar. 10, 2017 (historical case)",
@@ -6728,7 +8116,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "edogawa-health-check-data-leak-1994",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "Edogawa Ward — Health Check Data Leak",
     "country": "Japan",
     "published": "Dec. 1994 (incident; initial public disclosure date not verified)",
@@ -6753,7 +8154,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "uji-resident-data-leak-1999",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "Uji City — Resident Data Leak",
     "country": "Japan",
     "published": "Jun. 11, 1999 (verified city notice; earlier special issue referenced)",
@@ -6782,7 +8196,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-government-website-defacement-2000",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Japan Government — Website Defacement",
     "country": "Japan",
     "published": "Jan. 24, 2000 (incident; first public disclosure date not independently verified)",
@@ -6811,7 +8238,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "yahoo-bb-data-leak-2004",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
     "title": "Yahoo! BB — Subscriber Data Leak",
     "country": "Japan",
     "published": "Jan. 23, 2004",
@@ -6840,7 +8274,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "sony-psn-data-breach-2011",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Sony PlayStation Network — Unauthorized Access",
     "country": "Japan",
     "published": "Apr. 26, 2011",
@@ -6869,7 +8322,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "benesse-data-leak-2014",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "Benesse — Contractor and Customer Data Leak",
     "country": "Japan",
     "published": "Jul. 9, 2014",
@@ -6898,7 +8370,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "japan-pension-service-breach-2015",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Training and Awareness Policy","file":"GOV_Training_and_Awareness_Policy_JS_EN.pdf","page":7,"section":"Chapter 7 — Phishing Exercises and Incomplete Training"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Training and Awareness Policy",
+        "file": "GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 7 — Phishing Exercises and Incomplete Training"
+      }
+    ],
     "title": "Japan Pension Service — Malicious Email and Data Leak",
     "country": "Japan",
     "published": "Jun. 1, 2015",
@@ -6927,7 +8412,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "jtb-targeted-email-2016",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Training and Awareness Policy","file":"GOV_Training_and_Awareness_Policy_JS_EN.pdf","page":7,"section":"Chapter 7 — Phishing Exercises and Incomplete Training"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Training and Awareness Policy",
+        "file": "GOV_Training_and_Awareness_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 7 — Phishing Exercises and Incomplete Training"
+      }
+    ],
     "title": "JTB — Targeted Email and Possible Data Leak",
     "country": "Japan",
     "published": "Jun. 14, 2016",
@@ -6960,7 +8458,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "coincheck-crypto-theft-2018",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Coincheck — Cryptocurrency Theft",
     "country": "Japan",
     "published": "Jan. 26, 2018",
@@ -6989,7 +8500,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "seven-pay-account-takeover-2019",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "7pay — Unauthorized Account Access",
     "country": "Japan",
     "published": "Jul. 4, 2019",
@@ -7018,7 +8536,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "osaka-hospital-ransomware-2022",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Osaka General Medical Center — Ransomware",
     "country": "Japan",
     "published": "Oct. 31, 2022",
@@ -7048,7 +8585,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "moj-email-address-disclosure-2001",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Ministry of Justice — Email Address Disclosure",
     "country": "Japan",
     "published": "Nov. 7, 2001",
@@ -7073,7 +8617,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kokunaisen-email-disclosure-2001",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Kokunaisen.com — Bulk Email Disclosure",
     "country": "Japan",
     "published": "Oct. 25, 2001",
@@ -7098,7 +8649,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "tbc-web-data-leak-2002",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "TBC — Customer Data Exposure",
     "country": "Japan",
     "published": "May 26, 2002",
@@ -7131,7 +8695,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fukagawa-computer-theft-2002",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 5 — Loss and Theft Reporting (5O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "title": "Fukagawa City — Computer Theft",
     "country": "Japan",
     "published": "Jul. 6, 2002",
@@ -7152,11 +8729,31 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "addedAt": "2027-01-02T01:21:06.998Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "relatedTrainingVideo": "laptop-theft"
   },
   {
     "id": "lawson-membership-data-leak-2003",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Lawson — Membership Data Leak",
     "country": "Japan",
     "published": "Jun. 2003",
@@ -7185,7 +8782,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kakaku-web-compromise-2005",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Kakaku.com — Website Compromise",
     "country": "Japan",
     "published": "May 15, 2005",
@@ -7214,7 +8824,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "jmsdf-winny-leak-2006",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 5 — Endpoints and Physical Security (5S1–5S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "title": "Japan Maritime Self-Defense Force — File-Sharing Data Leak",
     "country": "Japan",
     "published": "Feb. 23, 2006",
@@ -7239,7 +8856,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "dnp-outsourced-data-theft-2007",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
     "title": "Dai Nippon Printing — Outsourced Customer Data Theft",
     "country": "Japan",
     "published": "Mar. 12, 2007",
@@ -7268,7 +8898,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hitachi-sankyo-file-sharing-leak-2008",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 5 — Endpoints and Physical Security (5S1–5S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "title": "Hitachi — Customer Employee Data Leak",
     "country": "Japan",
     "published": "Feb. 19, 2008",
@@ -7293,7 +8930,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kepco-winny-leak-2008",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 5 — Endpoints and Physical Security (5S1–5S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "title": "Kansai Electric Power — Work Information Leak",
     "country": "Japan",
     "published": "Mar. 25, 2008",
@@ -7482,7 +9126,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "moe-health-survey-leak-2009",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 5 — Endpoints and Physical Security (5S1–5S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "title": "Ministry of the Environment — Health Survey Data Leak",
     "country": "Japan",
     "published": "Jan. 8, 2009",
@@ -7511,7 +9168,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "gumblar-japan-2010",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
     "title": "Gumblar — Website Compromise Campaign in Japan",
     "country": "Japan",
     "published": "Jan. 7, 2010",
@@ -7540,7 +9210,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "calpis-campaign-data-exposure-2012",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      }
+    ],
     "title": "Calpis — Campaign Customer Data Exposure",
     "country": "Japan",
     "published": "Jul. 13, 2012",
@@ -7565,7 +9254,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "yahoo-japan-id-breach-2013",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "Yahoo! JAPAN — Account Data Compromise",
     "country": "Japan",
     "published": "May 17, 2013",
@@ -7594,7 +9290,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "ntt-com-unauthorized-access-2020",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 6 — Network Segmentation (6S1–6S5)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "NTT Communications — Unauthorized Access",
     "country": "Japan",
     "published": "May 28, 2020",
@@ -7619,7 +9334,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nagoya-port-ransomware-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      }
+    ],
     "title": "Port of Nagoya — Ransomware Disruption",
     "country": "Japan",
     "published": "Jul. 5, 2023",
@@ -7653,7 +9381,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "ntt-west-call-center-insider-2023",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "NTT West — Call Center Insider Data Theft",
     "country": "Japan",
     "published": "Oct 17, 2023",
@@ -7682,7 +9429,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "mitsubishi-electric-unauthorized-access-2020",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 6 — Network Segmentation (6S1–6S5)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 6 — Network Segmentation (6S1–6S5)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Mitsubishi Electric — Unauthorized Network Access",
     "country": "Japan",
     "published": "Jan 20, 2020",
@@ -7707,7 +9467,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "dmm-bitcoin-theft-2024",
-    "relatedGovernance": [{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "DMM Bitcoin — Cryptocurrency Theft",
     "country": "Japan",
     "published": "May 31, 2024",
@@ -7736,7 +9509,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "softbank-uf-japan-data-exposure-2025",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "SoftBank / UF Japan — Outsourced Customer Data Exposure",
     "country": "Japan",
     "published": "Jun 11, 2025",
@@ -7761,7 +9547,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kojima-press-toyota-supply-disruption-2022",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":3,"section":"Chapter 2 — Supplier Selection and Risk Assessment"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 3,
+        "section": "Chapter 2 — Supplier Selection and Risk Assessment"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      }
+    ],
     "title": "Kojima Press / Toyota — Supply Chain Cyberattack",
     "country": "Japan",
     "published": "Feb 28, 2022",
@@ -7794,7 +9599,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "handa-hospital-ransomware-2021",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      }
+    ],
     "title": "Handa Hospital — Ransomware and Electronic Medical Records",
     "country": "Japan",
     "published": "Jun 16, 2022",
@@ -7819,7 +9637,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "casio-ransomware-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "CASIO — Ransomware and Information Leakage",
     "country": "Japan",
     "published": "Oct 8, 2024",
@@ -7844,7 +9681,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "saitama-health-foundation-ransomware-2024",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Saitama Health Foundation / PERSOL — Medical Data Exposure",
     "country": "Japan",
     "published": "May 8, 2024",
@@ -7869,7 +9719,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "aig-tokyo-loss-adjuster-ransomware-2025",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "AIG / Tokyo Sonpo Kantei — Outsourced Data Exposure",
     "country": "Japan",
     "published": "Feb 14, 2025",
@@ -7894,7 +9757,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "marubishi-ransomware-data-leak-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Marubishi Holdings — Ransomware and Data Leakage",
     "country": "Japan",
     "published": "Jul 28, 2025",
@@ -7919,7 +9801,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "exd-ransomware-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "EXD — Ransomware and System Encryption",
     "country": "Japan",
     "published": "Dec 3, 2024",
@@ -7948,7 +9849,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "diamond-publisher-ransomware-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Diamond Inc. — Ransomware and Potential Data Leakage",
     "country": "Japan",
     "published": "Dec 11, 2023",
@@ -7973,7 +9893,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "oita-bank-outsourced-mail-ransomware-2024",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Oita Bank — Outsourced Mailing Service Data Leakage",
     "country": "Japan",
     "published": "Jul 3, 2024",
@@ -7998,7 +9931,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "tokyo-parks-council-email-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Tokyo Metropolitan Government — Council Email Address Disclosure",
     "country": "Japan",
     "published": "Jul 16, 2024",
@@ -8023,7 +9963,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "tokyo-housing-student-email-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Tokyo Housing Supply Corporation — Student Email Disclosure",
     "country": "Japan",
     "published": "Apr 16, 2024",
@@ -8048,7 +9995,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "tokyo-parks-association-misdirected-email-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Tokyo Metropolitan Parks Association — Misdirected Email",
     "country": "Japan",
     "published": "Jul 3, 2024",
@@ -8073,7 +10027,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "niigata-single-parent-support-email-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Niigata Prefecture — Support Service Email Misdirection",
     "country": "Japan",
     "published": "Sep 26, 2024",
@@ -8098,7 +10065,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nara-fire-service-email-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Nara City Fire Department — Email Address Disclosure",
     "country": "Japan",
     "published": "Jun 7, 2024",
@@ -8123,7 +10097,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nara-education-course-email-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Nara City Education Department — Course Email Address Disclosure",
     "country": "Japan",
     "published": "Aug 6, 2024",
@@ -8148,7 +10129,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "chiba-education-email-addresses-2024",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Chiba Prefecture — Teacher Registration Email Disclosure",
     "country": "Japan",
     "published": "Oct 8, 2024",
@@ -8173,7 +10161,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "system-frontier-mail-2018",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
     "title": "System Frontier — Compromised Email Account",
     "country": "Japan",
     "published": "Aug 13, 2018",
@@ -8198,8 +10199,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "asahi-light-metal-payment-2018",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Asahi Light Metal — Online Shop Payment Data Exposure",
     "country": "Japan",
     "published": "Aug 2, 2018",
@@ -8224,7 +10235,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "porsche-japan-supplier-2018",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Porsche Japan — Outsourced Customer Data Breach",
     "country": "Japan",
     "published": "Feb 26, 2018",
@@ -8253,8 +10277,24 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "morinaga-health-food-online-shop-2018",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Morinaga Milk Industry — Health Food Shop Data Exposure",
     "country": "Japan",
     "published": "May 9, 2018",
@@ -8279,8 +10319,24 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "beverly-shop-payment-2019",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Beverly — Online Shop Payment Data Exposure",
     "country": "Japan",
     "published": "Sep 9, 2019",
@@ -8305,8 +10361,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "suwada-online-shop-payment-2019",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "SUWADA — Online Shop Payment Data Leakage",
     "country": "Japan",
     "published": "Sep 6, 2019",
@@ -8331,7 +10397,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "resorttrust-email-attachment-2019",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      }
+    ],
     "title": "Resorttrust — Misdirected Customer Data Attachment",
     "country": "Japan",
     "published": "Jul 18, 2019",
@@ -8356,7 +10429,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hokuyo-bank-insider-disclosure-2019",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Transmission Checks (3O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Transmission Checks (3O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "Hokuyo Bank — Unauthorized Customer Information Disclosure",
     "country": "Japan",
     "published": "Dec 3, 2019",
@@ -8381,7 +10467,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "rejob-recruitment-breach-2020",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Rejob — Recruitment Website Data Leakage",
     "country": "Japan",
     "published": "Apr 19, 2020",
@@ -8406,7 +10505,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "all-connect-web-breach-2020",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "ALL CONNECT — Website Customer Data Exposure",
     "country": "Japan",
     "published": "Feb 27, 2020",
@@ -8431,7 +10537,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "ilovex-malware-2020",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Information Handling (3S1–3S2, 3O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Information Handling (3S1–3S2, 3O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "ILOVEX — Malware and Potential Customer Source Code Exposure",
     "country": "Japan",
     "published": "Nov 30, 2020",
@@ -8460,8 +10579,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "fukuya-online-shop-2021",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Fukuya — Online Shop Payment Data Exposure",
     "country": "Japan",
     "published": "Aug 16, 2021",
@@ -8486,8 +10615,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kakiyasu-online-shop-2021",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Kakiyasu — Online Shop Payment Data Leakage",
     "country": "Japan",
     "published": "Jan 19, 2021",
@@ -8512,8 +10651,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "claudia-online-shop-2021",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "Claudia — Website Payment Data Exposure",
     "country": "Japan",
     "published": "Jun 14, 2021",
@@ -8538,8 +10687,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hues-online-shop-2021",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "HUES — Online Shop Payment Data Exposure",
     "country": "Japan",
     "published": "Feb 17, 2021",
@@ -8564,7 +10723,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "waseda-system-mail-2021",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 4 — Credential Management (4O2, Table 3)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 4 — Credential Management (4O2, Table 3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      }
+    ],
     "title": "Waseda System Development — Compromised Email Account",
     "country": "Japan",
     "published": "Sep 15, 2021",
@@ -8589,7 +10761,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "e-na-kagu350-data-breach-2022",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "E-NA / Kagu350 — Customer Inquiry Data Leakage",
     "country": "Japan",
     "published": "Aug 26, 2022",
@@ -8614,7 +10793,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "crossplus-server-attack-2022",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Cross Plus — Server Attack and Potential Data Leakage",
     "country": "Japan",
     "published": "Jul 21, 2022",
@@ -8639,7 +10837,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "nextlinks-defacement-2022",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":6,"section":"Chapter 7 — Email and Internet Use (7S1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.7 — Operations, Incident Response and Retirement"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      }
+    ],
     "title": "Nextlinks — Website Defacement and Potential Email Exposure",
     "country": "Japan",
     "published": "Oct 20, 2022",
@@ -8664,7 +10875,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "jctv-server-disruption-2022",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Japan Cable Television — Unauthorized Access and Data Unavailability",
     "country": "Japan",
     "published": "Nov 9, 2022",
@@ -8689,7 +10919,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "casio-classpad-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 9 — Personal Information Protection (9S1–9S4)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
     "title": "CASIO ClassPad.net — Education Application Data Leakage",
     "country": "Japan",
     "published": "Oct 18, 2023",
@@ -8714,7 +10957,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "spiral-property-ledger-exposure-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":12,"section":"Chapter 10.5 — Secure Implementation and Patch Management"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "SPIRAL / Daikyo Anabuki — Property Ledger Exposure",
     "country": "Japan",
     "published": "Oct 13, 2023",
@@ -8739,7 +10995,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "seiko-group-ransomware-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Backup and Restoration (10S2)"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":10,"section":"Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"},{"name":"Business Continuity and Incident Response Procedure","file":"GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf","page":9,"section":"Chapter 5 — Containment, Investigation and External Response"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Backup and Restoration (10S2)"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 10,
+        "section": "Chapter 6 — Alternate Operations, Disaster Recovery and Return to Normal"
+      },
+      {
+        "name": "Business Continuity and Incident Response Procedure",
+        "file": "GOV_Business_Continuity_Incident_Response_Procedure_JS_EN.pdf",
+        "page": 9,
+        "section": "Chapter 5 — Containment, Investigation and External Response"
+      }
+    ],
     "title": "Seiko Group — Ransomware and Information Leakage",
     "country": "Japan",
     "published": "Aug 10, 2023",
@@ -8765,7 +11040,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "kyocera-fenics-2023",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":8,"section":"Chapter 7 — Incident Response and Business Continuity"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      }
+    ],
     "title": "Fujitsu FENICS / Kyocera — Potential Email Data Exposure",
     "country": "Japan",
     "published": "Mar 10, 2023",
@@ -8791,7 +11085,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "ateam-cloud-sharing-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "Ateam — Cloud File Sharing Configuration Exposure",
     "country": "Japan",
     "published": "Dec 7, 2023",
@@ -8820,7 +11121,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "netone-chieru-katsushika-2023",
-    "relatedGovernance": [{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":7,"section":"Chapter 6 — Commencement and Ongoing Supervision"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"}],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 6 — Commencement and Ongoing Supervision"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      }
+    ],
     "title": "Net One / CHIeru — School Student Information Leakage",
     "country": "Japan",
     "published": "Jul 24, 2023",
@@ -8845,8 +11165,18 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "trinus-online-store-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":8,"section":"Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"}],
-    "relatedQuiz": {"requirement": "6.3.3", "label": "Security patching"},
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "relatedQuiz": {
+      "requirement": "6.3.3",
+      "label": "Security patching"
+    },
     "title": "TRINUS — Online Store Payment Data Exposure",
     "country": "Japan",
     "published": "Mar 22, 2023",
@@ -8871,7 +11201,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "hokuto-bank-insider-2023",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":14,"section":"Chapter 11 — Data-access Audit Logs (11O2)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 14,
+        "section": "Chapter 11 — Data-access Audit Logs (11O2)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "Hokuto Bank — Employee Misuse of Customer Database",
     "country": "Japan",
     "published": "Jul 26, 2023",
@@ -8896,7 +11239,14 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "wecars-mobile-contact-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":5,"section":"Chapter 5 — Endpoints and Physical Security (5S1–5S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      }
+    ],
     "title": "WECARS — Potential Customer Contact Data Exposure",
     "country": "Japan",
     "published": "Jan 15, 2025",
@@ -8922,7 +11272,20 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "gree-internal-access-2025",
-    "relatedGovernance": [{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":7,"section":"Chapter 8 — Cloud Security (8S1, 8O1)"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":4,"section":"Chapter 4 — Access Control and Authentication (4S1–4S3)"}],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 8 — Cloud Security (8S1, 8O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
     "title": "GREE Holdings — Internal Access Control Misconfiguration",
     "country": "Japan",
     "published": "Oct 30, 2025",
@@ -8947,7 +11310,26 @@ window.SECURITY_AWARENESS_NOTICES = [
   },
   {
     "id": "laurel-jijilla-ocr-2025",
-    "relatedGovernance": [{"name":"AI Acceptable Use Policy","file":"GOV_AI_Acceptable_Use_Policy_JS_EN.pdf","page":4,"section":"Chapter 3 — Input Information and Protection of Personal Information"},{"name":"Cybersecurity Policy","file":"GOV_Cybersecurity_Policy_JS_EN.pdf","page":13,"section":"Chapter 10.8 — Additional Requirements for AI Development"},{"name":"Third-Party Management Procedure","file":"GOV_Third_Party_Management_Procedure_JS_EN.pdf","page":6,"section":"Chapter 5 — Subcontracting, Cloud and AI Management"}],
+    "relatedGovernance": [
+      {
+        "name": "AI Acceptable Use Policy",
+        "file": "GOV_AI_Acceptable_Use_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 3 — Input Information and Protection of Personal Information"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.8 — Additional Requirements for AI Development"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      }
+    ],
     "title": "Laurel Bank Machines — AI-OCR Service Unauthorized Access",
     "country": "Japan",
     "published": "Oct 16, 2025",
@@ -8969,6 +11351,4345 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "addedAt": "2027-01-02T01:39:55.349Z",
     "addedBy": "manual"
+  },
+  {
+    "id": "tokushima-university-hospital-2025",
+    "title": "Tokushima University Hospital — System Intrusion",
+    "country": "Japan",
+    "published": "Dec 25, 2025",
+    "initialDisclosure": "Dec 25, 2025",
+    "releaseDate": "Dec 25, 2025",
+    "releaseSortDate": "2025-12-25",
+    "summary": "Unauthorized access to a hospital system potentially exposed information on up to 18,920 patients and staff. No clear evidence of external disclosure was reported.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.tokushima-hosp.jp/news/info.html?news_id=1093"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111913"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "shimane-settlement-foundation-2025",
+    "title": "Furusato Shimane Settlement Foundation — Misdirected Student Data",
+    "country": "Japan",
+    "published": "Dec 23, 2025",
+    "initialDisclosure": "Dec 23, 2025",
+    "releaseDate": "Dec 23, 2025",
+    "releaseSortDate": "2025-12-23",
+    "summary": "A business-management system mistakenly sent information on 1,238 people, including students, to companies.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.teiju.or.jp/news/20251223115712"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111866"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nissan-redhat-2025",
+    "title": "Nissan / Red Hat — Dealer Customer Data Exposure",
+    "country": "Japan",
+    "published": "Dec 23, 2025",
+    "initialDisclosure": "Dec 23, 2025",
+    "releaseDate": "Dec 23, 2025",
+    "releaseSortDate": "2025-12-23",
+    "summary": "A breach at the outsourced development provider potentially exposed data of approximately 21,000 Nissan Fukuoka customers.",
+    "risk": "A compromise at a supplier can affect data and services managed on behalf of customers.",
+    "actions": [
+      "Assess supplier security and contractual incident notification arrangements.",
+      "Limit shared data and verify access restrictions.",
+      "Coordinate investigation, containment and notification with the provider."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www3.nissan.co.jp/siteinfo/information_251205.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111847"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "vendor",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "utokyo-iqb-laptop-2025",
+    "title": "University of Tokyo IQB — Business Laptop Theft",
+    "country": "Japan",
+    "published": "Dec 19, 2025",
+    "initialDisclosure": "Dec 19, 2025",
+    "releaseDate": "Dec 19, 2025",
+    "releaseSortDate": "2025-12-19",
+    "summary": "A researcher’s business laptop was stolen during an overseas trip. Records on 1,323 students were potentially exposed; the institute reported remote deletion.",
+    "risk": "A missing work computer may expose locally stored data, active sessions or access credentials.",
+    "actions": [
+      "Keep work computers under personal control, including in public places.",
+      "Report any loss or theft to the IT/security team immediately; do not wait for recovery.",
+      "Use approved full-disk encryption, remote lock or wipe, and revoke affected sessions."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.iqb.u-tokyo.ac.jp/news/251219-notice/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111836"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      }
+    ],
+    "illustrationType": "laptop",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "laptop-theft"
+  },
+  {
+    "id": "kawamoto-pump-2025",
+    "title": "Kawamoto Pump — Website Inquiry Data Breach",
+    "country": "Japan",
+    "published": "Dec 18, 2025",
+    "initialDisclosure": "Dec 18, 2025",
+    "releaseDate": "Dec 18, 2025",
+    "releaseSortDate": "2025-12-18",
+    "summary": "Unauthorized access to the website inquiry form resulted in exposure of some previously submitted information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.kawamoto.co.jp/news/index.php?id=144"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/112003"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kurashiki-central-hospital-2025",
+    "title": "Kurashiki Central Hospital — Missing USB Drive",
+    "country": "Japan",
+    "published": "Dec 15, 2025",
+    "initialDisclosure": "Dec 15, 2025",
+    "releaseDate": "Dec 15, 2025",
+    "releaseSortDate": "2025-12-15",
+    "summary": "A USB drive containing cardiac surgery measurement data and personal information on 1,162 patients was lost.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.kchnet.or.jp/infomation/patient/202512/66918/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111804"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tottori-prefecture-grants-2025",
+    "title": "Tottori Prefecture — Misdirected Subsidy Email",
+    "country": "Japan",
+    "published": "Dec 9, 2025",
+    "initialDisclosure": "Dec 9, 2025",
+    "releaseDate": "Dec 9, 2025",
+    "releaseSortDate": "2025-12-09",
+    "summary": "A grant administration email was misdirected, exposing personal information on 1,495 people.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111779"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tac-students-2025",
+    "title": "TAC — Student Information Exposed Online",
+    "country": "Japan",
+    "published": "Dec 4, 2025",
+    "initialDisclosure": "Dec 4, 2025",
+    "releaseDate": "Dec 4, 2025",
+    "releaseSortDate": "2025-12-04",
+    "summary": "Information on up to 1,315 students and others was accessible on the internet.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111692"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mitsubishi-paper-2025",
+    "title": "Mitsubishi Paper Mills — Unauthorized System Access",
+    "country": "Japan",
+    "published": "Nov 28, 2025",
+    "initialDisclosure": "Nov 28, 2025",
+    "releaseDate": "Nov 28, 2025",
+    "releaseSortDate": "2025-11-28",
+    "summary": "Unauthorized access to PCs and servers potentially exposed information about employees and retirees.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111587"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nishimura-securities-2025",
+    "title": "Nishimura Securities — Missing Customer Data DVD",
+    "country": "Japan",
+    "published": "Nov 7, 2025",
+    "initialDisclosure": "Nov 7, 2025",
+    "releaseDate": "Nov 7, 2025",
+    "releaseSortDate": "2025-11-07",
+    "summary": "A DVD containing information on 4,104 customers went missing; individual files were reportedly password protected.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111443"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nikkei-slack-2025",
+    "title": "Nikkei — Slack Account Intrusion",
+    "country": "Japan",
+    "published": "Nov 4, 2025",
+    "initialDisclosure": "Nov 4, 2025",
+    "releaseDate": "Nov 4, 2025",
+    "releaseSortDate": "2025-11-04",
+    "summary": "Unauthorized access to Slack potentially exposed conversation histories and information on 17,368 employees and business contacts.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111448"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "newton-financial-2025",
+    "title": "Newton Financial Consulting — Ransomware and Potential Data Exposure",
+    "country": "Japan",
+    "published": "Feb 20, 2025",
+    "initialDisclosure": "Feb 20, 2025",
+    "releaseDate": "Feb 20, 2025",
+    "releaseSortDate": "2025-02-20",
+    "summary": "The group disclosed a ransomware incident on February 20. A subsequent investigation reported possible exposure of approximately 1.3 million personal-information records.",
+    "risk": "Ransomware can disrupt business operations and threaten the confidentiality of stored information.",
+    "actions": [
+      "Report suspected ransomware immediately and follow isolation procedures.",
+      "Keep offline or immutable backups and regularly test recovery.",
+      "Patch exposed systems and restrict administrative access."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109708"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "illustrationType": "ransomware",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "ransomware"
+  },
+  {
+    "id": "fukuyoshi-shop-2025",
+    "title": "Fukuyoshi — Online Store Card Data Exposure",
+    "country": "Japan",
+    "published": "Oct 20, 2025",
+    "initialDisclosure": "Oct 20, 2025",
+    "releaseDate": "Oct 20, 2025",
+    "releaseSortDate": "2025-10-20",
+    "summary": "Unauthorized access to the online shop system potentially exposed 12,630 customer payment card records.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111206"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "medix-clinic-2025",
+    "title": "Medix — Clinic Computer Intrusion",
+    "country": "Japan",
+    "published": "Oct 17, 2025",
+    "initialDisclosure": "Oct 17, 2025",
+    "releaseDate": "Oct 17, 2025",
+    "releaseSortDate": "2025-10-17",
+    "summary": "A computer at a bodywork clinic was accessed by an unauthorized party, potentially exposing data on 15,210 customers.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111208"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sekisho-vietnam-2025",
+    "title": "Sekisho Group — Vietnam Subsidiary Server Breach",
+    "country": "Japan",
+    "published": "Oct 10, 2025",
+    "initialDisclosure": "Oct 10, 2025",
+    "releaseDate": "Oct 10, 2025",
+    "releaseSortDate": "2025-10-10",
+    "summary": "Unauthorized access to the Vietnam group company server exposed data, including information relating to Japanese individuals held by a related company.",
+    "risk": "A compromise at a supplier can affect data and services managed on behalf of customers.",
+    "actions": [
+      "Assess supplier security and contractual incident notification arrangements.",
+      "Limit shared data and verify access restrictions.",
+      "Coordinate investigation, containment and notification with the provider."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111147"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "vendor",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "space-outsourced-server-2025",
+    "title": "SPACE — Outsourced Server Breach",
+    "country": "Japan",
+    "published": "Oct 7, 2025",
+    "initialDisclosure": "Oct 7, 2025",
+    "releaseDate": "Oct 7, 2025",
+    "releaseSortDate": "2025-10-07",
+    "summary": "An outsourced server was compromised, potentially exposing website inquiry submissions and contract data.",
+    "risk": "A compromise at a supplier can affect data and services managed on behalf of customers.",
+    "actions": [
+      "Assess supplier security and contractual incident notification arrangements.",
+      "Limit shared data and verify access restrictions.",
+      "Coordinate investigation, containment and notification with the provider."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111136"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "vendor",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mynavi-device-management-2025",
+    "title": "Mynavi — Cloud Access Misconfiguration",
+    "country": "Japan",
+    "published": "Oct 3, 2025",
+    "initialDisclosure": "Oct 3, 2025",
+    "releaseDate": "Oct 3, 2025",
+    "releaseSortDate": "2025-10-03",
+    "summary": "Incorrect cloud access permissions in equipment management exposed information on 14,762 current and former employees to potential external access.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.mynavi.jp/topics/post_50495.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111107"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "brewtope-otomoni-2025",
+    "title": "Brewtope — Otomoni Customer Data Breach",
+    "country": "Japan",
+    "published": "Sep 25, 2025",
+    "initialDisclosure": "Sep 25, 2025",
+    "releaseDate": "Sep 25, 2025",
+    "releaseSortDate": "2025-09-25",
+    "summary": "The craft beer distribution service reported possible exposure of 20,776 records relating to users and business partners.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://brewtope.jp/info/O2XiudGW"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/111347"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kuretake-so-2025",
+    "title": "Kuretake-so — Hotel Booking System Intrusion",
+    "country": "Japan",
+    "published": "Sep 12, 2025",
+    "initialDisclosure": "Sep 12, 2025",
+    "releaseDate": "Sep 12, 2025",
+    "releaseSortDate": "2025-09-12",
+    "summary": "A hotel reservation information management system was compromised, potentially exposing guest information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110878"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "community-network-tickets-2025",
+    "title": "Community Network — Ticket Service Data Breach",
+    "country": "Japan",
+    "published": "Sep 10, 2025",
+    "initialDisclosure": "Sep 10, 2025",
+    "releaseDate": "Sep 10, 2025",
+    "releaseSortDate": "2025-09-10",
+    "summary": "Unauthorized access to ticketing system websites potentially exposed personal information on 236,323 records.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.cnplayguide.com/evt/infdtl.aspx?sqc=180"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110846"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mitsuuroko-vessel-terminal-2025",
+    "title": "Mitsuuroko Vessel — Missing Billing Terminal",
+    "country": "Japan",
+    "published": "Sep 3, 2025",
+    "initialDisclosure": "Sep 3, 2025",
+    "releaseDate": "Sep 3, 2025",
+    "releaseSortDate": "2025-09-03",
+    "summary": "A handheld terminal used to calculate LP gas charges went missing, creating a potential exposure of 6,303 customer records.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110817"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "koto-ward-teachers-2025",
+    "title": "Koto Ward — Misdirected School Recruitment Email",
+    "country": "Japan",
+    "published": "Aug 28, 2025",
+    "initialDisclosure": "Aug 28, 2025",
+    "releaseDate": "Aug 28, 2025",
+    "releaseSortDate": "2025-08-28",
+    "summary": "A municipal elementary school sent an email incorrectly, disclosing information relating to approximately 1,000 prospective teachers.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.city.koto.lg.jp/551500/mail.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110754"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "rachi-keiei-2025",
+    "title": "Rachi Keiei — Server Data Breach",
+    "country": "Japan",
+    "published": "Sep 2, 2025",
+    "initialDisclosure": "Sep 2, 2025",
+    "releaseDate": "Sep 2, 2025",
+    "releaseSortDate": "2025-09-02",
+    "summary": "Unauthorized access to a server potentially exposed corporate information and data on up to 450,000 customers and employees.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110769"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "ecohai-2025",
+    "title": "Ecohai — Parcel Inquiry System Exposure",
+    "country": "Japan",
+    "published": "Aug 12, 2025",
+    "initialDisclosure": "Aug 12, 2025",
+    "releaseDate": "Aug 12, 2025",
+    "releaseSortDate": "2025-08-12",
+    "summary": "A website system fault allowed third-party access to 149,063 personal-information records.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.ecohai.co.jp/hp_news/2025/250812.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110620"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gujo-hachiman-shop-2025",
+    "title": "Gujo Hachiman — Online Shop Data Exposure",
+    "country": "Japan",
+    "published": "Aug 4, 2025",
+    "initialDisclosure": "Aug 4, 2025",
+    "releaseDate": "Aug 4, 2025",
+    "releaseSortDate": "2025-08-04",
+    "summary": "Unauthorized access to a local products online shop potentially exposed personal information and payment card records.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110575"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "total-marriage-support-2025",
+    "title": "Total Marriage Support — Event Website Breach",
+    "country": "Japan",
+    "published": "Jul 14, 2025",
+    "initialDisclosure": "Jul 14, 2025",
+    "releaseDate": "Jul 14, 2025",
+    "releaseSortDate": "2025-07-14",
+    "summary": "Unauthorized access to a program associated with the company's event service website potentially exposed personal information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.tms-m.com/news/news-1153/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110416"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kumagai-gumi-smishing-2025",
+    "title": "Kumagai Gumi — Smishing and Apple Account Intrusion",
+    "country": "Japan",
+    "published": "Jul 4, 2025",
+    "initialDisclosure": "Jul 4, 2025",
+    "releaseDate": "Jul 4, 2025",
+    "releaseSortDate": "2025-07-04",
+    "summary": "An employee was targeted by SMS phishing, resulting in unauthorized access to an Apple account connected to a company iPhone.",
+    "risk": "Social engineering may trick employees into granting access to devices or accounts.",
+    "actions": [
+      "Verify requests through trusted channels instead of responding to unexpected messages or calls.",
+      "Never disclose authentication codes or install unapproved remote-support software.",
+      "Report suspicious contacts and suspected compromise immediately."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110392"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "phishing",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "gakuyu-publishing-2025",
+    "title": "Gakuyu Publishing — Examination Website Breach",
+    "country": "Japan",
+    "published": "Jun 30, 2025",
+    "initialDisclosure": "Jun 30, 2025",
+    "releaseDate": "Jun 30, 2025",
+    "releaseSortDate": "2025-06-30",
+    "summary": "A cyberattack on the publisher's website potentially exposed information relating to approximately 330,000 examination candidates and cram schools.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110338"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "pal-closet-credential-2025",
+    "title": "PAL — Credential Stuffing in PAL CLOSET",
+    "country": "Japan",
+    "published": "Jun 20, 2025",
+    "initialDisclosure": "Jun 20, 2025",
+    "releaseDate": "Jun 20, 2025",
+    "releaseSortDate": "2025-06-20",
+    "summary": "The online shop reported unauthorized sign-ins affecting 194,307 accounts, apparently through credential stuffing.",
+    "risk": "Unauthorized account access can expose information and allow impersonation.",
+    "actions": [
+      "Use unique passwords and enable multifactor authentication.",
+      "Monitor for unexpected logins and revoke suspicious sessions.",
+      "Never reuse passwords between personal and work services."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110293"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "credential",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "daiso-google-groups-2025",
+    "title": "Daiso Industries — Google Groups Misconfiguration",
+    "country": "Japan",
+    "published": "Jun 18, 2025",
+    "initialDisclosure": "Jun 18, 2025",
+    "releaseDate": "Jun 18, 2025",
+    "releaseSortDate": "2025-06-18",
+    "summary": "Multiple Google Groups configuration errors potentially exposed approximately 10,000 records, including e-commerce customer information.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2025/06/42c327021022154ac3ee5aa42ac101b5.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110199"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nagoya-university-support-scam-2025",
+    "title": "Nagoya University — Technical Support Scam",
+    "country": "Japan",
+    "published": "Jun 17, 2025",
+    "initialDisclosure": "Jun 17, 2025",
+    "releaseDate": "Jun 17, 2025",
+    "releaseSortDate": "2025-06-17",
+    "summary": "A faculty member fell victim to a technical support scam, putting information on around 1,600 students and others at risk.",
+    "risk": "Social engineering may trick employees into granting access to devices or accounts.",
+    "actions": [
+      "Verify requests through trusted channels instead of responding to unexpected messages or calls.",
+      "Never disclose authentication codes or install unapproved remote-support software.",
+      "Report suspicious contacts and suspected compromise immediately."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110223"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "phishing",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "cosmo-car-inspection-2025",
+    "title": "Cosmo Oil Marketing — Cloud File Misconfiguration",
+    "country": "Japan",
+    "published": "Jun 16, 2025",
+    "initialDisclosure": "Jun 16, 2025",
+    "releaseDate": "Jun 16, 2025",
+    "releaseSortDate": "2025-06-16",
+    "summary": "Access settings for files used by a vehicle inspection service were incorrect, permitting external access to customer and vehicle-related information.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.cosmo-energy.co.jp/ja/information/topics/2025/250616-01.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110314"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mizuho-ideco-2025",
+    "title": "Mizuho Bank — Misdirected iDeCo Email",
+    "country": "Japan",
+    "published": "Jun 14, 2025",
+    "initialDisclosure": "Jun 14, 2025",
+    "releaseDate": "Jun 14, 2025",
+    "releaseSortDate": "2025-06-14",
+    "summary": "An employee sent an email incorrectly, disclosing email addresses and application-status information on 5,572 pension applicants.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.mizuhobank.co.jp/release/pdf/20250614release_jp.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110187"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "setsunan-university-teams-2025",
+    "title": "Setsunan University — Misdirected Teams Attachment",
+    "country": "Japan",
+    "published": "Jun 13, 2025",
+    "initialDisclosure": "Jun 13, 2025",
+    "releaseDate": "Jun 13, 2025",
+    "releaseSortDate": "2025-06-13",
+    "summary": "A career office employee mistakenly sent a file through Microsoft Teams containing information on 9,213 alumni and graduates.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.setsunan.ac.jp/news/detail/7539"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110260"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "arubaito-times-email-2025",
+    "title": "Arubaito Times — Email Address Disclosure",
+    "country": "Japan",
+    "published": "Jun 2, 2025",
+    "initialDisclosure": "Jun 2, 2025",
+    "releaseDate": "Jun 2, 2025",
+    "releaseSortDate": "2025-06-02",
+    "summary": "An incorrectly sent email exposed 1,809 recipient email addresses.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.atimes.co.jp/news/pr_20250602_1.pdf.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110066"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "akita-university-usb-2025",
+    "title": "Akita University Hospital — Missing USB Drive",
+    "country": "Japan",
+    "published": "May 30, 2025",
+    "initialDisclosure": "May 30, 2025",
+    "releaseDate": "May 30, 2025",
+    "releaseSortDate": "2025-05-30",
+    "summary": "A USB drive containing about 1,500 records concerning workplace exposure incidents at the hospital could not be located.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.akita-u.ac.jp/honbu/event/img/mix4888_01_dl.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110157"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "iketei-online-2025",
+    "title": "IKETEI — Online Shop Payment Data Breach",
+    "country": "Japan",
+    "published": "May 21, 2025",
+    "initialDisclosure": "May 21, 2025",
+    "releaseDate": "May 21, 2025",
+    "releaseSortDate": "2025-05-21",
+    "summary": "A cyberattack on IKETEI ONLINE potentially exposed payment card and customer information.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109880"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "fordays-member-site-2025",
+    "title": "Fordays — Member Information System Intrusion",
+    "country": "Japan",
+    "published": "May 20, 2025",
+    "initialDisclosure": "May 20, 2025",
+    "releaseDate": "May 20, 2025",
+    "releaseSortDate": "2025-05-20",
+    "summary": "Unauthorized access to a member information lookup feature potentially exposed up to 1.34 million records.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109848"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "yamagata-university-support-scam-2025",
+    "title": "Yamagata University — Technical Support Scam",
+    "country": "Japan",
+    "published": "May 12, 2025",
+    "initialDisclosure": "May 12, 2025",
+    "releaseDate": "May 12, 2025",
+    "releaseSortDate": "2025-05-12",
+    "summary": "A faculty member encountered a support scam, potentially exposing student identifiers and health survey forms accessible from the affected device.",
+    "risk": "Social engineering may trick employees into granting access to devices or accounts.",
+    "actions": [
+      "Verify requests through trusted channels instead of responding to unexpected messages or calls.",
+      "Never disclose authentication codes or install unapproved remote-support software.",
+      "Report suspicious contacts and suspected compromise immediately."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109714"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "phishing",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mitsubishi-estate-house-net-2025",
+    "title": "Mitsubishi Estate House Net — Mail Domain Abuse",
+    "country": "Japan",
+    "published": "May 8, 2025",
+    "initialDisclosure": "May 8, 2025",
+    "releaseDate": "May 8, 2025",
+    "releaseSortDate": "2025-05-08",
+    "summary": "Unauthorized access to a company mail domain resulted in approximately 50,000 suspicious outgoing messages.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://cdn.www.mec-h.com/pdf/mech20250508.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110034"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "pr-times-server-2025",
+    "title": "PR TIMES — Server Data Exposure",
+    "country": "Japan",
+    "published": "May 7, 2025",
+    "initialDisclosure": "May 7, 2025",
+    "releaseDate": "May 7, 2025",
+    "releaseSortDate": "2025-05-07",
+    "summary": "Unauthorized access to a server potentially exposed data on up to 901,603 users, company contacts and other individuals.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109692"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "morioka-gas-usb-2025",
+    "title": "Morioka Gas Fuel — USB Drive Lost in Vehicle Theft",
+    "country": "Japan",
+    "published": "May 2, 2025",
+    "initialDisclosure": "May 2, 2025",
+    "releaseDate": "May 2, 2025",
+    "releaseSortDate": "2025-05-02",
+    "summary": "After an employee's vehicle was broken into, a USB drive containing approximately 2,200 customer records could not be located.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/110032"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "toyama-forest-research-2025",
+    "title": "Toyama Prefecture Forest Research Institute — Mail Account Takeover",
+    "country": "Japan",
+    "published": "Apr 28, 2025",
+    "initialDisclosure": "Apr 28, 2025",
+    "releaseDate": "Apr 28, 2025",
+    "releaseSortDate": "2025-04-28",
+    "summary": "A compromised email account was used to send approximately 60,000 suspicious messages.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://taffrc.pref.toyama.jp/nsgc/shinrin/blog/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%B7%8F%E5%90%88%E6%8A%80%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E6%A3%AE%E6%9E%97%E7%A0%94%E7%A9%B6%E6%89%80%E3%83%A1%E3%83%BC/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109703"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kansai-airports-business-club-2025",
+    "title": "Kansai Airports — Business Club Data Breach",
+    "country": "Japan",
+    "published": "Apr 28, 2025",
+    "initialDisclosure": "Apr 28, 2025",
+    "releaseDate": "Apr 28, 2025",
+    "releaseSortDate": "2025-04-28",
+    "summary": "Unauthorized access to a management server for the KIX-ITM business membership service exposed 10,575 information records.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109659"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "chugoku-electric-network-2025",
+    "title": "Chugoku Electric Power — Network Intrusion",
+    "country": "Japan",
+    "published": "Apr 25, 2025",
+    "initialDisclosure": "Apr 25, 2025",
+    "releaseDate": "Apr 25, 2025",
+    "releaseSortDate": "2025-04-25",
+    "summary": "Unauthorized access to an internal network potentially exposed information on 15,566 people associated with the company and its network subsidiary.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109574"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mizuho-trust-email-2025",
+    "title": "Mizuho Trust & Banking — Misdirected Customer Email",
+    "country": "Japan",
+    "published": "Apr 24, 2025",
+    "initialDisclosure": "Apr 24, 2025",
+    "releaseDate": "Apr 24, 2025",
+    "releaseSortDate": "2025-04-24",
+    "summary": "A misdirected email disclosed information on 2,472 individual customers and 246 corporate customers.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109701"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "acryl-koubai-2025",
+    "title": "Acryl Undoubu — Website Data Exposure",
+    "country": "Japan",
+    "published": "Apr 24, 2025",
+    "initialDisclosure": "Apr 24, 2025",
+    "releaseDate": "Apr 24, 2025",
+    "releaseSortDate": "2025-04-24",
+    "summary": "Unauthorized access to the Acryl Koubai website potentially exposed information on approximately 13,200 customers.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109621"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "konaka-difference-2025",
+    "title": "Konaka — DIFFERENCE Service Data Breach",
+    "country": "Japan",
+    "published": "Apr 24, 2025",
+    "initialDisclosure": "Apr 24, 2025",
+    "releaseDate": "Apr 24, 2025",
+    "releaseSortDate": "2025-04-24",
+    "summary": "Unauthorized access to a server for the custom clothing service resulted in disclosure of personal information on 150,491 users.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109619"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "iij-secure-mx-2025",
+    "title": "IIJ — Secure MX Email Service Breach",
+    "country": "Japan",
+    "published": "Apr 15, 2025",
+    "initialDisclosure": "Apr 15, 2025",
+    "releaseDate": "Apr 15, 2025",
+    "releaseSortDate": "2025-04-15",
+    "summary": "Unauthorized access to the corporate secure email service created a potential exposure of approximately 4.07 million email addresses.",
+    "risk": "A compromise at a supplier can affect data and services managed on behalf of customers.",
+    "actions": [
+      "Assess supplier security and contractual incident notification arrangements.",
+      "Limit shared data and verify access restrictions.",
+      "Coordinate investigation, containment and notification with the provider."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.iij.ad.jp/news/pressrelease/2025/pdf/20250415_SMX.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109498"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "vendor",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "bell-small-amount-insurance-2025",
+    "title": "Bell Small Amount and Short Term Insurance — Network Intrusion",
+    "country": "Japan",
+    "published": "Apr 4, 2025",
+    "initialDisclosure": "Apr 4, 2025",
+    "releaseDate": "Apr 4, 2025",
+    "releaseSortDate": "2025-04-04",
+    "summary": "Unauthorized access to a service-related network potentially exposed 5,584 personal-information records.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2025/04/901d71d5ec0b5f1fcb6a5e2062de9e70.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109455"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "arahataen-2025",
+    "title": "Arahataen — Online Shop Data Exposure",
+    "country": "Japan",
+    "published": "Mar 25, 2025",
+    "initialDisclosure": "Mar 25, 2025",
+    "releaseDate": "Mar 25, 2025",
+    "releaseSortDate": "2025-03-25",
+    "summary": "An unauthorized access incident at the company's online shop potentially exposed customer and payment card information.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109381"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kobe-suma-sea-world-2025",
+    "title": "Kobe Suma Sea World — Coupon Application Exposure",
+    "country": "Japan",
+    "published": "Mar 19, 2025",
+    "initialDisclosure": "Mar 19, 2025",
+    "releaseDate": "Mar 19, 2025",
+    "releaseSortDate": "2025-03-19",
+    "summary": "A defect in the children's discount coupon application system made 12,931 applicant records externally accessible.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.kobesuma-seaworld.jp/news/4631/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109328"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mcdonalds-japan-email-2025",
+    "title": "McDonald's Japan — Email Distribution Misconfiguration",
+    "country": "Japan",
+    "published": "Mar 19, 2025",
+    "initialDisclosure": "Mar 19, 2025",
+    "releaseDate": "Mar 19, 2025",
+    "releaseSortDate": "2025-03-19",
+    "summary": "A configuration error in an email distribution system exposed 8,989 email addresses.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109282"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "recruit-hokkaido-jalan-2025",
+    "title": "Recruit — Hokkaido Jalan Website Breach",
+    "country": "Japan",
+    "published": "Mar 19, 2025",
+    "initialDisclosure": "Mar 19, 2025",
+    "releaseDate": "Mar 19, 2025",
+    "releaseSortDate": "2025-03-19",
+    "summary": "Unauthorized access to the travel website potentially exposed up to 104,000 records, including contact and demographic information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109236"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "hatakenaka-seimen-2025",
+    "title": "Hatakenaka Seimen — Payment Card Exposure",
+    "country": "Japan",
+    "published": "Mar 17, 2025",
+    "initialDisclosure": "Mar 17, 2025",
+    "releaseDate": "Mar 17, 2025",
+    "releaseSortDate": "2025-03-17",
+    "summary": "An incident at the company's online shop potentially exposed credit card data.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109326"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "shizuoka-olympic-usb-2025",
+    "title": "Shizuoka Prefecture — Missing Olympic Volunteer USB Drives",
+    "country": "Japan",
+    "published": "Mar 14, 2025",
+    "initialDisclosure": "Mar 14, 2025",
+    "releaseDate": "Mar 14, 2025",
+    "releaseSortDate": "2025-03-14",
+    "summary": "Four USB drives storing information on approximately 1,455 Tokyo Olympic and Paralympic volunteers and torch relay participants were reported missing.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109372"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "oyatsu-company-2025",
+    "title": "Oyatsu Company — Campaign Data Breach",
+    "country": "Japan",
+    "published": "Mar 12, 2025",
+    "initialDisclosure": "Mar 12, 2025",
+    "releaseDate": "Mar 12, 2025",
+    "releaseSortDate": "2025-03-12",
+    "summary": "Server intrusion potentially exposed around 170,000 campaign applicant records and employee information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109203"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokushima-education-spam-2025",
+    "title": "Tokushima Board of Education — Email Domain Abuse",
+    "country": "Japan",
+    "published": "Feb 26, 2025",
+    "initialDisclosure": "Feb 26, 2025",
+    "releaseDate": "Feb 26, 2025",
+    "releaseSortDate": "2025-02-26",
+    "summary": "Unauthorized access to a server resulted in approximately 1.4 million suspicious messages being sent using the board's domain.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/109186"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "biophilia-file-server-2024",
+    "title": "Biophilia — File Server Data Breach",
+    "country": "Japan",
+    "published": "May 13, 2024",
+    "initialDisclosure": "May 13, 2024",
+    "releaseDate": "May 13, 2024",
+    "releaseSortDate": "2024-05-13",
+    "summary": "Unauthorized access to a file server exposed around 198,200 personal-information records.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97572"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "osaka-medical-pharmaceutical-usb-2024",
+    "title": "Osaka Medical and Pharmaceutical University Hospital — Missing USB Drive",
+    "country": "Japan",
+    "published": "Dec 25, 2024",
+    "initialDisclosure": "Dec 25, 2024",
+    "releaseDate": "Dec 25, 2024",
+    "releaseSortDate": "2024-12-25",
+    "summary": "A USB drive containing patient names, ages and illness information in the palliative care centre went missing.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/108603"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "techful-444-2024",
+    "title": "444 / TechFUL — Programming Education Data Breach",
+    "country": "Japan",
+    "published": "Dec 25, 2024",
+    "initialDisclosure": "Dec 25, 2024",
+    "releaseDate": "Dec 25, 2024",
+    "releaseSortDate": "2024-12-25",
+    "summary": "Unauthorized access to the programming education platform potentially exposed information including 45,576 individual user accounts.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/108495"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "onomichi-city-university-2024",
+    "title": "Onomichi City University — Museum Account Takeover",
+    "country": "Japan",
+    "published": "Dec 16, 2024",
+    "initialDisclosure": "Dec 16, 2024",
+    "releaseDate": "Dec 16, 2024",
+    "releaseSortDate": "2024-12-16",
+    "summary": "A museum staff account was compromised and a computer accessed without authorization; it contained student and contact information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/108259"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "miyazaki-university-email-2024",
+    "title": "University of Miyazaki — Email Account Intrusion",
+    "country": "Japan",
+    "published": "Dec 13, 2024",
+    "initialDisclosure": "Dec 13, 2024",
+    "releaseDate": "Dec 13, 2024",
+    "releaseSortDate": "2024-12-13",
+    "summary": "Unauthorized access to a mail account resulted in large-scale spam and potential exposure of 19,274 personal-information records.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/108413"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kanuma-marathon-2024",
+    "title": "Kanuma City — Marathon Participant Email Exposure",
+    "country": "Japan",
+    "published": "Dec 13, 2024",
+    "initialDisclosure": "Dec 13, 2024",
+    "releaseDate": "Dec 13, 2024",
+    "releaseSortDate": "2024-12-13",
+    "summary": "A misdirected email relating to the Kanuma Satsuki Marathon disclosed names and email addresses of 1,998 participants.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/108273"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kashima-childcare-email-2024",
+    "title": "Kashima City — Childcare Centre Email Disclosure",
+    "country": "Japan",
+    "published": "Dec 6, 2024",
+    "initialDisclosure": "Dec 6, 2024",
+    "releaseDate": "Dec 6, 2024",
+    "releaseSortDate": "2024-12-06",
+    "summary": "An incorrectly sent email to childcare centre users disclosed 1,780 addresses.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/108305"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-keizai-email-2024",
+    "title": "Tokyo Keizai University — Mail Account Takeover",
+    "country": "Japan",
+    "published": "Dec 4, 2024",
+    "initialDisclosure": "Dec 4, 2024",
+    "releaseDate": "Dec 4, 2024",
+    "releaseSortDate": "2024-12-04",
+    "summary": "Unauthorized access to an administrative staff member's email account resulted in approximately 156,000 spam messages.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.tku.ac.jp/news/2024/2024-1203-012.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/107958"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "isetan-door-2024",
+    "title": "Mitsukoshi Isetan — ISETAN DOOR Unauthorized Logins",
+    "country": "Japan",
+    "published": "Nov 26, 2024",
+    "initialDisclosure": "Nov 26, 2024",
+    "releaseDate": "Nov 26, 2024",
+    "releaseSortDate": "2024-11-26",
+    "summary": "The retailer reported unauthorized sign-ins targeting 11,073 online shop user accounts.",
+    "risk": "Unauthorized account access can expose information and allow impersonation.",
+    "actions": [
+      "Use unique passwords and enable multifactor authentication.",
+      "Monitor for unexpected logins and revoke suspicious sessions.",
+      "Never reuse passwords between personal and work services."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://isetandoor.mistore.jp/shop.g6--shopping--oshirase_241126_access__html.htm"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/107839"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "credential",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "oisix-account-takeover-2024",
+    "title": "Oisix ra daichi — Online Account Takeover",
+    "country": "Japan",
+    "published": "Nov 26, 2024",
+    "initialDisclosure": "Nov 26, 2024",
+    "releaseDate": "Nov 26, 2024",
+    "releaseSortDate": "2024-11-26",
+    "summary": "The Oisix website reported unauthorized sign-ins affecting user accounts.",
+    "risk": "Unauthorized account access can expose information and allow impersonation.",
+    "actions": [
+      "Use unique passwords and enable multifactor authentication.",
+      "Monitor for unexpected logins and revoke suspicious sessions.",
+      "Never reuse passwords between personal and work services."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/107374"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "credential",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "shop-channel-logins-2024",
+    "title": "Jupiter Shop Channel — Online Account Unauthorized Logins",
+    "country": "Japan",
+    "published": "Nov 19, 2024",
+    "initialDisclosure": "Nov 19, 2024",
+    "releaseDate": "Nov 19, 2024",
+    "releaseSortDate": "2024-11-19",
+    "summary": "The retailer reported unauthorized logins to approximately 15,000 e-commerce user accounts.",
+    "risk": "Unauthorized account access can expose information and allow impersonation.",
+    "actions": [
+      "Use unique passwords and enable multifactor authentication.",
+      "Monitor for unexpected logins and revoke suspicious sessions.",
+      "Never reuse passwords between personal and work services."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.shopch.jp/pc/cmn/a/info/notice241119?ic=notice241119&il=Top_Topics"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/106753"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "credential",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "biima-sports-2024",
+    "title": "biima — Misdirected Sports Membership Data",
+    "country": "Japan",
+    "published": "Nov 13, 2024",
+    "initialDisclosure": "Nov 13, 2024",
+    "releaseDate": "Nov 13, 2024",
+    "releaseSortDate": "2024-11-13",
+    "summary": "Information on approximately 23,000 current and former sports service members was sent incorrectly to 53 members.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://biima.co.jp/sports/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%BC%9A%E5%93%A1%E6%A7%98%E6%83%85%E5%A0%B1%E3%81%AE%E8%AA%A4%E9%80%81%E4%BF%A1%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/106792"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tezukayama-gakuin-email-2024",
+    "title": "Tezukayama Gakuin University — Student Mail Account Compromise",
+    "country": "Japan",
+    "published": "Nov 11, 2024",
+    "initialDisclosure": "Nov 11, 2024",
+    "releaseDate": "Nov 11, 2024",
+    "releaseSortDate": "2024-11-11",
+    "summary": "Unauthorized access to a student email account resulted in 3,433 suspicious outbound messages.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/106719"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "toyota-mobility-tokyo-usb-2024",
+    "title": "Toyota Mobility Tokyo — Missing Employee Data USB Drive",
+    "country": "Japan",
+    "published": "Nov 8, 2024",
+    "initialDisclosure": "Nov 8, 2024",
+    "releaseDate": "Nov 8, 2024",
+    "releaseSortDate": "2024-11-08",
+    "summary": "An employee lost a USB drive containing information on 9,489 employees, former employees and prospective recruits.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/106122"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "welcia-support-scam-2024",
+    "title": "Welcia — E-commerce Technical Support Scam",
+    "country": "Japan",
+    "published": "Nov 8, 2024",
+    "initialDisclosure": "Nov 8, 2024",
+    "releaseDate": "Nov 8, 2024",
+    "releaseSortDate": "2024-11-08",
+    "summary": "An online store employee fell victim to a support scam, potentially exposing information on users and employees of related companies.",
+    "risk": "Social engineering may trick employees into granting access to devices or accounts.",
+    "actions": [
+      "Verify requests through trusted channels instead of responding to unexpected messages or calls.",
+      "Never disclose authentication codes or install unapproved remote-support software.",
+      "Report suspicious contacts and suspected compromise immediately."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/105905"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "phishing",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tohoku-gakuin-pc-2024",
+    "title": "Tohoku Gakuin University — Work Computer Intrusion",
+    "country": "Japan",
+    "published": "Nov 6, 2024",
+    "initialDisclosure": "Nov 6, 2024",
+    "releaseDate": "Nov 6, 2024",
+    "releaseSortDate": "2024-11-06",
+    "summary": "Unauthorized access to a university business computer potentially exposed personal information on 7,085 people.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.tohoku-gakuin.ac.jp/info/top/241106-1.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/105783"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "japan-laim-training-email-2024",
+    "title": "Japan Laim — Misdirected Training Applicant Data",
+    "country": "Japan",
+    "published": "Nov 1, 2024",
+    "initialDisclosure": "Nov 1, 2024",
+    "releaseDate": "Nov 1, 2024",
+    "releaseSortDate": "2024-11-01",
+    "summary": "A mistake in outsourced medical-device association training administration exposed 6,804 applicant records.",
+    "risk": "A supplier's sending error can disclose data entrusted by the customer organization.",
+    "actions": [
+      "Limit and document the data shared with contractors.",
+      "Require independent checks of recipients and files before transmission.",
+      "Coordinate reporting and containment with the contractor."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.japanlaim.co.jp/info/pdf/report20241101.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/106010"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "vendor-email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "karel-capek-shop-2024",
+    "title": "Karel Capek — Tea Shop Payment Data Exposure",
+    "country": "Japan",
+    "published": "Oct 30, 2024",
+    "initialDisclosure": "Oct 30, 2024",
+    "releaseDate": "Oct 30, 2024",
+    "releaseSortDate": "2024-10-30",
+    "summary": "Unauthorized access to the official online tea shop potentially exposed 58,407 payment card records.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/104362"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "yanmar-mail-domain-2024",
+    "title": "Yanmar Holdings — Mail Domain Compromise",
+    "country": "Japan",
+    "published": "Oct 25, 2024",
+    "initialDisclosure": "Oct 25, 2024",
+    "releaseDate": "Oct 25, 2024",
+    "releaseSortDate": "2024-10-25",
+    "summary": "Unauthorized access to the system management email domain resulted in around 317,000 suspicious messages sent domestically and overseas.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.yanmar.com/jp/news/2024/10/25/143645.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/104246"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nippon-parking-laptop-2024",
+    "title": "Nippon Parking Development — Lost Work Laptop",
+    "country": "Japan",
+    "published": "Oct 15, 2024",
+    "initialDisclosure": "Oct 15, 2024",
+    "releaseDate": "Oct 15, 2024",
+    "releaseSortDate": "2024-10-15",
+    "summary": "An employee lost a laptop containing 5,078 parking contract records. The company blocked server and email access; subsequent logins or misuse had not been confirmed at disclosure.",
+    "risk": "A missing work computer may expose locally stored data, active sessions or access credentials.",
+    "actions": [
+      "Keep work computers under personal control, including in public places.",
+      "Report any loss or theft to the IT/security team immediately; do not wait for recovery.",
+      "Use approved full-disk encryption, remote lock or wipe, and revoke affected sessions."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://n-p-d.co.jp/wp-content/uploads/2024/10/2024pcfunshitsu.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/103625"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      }
+    ],
+    "illustrationType": "laptop",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "laptop-theft"
+  },
+  {
+    "id": "game-freak-2024",
+    "title": "Game Freak — Employee Data Breach",
+    "country": "Japan",
+    "published": "Oct 10, 2024",
+    "initialDisclosure": "Oct 10, 2024",
+    "releaseDate": "Oct 10, 2024",
+    "releaseSortDate": "2024-10-10",
+    "summary": "Unauthorized access potentially exposed information on 2,606 employees and contractors.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/103506"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "shinshu-university-2024",
+    "title": "Shinshu University — Teacher Support System Intrusion",
+    "country": "Japan",
+    "published": "Sep 26, 2024",
+    "initialDisclosure": "Sep 26, 2024",
+    "releaseDate": "Sep 26, 2024",
+    "releaseSortDate": "2024-09-26",
+    "summary": "Unauthorized access to a system operated by the university's teacher support centre potentially exposed information on 4,100 students and alumni.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.shinshu-u.ac.jp/news/2024/09/post-167.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/102907"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "persol-career-doda-2024",
+    "title": "PERSOL Career — doda Recruitment System Exposure",
+    "country": "Japan",
+    "published": "Sep 17, 2024",
+    "initialDisclosure": "Sep 17, 2024",
+    "releaseDate": "Sep 17, 2024",
+    "releaseSortDate": "2024-09-17",
+    "summary": "A defect in a recruitment advertising agency system made information on 549,195 customer hiring contacts externally accessible.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/101838"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sanofi-japan-2024",
+    "title": "Sanofi Japan — Healthcare Professional Data Breach",
+    "country": "Japan",
+    "published": "Aug 28, 2024",
+    "initialDisclosure": "Aug 28, 2024",
+    "releaseDate": "Aug 28, 2024",
+    "releaseSortDate": "2024-08-28",
+    "summary": "Unauthorized database access potentially exposed information about Japanese healthcare professionals and employees.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.sanofi.co.jp/ja/media-room/press-releases/2024/0828"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/99004"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "edelweiss-wittamer-2024",
+    "title": "Edelweiss — Wittamer Online Shop Data Exposure",
+    "country": "Japan",
+    "published": "Aug 28, 2024",
+    "initialDisclosure": "Aug 28, 2024",
+    "releaseDate": "Aug 28, 2024",
+    "releaseSortDate": "2024-08-28",
+    "summary": "Unauthorized access to the online shop potentially exposed card and personal information on 45,355 users.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.wittamer.jp/attention/attention_24maintenance0828.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/99011"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "j-will-partners-email-2024",
+    "title": "J-Will Partners — Employee Email Account Intrusion",
+    "country": "Japan",
+    "published": "Aug 23, 2024",
+    "initialDisclosure": "Aug 23, 2024",
+    "releaseDate": "Aug 23, 2024",
+    "releaseSortDate": "2024-08-23",
+    "summary": "Unauthorized access to an employee email account potentially exposed correspondence containing information on 7,132 people.",
+    "risk": "A compromised mail account can be used to send convincing messages to trusted contacts.",
+    "actions": [
+      "Enable multifactor authentication and review unusual sign-ins.",
+      "Revoke compromised sessions and inspect mail forwarding rules.",
+      "Verify unexpected requests through another channel before sharing information."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98906"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "emailaccount",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "yao-city-insider-2024",
+    "title": "Yao City — Municipal Insider Data Disclosure",
+    "country": "Japan",
+    "published": "Jul 26, 2024",
+    "initialDisclosure": "Jul 26, 2024",
+    "releaseDate": "Jul 26, 2024",
+    "releaseSortDate": "2024-07-26",
+    "summary": "An employee of a municipal funeral facility improperly disclosed personal information acquired through work to a private business.",
+    "risk": "Abuse of legitimate or improperly obtained access can expose information without external hacking.",
+    "actions": [
+      "Enforce least privilege and separation of duties.",
+      "Review access logs and unusual exports of personal information.",
+      "Report suspected unauthorized access through established channels."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98678"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "insider",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kitakyushu-cd-2024",
+    "title": "Kitakyushu City — Missing Medical Assistance Data CD",
+    "country": "Japan",
+    "published": "Jul 26, 2024",
+    "initialDisclosure": "Jul 26, 2024",
+    "releaseDate": "Jul 26, 2024",
+    "releaseSortDate": "2024-07-26",
+    "summary": "A CD containing roughly 10,000 records of people using a medical assistance program was reported lost.",
+    "risk": "Lost removable media or equipment may expose confidential data even if misuse has not been detected.",
+    "actions": [
+      "Avoid unnecessary local copies and use approved encrypted removable media.",
+      "Maintain asset records and secure storage.",
+      "Report losses promptly and assess the exposure before taking recovery measures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98572"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 5,
+        "section": "Chapter 5 — Endpoints and Physical Security (5S1–5S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Loss and Theft Reporting (5O1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "device",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "recruit-testing-server-2024",
+    "title": "Recruit — Test Server Data Breach",
+    "country": "Japan",
+    "published": "Jul 16, 2024",
+    "initialDisclosure": "Jul 16, 2024",
+    "releaseDate": "Jul 16, 2024",
+    "releaseSortDate": "2024-07-16",
+    "summary": "Unauthorized access to an experimental server exposed romanized names of company and contractor employees.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98395"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "higashihara-online-2024",
+    "title": "Higashihara Shoten — Online Shop Data Breach",
+    "country": "Japan",
+    "published": "Jul 16, 2024",
+    "initialDisclosure": "Jul 16, 2024",
+    "releaseDate": "Jul 16, 2024",
+    "releaseSortDate": "2024-07-16",
+    "summary": "Unauthorized access to an online meat shop potentially exposed data on 27,561 customers, including payment card information.",
+    "risk": "A compromised shopping or payment system may expose card information and enable fraudulent purchases.",
+    "actions": [
+      "Monitor statements and report suspicious transactions to the card issuer.",
+      "Secure payment pages, apply patches and monitor unauthorized changes.",
+      "Follow payment-card incident reporting and investigation procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98374"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      }
+    ],
+    "illustrationType": "payment",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-gas-tges-2024",
+    "title": "Tokyo Gas / TGES — Subsidiary Network Intrusion",
+    "country": "Japan",
+    "published": "Jul 17, 2024",
+    "initialDisclosure": "Jul 17, 2024",
+    "releaseDate": "Jul 17, 2024",
+    "releaseSortDate": "2024-07-17",
+    "summary": "Unauthorized access to a subsidiary network potentially exposed personal information on approximately 4.16 million people.",
+    "risk": "A compromise at a supplier can affect data and services managed on behalf of customers.",
+    "actions": [
+      "Assess supplier security and contractual incident notification arrangements.",
+      "Limit shared data and verify access restrictions.",
+      "Coordinate investigation, containment and notification with the provider."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.tokyo-gas.co.jp/news/press/20240717-03.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98371"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 5 — Subcontracting, Cloud and AI Management"
+      },
+      {
+        "name": "Third-Party Management Procedure",
+        "file": "GOV_Third_Party_Management_Procedure_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 7 — Incident Response and Business Continuity"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "vendor",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sophia-university-2024",
+    "title": "Sophia University — Overseas Study Email Error",
+    "country": "Japan",
+    "published": "Jun 26, 2024",
+    "initialDisclosure": "Jun 26, 2024",
+    "releaseDate": "Jun 26, 2024",
+    "releaseSortDate": "2024-06-26",
+    "summary": "Information on 13,949 regular students was mistakenly sent to three overseas partner schools in connection with study abroad administration.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98228"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "jaxa-2024",
+    "title": "JAXA — System Intrusion",
+    "country": "Japan",
+    "published": "Jun 21, 2024",
+    "initialDisclosure": "Jun 21, 2024",
+    "releaseDate": "Jun 21, 2024",
+    "releaseSortDate": "2024-06-21",
+    "summary": "An unauthorized access incident potentially exposed staff information and documents shared with external organizations.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98098"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "hamamatsu-care-registration-2024",
+    "title": "Hamamatsu City — Care Program Data Publication Error",
+    "country": "Japan",
+    "published": "Jun 19, 2024",
+    "initialDisclosure": "Jun 19, 2024",
+    "releaseDate": "Jun 19, 2024",
+    "releaseSortDate": "2024-06-19",
+    "summary": "A spreadsheet containing information on 1,015 applicants and administrators was mistakenly published on the city website.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/kourei/welfare/elderly/locomo/locomohokoku.html"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98146"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nikko-health-email-2024",
+    "title": "Nikko City — Misdirected Health Insurance Data",
+    "country": "Japan",
+    "published": "Jun 18, 2024",
+    "initialDisclosure": "Jun 18, 2024",
+    "releaseDate": "Jun 18, 2024",
+    "releaseSortDate": "2024-06-18",
+    "summary": "A city employee sent health insurance information relating to 9,549 people to unintended recipients.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98100"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "morinaga-confectionery-2024",
+    "title": "Morinaga & Co. — Server Intrusion",
+    "country": "Japan",
+    "published": "Jun 18, 2024",
+    "initialDisclosure": "Jun 18, 2024",
+    "releaseDate": "Jun 18, 2024",
+    "releaseSortDate": "2024-06-18",
+    "summary": "Unauthorized access to server equipment potentially exposed personal information on employees of the company and its group companies.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/98074"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kyuhen-2024",
+    "title": "Kyuhen — Ransomware Attack",
+    "country": "Japan",
+    "published": "Jun 5, 2024",
+    "initialDisclosure": "Jun 5, 2024",
+    "releaseDate": "Jun 5, 2024",
+    "releaseSortDate": "2024-06-05",
+    "summary": "The Kyushu Electric Power group company reported a ransomware attack against its network.",
+    "risk": "Ransomware can disrupt business operations and threaten the confidentiality of stored information.",
+    "actions": [
+      "Report suspected ransomware immediately and follow isolation procedures.",
+      "Keep offline or immutable backups and regularly test recovery.",
+      "Patch exposed systems and restrict administrative access."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97915"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "illustrationType": "ransomware",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "ransomware"
+  },
+  {
+    "id": "tsukuba-email-forwarding-2024",
+    "title": "University of Tsukuba — Email Forwarding Misconfiguration",
+    "country": "Japan",
+    "published": "Jun 3, 2024",
+    "initialDisclosure": "Jun 3, 2024",
+    "releaseDate": "Jun 3, 2024",
+    "releaseSortDate": "2024-06-03",
+    "summary": "An incorrectly configured forwarding address exposed 1,248 email addresses of students, faculty and others.",
+    "risk": "Incorrect recipients may receive sensitive information intended for someone else.",
+    "actions": [
+      "Check recipients, attachments and sharing permissions before sending.",
+      "Use approved secure transfer methods and minimize the information shared.",
+      "Report mistakes immediately and follow incident handling procedures."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97913"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 6,
+        "section": "Chapter 7 — Email and Internet Use (7S1)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "email",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "next-level-2024",
+    "title": "Next Level — Job Service Data Breach",
+    "country": "Japan",
+    "published": "May 24, 2024",
+    "initialDisclosure": "May 24, 2024",
+    "releaseDate": "May 24, 2024",
+    "releaseSortDate": "2024-05-24",
+    "summary": "Unauthorized access to the part-time work service resulted in exposure of approximately 496,000 user records.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.nextlevel2008.com/news/"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97765"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "sekisui-house-2024",
+    "title": "Sekisui House — Owners Club Data Breach",
+    "country": "Japan",
+    "published": "May 24, 2024",
+    "initialDisclosure": "May 24, 2024",
+    "releaseDate": "May 24, 2024",
+    "releaseSortDate": "2024-05-24",
+    "summary": "The residential owners' membership site was accessed without authorization, leading to actual or possible exposure of customer and employee information.",
+    "risk": "Unauthorized access may expose confidential information and enable further misuse.",
+    "actions": [
+      "Monitor sign-ins and investigate anomalies promptly.",
+      "Restrict permissions, patch systems and require multifactor authentication where supported.",
+      "Verify unexpected contacts through an independent official channel."
+    ],
+    "sources": [
+      {
+        "label": "Organization — Public notice (Japanese)",
+        "url": "https://www.sekisuihouse.co.jp/company/topics/library/2024/20240524_1/20240524_1.pdf"
+      },
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97632"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 12,
+        "section": "Chapter 10.5 — Secure Implementation and Patch Management"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "access",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "shinzone-cloud-2024",
+    "title": "Shinzone — Cloud Access Misconfiguration",
+    "country": "Japan",
+    "published": "May 22, 2024",
+    "initialDisclosure": "May 22, 2024",
+    "releaseDate": "May 22, 2024",
+    "releaseSortDate": "2024-05-22",
+    "summary": "A cloud configuration error made customer and employee data accessible externally via an internal portal.",
+    "risk": "An incorrect configuration can make restricted information accessible to unauthorized parties.",
+    "actions": [
+      "Review access settings using an account that should not have access.",
+      "Apply least privilege and validate permissions after changes.",
+      "Monitor for unusual access and remove unnecessary public sharing."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97792"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 4,
+        "section": "Chapter 4 — Access Control and Authentication (4S1–4S3)"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 7,
+        "section": "Chapter 9 — Personal Information Protection (9S1–9S4)"
+      }
+    ],
+    "illustrationType": "config",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "okayama-psychiatric-2024",
+    "title": "Okayama Psychiatric Medical Center — Ransomware and Medical Data Risk",
+    "country": "Japan",
+    "published": "May 21, 2024",
+    "initialDisclosure": "May 21, 2024",
+    "releaseDate": "May 21, 2024",
+    "releaseSortDate": "2024-05-21",
+    "summary": "Unauthorized access disrupted electronic medical records and other systems and potentially exposed up to 40,000 patient-related records.",
+    "risk": "Ransomware can disrupt business operations and threaten the confidentiality of stored information.",
+    "actions": [
+      "Report suspected ransomware immediately and follow isolation procedures.",
+      "Keep offline or immutable backups and regularly test recovery.",
+      "Patch exposed systems and restrict administrative access."
+    ],
+    "sources": [
+      {
+        "label": "Cybersecurity.com — Incident report (Japanese)",
+        "url": "https://cybersecurity-jp.com/news/97980"
+      }
+    ],
+    "relatedGovernance": [
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 13,
+        "section": "Chapter 10.7 — Operations, Incident Response and Retirement"
+      },
+      {
+        "name": "Cybersecurity Policy",
+        "file": "GOV_Cybersecurity_Policy_JS_EN.pdf",
+        "page": 8,
+        "section": "Chapter 10 — Vulnerability and Patch Management (10S4–10S5)"
+      }
+    ],
+    "illustrationType": "ransomware",
+    "addedAt": "2027-01-02T09:42:31.181Z",
+    "addedBy": "manual",
+    "relatedTrainingVideo": "ransomware"
   }
 ];
 // Security Awareness uses non-YouTube references only.
@@ -9117,7 +15838,8 @@ articleIllustrations.set("calpis-campaign-data-exposure-2012",{label:'Security i
 articleIllustrations.set("yahoo-japan-id-breach-2013",{label:'Security incident illustration',index:3});
 articleIllustrations.set("ntt-com-unauthorized-access-2020",{label:'Security incident illustration',index:7});
 articleIllustrations.set("nagoya-port-ransomware-2023",{label:'Security incident illustration',index:7});
-function articleIllustration(n){const item=articleIllustrations.get(n.id);if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
+const archiveIllustrationTypes={"access":{"index":5,"label":"Compromised system"},"email":{"index":3,"label":"Personal information protection"},"vendor":{"index":5,"label":"Compromised third-party system"},"laptop":{"index":5,"label":"Work computer data protection"},"device":{"index":3,"label":"Confidential data protection"},"config":{"index":6,"label":"System configuration security"},"ransomware":{"index":7,"label":"Disrupted system"},"payment":{"index":1,"label":"Payment card data security"},"phishing":{"index":4,"label":"Suspicious message"},"credential":{"index":5,"label":"Account security"},"emailaccount":{"index":4,"label":"Suspicious message"},"vendor-email":{"index":3,"label":"Personal information protection"},"insider":{"index":3,"label":"Personal information protection"}};
+function articleIllustration(n){const item=articleIllustrations.get(n.id)||archiveIllustrationTypes[n.illustrationType];if(!item)return null;const image=el('div','notice-thumbnail');image.setAttribute('role','img');image.setAttribute('aria-label',item.label);image.style.backgroundPosition=(item.index%4*100/3)+'% '+(Math.floor(item.index/4)*50)+'%';return image;}
 function appendReferenceSection(article,title,items){const valid=[...new Map((items||[]).filter(s=>/^https:\/\//i.test(s.url)).map(s=>[s.url,s])).values()];if(!valid.length)return;const area=el('section','source-area');area.append(el('h3','',title));const links=el('ul','source-list');for(const src of valid){const a=el('a','',src.label);a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);links.append(li);}area.append(links);article.append(area);}
 function isRelatedSource(src){return /Related (guidance|case)/i.test(src.label||'');}
 function render(n,i,{embedded=false}={}){const article=el('article','notice');article.id=n.id;const meta=el('div','notice-meta');meta.append(el('span','notice-country','Country / region: '+n.country));const nav=el('nav','notice-nav');nav.setAttribute('aria-label','Security news navigation');const home=el('a','notice-home','Back to Category');home.href='../category-6-education/index.html';if(!embedded){const controls=el('div','notice-nav-controls');controls.append(home);nav.append(controls);}const heading=el('h2','',n.title);heading.tabIndex=-1;if(n.ppcReportConfirmed===true&&!embedded){const ppc=el('span','ppc-report-icon','PPC');ppc.title='Reported to Japan’s Personal Information Protection Commission';ppc.setAttribute('aria-label','Confirmed PPC report');heading.append(document.createTextNode(' '),ppc);}const header=el('header','notice-header');const headerCopy=el('div','notice-header-copy');headerCopy.append(meta,heading);const thumbnail=articleIllustration(n);if(thumbnail)headerCopy.append(thumbnail);if(n.releaseDate)headerCopy.append(el('p','published','Release date: '+n.releaseDate));header.append(headerCopy);if(!embedded)header.append(nav);article.append(header);const grid=el('div','notice-grid');const copy=el('div','copy');copy.append(el('p','',n.summary));if(n.facts?.length){if(n.factsHeading)copy.append(el('h3','',n.factsHeading));const facts=el('div','bank-facts');for(const f of n.facts){const row=el('div','bank-fact');row.append(el('strong','',f.name),el('span','',f.value),el('small','',f.date));if(f.detail)row.append(el('small','',f.detail));facts.append(row);}copy.append(facts);}const risk=el('section','risk');risk.append(el('h3','','Risk'),el('p','',n.risk));copy.append(risk,el('h3','','What you should do'));const list=el('ul','actions');for(const item of n.actions||[])list.append(el('li','',item));copy.append(list);grid.append(copy);article.append(grid);const direct=(n.sources||[]).filter(s=>!isRelatedSource(s));appendReferenceSection(article,'Sources',direct);/* Link existing exercises that teach the same attack technique or a meaningfully similar protective action; this is not an assertion that the incidents are identical. */
