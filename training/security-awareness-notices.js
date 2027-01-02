@@ -4198,6 +4198,506 @@ window.SECURITY_AWARENESS_NOTICES = [
     "addedAt": "2027-01-02T01:21:06.998Z",
     "addedBy": "manual",
     "relatedTrainingVideo": "ransomware"
+  },
+  {
+    "id": "ntt-west-call-center-insider-2023",
+    "title": "NTT West — Call Center Insider Data Theft",
+    "country": "Japan",
+    "published": "Oct 17, 2023",
+    "initialDisclosure": "Oct 17, 2023",
+    "releaseDate": "Oct 17, 2023",
+    "releaseSortDate": "2023-10-17",
+    "summary": "NTT West disclosed that a former contractor responsible for maintaining a group call-center system had improperly taken customer information and provided it to a third party. A later NTT filing reported 9.28 million customer records across 69 clients.",
+    "risk": "Privileged access can enable unauthorized extraction of customer information.",
+    "actions": [
+      "Limit administrator access and monitor unusual exports.",
+      "Review contractor access and revoke it promptly.",
+      "Report suspected misuse through established incident channels."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.ntt-west.co.jp/news/2310/231017a.html"
+      },
+      {
+        "label": "Published organization or authority notice — supporting source (Japanese)",
+        "url": "https://group.ntt/jp/ir/library/yuho/2023/pdf/39shihanki_3q.pdf#page=46"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "mitsubishi-electric-unauthorized-access-2020",
+    "title": "Mitsubishi Electric — Unauthorized Network Access",
+    "country": "Japan",
+    "published": "Jan 20, 2020",
+    "initialDisclosure": "Jan 20, 2020",
+    "releaseDate": "Jan 20, 2020",
+    "releaseSortDate": "2020-01-20",
+    "summary": "Mitsubishi Electric announced unauthorized network access and possible exposure of personal information and corporate secrets. It restricted external access after detecting suspicious activity in June 2019.",
+    "risk": "Unauthorized access can compromise sensitive information, assets or business systems.",
+    "actions": [
+      "Use multi-factor authentication and least-privilege access.",
+      "Monitor unusual activity and promptly report suspected compromise.",
+      "Maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.mitsubishielectric.co.jp/ja/pr/pdf/2020/0120-b.pdf#page=1"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "dmm-bitcoin-theft-2024",
+    "title": "DMM Bitcoin — Cryptocurrency Theft",
+    "country": "Japan",
+    "published": "May 31, 2024",
+    "initialDisclosure": "May 31, 2024",
+    "releaseDate": "May 31, 2024",
+    "releaseSortDate": "2024-05-31",
+    "summary": "DMM Bitcoin disclosed the unauthorized transfer of 4,502.9 BTC. Japan’s National Police Agency later attributed the theft to the TraderTraitor group. The case illustrates the importance of securing custody and transaction authorization.",
+    "risk": "Unauthorized access can compromise sensitive information, assets or business systems.",
+    "actions": [
+      "Use multi-factor authentication and least-privilege access.",
+      "Monitor unusual activity and promptly report suspected compromise.",
+      "Maintain tested recovery procedures."
+    ],
+    "sources": [
+      {
+        "label": "Reuters report (Japanese)",
+        "url": "https://www.newsweekjapan.jp/articles/-/266534?display=b"
+      },
+      {
+        "label": "Published organization or authority notice — supporting source (Japanese)",
+        "url": "https://www.npa.go.jp/bureau/cyber/koho/caution/caution20241224.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "softbank-uf-japan-data-exposure-2025",
+    "title": "SoftBank / UF Japan — Outsourced Customer Data Exposure",
+    "country": "Japan",
+    "published": "Jun 11, 2025",
+    "initialDisclosure": "Jun 11, 2025",
+    "releaseDate": "Jun 11, 2025",
+    "releaseSortDate": "2025-06-11",
+    "summary": "SoftBank disclosed that customer data held by its outsourcing provider UF Japan may have leaked. About 140,000 records were potentially affected; payment card and bank account information were not included in the information identified.",
+    "risk": "A third-party compromise can expose data or disrupt services even when the customer organization is not directly attacked.",
+    "actions": [
+      "Assess suppliers and limit the data and access shared with them.",
+      "Maintain alternate service arrangements and incident notification procedures.",
+      "Verify suspicious messages through an established contact channel."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.softbank.jp/corp/news/press/sbkk/2025/20250611_01/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "kojima-press-toyota-supply-disruption-2022",
+    "title": "Kojima Press / Toyota — Supply Chain Cyberattack",
+    "country": "Japan",
+    "published": "Feb 28, 2022",
+    "initialDisclosure": "Feb 28, 2022",
+    "releaseDate": "Feb 28, 2022",
+    "releaseSortDate": "2022-02-28",
+    "summary": "Unauthorized access to Kojima Press servers disrupted its systems. Toyota suspended domestic production on March 1 and resumed it on March 2 using alternative arrangements for supplier data exchange.",
+    "risk": "A third-party compromise can expose data or disrupt services even when the customer organization is not directly attacked.",
+    "actions": [
+      "Assess suppliers and limit the data and access shared with them.",
+      "Maintain alternate service arrangements and incident notification procedures.",
+      "Verify suspicious messages through an established contact channel."
+    ],
+    "sources": [
+      {
+        "label": "Reuters report (Japanese)",
+        "url": "https://www.nippon.com/ja/news/reu20220228KBN2KX13Z/"
+      },
+      {
+        "label": "Published organization or authority notice — supporting source (Japanese)",
+        "url": "https://www.kojima-tns.co.jp/company/message/message0003398/"
+      },
+      {
+        "label": "Reuters report — supporting source (Japanese)",
+        "url": "https://www.nippon.com/ja/news/reu20220302KBN2KZ02O/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "handa-hospital-ransomware-2021",
+    "title": "Handa Hospital — Ransomware and Electronic Medical Records",
+    "country": "Japan",
+    "published": "Jun 16, 2022",
+    "initialDisclosure": "Jun 16, 2022",
+    "releaseDate": "Jun 16, 2022",
+    "releaseSortDate": "2022-06-16",
+    "summary": "The hospital’s investigation report described the October 31, 2021 ransomware attack that made electronic medical records inaccessible. Normal medical services resumed on January 4, 2022.",
+    "risk": "Ransomware can make data unavailable and may expose sensitive information.",
+    "actions": [
+      "Report suspected infection immediately and follow incident-response procedures.",
+      "Keep tested offline backups and patch exposed systems.",
+      "Use multi-factor authentication and least privilege."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.handa-hospital.jp/topics/2022/0616/index.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "casio-ransomware-2024",
+    "title": "CASIO — Ransomware and Information Leakage",
+    "country": "Japan",
+    "published": "Oct 8, 2024",
+    "initialDisclosure": "Oct 8, 2024",
+    "releaseDate": "Oct 8, 2024",
+    "releaseSortDate": "2024-10-08",
+    "summary": "CASIO initially disclosed system disruption following unauthorized access. On October 11 it confirmed ransomware, partial service suspension, and leakage of some personal and confidential information.",
+    "risk": "Ransomware can make data unavailable and may expose sensitive information.",
+    "actions": [
+      "Report suspected infection immediately and follow incident-response procedures.",
+      "Keep tested offline backups and patch exposed systems.",
+      "Use multi-factor authentication and least privilege."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.casio.co.jp/release/2024/1011-incident/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "saitama-health-foundation-ransomware-2024",
+    "title": "Saitama Health Foundation / PERSOL — Medical Data Exposure",
+    "country": "Japan",
+    "published": "May 8, 2024",
+    "initialDisclosure": "May 8, 2024",
+    "releaseDate": "May 8, 2024",
+    "releaseSortDate": "2024-05-08",
+    "summary": "PERSOL announced that its partner medical institution suffered a ransomware attack on January 29, potentially exposing health examination images and associated personal information.",
+    "risk": "A third-party compromise can expose data or disrupt services even when the customer organization is not directly attacked.",
+    "actions": [
+      "Assess suppliers and limit the data and access shared with them.",
+      "Maintain alternate service arrangements and incident notification procedures.",
+      "Verify suspicious messages through an established contact channel."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.persol-group.co.jp/news/20240508_01/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "aig-tokyo-loss-adjuster-ransomware-2025",
+    "title": "AIG / Tokyo Sonpo Kantei — Outsourced Data Exposure",
+    "country": "Japan",
+    "published": "Feb 14, 2025",
+    "initialDisclosure": "Feb 14, 2025",
+    "releaseDate": "Feb 14, 2025",
+    "releaseSortDate": "2025-02-14",
+    "summary": "AIG disclosed possible exposure of personal data associated with 155 claims-related cases after its loss-adjustment contractor suffered ransomware.",
+    "risk": "A third-party compromise can expose data or disrupt services even when the customer organization is not directly attacked.",
+    "actions": [
+      "Assess suppliers and limit the data and access shared with them.",
+      "Maintain alternate service arrangements and incident notification procedures.",
+      "Verify suspicious messages through an established contact channel."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.aig.co.jp/sonpo/company/news/2025/20250214-01"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "marubishi-ransomware-data-leak-2025",
+    "title": "Marubishi Holdings — Ransomware and Data Leakage",
+    "country": "Japan",
+    "published": "Jul 28, 2025",
+    "initialDisclosure": "Jul 28, 2025",
+    "releaseDate": "Jul 28, 2025",
+    "releaseSortDate": "2025-07-28",
+    "summary": "Marubishi Holdings first notified the public of ransomware on July 28. Its August 5 update confirmed unauthorized server access and leakage of some personal and confidential information.",
+    "risk": "Ransomware can make data unavailable and may expose sensitive information.",
+    "actions": [
+      "Report suspected infection immediately and follow incident-response procedures.",
+      "Keep tested offline backups and patch exposed systems.",
+      "Use multi-factor authentication and least privilege."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.marubishi-group.co.jp/2025/08/05/%E3%80%90%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E8%A2%AB%E5%AE%B3%E3%81%AB%E4%BC%B4%E3%81%86%E3%82%B7%E3%82%B9%E3%83%86/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "exd-ransomware-2024",
+    "title": "EXD — Ransomware and System Encryption",
+    "country": "Japan",
+    "published": "Dec 3, 2024",
+    "initialDisclosure": "Dec 3, 2024",
+    "releaseDate": "Dec 3, 2024",
+    "releaseSortDate": "2024-12-03",
+    "summary": "EXD confirmed that some servers were encrypted by ransomware on November 28. Its subsequent investigation identified unauthorized access and reported actions to rebuild systems and strengthen authentication.",
+    "risk": "Ransomware can make data unavailable and may expose sensitive information.",
+    "actions": [
+      "Report suspected infection immediately and follow incident-response procedures.",
+      "Keep tested offline backups and patch exposed systems.",
+      "Use multi-factor authentication and least privilege."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.exd.co.jp/information/security-3/"
+      },
+      {
+        "label": "Published organization or authority notice — supporting source (Japanese)",
+        "url": "https://www.exd.co.jp/information/security-6/"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "diamond-publisher-ransomware-2023",
+    "title": "Diamond Inc. — Ransomware and Potential Data Leakage",
+    "country": "Japan",
+    "published": "Dec 11, 2023",
+    "initialDisclosure": "Dec 11, 2023",
+    "releaseDate": "Dec 11, 2023",
+    "releaseSortDate": "2023-12-11",
+    "summary": "The publisher disclosed unauthorized access and ransomware. Its February 14, 2024 notice reported possible exposure of approximately 70,000 personal information records.",
+    "risk": "Ransomware can make data unavailable and may expose sensitive information.",
+    "actions": [
+      "Report suspected infection immediately and follow incident-response procedures.",
+      "Keep tested offline backups and patch exposed systems.",
+      "Use multi-factor authentication and least privilege."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.diamond.co.jp/information/company/info20240214001.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "oita-bank-outsourced-mail-ransomware-2024",
+    "title": "Oita Bank — Outsourced Mailing Service Data Leakage",
+    "country": "Japan",
+    "published": "Jul 3, 2024",
+    "initialDisclosure": "Jul 3, 2024",
+    "releaseDate": "Jul 3, 2024",
+    "releaseSortDate": "2024-07-03",
+    "summary": "Oita Bank reported that a mailing contractor suffered ransomware and that the names and addresses of 13 bank customers were confirmed leaked.",
+    "risk": "A third-party compromise can expose data or disrupt services even when the customer organization is not directly attacked.",
+    "actions": [
+      "Assess suppliers and limit the data and access shared with them.",
+      "Maintain alternate service arrangements and incident notification procedures.",
+      "Verify suspicious messages through an established contact channel."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.oitabank.co.jp/news/article/topics/2024/20240703_001.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-parks-council-email-2024",
+    "title": "Tokyo Metropolitan Government — Council Email Address Disclosure",
+    "country": "Japan",
+    "published": "Jul 16, 2024",
+    "initialDisclosure": "Jul 16, 2024",
+    "releaseDate": "Jul 16, 2024",
+    "releaseSortDate": "2024-07-16",
+    "summary": "Tokyo disclosed that a parks council email sent to nine members inadvertently exposed two unpublished email addresses. Recipients confirmed deletion of the message.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2024/07/2024071702"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-housing-student-email-2024",
+    "title": "Tokyo Housing Supply Corporation — Student Email Disclosure",
+    "country": "Japan",
+    "published": "Apr 16, 2024",
+    "initialDisclosure": "Apr 16, 2024",
+    "releaseDate": "Apr 16, 2024",
+    "releaseSortDate": "2024-04-16",
+    "summary": "A housing program’s administrator inadvertently placed students’ email addresses in the CC field rather than concealing them when requesting proof of enrollment.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2024/04/2024041611"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tokyo-parks-association-misdirected-email-2024",
+    "title": "Tokyo Metropolitan Parks Association — Misdirected Email",
+    "country": "Japan",
+    "published": "Jul 3, 2024",
+    "initialDisclosure": "Jul 3, 2024",
+    "releaseDate": "Jul 3, 2024",
+    "releaseSortDate": "2024-07-03",
+    "summary": "The association disclosed that a response to a cemetery user’s inquiry containing personal information was inadvertently sent to a different cemetery user.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2024/07/2024070302"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "niigata-single-parent-support-email-2024",
+    "title": "Niigata Prefecture — Support Service Email Misdirection",
+    "country": "Japan",
+    "published": "Sep 26, 2024",
+    "initialDisclosure": "Sep 26, 2024",
+    "releaseDate": "Sep 26, 2024",
+    "releaseSortDate": "2024-09-26",
+    "summary": "An outsourced employment support service sent an email to the wrong address, exposing a service user’s name. The recipient deleted the message, and the prefecture ordered a review of the program and testing controls.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/20240926shugyojiritusien.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nara-fire-service-email-2024",
+    "title": "Nara City Fire Department — Email Address Disclosure",
+    "country": "Japan",
+    "published": "Jun 7, 2024",
+    "initialDisclosure": "Jun 7, 2024",
+    "releaseDate": "Jun 7, 2024",
+    "releaseSortDate": "2024-06-07",
+    "summary": "An email survey for experimental emergency support system volunteers was sent using the To field instead of BCC, exposing 208 participants’ email addresses to one another.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.city.nara.lg.jp/site/press-release/208689.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "nara-education-course-email-2024",
+    "title": "Nara City Education Department — Course Email Address Disclosure",
+    "country": "Japan",
+    "published": "Aug 6, 2024",
+    "initialDisclosure": "Aug 6, 2024",
+    "releaseDate": "Aug 6, 2024",
+    "releaseSortDate": "2024-08-06",
+    "summary": "A course invitation was sent using CC instead of BCC, disclosing 33 recipients’ email addresses to one another. No other personal information was included.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.city.nara.lg.jp/site/press-release/213244.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "chiba-education-email-addresses-2024",
+    "title": "Chiba Prefecture — Teacher Registration Email Disclosure",
+    "country": "Japan",
+    "published": "Oct 8, 2024",
+    "initialDisclosure": "Oct 8, 2024",
+    "releaseDate": "Oct 8, 2024",
+    "releaseSortDate": "2024-10-08",
+    "summary": "Chiba Prefecture disclosed that an email settings error exposed the addresses of 197 prospective public-school instructors to the recipients.",
+    "risk": "Misdirected messages can expose personal information and enable fraud or unwanted contact.",
+    "actions": [
+      "Check recipients and attachments before sending.",
+      "Use BCC or a managed mailing service for bulk email when appropriate.",
+      "Report misdirected messages promptly and follow incident procedures."
+    ],
+    "sources": [
+      {
+        "label": "Published organization or authority notice (Japanese)",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/soumu/press/2024/jouhou061008.html"
+      }
+    ],
+    "addedAt": "2027-01-02T01:32:02.899Z",
+    "addedBy": "manual"
   }
 ];
 // Security Awareness uses non-YouTube references only.
@@ -4465,7 +4965,7 @@ window.addEventListener('hashchange',followHash);followHash();
   }
   for(const card of cards){if(bucket(card)!==2026)for(const control of card.querySelectorAll('.awareness-updates-toggle'))control.hidden=true;}
   for(let year=2026;year>=2000;year--){
-    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'2026 and later':year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent='［'+total+'］';counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
+    const b=document.createElement('button');b.type='button';b.className='awareness-year-button';const label=year===2026?'2026 and later':year===2000?'2000 and older':String(year);const yearLabel=document.createElement('span');yearLabel.className='awareness-year-label';yearLabel.textContent=label;const counter=document.createElement('small');counter.className='awareness-year-count';counter.id='awareness-year-count-'+year;const total=cards.filter(card=>bucket(card)===year).length;counter.textContent='['+total+']';counter.title=total+' published notices';b.setAttribute('aria-label',label);b.setAttribute('aria-describedby',counter.id);b.append(yearLabel,counter);if(year===2026)b.title='2026 and later';if(year===2000)b.title='2000 and older';b.setAttribute('aria-controls','notices');b.setAttribute('aria-pressed','false');
     b.addEventListener('click',()=>select(year,{clearHash:true}));buttons.set(year,b);track.append(b);
   }
   index.before(nav);
