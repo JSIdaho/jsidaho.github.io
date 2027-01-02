@@ -11,3 +11,9 @@
 
 
 .awareness-training footer{margin-top:8px}
+
+/* Compact uniform numbered topic controls; titles remain readable. */
+.awareness-training .awareness-number-switcher{grid-template-columns:repeat(10,minmax(82px,100px));justify-content:start;gap:3px;margin-top:4px}
+.awareness-training .awareness-number-switcher .level-choice{min-height:36px;padding:3px 5px;gap:0;border-radius:4px}
+.awareness-training .awareness-number-switcher .level-choice strong{font-size:11px;line-height:1.2}
+.awareness-training .awareness-number-switcher .level-choice span{font-size:9px;line-height:1.15}
