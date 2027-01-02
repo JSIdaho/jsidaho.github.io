@@ -129,6 +129,9 @@
   }
   function start() {
     order = shuffle(questions);
+    const requested=new URLSearchParams(location.search).get('requirement');
+    const matches=order.filter(q=>q[0]===requested);
+    if(matches.length)order=[...matches,...order.filter(q=>q[0]!==requested)];
     index = 0; score = 0;
     $('results').hidden = true; $('quiz').hidden = false;
     render();
