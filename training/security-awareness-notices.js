@@ -1,6 +1,411 @@
 /* Security Awareness notices. No exercises, forms, or external network requests. */
 window.SECURITY_AWARENESS_NOTICES = [
   {
+    "id": "jpx-tse-visit-booking-2026",
+    "title": "Tokyo Stock Exchange — Visit Booking Data Exposure",
+    "country": "Japan",
+    "published": "Dec 29, 2026",
+    "initialDisclosure": "Dec 29, 2026",
+    "releaseDate": "Dec 29, 2026",
+    "releaseSortDate": "2026-12-29",
+    "summary": "Tokyo Stock Exchange reported unauthorized access to its facility-tour reservation website. Up to 1,870 reservation records may have been obtained by a third party. The disclosure concerns the booking website, not securities trading systems.",
+    "risk": "Unauthorized access to public-facing booking services can expose visitor information and enable impersonation.",
+    "actions": [
+      "Enforce server-side authorization for every record and review access logs.",
+      "Minimize personal information stored in reservation systems.",
+      "Verify messages about reservations through official channels."
+    ],
+    "sources": [
+      {
+        "label": "JPX — Official disclosure (Japanese)",
+        "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "himeji-xid-points-breach-2026",
+    "title": "Himeji City / xID — Digital Points Data Breach",
+    "country": "Japan",
+    "published": "Dec 25, 2026",
+    "initialDisclosure": "Dec 25, 2026",
+    "releaseDate": "Dec 25, 2026",
+    "releaseSortDate": "2026-12-25",
+    "summary": "Himeji City and its contractor xID confirmed unauthorized access to a user-management system supporting Himeji Points. Personal information of parents and children was exposed, and some existing points were exchanged without authorization. Neither unauthorized access to the xID app nor improper issuance of points was confirmed.",
+    "risk": "Compromised identity integrations can expose personal information and enable unauthorized transactions.",
+    "actions": [
+      "Enforce authorization and transaction validation across identity and points systems.",
+      "Monitor abnormal redemptions and reconcile transactions.",
+      "Verify supplier security controls and protect children's personal data."
+    ],
+    "sources": [
+      {
+        "label": "Himeji City — Official disclosure (Japanese)",
+        "url": "https://www.city.himeji.lg.jp/shisei/0000035034.html"
+      },
+      {
+        "label": "xID — Official disclosure (Japanese)",
+        "url": "https://xid.inc/news/299"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "tenchijin-water-gis-breach-2026",
+    "title": "Tenchijin — Municipal Water Data Exposure",
+    "country": "Japan",
+    "published": "Dec 25, 2026",
+    "initialDisclosure": "Dec 25, 2026",
+    "releaseDate": "Dec 25, 2026",
+    "releaseSortDate": "2026-12-25",
+    "summary": "Tenchijin disclosed unauthorized access affecting cloud storage used for municipal water infrastructure analysis. Shiga Prefecture found that unnecessary personal information had been transferred to its contractor; subsequent review identified additional personal information in GIS datasets. Fukuoka and Shizuoka also reported possible exposure. Third-party acquisition of the affected personal data was not confirmed.",
+    "risk": "Excess personal information in infrastructure datasets and compromised cloud credentials can increase breach impact.",
+    "actions": [
+      "Inspect GIS files, attributes and metadata before sharing; remove unnecessary personal information.",
+      "Limit cloud storage access and collect detailed access logs.",
+      "Rotate affected access keys and coordinate incident assessment with suppliers."
+    ],
+    "sources": [
+      {
+        "label": "Tenchijin — Official investigation update (Japanese)",
+        "url": "https://tenchijin.co.jp/ja/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+      },
+      {
+        "label": "Shiga Prefecture — Official follow-up (Japanese)",
+        "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html"
+      },
+      {
+        "label": "Fukuoka City — Official notice (Japanese)",
+        "url": "https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html"
+      },
+      {
+        "label": "Shizuoka City — Official notice (Japanese)",
+        "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "moact-credential-stuffing-2026",
+    "title": "Moact — Account Takeover via Credential Reuse",
+    "country": "Japan",
+    "published": "Dec 25, 2026",
+    "initialDisclosure": "Dec 25, 2026",
+    "releaseDate": "Dec 25, 2026",
+    "releaseSortDate": "2026-12-25",
+    "summary": "Moact confirmed unauthorized logins affecting 893 accounts using credentials believed to have originated from other services. Account profile and points-related information may have been viewed or obtained. The company reported no evidence of intrusion into its systems or unauthorized points exchanges and introduced two-step verification.",
+    "risk": "Reused passwords allow credentials leaked elsewhere to compromise otherwise unrelated services.",
+    "actions": [
+      "Use unique passwords and enable multi-factor authentication.",
+      "Rate-limit suspicious login attempts and monitor account takeovers.",
+      "Review account activity and report unexpected changes."
+    ],
+    "sources": [
+      {
+        "label": "Moact — Official incident notice (Japanese)",
+        "url": "https://corp.moact.jp/news-20261225-01/"
+      },
+      {
+        "label": "Moact — Two-step verification (Japanese)",
+        "url": "https://service.moact.jp/news/2026-12-27-4564/"
+      },
+      {
+        "label": "Hiroshima Prefecture campaign — Official notice (Japanese)",
+        "url": "https://hiroshima-ecoaction.pref.hiroshima.lg.jp/news/20261228/"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "oro-applog-integration-breach-2026",
+    "title": "Oro / applog — SaaS Integration Credential Exposure",
+    "country": "Japan",
+    "published": "Dec 7, 2026",
+    "initialDisclosure": "Dec 7, 2026",
+    "releaseDate": "Dec 7, 2026",
+    "releaseSortDate": "2026-12-07",
+    "summary": "Oro disclosed unauthorized database access affecting its SaaS management service. Its Dec. 9 report identified 261 affected companies. The stolen information included 1,314 external-service integration records, 495 of which contained authentication information. Some encrypted records were accessible in decrypted form through the compromised account. OAuth access and refresh tokens were not among the exposed records described.",
+    "risk": "Compromised SaaS integration secrets may enable access to connected services even when data is encrypted at rest.",
+    "actions": [
+      "Restrict privileges to approved roles and monitor abnormal access.",
+      "Revoke exposed credentials and investigate connected systems.",
+      "Report suspicious activity to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Oro — Initial disclosure (Japanese)",
+        "url": "https://www.oro.com/ja/pressrelease/2026/20261207.html"
+      },
+      {
+        "label": "Oro — Investigation update (Japanese)",
+        "url": "https://www.oro.com/ja/pressrelease/2026/2026120902.html"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "teket-ticketing-breach-2026",
+    "title": "teket — Electronic Ticketing Data Breach",
+    "country": "Japan",
+    "published": "Nov 8, 2026",
+    "initialDisclosure": "Nov 8, 2026",
+    "releaseDate": "Nov 8, 2026",
+    "releaseSortDate": "2026-11-08",
+    "summary": "Ticketing platform teket confirmed unauthorized access and customer information theft. The platform was suspended while the company investigated. The leaked fields included names and email addresses and, for certain customers, additional contact and ticket information. Tokyo Metropolitan Government and Kashiwa City disclosed impacts on their events.",
+    "risk": "Compromise of an outsourced ticketing platform can expose personal information and undermine service continuity.",
+    "actions": [
+      "Protect ticket codes and customer records with strict access control.",
+      "Review supplier incident notifications and maintain alternative booking procedures.",
+      "Verify unexpected ticket or refund communications through official channels."
+    ],
+    "sources": [
+      {
+        "label": "teket — Initial disclosure (Japanese)",
+        "url": "https://corporate.teket.jp/news/privacy_261108"
+      },
+      {
+        "label": "teket — Investigation update (Japanese)",
+        "url": "https://corporate.teket.jp/news/privacy_261119"
+      },
+      {
+        "label": "Tokyo Metropolitan Government — Official notice (Japanese)",
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120802"
+      },
+      {
+        "label": "Kashiwa City — Official notice (Japanese)",
+        "url": "https://www.city.kashiwa.lg.jp/koho/pressrelease/r8houdou/12gatsu/r8122401.html"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual",
+    "ppcReportConfirmed": true
+  },
+  {
+    "id": "plaid-karte-data-breach-2026",
+    "title": "PLAID / KARTE — Customer Engagement SaaS Data Breach",
+    "country": "Japan",
+    "published": "Nov 13, 2026",
+    "initialDisclosure": "Nov 13, 2026",
+    "releaseDate": "Nov 13, 2026",
+    "releaseSortDate": "2026-11-13",
+    "summary": "PLAID suspended its KARTE cloud service after detecting unauthorized access. Its investigation identified data that may have been exposed; affected organizations, including website service provider Peraichi, issued notifications in December.",
+    "risk": "A shared customer-engagement platform may expose data belonging to multiple organizations through a single incident.",
+    "actions": [
+      "Inventory shared SaaS processors, data fields and retention periods.",
+      "Patch public-facing services and restrict database access.",
+      "Maintain incident notification contacts and alternate service arrangements."
+    ],
+    "sources": [
+      {
+        "label": "PLAID — First notice (Japanese)",
+        "url": "https://plaid.co.jp/news/20261113/?ob=1"
+      },
+      {
+        "label": "PLAID — Investigation results (Japanese)",
+        "url": "https://plaid.co.jp/news/20261120/"
+      },
+      {
+        "label": "Peraichi — Official downstream notice (Japanese)",
+        "url": "https://peraichi.com/news/press_2026_1222"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "cyber-records-municipal-chat-breach-2026",
+    "title": "Cyber Records — Municipal Donation Data Exposure",
+    "country": "Japan",
+    "published": "Dec 2, 2026",
+    "initialDisclosure": "Dec 2, 2026",
+    "releaseDate": "Dec 2, 2026",
+    "releaseSortDate": "2026-12-02",
+    "summary": "Cyber Records reported unauthorized access to a staff Chatwork account. Chats and attachments, including data associated with municipal donation programs, were accessible; suspicious links were sent to some partners. Ehime Prefecture and Minamata City confirmed potential exposure relating to their outsourcing arrangements. A December investigation found no confirmed misuse.",
+    "risk": "Compromised business chat accounts can expose entrusted personal information and distribute suspicious messages.",
+    "actions": [
+      "Verify unexpected chat sign-in requests independently.",
+      "Limit sensitive files in chat and revoke compromised sessions.",
+      "Report suspicious messages to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Cyber Records — Initial disclosure (Japanese)",
+        "url": "https://www.cyber-records.co.jp/news/announcement20261202/"
+      },
+      {
+        "label": "Cyber Records — Investigation results (Japanese)",
+        "url": "https://www.cyber-records.co.jp/news/announcement20261211/"
+      },
+      {
+        "label": "Ehime Prefecture — Official notice (Japanese)",
+        "url": "https://www.pref.ehime.jp/page/166086.html"
+      },
+      {
+        "label": "Minamata City — Official notice (Japanese)",
+        "url": "https://www.city.minamata.lg.jp/kiji0035015/index.html"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual",
+    "relatedExercise": {
+      "id": "cyber-records-trusted-business-chat",
+      "label": "Trusted partner chat"
+    }
+  },
+  {
+    "id": "densan-system-payment-gateway-2026",
+    "title": "Densan System — Electronic Barcode Payment Data Breach",
+    "country": "Japan",
+    "published": "Dec 15, 2026",
+    "initialDisclosure": "Dec 15, 2026",
+    "releaseDate": "Dec 15, 2026",
+    "releaseSortDate": "2026-12-15",
+    "summary": "Densan System disclosed unauthorized access to an electronic barcode payment gateway and identified a security configuration deficiency. Customer and merchant information may have been accessed. Chiba Prefecture and Sakura City later confirmed exposure involving water bills and school payment services. The gateway did not handle card numbers, bank account details or passwords for the affected services.",
+    "risk": "A configuration weakness in shared payment infrastructure can expose customer data across multiple service providers.",
+    "actions": [
+      "Validate gateway configuration and restrict external access.",
+      "Limit payment-related personal information and monitor access logs.",
+      "Coordinate investigation and notifications with affected service operators."
+    ],
+    "sources": [
+      {
+        "label": "Densan System — Initial notice hosted by Chiba Prefecture (Japanese)",
+        "url": "https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/documents/owabi.pdf"
+      },
+      {
+        "label": "Chiba Prefecture — Official disclosure (Japanese)",
+        "url": "https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/rouei1222.html"
+      },
+      {
+        "label": "Sakura City — Official disclosure (Japanese)",
+        "url": "https://www.city.sakura.lg.jp/soshiki/gakumuka/oshirase/23259.html"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual"
+  },
+  {
+    "id": "zoho-customer-interaction-data-2026",
+    "title": "Zoho — Customer Interaction Data Theft",
+    "country": "Global / United States",
+    "published": "Dec 30, 2026",
+    "initialDisclosure": "Dec 30, 2026",
+    "releaseDate": "Dec 30, 2026",
+    "releaseSortDate": "2026-12-30",
+    "summary": "Zoho disclosed that two employees were deceived into revealing their login credentials. An unauthorized party copied internal customer interaction records, potentially including contact, subscription and billing details. Zoho reported that customer application data, customer login credentials and card or bank account numbers were unaffected. Japan-specific impact was not disclosed.",
+    "risk": "Stolen commercial details can make payment and renewal impersonation more convincing.",
+    "actions": [
+      "Verify invoice and bank-account changes independently before paying.",
+      "Use phishing-resistant authentication for customer-facing staff.",
+      "Report suspicious renewals or payment requests to the Service Desk."
+    ],
+    "sources": [
+      {
+        "label": "Zoho — Official security notice (English)",
+        "url": "https://cdn.zoho.com/blog/general/security-notice.html"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual",
+    "globalEducationRelevant": true
+  },
+  {
+    "id": "ivanti-microsoft-itsm-integration-breach-2026",
+    "title": "Ivanti / Microsoft — ITSM Integration Credential Abuse",
+    "country": "Global / United States",
+    "published": "Dec 21, 2026",
+    "initialDisclosure": "Dec 21, 2026",
+    "releaseDate": "Dec 21, 2026",
+    "releaseSortDate": "2026-12-21",
+    "summary": "Ivanti suspended its cloud IT service management environments following suspicious activity. Microsoft reported that stolen Ivanti integration credentials were used to access affected Entra ID tenants and perform unauthorized directory or mailbox activity. Some access persisted through newly created application credentials. Japan-specific impact was not disclosed.",
+    "risk": "Compromised non-human credentials can allow compromise to spread from a SaaS provider into connected environments.",
+    "actions": [
+      "Inventory and promptly rotate relevant integration credentials.",
+      "Review service-principal permissions, newly added credentials and audit logs.",
+      "Isolate compromised integrations and follow vendor containment guidance."
+    ],
+    "sources": [
+      {
+        "label": "Ivanti — ITSM security incident (English)",
+        "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+      },
+      {
+        "label": "Microsoft — Official threat intelligence (English)",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+      },
+      {
+        "label": "Microsoft — Updated defensive guidance (English)",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual",
+    "globalEducationRelevant": true
+  },
+  {
+    "id": "hashicorp-terraform-ci-compromise-2026",
+    "title": "HashiCorp — CI Automation Credential Compromise",
+    "country": "Global / United States",
+    "published": "Dec 7, 2026",
+    "initialDisclosure": "Dec 7, 2026",
+    "releaseDate": "Dec 7, 2026",
+    "releaseSortDate": "2026-12-07",
+    "summary": "HashiCorp reported malicious activity affecting its internal continuous integration systems, exposing internal automation credentials. It also identified possible misuse of API tokens in a limited set of HCP Terraform customer organizations. Its Dec. 17 update reported no evidence that customer data was accessed via compromise of the platform or its cryptographic systems. Okta separately confirmed that its services were unaffected.",
+    "risk": "Compromised CI credentials can threaten software delivery and connected cloud environments.",
+    "actions": [
+      "Use scoped, short-lived automation credentials and segregate CI from production.",
+      "Revoke affected API tokens and review infrastructure change logs.",
+      "Verify software provenance and release integrity before deployment."
+    ],
+    "sources": [
+      {
+        "label": "HashiCorp — Official security bulletin (English)",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844"
+      },
+      {
+        "label": "Okta — Official impact assessment (English)",
+        "url": "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual",
+    "globalEducationRelevant": true
+  },
+  {
+    "id": "notion-fireworks-ai-vendor-exposure-2026",
+    "title": "Notion / Fireworks AI — Third-Party AI Data Exposure",
+    "country": "Japan / Global",
+    "published": "Nov 12, 2026",
+    "initialDisclosure": "Nov 12, 2026",
+    "releaseDate": "Nov 12, 2026",
+    "releaseSortDate": "2026-11-12",
+    "summary": "Notion disclosed exposure involving its former external AI provider Fireworks AI. Notion AI chat transcripts used for the Insights feature were in the impacted dataset; Notion identified fewer than 1% of workspaces as affected and notified customers. Notion revoked exposed API keys and reported third-party keys to their issuers. Japanese company Tenchijin confirmed some business contact information was included.",
+    "risk": "External AI processing can expose sensitive prompts, contact data and accidentally submitted credentials.",
+    "actions": [
+      "Do not include secrets or unnecessary personal data in AI prompts.",
+      "Review AI subprocessors, data retention and incident notification obligations.",
+      "Revoke exposed API keys and assess downstream access."
+    ],
+    "sources": [
+      {
+        "label": "Notion — Official security advisory (English)",
+        "url": "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor?site_domain=jp"
+      },
+      {
+        "label": "Tenchijin — Official Japanese impact notice (Japanese)",
+        "url": "https://tenchijin.co.jp/ja/notice/bf265291-3e46-4ee3-ba9b-a8e357815ff3/"
+      }
+    ],
+    "addedAt": "2027-01-02T03:24:27.164Z",
+    "addedBy": "manual",
+    "japanImpactConfirmed": true
+  },
+  {
     "id": "google-gemini4-code-theft-2026",
     "title": "Google — Gemini 4 Model Code Theft",
     "country": "Global / United States",
@@ -933,7 +1338,22 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "addedAt": "2027-01-02T01:48:31.061Z",
-    "addedBy": "manual"
+    "addedBy": "manual",
+    "followUps": [
+      {
+        "date": "2026-12-29",
+        "summary": "TeamSpirit confirmed that its investigation found development-server configuration weaknesses, stored credentials enabling access to a separate internal cloud environment, and inadequate monitoring. No unauthorized access to customer-operated TeamSpirit application data was identified. The company completed cloud access and logging reviews on Dec. 23 and submitted its final PPC report on Dec. 25.",
+        "sources": [
+          {
+            "label": "TeamSpirit — Revised final report (Japanese)",
+            "url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_02/"
+          }
+        ],
+        "addedAt": "2027-01-02T03:24:27.164Z",
+        "addedBy": "manual"
+      }
+    ],
+    "ppcReportConfirmed": true
   },
   {
     "id": "mandom-logistics-contractor-breach-2026",
@@ -3075,6 +3495,22 @@ window.SECURITY_AWARENESS_NOTICES = [
     ],
     "followUps": [
       {
+        "date": "2026-12-25",
+        "summary": "The same Arara messaging service incident affected municipal My Number card appointment services through TKC. Kumagaya City confirmed 2,319 exposed email addresses; Honjo City confirmed email address leakage on Dec. 1. Kumagaya reported no unauthorized access to its appointment system itself.",
+        "sources": [
+          {
+            "label": "Kumagaya City — Official disclosure (Japanese)",
+            "url": "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html"
+          },
+          {
+            "label": "Honjo City — Official disclosure (Japanese)",
+            "url": "https://www.city.honjo.lg.jp/soshiki/shiminseikatsu/shimin/osirase/22832.html"
+          }
+        ],
+        "addedAt": "2027-01-02T03:24:27.164Z",
+        "addedBy": "manual"
+      },
+      {
         "date": "2026-12-30",
         "summary": "Belc sent SMS notices to registered phone numbers for customers who did not receive its Nov. 27 email or Dec. 21 resend. This was additional notification, not a newly identified leak. Belc's SMS contained only its official website homepage and did not request PINs or card information.",
         "sources": [
@@ -3246,6 +3682,22 @@ window.SECURITY_AWARENESS_NOTICES = [
       }
     ],
     "followUps": [
+      {
+        "date": "2026-12-25",
+        "summary": "Hiroshima City reported possible exposure of delivery information for its centenarian gift program. Hitachi City disclosed possible exposure of hometown-tax donation gift recipients' shipping details, with actual leakage not confirmed. Both relate to the same Sagawa tracking-service incident.",
+        "sources": [
+          {
+            "label": "Hiroshima City — Official disclosure (Japanese)",
+            "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054810/1055992.html"
+          },
+          {
+            "label": "Hitachi City — Official disclosure (Japanese)",
+            "url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/zeikin/1007194/1021872.html"
+          }
+        ],
+        "addedAt": "2027-01-02T03:24:27.164Z",
+        "addedBy": "manual"
+      },
       {
         "date": "2026-12-29",
         "summary": "Mitani Corporation and Tokyo Yakult Swallows disclosed possible exposure of their customers' shipping information. Neither gave a customer count. Sagawa's earlier PPC report is confirmed; a separate completed report by each customer organization was not verified.",
@@ -6814,20 +7266,20 @@ window.addEventListener('hashchange',followHash);followHash();
   const recentYear=year=>year>=2027;
   const newestYear=Math.max(2027,...cards.map(bucket));
   let activeYear=2026,contentsOpen=false;
-  contentsButton.addEventListener('click',()=>{if(recentYear(activeYear)){const update=cards.find(c=>bucket(c)===activeYear)?.querySelector('.awareness-updates-toggle');update?.click();return;}select(activeYear,{showContents:true,clearHash:true});window.scrollTo({top:0,behavior:'auto'});});
+  contentsButton.addEventListener('click',()=>{select(activeYear,{showContents:true,clearHash:true});window.scrollTo({top:0,behavior:'auto'});});
   function select(year,{reveal=false,clearHash=false,selectedCard=null,showContents=false}={}){
-    activeYear=year;contentsOpen=!recentYear(year)&&showContents;
-    contentsButton.textContent=recentYear(year)?'View Updates':'View All Contents';
-    contentsButton.setAttribute('aria-controls',recentYear(year)?'all-awareness-updates':'awareness-archive-index');
+    activeYear=year;contentsOpen=showContents;
+    contentsButton.textContent='View All Contents';
+    contentsButton.setAttribute('aria-controls','awareness-archive-index');
     contentsButton.setAttribute('aria-expanded',String(contentsOpen));
-    const matches=cards.filter(card=>bucket(card)===year);
+    const matches=contentsOpen?cards.filter(card=>yearOf(card)>=1950&&yearOf(card)<=newestYear):cards.filter(card=>bucket(card)===year);
     for(const card of cards)card.hidden=bucket(card)!==year||contentsOpen;
     for(const [key,button] of buttons)button.setAttribute('aria-pressed',String(key===year));
     index.hidden=!contentsOpen||matches.length===0;
-    contentsButton.disabled=matches.length===0;
+    contentsButton.disabled=!cards.some(card=>yearOf(card)>=1950&&yearOf(card)<=newestYear);
     indexList.replaceChildren();
     if(!index.hidden){
-      indexHeading.textContent=(year===2000?'2000 and older':String(year))+' — Incident Index ('+matches.length+')';
+      indexHeading.textContent=newestYear+'–1950 — All Contents ('+matches.length+')';
       const sorted=[...matches].sort((a,b)=>String(records.get(b.id)?.releaseSortDate||'').localeCompare(String(records.get(a.id)?.releaseSortDate||'')));
       for(const card of sorted){
         const n=records.get(card.id);const li=document.createElement('li');
@@ -6835,7 +7287,7 @@ window.addEventListener('hashchange',followHash);followHash();
         const date=document.createElement('span');date.className='awareness-index-date';date.textContent=n.releaseDate||n.releaseSortDate||'';
         const title=document.createElement('span');title.textContent=n.title;
         link.append(date,title);if(card===selectedCard)link.setAttribute('aria-current','location');
-        link.addEventListener('click',event=>{event.preventDefault();select(year,{selectedCard:card});try{history.replaceState(null,'',link.href);}catch{}requestAnimationFrame(()=>{card.scrollIntoView({block:'start'});card.querySelector('h2')?.focus({preventScroll:true});});});
+        link.addEventListener('click',event=>{event.preventDefault();select(bucket(card),{selectedCard:card});try{history.replaceState(null,'',link.href);}catch{}requestAnimationFrame(()=>{card.scrollIntoView({block:'start'});card.querySelector('h2')?.focus({preventScroll:true});});});
         li.append(link);indexList.append(li);
       }
     }
